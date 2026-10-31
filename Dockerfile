@@ -34,10 +34,13 @@ ENV VITE_LANGUAGE=${VITE_LANGUAGE}
 ENV VITE_VERCEL_ENV=production
 # Call vite directly. `pnpm build` re-runs install (CI frozen-lockfile) and
 # then tries to download unofficial-builds musl Node.
-RUN ./node_modules/.bin/vite build
+# Precompress hashed assets once instead of compressing each response at runtime.
+RUN ./node_modules/.bin/vite build \
+    && find dist/assets -type f \( -name '*.js' -o -name '*.mjs' -o -name '*.css' -o -name '*.wasm' \) \
+        -exec gzip -9 -n -k {} +
 
 # production stage
-FROM nginxinc/nginx-unprivileged:stable-alpine@sha256:4714e0b1b2577eaa1a6131d07c958b67f0eb68e6d0521e90c6e5287db8cf0bc5 AS production-stage
+FROM nginxinc/nginx-unprivileged:stable-alpine@sha256:f5116ed4606f3eb015dd4a8e28cb9b351476dc0ad4bc6e9f93b19cec130cdf03 AS production-stage
 
 LABEL maintainer="ShareVB <sharevb@gmail.com>" \
       org.opencontainers.image.authors="ShareVB <sharevb@gmail.com>"

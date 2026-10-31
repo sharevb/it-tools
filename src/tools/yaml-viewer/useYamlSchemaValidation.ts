@@ -5,14 +5,8 @@ import YAML from 'yaml';
 import Ajv from 'ajv';
 import AjvErrors from 'ajv-errors';
 import { yamlParse } from 'composeverter';
-
-export interface SchemaStore {
-  name: string;
-  description: string;
-  url: string;
-  fileMatch: string[];
-  versions?: string[];
-}
+import { type SchemaStore, fetchSchemaCatalog, resolveSchemaCatalogUrl } from '../json-viewer/schema-catalog';
+import { isOfflineMode, toolsSettings } from '@/tools-settings';
 
 interface NodeWithRange {
   range?: number[];
@@ -31,17 +25,12 @@ export function useYamlSchemaValidation({
   const schema = ref<Schema | null>(null);
   const errors = ref<string[]>([]);
 
+  // Offline without a configured catalog mirror there is no catalog to pick from: only custom or user-entered schemas
+  const catalogUrl = resolveSchemaCatalogUrl(toolsSettings, isOfflineMode);
+  const catalogAvailable = catalogUrl !== '';
+
   onBeforeMount(async () => {
-    try {
-      const response = await fetch('https://www.schemastore.org/api/json/catalog.json');
-      if (!response.ok) {
-        throw new Error(`Failed to fetch schema catalog: ${response.status}`);
-      }
-      const catalogJson: { $schemaUrl: string; schemas: SchemaStore[]; version: number } = await response.json();
-      schemas.value = catalogJson.schemas;
-    } catch (e) {
-      console.error('Failed to load schema catalog:', e);
-    }
+    schemas.value = await fetchSchemaCatalog(catalogUrl);
   });
 
   watch(
@@ -120,5 +109,5 @@ export function useYamlSchemaValidation({
     { immediate: true },
   );
 
-  return { schemas, errors };
+  return { schemas, errors, catalogAvailable };
 }
