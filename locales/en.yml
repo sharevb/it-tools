@@ -10385,6 +10385,32 @@ tools:
       label-input-key: Input Key
       placeholder-paste-ssh-key-here: Paste SSH key here...
       title-output-key: Output Key
+  matter-qr-code-decoder:
+    title: Matter QR code decoder
+    description: >-
+      Decode a Matter onboarding payload (MT:... QR code text) into its
+      components: manual pairing code, passcode, discriminator, vendor and
+      product IDs, discovery capabilities and optional data.
+    texts:
+      label-matter-qr-code-payload: Matter QR code payload
+      placeholder-matter-qr-code-payload: 'MT:...'
+      hint-qr-code-decoder: 'Only have the QR code image? Read its text with the'
+      link-qr-code-decoder: QR Code Decoder
+      title-device: 'Device {0}'
+      title-optional-data: Optional data
+      label-manual-pairing-code: Manual pairing code
+      label-long-manual-pairing-code: Manual pairing code (with vendor/product ID)
+      label-passcode: Passcode (setup PIN)
+      label-discriminator: Discriminator
+      label-short-discriminator: Short discriminator
+      label-vendor-id: Vendor ID
+      label-product-id: Product ID
+      label-commissioning-flow: Commissioning flow
+      label-discovery-capabilities: Discovery capabilities
+      label-version: Version
+      label-raw-payload: Raw payload (hex)
+      test-vendor: test vendor
+      none: None
 analogSignalConverter:
   texts:
     title-input: Input
