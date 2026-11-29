@@ -192,6 +192,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Put characters to deny from token
       label-number-of-token-to-generate: Number of token to generate
       label-allow-ambiguous-characters: Allows Visually Ambigous Characters
+    tool:
+      texts:
+        very-strong: Very Strong
+        strong: Strong
+        fair: Fair
+        weak: Weak
+        very-weak: Very Weak
   percentage-calculator:
     title: Percentage calculator
     description: >-
@@ -3239,6 +3246,15 @@ tools:
         settings, try to change words count
       words-words: Words ({0})
       label-min-passphrase-len: 'Min passphrase len:'
+      tag-passphrase: Passphrase
+      tag-strength: Strength
+      link-to-token-generator: Use Token Generator to generate password or tokens
+      link-to-passphase-generator: Use Passphrase Generator to generate passphases
+      very-weak: Very Weak
+      weak: Weak
+      fair: Fair
+      very-strong: Very Strong
+      strong: Strong
   paste-as-markdown:
     title: Paste as Markdown
     description: Paste cells/tables and links from clipboard content as Markdown
