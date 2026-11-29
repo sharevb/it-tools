@@ -73,6 +73,21 @@ function calculateStuff() {
 <template>
   <div>
     <NForm label-placement="left" label-width="70px">
+      <NFormItem label="Presets:">
+        <n-space>
+          <NButton size="small" @click="length = '100m'">100m</NButton>
+          <NButton size="small" @click="length = '200m'">200m</NButton>
+          <NButton size="small" @click="length = '400m'">400m</NButton>
+          <NButton size="small" @click="length = '800m'">800m</NButton>
+          <NButton size="small" @click="length = '1km'">1km</NButton>
+          <NButton size="small" @click="length = '5km'">5km</NButton>
+          <NButton size="small" @click="length = '10km'">10km</NButton>
+          <NButton size="small" @click="length = '21.0975km'">Half Marathon</NButton>
+          <NButton size="small" @click="length = '42.195km'">Marathon</NButton>
+          <NButton size="small" @click="length = '50km'">50km</NButton>
+        </n-space>
+      </NFormItem>
+
       <NFormItem :label="t('tools.running-pace-calculator.texts.label-length')">
         <NInput
           v-model:value="length"
