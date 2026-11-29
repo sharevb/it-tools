@@ -11,6 +11,7 @@ import {
   convertMacToEUI64CanonicalIETF,
   convertMacToLinkLocalIPv6,
   convertMacToNumber,
+  isValidMacAddress,
 } from './mac-address-converter.service';
 import { useQueryParam } from '@/composable/queryParams';
 
@@ -30,6 +31,17 @@ const convertMulti = (value: string, converter: (mac: string) => string): string
     })
     .join('\n');
 };
+
+const invalidMacAddresses = computed(() => {
+  const macs = input.value.split(/[\s,;]+/).filter((mac) => mac.trim() !== '');
+  return macs.filter((mac) => {
+    try {
+      return !isValidMacAddress(mac);
+    } catch (error) {
+      return true;
+    }
+  });
+});
 
 const formats = computed(() => [
   {
@@ -111,6 +123,12 @@ const inputLabelAlignmentConfig = {
     />
 
     <div my-16px divider />
+
+    <c-alert v-if="invalidMacAddresses.length > 0" type="error" mb-5>
+      <div v-for="mac in invalidMacAddresses" :key="mac">
+        {{ t('tools.mac-address-converter.texts.error-invalid-mac-address', [mac]) }}
+      </div>
+    </c-alert>
 
     <InputCopyable
       v-for="format in formats"
