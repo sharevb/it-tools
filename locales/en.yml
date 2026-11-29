@@ -6215,6 +6215,45 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Invalid digit "{0}" for base {1}.
+    bit-fields:
+      title: Bit fields
+      hint: 'Positions start at 0 (LSB), separated by commas or spaces. A field is a single bit (5) or a range (4-7 or 7:4).'
+      label-positions: Bit positions
+      placeholder-positions: 'ex: 2, 5, 12, 4-7'
+      ignored: 'Ignored: {0}'
+      reason-negative: negative
+      reason-invalid: not a position
+      reason-too-large: above 4095
+      reason-duplicate: duplicate
+      strip-label: Bits of the number. Arrow keys move, Enter toggles a bit, Shift+Enter adds a field.
+      bit-title: Bit {0}
+      bit-in-fields: in {0}
+      bit-selected-times: selected {0} times
+      how-to: Click a bit to add or remove it. Drag or Shift+click for a field.
+      legend-selected: selected
+      legend-multiple: more than once
+      drawn-note: Showing bits 0 to {0} of {1}. The table includes every requested bit.
+      values-in: 'Field values in:'
+      values-in-note: shown for fields
+      base-hex: Hex
+      base-octal: Octal
+      base-base64: Base64
+      base-custom: Custom
+      base-decimal: Decimal
+      custom-base: Custom base
+      header-field: Field
+      header-binary: Binary
+      header-base-n: Base {0}
+      header-dec: Dec
+      clear-all: Clear all
+      remove: Remove {0}
+      empty: Type bit positions above, or click bits in the strip. Click any value in the results to copy it.
+      also-in: also in {0}
+      overlaps: overlaps {0}
+      copy-value: Copy {0}
+      copied: 'Copied: {0}'
+      copy-values: Copy values
+      copy-as-text: Copy as text
   menu-bar:
     text:
       fix-tables: Fix tables
