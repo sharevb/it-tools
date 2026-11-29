@@ -192,6 +192,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Put characters to deny from token
       label-number-of-token-to-generate: Number of token to generate
       label-allow-ambiguous-characters: Allows Visually Ambigous Characters
+    tool:
+      texts:
+        very-strong: Very Strong
+        strong: Strong
+        fair: Fair
+        weak: Weak
+        very-weak: Very Weak
   percentage-calculator:
     title: Percentage calculator
     description: >-
@@ -3239,6 +3246,15 @@ tools:
         settings, try to change words count
       words-words: Words ({0})
       label-min-passphrase-len: 'Min passphrase len:'
+      tag-passphrase: Passphrase
+      tag-strength: Strength
+      link-to-token-generator: Use Token Generator to generate password or tokens
+      link-to-passphase-generator: Use Passphrase Generator to generate passphases
+      very-weak: Very Weak
+      weak: Weak
+      fair: Fair
+      very-strong: Very Strong
+      strong: Strong
   paste-as-markdown:
     title: Paste as Markdown
     description: Paste cells/tables and links from clipboard content as Markdown
@@ -9906,6 +9922,18 @@ tools:
       tag-km: km
       tag-mile: mile
       tag-calculate: Calculate
+      marathon: Marathon
+      half-marathon: Half Marathon
+      resulttype: '{0}:'
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated: >-
+        Two of "time", "length" and "pace" must be provided.\nSpeed is only
+        valid when pace is given or calculated.
+      speed-0: Speed
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: Speed is only valid when (only) pace is given or calculated
+      pace: Pace
+      speed: Speed
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Speed is only valid when (only) pace is given or calculated
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: Only two of "time", "length" and "pace" may be provided at any time
   saml-parser:
     title: SAML Parser
     description: >-
@@ -10420,6 +10448,60 @@ tools:
     texts:
       the-provided-xmls-are-the-same: The provided XMLs are the same
       only-show-differences: Only show differences
+  running-planner:
+    title: Running Pace Planner
+    description: >-
+      Running pace planner tool to help you plan your running pace and training
+      schedule.
+    externalAccess: null
+    texts:
+      label-kilometers: Kilometers
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 Mile
+      label-20k: 20K
+      label-half-marathon: Half Marathon
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: Marathon
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Every 1 km
+      label-every-2-km: Every 2 km
+      label-every-5-km: Every 5 km
+      label-every-10-km: Every 10 km
+      label-every-1-mile: Every 1 mile
+      label-every-2-miles: Every 2 miles
+      label-every-5-miles: Every 5 miles
+      label-unit: 'Unit:'
+      label-race: Race
+      placeholder-minutes: Minutes
+      placeholder-seconds: Seconds
+      label-checkpoints: 'Checkpoints:'
+      label-estimated-finish-time: Estimated Finish Time
+      title-projected-checkpoints: Projected Checkpoints
+      distance-unit: 'Distance ({0}):'
+      pace-unitlabel: 'Pace ({0}):'
+      custom-distance: Custom Distance
+      target: Target
+      distance-unit-value: Distance ({0})
+      target-0: Target
+  ssh-key-converter:
+    title: SSH Key Format Converter
+    description: Convert SSH keys between different formats
+    externalAccess: null
+    texts:
+      label-auto-detect: Auto Detect
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: PEM
+      label-pkcs8: PKCS8
+      label-source-format: Source Format
+      label-target-format: Target Format
+      label-input-key: Input Key
+      placeholder-paste-ssh-key-here: Paste SSH key here...
+      title-output-key: Output Key
 analogSignalConverter:
   texts:
     title-input: Input

@@ -39,29 +39,39 @@ function calculateStuff() {
 
   try {
     if (options.time && options.length && options.pace) {
-      throw new Error('Only two of "time", "length" and "pace" may be provided at any time');
+      throw new Error(
+        t('tools.running-pace-calculator.texts.only-two-of-time-length-and-pace-may-be-provided-at-any-time'),
+      );
     } else if (options.time && options.pace) {
       if (options.speed) {
-        throw new Error('Speed is only valid when (only) pace is given or calculated');
+        throw new Error(
+          t('tools.running-pace-calculator.texts.speed-is-only-valid-when-only-pace-is-given-or-calculated'),
+        );
       }
-      resultType.value = 'Length';
+      resultType.value = t('tools.token-generator.length');
       result.value = `${runPace.calculateLength(options)}`;
     } else if (options.time && options.length) {
-      const label = options.speed ? 'Speed' : 'Pace';
+      const label = options.speed
+        ? t('tools.running-pace-calculator.texts.speed')
+        : t('tools.running-pace-calculator.texts.pace');
       resultType.value = label;
       result.value = `${runPace.calculatePace(options)}`;
     } else if (options.pace && options.length) {
       if (options.speed) {
-        throw new Error('Speed is only valid when (only) pace is given or calculated');
+        throw new Error(
+          t('tools.running-pace-calculator.texts.speed-is-only-valid-when-only-pace-is-given-or-calculated-0'),
+        );
       }
-      resultType.value = 'Time';
+      resultType.value = t('tools.ttl-calculator.texts.label-time');
       result.value = `${runPace.calculateTime(options)}`;
     } else if (options.pace && options.speed) {
-      resultType.value = 'Speed';
+      resultType.value = t('tools.running-pace-calculator.texts.speed-0');
       result.value = `${runPace.paceToSpeed(options)}`;
     } else {
       throw new Error(
-        'Two of "time", "length" and "pace" must be provided.\nSpeed is only valid when pace is given or calculated.',
+        t(
+          'tools.running-pace-calculator.texts.two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated',
+        ),
       );
     }
   } catch (e: any) {
@@ -73,6 +83,25 @@ function calculateStuff() {
 <template>
   <div>
     <NForm label-placement="left" label-width="70px">
+      <NFormItem label="Presets:">
+        <n-space>
+          <NButton size="small" @click="length = '100m'">100m</NButton>
+          <NButton size="small" @click="length = '200m'">200m</NButton>
+          <NButton size="small" @click="length = '400m'">400m</NButton>
+          <NButton size="small" @click="length = '800m'">800m</NButton>
+          <NButton size="small" @click="length = '1km'">1km</NButton>
+          <NButton size="small" @click="length = '5km'">5km</NButton>
+          <NButton size="small" @click="length = '10km'">10km</NButton>
+          <NButton size="small" @click="length = '21.0975km'">{{
+            $t('tools.running-pace-calculator.texts.half-marathon')
+          }}</NButton>
+          <NButton size="small" @click="length = '42.195km'">{{
+            $t('tools.running-pace-calculator.texts.marathon')
+          }}</NButton>
+          <NButton size="small" @click="length = '50km'">50km</NButton>
+        </n-space>
+      </NFormItem>
+
       <NFormItem :label="t('tools.running-pace-calculator.texts.label-length')">
         <NInput
           v-model:value="length"
@@ -124,7 +153,11 @@ function calculateStuff() {
     </c-alert>
 
     <c-card v-if="result" :title="t('tools.running-pace-calculator.texts.title-result')">
-      <input-copyable :label="`${resultType}:`" label-position="left" :value="result" />
+      <input-copyable
+        :label="$t('tools.running-pace-calculator.texts.resulttype', [resultType])"
+        label-position="left"
+        :value="result"
+      />
     </c-card>
   </div>
 </template>
