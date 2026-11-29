@@ -39,6 +39,7 @@ const localesLong: Record<string, string> = {
   vi: 'Tiếng Việt',
   ar: 'عربي',
   hi: 'हिन्दी',
+  id: 'Bahasa Indonesia',
 };
 
 function renderIcon(icon: Component) {
