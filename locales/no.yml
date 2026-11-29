@@ -247,6 +247,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Sett inn tegn som skal avvises fra token
       label-number-of-token-to-generate: Antall tokener som skal genereres
       label-allow-ambiguous-characters: Tillater visuelt tvetydige tegn
+    tool:
+      texts:
+        very-strong: Veldig sterk
+        strong: Sterk
+        fair: Rettferdig
+        weak: Svak
+        very-weak: Veldig svak
   percentage-calculator:
     title: Prosent kalkulator
     description: Beregn enkelt prosenter fra en verdi til en annen, eller fra en
@@ -3417,6 +3424,8 @@ tools:
       label-link-local-ipv6: "Link-Local IPv6:"
       label-mac-address: "MAC-adresse:"
       placeholder-type-a-mac-address: Skriv inn en MAC-adresse
+      error-invalid-mac-address: "Ugyldig MAC-adresse: {0}"
+      placeholder-type-mac-address: Skriv inn en MAC-adresse (per linje)
   many-units-converter:
     title: Mange enheter konverter
     description: Konverter alle slags enheter
@@ -3725,6 +3734,15 @@ tools:
         innstillinger. Prøv å endre ordantallet."
       words-words: Ord ({0})
       label-min-passphrase-len: "Min. passordlengde:"
+      tag-passphrase: Passordfrase
+      tag-strength: Styrke
+      link-to-token-generator: Bruk Token Generator til å generere passord eller tokens
+      link-to-passphase-generator: Bruk passordgeneratoren til å generere passordfaser
+      very-weak: Veldig svak
+      weak: Svak
+      fair: Rettferdig
+      very-strong: Veldig sterk
+      strong: Sterk
   paste-as-markdown:
     title: Lim inn som Markdown
     description: Lim inn celler/tabeller og lenker fra utklippstavlens innhold som Markdown
@@ -6250,6 +6268,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Ugyldig siffer «{0}» for base {1}.
+    bit-fields:
+      title: Bitfelt
+      hint: Posisjoner starter på 0 (LSB), atskilt med komma eller mellomrom. Et felt
+        er en enkelt bit (5) eller et område (4-7 eller 7:4).
+      label-positions: Bitposisjoner
+      placeholder-positions: f.eks. 2, 5, 12, 4-7
+      ignored: "Ignorert: {0}"
+      reason-negative: negativ
+      reason-invalid: ikke en stilling
+      reason-too-large: over 4095
+      reason-duplicate: kopiere
+      strip-label: Biter av tallet. Piltastene beveger seg, Enter veksler litt,
+        Shift+Enter legger til et felt.
+      bit-title: Bit {0}
+      bit-in-fields: i {0}
+      bit-selected-times: valgt {0} ganger
+      how-to: Klikk litt for å legge til eller fjerne det. Dra eller Shift+klikk for
+        et felt.
+      legend-selected: valgt
+      legend-multiple: mer enn én gang
+      drawn-note: Viser bit 0 til {0} av {1}. Tabellen inkluderer alle forespurte bit.
+      values-in: "Feltverdier i:"
+      values-in-note: vist for felt
+      base-hex: Heksagon
+      base-octal: Oktal
+      base-base64: Base64
+      base-custom: Skikk
+      base-decimal: Desimal
+      custom-base: Tilpasset base
+      header-field: Felt
+      header-binary: Binær
+      header-base-n: Base {0}
+      header-dec: Des
+      clear-all: Fjern alle
+      remove: Fjern {0}
+      empty: Skriv inn bitposisjoner ovenfor, eller klikk på bitene i stripen. Klikk
+        på en hvilken som helst verdi i resultatene for å kopiere den.
+      also-in: også i {0}
+      overlaps: overlappinger {0}
+      copy-value: Kopier {0}
+      copied: "Kopiert: {0}"
+      copy-values: Kopier verdier
+      copy-as-text: Kopier som tekst
   menu-bar:
     text:
       fix-tables: Fiks tabeller
@@ -9760,6 +9821,18 @@ tools:
       tag-km: km
       tag-mile: mil
       tag-calculate: Kalkulere
+      marathon: Maraton
+      half-marathon: Halvmaraton
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        To av «tid», «lengde» og «tempo» må oppgis.\nFart er bare gyldig når
+        tempo er oppgitt eller beregnet.
+      speed-0: Fart
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: Hastighet er kun gyldig når (bare) tempo er oppgitt eller beregnet
+      pace: Tempo
+      speed: Fart
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Hastighet er kun gyldig når (bare) tempo er oppgitt eller beregnet
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: Bare to av «tid», «lengde» og «tempo» kan oppgis om gangen.
   saml-parser:
     title: SAML-parser
     description: Registrerer SAML-input (Base64, DEFLATE eller XML), analyserer,
@@ -10307,6 +10380,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: De oppgitte XML-filene er de samme
       only-show-differences: Vis bare forskjeller
+  running-planner:
+    title: Løpetempoplanlegger
+    description: Verktøy for planlegging av løpetempo som hjelper deg med å
+      planlegge løpetempoet og treningsplanen din.
+    externalAccess: "null"
+    texts:
+      label-kilometers: Kilometer
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: 10 000
+      label-15k: 15 tusen
+      label-10-mile: 10 mil
+      label-20k: 20 000
+      label-half-marathon: Halvmaraton
+      label-25k: 25 tusen
+      label-30k: 30 000
+      label-marathon: Maraton
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Hver 1 km
+      label-every-2-km: Hver 2. km
+      label-every-5-km: Hver 5. km
+      label-every-10-km: Hver 10 km
+      label-every-1-mile: Hver 1,6 km
+      label-every-2-miles: Hver 3,6 kilometer
+      label-every-5-miles: Hver 5 mil
+      label-unit: "Enhet:"
+      label-race: Rase
+      placeholder-minutes: Minutter
+      placeholder-seconds: Sekunder
+      label-checkpoints: "Kontrollpunkter:"
+      label-estimated-finish-time: Estimert sluttid
+      title-projected-checkpoints: Prosjekterte kontrollpunkter
+      distance-unit: "Avstand ({0}):"
+      pace-unitlabel: "Tempo ({0}):"
+      custom-distance: Tilpasset avstand
+      target: Mål
+      distance-unit-value: Avstand ({0})
+      target-0: Mål
+  ssh-key-converter:
+    title: SSH-nøkkelformatkonverterer
+    description: Konverter SSH-nøkler mellom forskjellige formater
+    externalAccess: "null"
+    texts:
+      label-auto-detect: Automatisk deteksjon
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: FEM
+      label-pkcs8: PKCS8
+      label-source-format: Kildeformat
+      label-target-format: Målformat
+      label-input-key: Inndatatast
+      placeholder-paste-ssh-key-here: Lim inn SSH-nøkkelen her...
+      title-output-key: Utgangsnøkkel
 spanCopyable:
   copy: Kopier til utklippstavlen
   copied: Kopiert!

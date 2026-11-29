@@ -246,6 +246,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Đặt ký tự để từ chối từ mã thông báo
       label-number-of-token-to-generate: Số lượng mã thông báo để tạo
       label-allow-ambiguous-characters: Cho phép các nhân vật có hình dạng không rõ ràng về mặt thị giác
+    tool:
+      texts:
+        very-strong: Rất mạnh
+        strong: Mạnh
+        fair: Hội chợ
+        weak: Yếu đuối
+        very-weak: Rất yếu
   percentage-calculator:
     title: Máy tính phần trăm
     description: Dễ dàng tính toán phần trăm từ một giá trị đến giá trị khác, hoặc
@@ -3414,6 +3421,8 @@ tools:
       label-link-local-ipv6: "IPv6 liên kết cục bộ:"
       label-mac-address: "Địa chỉ MAC:"
       placeholder-type-a-mac-address: Nhập địa chỉ MAC
+      error-invalid-mac-address: "Địa chỉ MAC không hợp lệ: {0}"
+      placeholder-type-mac-address: Nhập địa chỉ MAC (mỗi dòng)
   many-units-converter:
     title: Bộ chuyển đổi nhiều đơn vị
     description: Chuyển đổi tất cả các loại đơn vị
@@ -3720,6 +3729,15 @@ tools:
         tại, hãy thử thay đổi số lượng từ."
       words-words: Từ ({0})
       label-min-passphrase-len: "Độ dài mật khẩu tối thiểu:"
+      tag-passphrase: Mật khẩu
+      tag-strength: Sức mạnh
+      link-to-token-generator: Sử dụng Trình tạo mã thông báo để tạo mật khẩu hoặc mã thông báo.
+      link-to-passphase-generator: Sử dụng Trình tạo mật khẩu để tạo mật khẩu.
+      very-weak: Rất yếu
+      weak: Yếu đuối
+      fair: Hội chợ
+      very-strong: Rất mạnh
+      strong: Mạnh
   paste-as-markdown:
     title: Dán dưới dạng Markdown
     description: Dán các ô/bảng và liên kết từ nội dung bảng tạm dưới dạng Markdown
@@ -6249,6 +6267,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Chữ số &quot;{0}&quot; không hợp lệ cho cơ số {1}.
+    bit-fields:
+      title: Trường bit
+      hint: Các vị trí bắt đầu từ 0 (LSB), được phân tách bằng dấu phẩy hoặc dấu cách.
+        Một trường là một bit đơn (5) hoặc một phạm vi (4-7 hoặc 7:4).
+      label-positions: Vị trí bit
+      placeholder-positions: "ví dụ: 2, 5, 12, 4-7"
+      ignored: "Bỏ qua: {0}"
+      reason-negative: tiêu cực
+      reason-invalid: không phải là một vị trí
+      reason-too-large: trên 4095
+      reason-duplicate: nhân bản
+      strip-label: Các bit của số. Phím mũi tên di chuyển, phím Enter chuyển đổi bit,
+        Shift+Enter thêm một trường.
+      bit-title: Bit {0}
+      bit-in-fields: trong {0}
+      bit-selected-times: đã chọn {0} lần
+      how-to: Nhấp chuột để thêm hoặc xóa một phần tử. Kéo hoặc giữ phím Shift và nhấp
+        chuột để chỉnh sửa một trường.
+      legend-selected: đã chọn
+      legend-multiple: hơn một lần
+      drawn-note: Hiển thị các bit từ 0 đến {0} của {1}. Bảng bao gồm mọi bit được yêu cầu.
+      values-in: "Giá trị trường trong:"
+      values-in-note: hiển thị cho các trường
+      base-hex: Hex
+      base-octal: bát phân
+      base-base64: Base64
+      base-custom: Phong tục
+      base-decimal: Số thập phân
+      custom-base: Đế tùy chỉnh
+      header-field: Cánh đồng
+      header-binary: Nhị phân
+      header-base-n: Cơ sở {0}
+      header-dec: Tháng mười hai
+      clear-all: Xóa tất cả
+      remove: Xóa {0}
+      empty: Nhập vị trí bit ở trên, hoặc nhấp vào các bit trong thanh. Nhấp vào bất
+        kỳ giá trị nào trong kết quả để sao chép.
+      also-in: cũng trong {0}
+      overlaps: chồng chéo {0}
+      copy-value: Sao chép {0}
+      copied: "Đã sao chép: {0}"
+      copy-values: Sao chép giá trị
+      copy-as-text: Sao chép thành văn bản
   menu-bar:
     text:
       fix-tables: Sửa bảng
@@ -9765,6 +9826,20 @@ tools:
       tag-km: km
       tag-mile: dặm
       tag-calculate: Tính toán
+      marathon: Cuộc thi chạy marathon
+      half-marathon: Bán marathon
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        Phải cung cấp hai trong số các thông số "thời gian", "chiều dài" và "tốc
+        độ". Tốc độ chỉ hợp lệ khi tốc độ được cung cấp hoặc tính toán.
+      speed-0: Tốc độ
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: Tốc độ chỉ hợp lệ khi (chỉ) nhịp độ được cung cấp hoặc tính toán.
+      pace: Nhịp độ
+      speed: Tốc độ
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Tốc độ chỉ hợp lệ khi (chỉ) nhịp độ được cung cấp hoặc tính toán.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        Tại một thời điểm, chỉ được phép cung cấp hai trong số các yếu tố "thời
+        gian", "độ dài" và "nhịp độ".
   saml-parser:
     title: Trình phân tích cú pháp SAML
     description: Phát hiện dữ liệu đầu vào SAML (Base64, DEFLATE hoặc XML), phân
@@ -10316,6 +10391,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Các tệp XML được cung cấp đều giống nhau.
       only-show-differences: Chỉ hiển thị sự khác biệt
+  running-planner:
+    title: Công cụ lập kế hoạch tốc độ chạy
+    description: Công cụ lập kế hoạch tốc độ chạy giúp bạn lên kế hoạch tốc độ chạy
+      và lịch trình luyện tập.
+    externalAccess: vô giá trị
+    texts:
+      label-kilometers: Kilômét
+      label-miles: Dặm
+      label-5k: 5K
+      label-10k: 10 nghìn
+      label-15k: 15K
+      label-10-mile: 10 dặm
+      label-20k: 20 nghìn
+      label-half-marathon: Bán marathon
+      label-25k: 25 nghìn
+      label-30k: 30 nghìn
+      label-marathon: Cuộc thi chạy marathon
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Cứ mỗi 1 km
+      label-every-2-km: Cứ mỗi 2 km
+      label-every-5-km: Cứ mỗi 5 km
+      label-every-10-km: Cứ mỗi 10 km
+      label-every-1-mile: Cứ mỗi 1 dặm
+      label-every-2-miles: Cứ mỗi 2 dặm
+      label-every-5-miles: Cứ mỗi 5 dặm
+      label-unit: "Đơn vị:"
+      label-race: Loài
+      placeholder-minutes: Phút
+      placeholder-seconds: Giây
+      label-checkpoints: "Các điểm kiểm soát:"
+      label-estimated-finish-time: Thời gian hoàn thành dự kiến
+      title-projected-checkpoints: Các điểm kiểm soát dự kiến
+      distance-unit: "Khoảng cách ({0}):"
+      pace-unitlabel: "Tốc độ ({0}):"
+      custom-distance: Khoảng cách tùy chỉnh
+      target: Mục tiêu
+      distance-unit-value: Khoảng cách ({0})
+      target-0: Mục tiêu
+  ssh-key-converter:
+    title: Công cụ chuyển đổi định dạng khóa SSH
+    description: Chuyển đổi khóa SSH giữa các định dạng khác nhau
+    externalAccess: vô giá trị
+    texts:
+      label-auto-detect: Tự động phát hiện
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: NĂM
+      label-pkcs8: PKCS8
+      label-source-format: Định dạng nguồn
+      label-target-format: Định dạng mục tiêu
+      label-input-key: Phím nhập
+      placeholder-paste-ssh-key-here: Dán khóa SSH vào đây...
+      title-output-key: Phím đầu ra
 spanCopyable:
   copy: Sao chép vào bảng tạm
   copied: Đã sao chép!

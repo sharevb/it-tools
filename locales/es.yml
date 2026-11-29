@@ -239,6 +239,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Poner caracteres a denegar desde el token
       label-number-of-token-to-generate: Número de tokens a generar
       label-allow-ambiguous-characters: Permite personajes visualmente ambiguos.
+    tool:
+      texts:
+        very-strong: Acérrimo
+        strong: Fuerte
+        fair: Justo
+        weak: Débil
+        very-weak: Muy débil
   percentage-calculator:
     title: Calculadora de porcentajes
     description: Calcule fácilmente porcentajes de un valor a otro valor, o de un
@@ -2889,6 +2896,8 @@ tools:
       label-link-local-ipv6: "IPv6 de enlace local:"
       label-mac-address: "Dirección MAC:"
       placeholder-type-a-mac-address: Escriba una dirección MAC
+      error-invalid-mac-address: "Dirección MAC no válida: {0}"
+      placeholder-type-mac-address: Escriba una dirección MAC (por línea)
   many-units-converter:
     title: Convertidor de muchas unidades
     description: Convertir todo tipo de unidades
@@ -3203,6 +3212,15 @@ tools:
         configuración actual, intente cambiar el número de palabras."
       words-words: Palabras ({0})
       label-min-passphrase-len: "Longitud mínima de la contraseña:"
+      tag-passphrase: Contraseña
+      tag-strength: Fortaleza
+      link-to-token-generator: Utilice el Generador de tokens para generar contraseñas o tokens.
+      link-to-passphase-generator: Utilice el Generador de contraseñas para generar contraseñas.
+      very-weak: Muy débil
+      weak: Débil
+      fair: Justo
+      very-strong: Acérrimo
+      strong: Fuerte
   paste-as-markdown:
     title: Pegar como Markdown
     description: Pegar celdas/tablas y enlaces del contenido del portapapeles como Markdown
@@ -6154,6 +6172,50 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Dígito no válido &quot;{0}&quot; para la base {1}.
+    bit-fields:
+      title: Campos de bits
+      hint: Las posiciones comienzan en 0 (LSB), separadas por comas o espacios. Un
+        campo es un solo bit (5) o un rango (4-7 o 7:4).
+      label-positions: Posiciones de bits
+      placeholder-positions: "ej.: 2, 5, 12, 4-7"
+      ignored: "Ignorado: {0}"
+      reason-negative: negativo
+      reason-invalid: no es una posición
+      reason-too-large: por encima de 4095
+      reason-duplicate: duplicado
+      strip-label: Fragmentos del número. Las teclas de flecha mueven, Enter alterna
+        un bit, Shift+Enter agrega un campo.
+      bit-title: Bit {0}
+      bit-in-fields: en {0}
+      bit-selected-times: seleccionado {0} veces
+      how-to: Haz clic para añadirlo o eliminarlo. Arrastra o pulsa Mayús + clic para
+        seleccionar un campo.
+      legend-selected: seleccionado
+      legend-multiple: más de una vez
+      drawn-note: Mostrando los bits 0 a {0} de {1}. La tabla incluye todos los bits
+        solicitados.
+      values-in: "Valores de campo en:"
+      values-in-note: mostrado para campos
+      base-hex: Maleficio
+      base-octal: Octal
+      base-base64: Base64
+      base-custom: Costumbre
+      base-decimal: Decimal
+      custom-base: Base personalizada
+      header-field: Campo
+      header-binary: Binario
+      header-base-n: Base {0}
+      header-dec: Dic
+      clear-all: Borrar todo
+      remove: Eliminar {0}
+      empty: Escriba las posiciones de los bits arriba o haga clic en los bits de la
+        tira. Haga clic en cualquier valor de los resultados para copiarlo.
+      also-in: también en {0}
+      overlaps: superposiciones {0}
+      copy-value: Copiar {0}
+      copied: "Copiado: {0}"
+      copy-values: Copiar valores
+      copy-as-text: Copiar como texto
   menu-bar:
     text:
       fix-tables: Arreglar tablas
@@ -9949,6 +10011,24 @@ tools:
       tag-km: kilómetros
       tag-mile: milla
       tag-calculate: Calcular
+      marathon: Maratón
+      half-marathon: Media maratón
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        'Se deben proporcionar dos de los siguientes datos: "tiempo", "duración"
+        y "ritmo".\nLa velocidad solo es válida cuando se proporciona o se
+        calcula el ritmo.'
+      speed-0: Velocidad
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        La velocidad solo es válida cuando (únicamente) se proporciona o calcula
+        el ritmo.
+      pace: Paso
+      speed: Velocidad
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: La velocidad solo es
+        válida cuando (únicamente) se proporciona o calcula el ritmo.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        'Solo se pueden proporcionar dos de los siguientes parámetros: "tiempo",
+        "duración" y "ritmo".'
   saml-parser:
     title: Analizador SAML
     description: Detecta la entrada SAML (Base64, DEFLATE o XML), la analiza, valida
@@ -10503,6 +10583,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Los XML proporcionados son los mismos
       only-show-differences: Solo muestra las diferencias
+  running-planner:
+    title: Planificador de ritmo de carrera
+    description: Herramienta para planificar el ritmo de carrera que te ayudará a
+      organizar tu ritmo y tu programa de entrenamiento.
+    externalAccess: nulo
+    texts:
+      label-kilometers: kilómetros
+      label-miles: Millas
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15 mil
+      label-10-mile: 10 millas
+      label-20k: 20 mil
+      label-half-marathon: Media maratón
+      label-25k: 25 mil
+      label-30k: 30 mil
+      label-marathon: Maratón
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Cada 1 km
+      label-every-2-km: Cada 2 km
+      label-every-5-km: Cada 5 km
+      label-every-10-km: Cada 10 km
+      label-every-1-mile: Cada 1 milla
+      label-every-2-miles: Cada 2 millas
+      label-every-5-miles: Cada 5 millas
+      label-unit: "Unidad:"
+      label-race: Carrera
+      placeholder-minutes: Minutos
+      placeholder-seconds: Artículos de segunda clase
+      label-checkpoints: "Puntos de control:"
+      label-estimated-finish-time: Tiempo estimado de finalización
+      title-projected-checkpoints: Puntos de control previstos
+      distance-unit: "Distancia ({0}):"
+      pace-unitlabel: "Ritmo ({0}):"
+      custom-distance: Distancia personalizada
+      target: Objetivo
+      distance-unit-value: Distancia ({0})
+      target-0: Objetivo
+  ssh-key-converter:
+    title: Convertidor de formato de clave SSH
+    description: Convertir claves SSH entre diferentes formatos
+    externalAccess: nulo
+    texts:
+      label-auto-detect: Detección automática
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: CINCO
+      label-pkcs8: PKCS8
+      label-source-format: Formato de origen
+      label-target-format: Formato de destino
+      label-input-key: Tecla de entrada
+      placeholder-paste-ssh-key-here: Pegue aquí la clave SSH...
+      title-output-key: Clave de salida
 spanCopyable:
   copy: Copiar al portapapeles
   copied: Copiado!

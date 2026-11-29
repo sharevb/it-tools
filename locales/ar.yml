@@ -242,6 +242,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: ضع الأحرف للرفض من الرمز
       label-number-of-token-to-generate: عدد الرموز المراد إنشاؤها
       label-allow-ambiguous-characters: يسمح باستخدام شخصيات ذات مظهر غامض
+    tool:
+      texts:
+        very-strong: قوي جداً
+        strong: قوي
+        fair: عدل
+        weak: ضعيف
+        very-weak: ضعيف جداً
   percentage-calculator:
     title: حاسبة النسب المئوية
     description: احسب النسب المئوية بسهولة بين قيمتين أو من نسبة إلى قيمة.
@@ -3407,6 +3414,8 @@ tools:
       label-link-local-ipv6: "رابط IPv6 المحلي:"
       label-mac-address: "عنوان MAC:"
       placeholder-type-a-mac-address: اكتب عنوان MAC
+      error-invalid-mac-address: "عنوان MAC غير صالح: {0}"
+      placeholder-type-mac-address: أدخل عنوان MAC (في كل سطر)
   many-units-converter:
     title: محول الوحدات المتعددة
     description: تحويل جميع أنواع الوحدات
@@ -3711,6 +3720,15 @@ tools:
         الحالية، حاول تغيير عدد الكلمات"
       words-words: الكلمات ({0})
       label-min-passphrase-len: "الحد الأدنى لطول عبارة المرور:"
+      tag-passphrase: عبارة المرور
+      tag-strength: قوة
+      link-to-token-generator: استخدم مولد الرموز المميزة لإنشاء كلمة مرور أو رموز مميزة
+      link-to-passphase-generator: استخدم مولد عبارات المرور لإنشاء عبارات المرور
+      very-weak: ضعيف جداً
+      weak: ضعيف
+      fair: عدل
+      very-strong: قوي جداً
+      strong: قوي
   paste-as-markdown:
     title: لصق كعلامة Markdown
     description: لصق الخلايا/الجداول والروابط من محتوى الحافظة بتنسيق Markdown
@@ -6158,6 +6176,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: رقم غير صالح &quot;{0}&quot; للقاعدة {1}.
+    bit-fields:
+      title: حقول البت
+      hint: تبدأ المواضع من 0 (أقل بتة)، مفصولة بفواصل أو مسافات. الحقل عبارة عن بتة
+        واحدة (5) أو نطاق (4-7 أو 7:4).
+      label-positions: مواقع البت
+      placeholder-positions: "مثال: 2، 5، 12، 4-7"
+      ignored: "تم تجاهله: {0}"
+      reason-negative: سلبي
+      reason-invalid: ليس منصباً
+      reason-too-large: أعلى من 4095
+      reason-duplicate: ينسخ
+      strip-label: أجزاء من الرقم. مفاتيح الأسهم للتحريك، مفتاح الإدخال (Enter) لتبديل
+        البت، مفتاح Shift+Enter لإضافة حقل.
+      bit-title: البت {0}
+      bit-in-fields: في {0}
+      bit-selected-times: تم الاختيار {0} مرة
+      how-to: انقر لإضافة عنصر أو إزالته. اسحب أو اضغط على مفتاح Shift مع النقر لتحديد
+        حقل.
+      legend-selected: تم الاختيار
+      legend-multiple: أكثر من مرة
+      drawn-note: يعرض الجدول البتات من 0 إلى {0} من {1}. ويتضمن الجدول كل بت مطلوب.
+      values-in: "قيم الحقول في:"
+      values-in-note: معروضة للحقول
+      base-hex: عرافة
+      base-octal: ثماني
+      base-base64: Base64
+      base-custom: مخصص
+      base-decimal: عشري
+      custom-base: قاعدة المواطنين
+      header-field: مجال
+      header-binary: ثنائي
+      header-base-n: الأساس {0}
+      header-dec: ديسمبر
+      clear-all: مسح الكل
+      remove: إزالة {0}
+      empty: اكتب مواضع البتات أعلاه، أو انقر على البتات في الشريط. انقر على أي قيمة
+        في النتائج لنسخها.
+      also-in: أيضًا في {0}
+      overlaps: يتداخل {0}
+      copy-value: انسخ {0}
+      copied: "تم النسخ: {0}"
+      copy-values: نسخ القيم
+      copy-as-text: انسخ كنص
   menu-bar:
     text:
       fix-tables: إصلاح الجداول
@@ -9635,6 +9696,18 @@ tools:
       tag-km: كم
       tag-mile: ميل
       tag-calculate: احسب
+      marathon: ماراثون
+      half-marathon: نصف ماراثون
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        يجب تحديد اثنين من "الوقت" و"الطول" و"السرعة". السرعة صالحة فقط عند
+        تحديد السرعة أو حسابها.
+      speed-0: سرعة
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: لا تُعتبر السرعة صالحة إلا عند تحديد أو حساب السرعة (فقط).
+      pace: خطوة
+      speed: سرعة
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: لا تُعتبر السرعة صالحة إلا عند تحديد أو حساب السرعة (فقط).
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: لا يُسمح بتقديم سوى اثنين من "الوقت" و"الطول" و"السرعة" في أي وقت
   saml-parser:
     title: محلل SAML
     description: يكتشف مدخلات SAML (Base64 أو DEFLATE أو XML)، ويحللها، ويتحقق من
@@ -10176,6 +10249,58 @@ tools:
     texts:
       the-provided-xmls-are-the-same: ملفات XML المقدمة هي نفسها
       only-show-differences: أظهر الاختلافات فقط
+  running-planner:
+    title: مخطط سرعة الجري
+    description: أداة تخطيط سرعة الجري لمساعدتك في تخطيط سرعة الجري وجدول التدريب.
+    externalAccess: باطل
+    texts:
+      label-kilometers: كيلومترات
+      label-miles: مايلز
+      label-5k: 5 كيلومترات
+      label-10k: 10 آلاف
+      label-15k: 15 ألف
+      label-10-mile: 10 أميال
+      label-20k: 20 ألف
+      label-half-marathon: نصف ماراثون
+      label-25k: 25K
+      label-30k: 30 ألف
+      label-marathon: ماراثون
+      label-50k-ultra: 50 ألف ألترا
+      label-every-1-km: كل كيلومتر واحد
+      label-every-2-km: كل 2 كم
+      label-every-5-km: كل 5 كيلومترات
+      label-every-10-km: كل 10 كيلومترات
+      label-every-1-mile: كل ميل واحد
+      label-every-2-miles: كل ميلين
+      label-every-5-miles: كل 5 أميال
+      label-unit: "وحدة:"
+      label-race: سباق
+      placeholder-minutes: دقائق
+      placeholder-seconds: ثوانٍ
+      label-checkpoints: "نقاط التفتيش:"
+      label-estimated-finish-time: الوقت المتوقع للانتهاء
+      title-projected-checkpoints: نقاط التفتيش المتوقعة
+      distance-unit: "المسافة ({0}):"
+      pace-unitlabel: "السرعة ({0}):"
+      custom-distance: المسافة المخصصة
+      target: هدف
+      distance-unit-value: المسافة ({0})
+      target-0: هدف
+  ssh-key-converter:
+    title: محول تنسيق مفتاح SSH
+    description: تحويل مفاتيح SSH بين تنسيقات مختلفة
+    externalAccess: باطل
+    texts:
+      label-auto-detect: الكشف التلقائي
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: خمسة
+      label-pkcs8: PKCS8
+      label-source-format: تنسيق المصدر
+      label-target-format: تنسيق الهدف
+      label-input-key: مفتاح الإدخال
+      placeholder-paste-ssh-key-here: ألصق مفتاح SSH هنا...
+      title-output-key: مفتاح الإخراج
 spanCopyable:
   copy: نسخ إلى الحافظة
   copied: تم النسخ!

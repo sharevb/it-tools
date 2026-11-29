@@ -248,6 +248,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Вставити символи, які потрібно відхилити, з токена
       label-number-of-token-to-generate: Кількість токенів для генерації
       label-allow-ambiguous-characters: Дозволяє візуально неоднозначні символи
+    tool:
+      texts:
+        very-strong: Дуже сильний
+        strong: Сильний
+        fair: Справедливий
+        weak: Слабкий
+        very-weak: Дуже слабкий
   percentage-calculator:
     title: Калькулятор відсотків
     description: Легко обчислюйте відсотки від одного значення до іншого значення
@@ -3748,6 +3755,8 @@ tools:
       label-link-local-ipv6: "Локальний IPv6 для з’єднання:"
       label-mac-address: "MAC-адреса:"
       placeholder-type-a-mac-address: Введіть MAC-адресу
+      error-invalid-mac-address: "Недійсна MAC-адреса: {0}"
+      placeholder-type-mac-address: Введіть MAC-адресу (на рядок)
   many-units-converter:
     title: Конвертер багатьох одиниць
     description: Конвертуйте всі види одиниць
@@ -4072,6 +4081,15 @@ tools:
         поточними налаштуваннями, спробуйте змінити кількість слів"
       words-words: Слова ({0})
       label-min-passphrase-len: "Мінімальна довжина парольної фрази:"
+      tag-passphrase: Парольна фраза
+      tag-strength: Сила
+      link-to-token-generator: Використовуйте генератор токенів для генерації пароля або токенів
+      link-to-passphase-generator: Використовуйте генератор парольних фраз для генерації парольних фаз
+      very-weak: Дуже слабкий
+      weak: Слабкий
+      fair: Справедливий
+      very-strong: Дуже сильний
+      strong: Сильний
   paste-as-markdown:
     title: Вставка як Markdown
     description: Вставляйте клітинки/таблиці та посилання з буфера обміну у форматі Markdown
@@ -6491,6 +6509,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Недійсна цифра &quot;{0}&quot; для бази {1}.
+    bit-fields:
+      title: Бітові поля
+      hint: Позиції починаються з 0 (найменший біт), розділяються комами або
+        пробілами. Поле — це один біт (5) або діапазон (4-7 або 7:4).
+      label-positions: Позиції бітів
+      placeholder-positions: "наприклад: 2, 5, 12, 4-7"
+      ignored: "Проігноровано: {0}"
+      reason-negative: негативний
+      reason-invalid: не посада
+      reason-too-large: вище 4095
+      reason-duplicate: дублікат
+      strip-label: Біти числа. Клавіші зі стрілками переміщують, Enter перемикає біт,
+        Shift+Enter додає поле.
+      bit-title: Біт {0}
+      bit-in-fields: у {0}
+      bit-selected-times: вибрано {0} разів
+      how-to: Клацніть трохи, щоб додати або видалити його. Перетягніть або клацніть
+        поле, утримуючи клавішу Shift.
+      legend-selected: вибраний
+      legend-multiple: більше одного разу
+      drawn-note: Показано біти від 0 до {0} з {1}. Таблиця містить кожен запитуваний біт.
+      values-in: "Значення полів у:"
+      values-in-note: показано для полів
+      base-hex: Шістнадцятковий
+      base-octal: Вісімкове
+      base-base64: Base64
+      base-custom: Користувацька
+      base-decimal: Десятковий
+      custom-base: Користувацька база
+      header-field: Поле
+      header-binary: Бінарний
+      header-base-n: База {0}
+      header-dec: Грудень
+      clear-all: Очистити все
+      remove: Видалити {0}
+      empty: Введіть позиції бітів вище або клацніть біти на смузі. Клацніть будь-яке
+        значення в результатах, щоб скопіювати його.
+      also-in: також у {0}
+      overlaps: перекриття {0}
+      copy-value: Копія {0}
+      copied: "Скопійовано: {0}"
+      copy-values: Копіювати значення
+      copy-as-text: Копіювати як текст
   menu-bar:
     text:
       fix-tables: Виправити таблиці
@@ -9800,6 +9861,23 @@ tools:
       tag-km: км
       tag-mile: миля
       tag-calculate: Розрахувати
+      marathon: Марафон
+      half-marathon: Півмарафон
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        "Потрібно вказати два значення: «час», «довжина» та «темп».\\nШвидкість
+        дійсна лише тоді, коли вказано або розраховано темп."
+      speed-0: Швидкість
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        Швидкість враховується лише тоді, коли вказано або розраховано (лише)
+        темп
+      pace: Темп
+      speed: Швидкість
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Швидкість
+        враховується лише тоді, коли вказано або розраховано (лише) темп
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        "Одночасно можна вказати лише два значення: «час», «тривалість» та
+        «темп»."
   saml-parser:
     title: SAML-парсер
     description: Виявляє вхідні дані SAML (Base64, DEFLATE або XML), аналізує,
@@ -10348,6 +10426,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Надані XML-файли однакові
       only-show-differences: Показати лише відмінності
+  running-planner:
+    title: Планувальник темпу бігу
+    description: Інструмент планування темпу бігу, який допоможе вам спланувати темп
+      бігу та графік тренувань.
+    externalAccess: нульовий
+    texts:
+      label-kilometers: Кілометри
+      label-miles: Милі
+      label-5k: 5 тис.
+      label-10k: 10 тис.
+      label-15k: 15 тис.
+      label-10-mile: 10 миль
+      label-20k: 20 тис.
+      label-half-marathon: Півмарафон
+      label-25k: 25 тис.
+      label-30k: 30 тис.
+      label-marathon: Марафон
+      label-50k-ultra: 50 км Ультра
+      label-every-1-km: Кожні 1 км
+      label-every-2-km: Кожні 2 км
+      label-every-5-km: Кожні 5 км
+      label-every-10-km: Кожні 10 км
+      label-every-1-mile: Кожну 1 милю
+      label-every-2-miles: Кожні 2 милі
+      label-every-5-miles: Кожні 5 миль
+      label-unit: "Одиниця:"
+      label-race: Гонка
+      placeholder-minutes: Хвилини
+      placeholder-seconds: Секунди
+      label-checkpoints: "Контрольні пункти:"
+      label-estimated-finish-time: Орієнтовний час завершення
+      title-projected-checkpoints: Прогнозовані контрольно-пропускні пункти
+      distance-unit: "Відстань ({0}):"
+      pace-unitlabel: "Темп ({0}):"
+      custom-distance: Налаштована відстань
+      target: Ціль
+      distance-unit-value: Відстань ({0})
+      target-0: Ціль
+  ssh-key-converter:
+    title: Конвертер формату ключів SSH
+    description: Конвертувати SSH-ключі між різними форматами
+    externalAccess: нульовий
+    texts:
+      label-auto-detect: Автоматичне виявлення
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: П'ЯТЬ
+      label-pkcs8: PKCS8
+      label-source-format: Формат джерела
+      label-target-format: Цільовий формат
+      label-input-key: Клавіша введення
+      placeholder-paste-ssh-key-here: Вставте сюди SSH-ключ...
+      title-output-key: Вихідний ключ
 spanCopyable:
   copy: Копіювати в буфер обміну
   copied: Скопійовано!

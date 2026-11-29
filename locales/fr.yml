@@ -231,6 +231,13 @@ tools:
       label-number-of-token-to-generate: Nombre de jeton à générer
       placeholder-put-characters-to-deny-from-token: Mettez des personnages à nier à partir de jetons
       label-allow-ambiguous-characters: Autorise les caractères visuellement ambigus
+    tool:
+      texts:
+        very-strong: Très fort
+        strong: Fort
+        fair: Équitable
+        weak: Faible
+        very-weak: Très faible
   csv-to-json:
     title: CSV vers JSON
     description: Convertit les fichiers CSV en JSON avec détection automatique des en-têtes.
@@ -3277,6 +3284,52 @@ tools:
       label-hexadecimal-size: Taille hexagonale
       label-base64-size: Taille Base64
       label-custom-size: Taille personnalisée
+    bit-fields:
+      title: Champs de bits
+      hint: Les positions commencent à 0 (bit de poids faible), séparées par des
+        virgules ou des espaces. Un champ est un bit unique (5) ou une plage
+        (4-7 ou 7:4).
+      label-positions: Positions des bits
+      placeholder-positions: "ex : 2, 5, 12, 4-7"
+      ignored: "Ignoré : {0}"
+      reason-negative: négatif
+      reason-invalid: pas une position
+      reason-too-large: au-dessus de 4095
+      reason-duplicate: double
+      strip-label: Bits du nombre. Les touches fléchées permettent de se déplacer,
+        Entrée inverse une valeur, Maj+Entrée ajoute un champ.
+      bit-title: Bit {0}
+      bit-in-fields: dans {0}
+      bit-selected-times: sélectionné {0} fois
+      how-to: Cliquez légèrement pour ajouter ou supprimer un élément. Faites glisser
+        ou cliquez en maintenant la touche Maj enfoncée pour sélectionner un
+        champ.
+      legend-selected: choisi
+      legend-multiple: plus d'une fois
+      drawn-note: Affichage des bits 0 à {0} de {1}. Le tableau inclut tous les bits
+        demandés.
+      values-in: "Valeurs des champs dans :"
+      values-in-note: affiché pour les champs
+      base-hex: Hex
+      base-octal: Octal
+      base-base64: Base64
+      base-custom: Coutume
+      base-decimal: Décimal
+      custom-base: Base personnalisée
+      header-field: Champ
+      header-binary: Binaire
+      header-base-n: Base {0}
+      header-dec: Déc
+      clear-all: Effacer tout
+      remove: Supprimer {0}
+      empty: Saisissez les positions des bits ci-dessus ou cliquez sur les bits dans
+        la bande. Cliquez sur une valeur dans les résultats pour la copier.
+      also-in: également dans {0}
+      overlaps: chevauchements {0}
+      copy-value: Copier {0}
+      copied: "Copié : {0}"
+      copy-values: Copier les valeurs
+      copy-as-text: Copier comme texte
   integers-to-ip:
     description: Convertir les entiers en IP
     texts:
@@ -4360,6 +4413,8 @@ tools:
       label-mac-address: "Adresse MAC :"
       placeholder-type-a-mac-address: Tapez une adresse MAC
       label-eui-64-ipv6-canonical-ieee-format: "EUI-64 FORMAT IEEE CANONIQUE IEEE :"
+      error-invalid-mac-address: "Adresse MAC invalide : {0}"
+      placeholder-type-mac-address: Saisissez une adresse MAC (par ligne)
     title: Convertisseur d'adresse MAC
   mac-address-generator:
     description: >-
@@ -5288,6 +5343,17 @@ tools:
         les paramètres actuels. Veuillez essayer de modifier le nombre de mots.
       words-words: Mots ({0})
       label-min-passphrase-len: "Longueur minimale du mot de passe :"
+      tag-passphrase: phrase de passe
+      tag-strength: Force
+      link-to-token-generator: Utilisez le générateur de jetons pour générer des mots
+        de passe ou des jetons.
+      link-to-passphase-generator: Utilisez le générateur de phrases de passe pour
+        générer les phrases de passe.
+      very-weak: Très faible
+      weak: Faible
+      fair: Équitable
+      very-strong: Très fort
+      strong: Fort
     title: Générateur de phrase passe
   password-strength-analyser:
     description: Découvrez la force de votre mot de passe avec cet analyseur de
@@ -10173,6 +10239,21 @@ tools:
       tag-km: km
       tag-mile: mile
       tag-calculate: Calculer
+      marathon: Marathon
+      half-marathon: Semi-marathon
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        Deux des variables « temps », « longueur » et « allure » doivent être
+        fournies. La vitesse n'est valable que si l'allure est donnée ou
+        calculée.
+      speed-0: Vitesse
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: La vitesse n'est valable que lorsque le rythme est donné ou calculé.
+      pace: Rythme
+      speed: Vitesse
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: La vitesse n'est valable que lorsque le rythme est donné ou calculé.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        Seuls deux des paramètres « temps », « longueur » et « rythme » peuvent
+        être fournis à la fois.
   saml-parser:
     title: Analyseur SAML
     description: Détecte l'entrée SAML (Base64, DEFLATE ou XML), l'analyse, valide
@@ -10698,6 +10779,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Les fichiers XML fournis sont identiques.
       only-show-differences: Afficher uniquement les différences
+  running-planner:
+    title: Planificateur de rythme de course
+    description: Outil de planification de l'allure de course pour vous aider à
+      planifier votre allure de course et votre programme d'entraînement.
+    externalAccess: nul
+    texts:
+      label-kilometers: Kilomètres
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 miles
+      label-20k: 20K
+      label-half-marathon: Semi-marathon
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: Marathon
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Tous les 1 km
+      label-every-2-km: Tous les 2 km
+      label-every-5-km: Tous les 5 km
+      label-every-10-km: Tous les 10 km
+      label-every-1-mile: Tous les 1 mile
+      label-every-2-miles: Tous les 3,2 km
+      label-every-5-miles: Tous les 5 miles
+      label-unit: "Unité:"
+      label-race: Course
+      placeholder-minutes: Minutes
+      placeholder-seconds: Secondes
+      label-checkpoints: "Points de contrôle :"
+      label-estimated-finish-time: Heure de fin estimée
+      title-projected-checkpoints: Points de contrôle prévus
+      distance-unit: "Distance ({0}):"
+      pace-unitlabel: "Rythme ({0}) :"
+      custom-distance: Distance personnalisée
+      target: Cible
+      distance-unit-value: Distance ({0})
+      target-0: Cible
+  ssh-key-converter:
+    title: Convertisseur de format de clé SSH
+    description: Convertir des clés SSH entre différents formats
+    externalAccess: nul
+    texts:
+      label-auto-detect: Détection automatique
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: CINQ
+      label-pkcs8: PKCS8
+      label-source-format: Format source
+      label-target-format: Format cible
+      label-input-key: Touche d'entrée
+      placeholder-paste-ssh-key-here: Collez votre clé SSH ici...
+      title-output-key: Clé de sortie
 favoriteButton:
   add: Ajouter aux favoris
   remove: Retirer des favoris

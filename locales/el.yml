@@ -200,6 +200,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Τοποθετήστε χαρακτήρες προς απόρριψη από το διακριτικό
       label-number-of-token-to-generate: Αριθμός διακριτικών προς δημιουργία
       label-allow-ambiguous-characters: Επιτρέπει οπτικά αμφίσημους χαρακτήρες
+    tool:
+      texts:
+        very-strong: Πολύ δυνατό
+        strong: Ισχυρός
+        fair: Εκθεση
+        weak: Αδύναμος
+        very-weak: Πολύ Αδύναμο
   percentage-calculator:
     title: Υπολογιστής ποσοστού
     description: Υπολογίστε εύκολα ποσοστά από μια τιμή σε μια άλλη τιμή ή από ένα
@@ -2932,6 +2939,8 @@ tools:
       label-link-local-ipv6: "Τοπική σύνδεση IPv6:"
       label-mac-address: "Διεύθυνση MAC:"
       placeholder-type-a-mac-address: Πληκτρολογήστε μια διεύθυνση MAC
+      error-invalid-mac-address: "Μη έγκυρη διεύθυνση MAC: {0}"
+      placeholder-type-mac-address: Πληκτρολογήστε μια διεύθυνση MAC (ανά γραμμή)
   many-units-converter:
     title: Μετατροπέας πολλών μονάδων
     description: Μετατρέψτε όλα τα είδη μονάδων
@@ -3251,6 +3260,17 @@ tools:
         λέξεων"
       words-words: Λέξεις ({0})
       label-min-passphrase-len: "Ελάχιστη φράση πρόσβασης len:"
+      tag-passphrase: Φράση πρόσβασης
+      tag-strength: Δύναμη
+      link-to-token-generator: Χρησιμοποιήστε τη Γεννήτρια Token για να δημιουργήσετε
+        κωδικούς πρόσβασης ή tokens
+      link-to-passphase-generator: Χρησιμοποιήστε τη Γεννήτρια φράσης πρόσβασης για να
+        δημιουργήσετε φάσεις πρόσβασης
+      very-weak: Πολύ Αδύναμο
+      weak: Αδύναμος
+      fair: Εκθεση
+      very-strong: Πολύ δυνατό
+      strong: Ισχυρός
   paste-as-markdown:
     title: Επικόλληση ως Markdown
     description: Επικόλληση κελιών/πινάκων και συνδέσμων από το περιεχόμενο του
@@ -6263,6 +6283,51 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Μη έγκυρο ψηφίο "{0}" για τη βάση {1}.
+    bit-fields:
+      title: Πεδία bit
+      hint: Οι θέσεις ξεκινούν από το 0 (LSB), χωρισμένες με κόμματα ή κενά. Ένα πεδίο
+        είναι ένα μόνο bit (5) ή ένα εύρος (4-7 ή 7:4).
+      label-positions: Θέσεις κομματιών
+      placeholder-positions: "π.χ.: 2, 5, 12, 4-7"
+      ignored: "Αγνοήθηκε: {0}"
+      reason-negative: αρνητικός
+      reason-invalid: δεν είναι θέση
+      reason-too-large: πάνω από 4095
+      reason-duplicate: αντίγραφο
+      strip-label: Κομμάτια του αριθμού. Τα πλήκτρα βέλους μετακινούνται, το Enter
+        εναλλάσσει λίγο, το Shift+Enter προσθέτει ένα πεδίο.
+      bit-title: Μπιτ {0}
+      bit-in-fields: σε {0}
+      bit-selected-times: επιλέχθηκε {0} φορές
+      how-to: Κάντε κλικ λίγο για να το προσθέσετε ή να το αφαιρέσετε. Σύρετε ή
+        πατήστε Shift+κλικ για ένα πεδίο.
+      legend-selected: επιλεγμένο
+      legend-multiple: περισσότερες από μία φορές
+      drawn-note: Εμφάνιση bit από 0 έως {0} από {1}. Ο πίνακας περιλαμβάνει κάθε bit
+        που ζητήθηκε.
+      values-in: "Τιμές πεδίων σε:"
+      values-in-note: εμφανίζεται για πεδία
+      base-hex: Γοητεύω
+      base-octal: Οκτάεδρος
+      base-base64: Βάση64
+      base-custom: Εθιμο
+      base-decimal: Δεκαδικός
+      custom-base: Προσαρμοσμένη βάση
+      header-field: Πεδίο
+      header-binary: Δυάδικος
+      header-base-n: Βάση {0}
+      header-dec: Δεκ
+      clear-all: Εκκαθάριση όλων
+      remove: Κατάργηση {0}
+      empty: Πληκτρολογήστε τις θέσεις των bit παραπάνω ή κάντε κλικ στα bit στη
+        λωρίδα. Κάντε κλικ σε οποιαδήποτε τιμή στα αποτελέσματα για να την
+        αντιγράψετε.
+      also-in: επίσης σε {0}
+      overlaps: επικαλύψεις {0}
+      copy-value: Αντιγραφή {0}
+      copied: "Αντιγράφηκε: {0}"
+      copy-values: Αντιγραφή τιμών
+      copy-as-text: Αντιγραφή ως κείμενο
   menu-bar:
     text:
       fix-tables: Διόρθωση πινάκων
@@ -10067,6 +10132,21 @@ tools:
       tag-km: χλμ.
       tag-mile: μίλι
       tag-calculate: Υπολογίζω
+      marathon: Μαραθώνας
+      half-marathon: Ημιμαραθώνιος
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        Πρέπει να παρέχονται δύο από τις τιμές "χρόνος", "μήκος" και
+        "ρυθμός".\nΗ ταχύτητα είναι έγκυρη μόνο όταν δίνεται ή υπολογίζεται ο
+        ρυθμός.
+      speed-0: Ταχύτητα
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: Η ταχύτητα είναι έγκυρη μόνο όταν δίνεται ή υπολογίζεται (μόνο) ο ρυθμός
+      pace: Βήμα
+      speed: Ταχύτητα
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Η ταχύτητα είναι έγκυρη μόνο όταν δίνεται ή υπολογίζεται (μόνο) ο ρυθμός
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        Μόνο δύο από τις «χρόνος», «διάρκεια» και «ρυθμός» μπορούν να παρέχονται
+        ανά πάσα στιγμή.
   saml-parser:
     title: Αναλυτής SAML
     description: Εντοπίζει δεδομένα εισόδου SAML (Base64, DEFLATE ή XML), τα
@@ -10629,6 +10709,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Τα παρεχόμενα XML είναι τα ίδια
       only-show-differences: Εμφάνιση μόνο διαφορών
+  running-planner:
+    title: Σχεδιαστής ρυθμού τρεξίματος
+    description: Εργαλείο σχεδιασμού ρυθμού τρεξίματος που σας βοηθά να σχεδιάσετε
+      τον ρυθμό τρεξίματος και το πρόγραμμα προπόνησής σας.
+    externalAccess: άκυρος
+    texts:
+      label-kilometers: Χιλιόμετρα
+      label-miles: Μίλια
+      label-5k: 5 χιλ.
+      label-10k: "10.000"
+      label-15k: 15 χιλιάδες
+      label-10-mile: 10 μίλια
+      label-20k: 20 χιλιάδες
+      label-half-marathon: Ημιμαραθώνιος
+      label-25k: 25 χιλιάδες
+      label-30k: "30.000"
+      label-marathon: Μαραθώνας
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Κάθε 1 χλμ.
+      label-every-2-km: Κάθε 2 χλμ.
+      label-every-5-km: Κάθε 5 χλμ.
+      label-every-10-km: Κάθε 10 χλμ.
+      label-every-1-mile: Κάθε 1 μίλι
+      label-every-2-miles: Κάθε 2 μίλια
+      label-every-5-miles: Κάθε 5 μίλια
+      label-unit: "Μονάδα:"
+      label-race: Φυλή
+      placeholder-minutes: Πρακτικά
+      placeholder-seconds: Δευτερόλεπτα
+      label-checkpoints: "Σημεία ελέγχου:"
+      label-estimated-finish-time: Εκτιμώμενος χρόνος ολοκλήρωσης
+      title-projected-checkpoints: Προβλεπόμενα σημεία ελέγχου
+      distance-unit: "Απόσταση ({0}):"
+      pace-unitlabel: "Ρυθμός ({0}):"
+      custom-distance: Προσαρμοσμένη απόσταση
+      target: Στόχος
+      distance-unit-value: Απόσταση ({0})
+      target-0: Στόχος
+  ssh-key-converter:
+    title: Μετατροπέας μορφής κλειδιού SSH
+    description: Μετατροπή κλειδιών SSH μεταξύ διαφορετικών μορφών
+    externalAccess: άκυρος
+    texts:
+      label-auto-detect: Αυτόματη ανίχνευση
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: ΠΕΝΤΕ
+      label-pkcs8: PKCS8
+      label-source-format: Μορφή πηγής
+      label-target-format: Μορφή στόχου
+      label-input-key: Πλήκτρο εισαγωγής
+      placeholder-paste-ssh-key-here: Επικολλήστε το κλειδί SSH εδώ...
+      title-output-key: Κλειδί εξόδου
 collapsibleToolMenu:
   text:
     expanding: Επέκταση...

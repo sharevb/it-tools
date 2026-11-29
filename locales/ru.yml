@@ -253,6 +253,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Поместите символы, которые следует запретить, в токен
       label-number-of-token-to-generate: Количество токенов для генерации
       label-allow-ambiguous-characters: Позволяет отображать визуально неоднозначных персонажей.
+    tool:
+      texts:
+        very-strong: Очень сильный
+        strong: Сильный
+        fair: Справедливый
+        weak: Слабый
+        very-weak: Очень слабый
   percentage-calculator:
     title: Калькулятор процентов
     description: Легко вычисляйте проценты от одного значения до другого значения
@@ -3767,6 +3774,8 @@ tools:
       label-link-local-ipv6: "Локальный IPv6-канал:"
       label-mac-address: "MAC-адрес:"
       placeholder-type-a-mac-address: Введите MAC-адрес
+      error-invalid-mac-address: "Неверный MAC-адрес: {0}"
+      placeholder-type-mac-address: Введите MAC-адрес (для каждой строки).
   many-units-converter:
     title: Конвертер различных единиц
     description: Конвертируйте все виды единиц измерения
@@ -4096,6 +4105,15 @@ tools:
         текущими настройками, попробуйте изменить количество слов."
       words-words: Слова ({0})
       label-min-passphrase-len: "Минимальная длина кодовой фразы:"
+      tag-passphrase: Кодовая фраза
+      tag-strength: Сила
+      link-to-token-generator: Используйте генератор токенов для создания паролей или токенов.
+      link-to-passphase-generator: Используйте генератор кодовых фраз для создания кодовых фраз.
+      very-weak: Очень слабый
+      weak: Слабый
+      fair: Справедливый
+      very-strong: Очень сильный
+      strong: Сильный
   paste-as-markdown:
     title: Вставить как Markdown
     description: Вставляйте ячейки/таблицы и ссылки из содержимого буфера обмена как
@@ -6518,6 +6536,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Недопустимая цифра &quot;{0}&quot; для базы {1}.
+    bit-fields:
+      title: Битовые поля
+      hint: Позиции начинаются с 0 (младший бит), разделены запятыми или пробелами.
+        Поле представляет собой один бит (5) или диапазон (4-7 или 7:4).
+      label-positions: Позиции битов
+      placeholder-positions: "например: 2, 5, 12, 4-7"
+      ignored: "Проигнорировано: {0}"
+      reason-negative: отрицательный
+      reason-invalid: не позиция
+      reason-too-large: выше 4095
+      reason-duplicate: дубликат
+      strip-label: Побитовые значения числа. Клавиши со стрелками перемещают данные,
+        Enter переключает значение, Shift+Enter добавляет поле.
+      bit-title: Бит {0}
+      bit-in-fields: в {0}
+      bit-selected-times: выбрано {0} раз
+      how-to: Чтобы добавить или удалить элемент, щелкните по нему. Чтобы открыть
+        поле, перетащите его или нажмите Shift+клик.
+      legend-selected: выбранный
+      legend-multiple: более одного раза
+      drawn-note: Показаны биты от 0 до {0} из {1}. Таблица содержит все запрошенные биты.
+      values-in: "Значения полей в:"
+      values-in-note: показано для полей
+      base-hex: Шестиугольник
+      base-octal: Восьмеричный
+      base-base64: Base64
+      base-custom: Обычай
+      base-decimal: Десятичная дробь
+      custom-base: Пользовательская база
+      header-field: Поле
+      header-binary: Двоичный
+      header-base-n: База {0}
+      header-dec: Декабрь
+      clear-all: Очистить все
+      remove: Удалить {0}
+      empty: Введите позиции битов выше или щелкните по битам в полосе. Щелкните любое
+        значение в результатах, чтобы скопировать его.
+      also-in: также в {0}
+      overlaps: перекрывает {0}
+      copy-value: Копировать {0}
+      copied: "Скопировано: {0}"
+      copy-values: Скопировать значения
+      copy-as-text: Скопировать как текст
   menu-bar:
     text:
       fix-tables: Исправить таблицы
@@ -9848,6 +9909,24 @@ tools:
       tag-km: км
       tag-mile: миля
       tag-calculate: Рассчитайте
+      marathon: Марафон
+      half-marathon: Полумарафон
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        "Необходимо указать два параметра: «время», «длина» и «темп». Скорость
+        считается действительной только в том случае, если темп указан или
+        рассчитан."
+      speed-0: Скорость
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        Скорость считается действительной только тогда, когда указан или
+        рассчитан (только) темп.
+      pace: Шаг
+      speed: Скорость
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Скорость считается
+        действительной только тогда, когда указан или рассчитан (только) темп.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        "Одновременно могут быть указаны только два параметра: «время»,
+        «длительность» и «темп»."
   saml-parser:
     title: Парсер SAML
     description: Обнаруживает входные данные SAML (Base64, DEFLATE или XML),
@@ -10406,6 +10485,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Предоставленные XML-файлы идентичны.
       only-show-differences: Покажите только различия.
+  running-planner:
+    title: Планировщик темпа бега
+    description: Инструмент для планирования темпа бега, который поможет вам
+      составить график тренировок и темп бега.
+    externalAccess: нулевой
+    texts:
+      label-kilometers: Километры
+      label-miles: Майлз
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 миль
+      label-20k: 20K
+      label-half-marathon: Полумарафон
+      label-25k: 25 тыс.
+      label-30k: 30 тыс.
+      label-marathon: Марафон
+      label-50k-ultra: 50K Ультра
+      label-every-1-km: Каждые 1 км
+      label-every-2-km: Каждые 2 км
+      label-every-5-km: Каждые 5 км
+      label-every-10-km: Каждые 10 км
+      label-every-1-mile: Каждые 1 милю
+      label-every-2-miles: Каждые 2 мили
+      label-every-5-miles: Каждые 5 миль
+      label-unit: "Единица:"
+      label-race: Раса
+      placeholder-minutes: Протокол
+      placeholder-seconds: Секунды
+      label-checkpoints: "Контрольные точки:"
+      label-estimated-finish-time: Примерное время завершения
+      title-projected-checkpoints: Планируемые контрольно-пропускные пункты
+      distance-unit: "Расстояние ({0}):"
+      pace-unitlabel: "Темп ({0}):"
+      custom-distance: Пользовательское расстояние
+      target: Цель
+      distance-unit-value: Расстояние ({0})
+      target-0: Цель
+  ssh-key-converter:
+    title: Конвертер форматов ключей SSH
+    description: Преобразование SSH-ключей между различными форматами.
+    externalAccess: нулевой
+    texts:
+      label-auto-detect: Автоматическое определение
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: ПЯТЬ
+      label-pkcs8: PKCS8
+      label-source-format: Исходный формат
+      label-target-format: Целевой формат
+      label-input-key: Клавиша ввода
+      placeholder-paste-ssh-key-here: Вставьте SSH-ключ сюда...
+      title-output-key: Выходной ключ
 spanCopyable:
   copy: Копировать в буфер обмена
   copied: Скопировано!

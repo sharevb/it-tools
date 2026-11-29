@@ -271,6 +271,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Cuir carachtair le diúltú ón gcomhartha
       label-number-of-token-to-generate: Líon na dtocán le giniúint
       label-allow-ambiguous-characters: Ceadaíonn sé Carachtair atá Doiléir ó Thaobh Amhairc de
+    tool:
+      texts:
+        very-strong: An-láidir
+        strong: Láidir
+        fair: Cóir
+        weak: Lag
+        very-weak: An-Lag
   percentage-calculator:
     title: Áireamhán céatadánach
     description: Ríomh céatadáin go héasca ó luach go luach eile,  nó ó chéatadán go luach.
@@ -3806,6 +3813,8 @@ tools:
       label-link-local-ipv6: "IPv6 Nasc-Áitiúil:"
       label-mac-address: "Seoladh MAC:"
       placeholder-type-a-mac-address: Clóscríobh seoladh MAC
+      error-invalid-mac-address: "Seoladh MAC neamhbhailí: {0}"
+      placeholder-type-mac-address: Clóscríobh seoladh MAC (in aghaidh na líne)
   many-units-converter:
     title: Tiontaire Aonad Go Leor
     description: Tiontaigh gach cineál aonad
@@ -4116,6 +4125,16 @@ tools:
         socruithe reatha, déan iarracht líon na bhfocal a athrú"
       words-words: Focail ({0})
       label-min-passphrase-len: "Fad an fhrása faire íosta:"
+      tag-passphrase: Pasfrása
+      tag-strength: Neart
+      link-to-token-generator: Bain úsáid as Gineadóir Comharthaí chun pasfhocal nó
+        comharthaí a ghiniúint
+      link-to-passphase-generator: Úsáid Gineadóir Frása Pas chun pasfhocail a ghiniúint
+      very-weak: An-Lag
+      weak: Lag
+      fair: Cóir
+      very-strong: An-láidir
+      strong: Láidir
   paste-as-markdown:
     title: Greamaigh mar Markdown
     description: Greamaigh cealla/táblaí agus naisc ó ábhar an ghearrthaisce mar Markdown
@@ -6607,6 +6626,50 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Digit neamhbhailí &quot;{0}&quot; don bhonn {1}.
+    bit-fields:
+      title: Réimsí giotán
+      hint: Tosaíonn suíomhanna ag 0 (LSB), scartha le camóga nó spásanna. Is giotán
+        aonair (5) nó raon (4-7 nó 7:4) é réimse.
+      label-positions: Suíomhanna giotán
+      placeholder-positions: "m.sh.: 2, 5, 12, 4-7"
+      ignored: "Neamhaird déanta air: {0}"
+      reason-negative: diúltach
+      reason-invalid: ní post é
+      reason-too-large: os cionn 4095
+      reason-duplicate: dúblach
+      strip-label: Giotáin den uimhir. Bogann na heochracha saigheada, athraíonn Enter
+        beagán, cuireann Shift+Enter réimse leis.
+      bit-title: Giotán {0}
+      bit-in-fields: i {0}
+      bit-selected-times: roghnaithe {0} uair
+      how-to: Cliceáil beagán chun é a chur leis nó a bhaint. Tarraing nó
+        Shift+cliceáil le haghaidh réimse.
+      legend-selected: roghnaithe
+      legend-multiple: níos mó ná uair amháin
+      drawn-note: Ag taispeáint giotáin 0 go {0} de {1}. Tá gach giotán iarrtha san
+        áireamh sa tábla.
+      values-in: "Luachanna réimse i:"
+      values-in-note: a thaispeántar do réimsí
+      base-hex: Heicseagán
+      base-octal: Ochtach
+      base-base64: Bonn64
+      base-custom: Saincheaptha
+      base-decimal: Deachúil
+      custom-base: Bonn saincheaptha
+      header-field: Páirc
+      header-binary: Dénártha
+      header-base-n: Bonn {0}
+      header-dec: Nollaig
+      clear-all: Glan gach rud
+      remove: Bain {0}
+      empty: Clóscríobh suíomhanna na ngiotán thuas, nó cliceáil ar na giotáin sa
+        stiall. Cliceáil ar aon luach sna torthaí chun é a chóipeáil.
+      also-in: chomh maith i {0}
+      overlaps: forluíonn {0}
+      copy-value: Cóipeáil {0}
+      copied: "Cóipeáilte: {0}"
+      copy-values: Cóipeáil luachanna
+      copy-as-text: Cóipeáil mar théacs
   menu-bar:
     text:
       fix-tables: Socraigh táblaí
@@ -9899,6 +9962,23 @@ tools:
       tag-km: cilemeatair
       tag-mile: míle
       tag-calculate: Ríomh
+      marathon: Maratón
+      half-marathon: Leathmharatón
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        Ní mór dhá cheann de "am", "fad" agus "luas" a sholáthar.\nNíl luas
+        bailí ach amháin nuair a thugtar nó nuair a ríomhtar luas.
+      speed-0: Luas
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        Ní bhíonn luas bailí ach amháin nuair a thugtar nó nuair a ríomhtar luas
+        (amháin)
+      pace: Luas
+      speed: Luas
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Ní bhíonn luas bailí
+        ach amháin nuair a thugtar nó nuair a ríomhtar luas (amháin)
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        Ní féidir ach dhá cheann de "am", "fad" agus "luas" a sholáthar ag aon
+        am.
   saml-parser:
     title: Parsálaí SAML
     description: Braitheann ionchur SAML (Base64, DEFLATE, nó XML), parsálann sé,
@@ -10458,6 +10538,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Is ionann na XMLanna a cuireadh ar fáil
       only-show-differences: Taispeáin difríochtaí amháin
+  running-planner:
+    title: Pleanálaí Luas Rith
+    description: Uirlis pleanála luas reatha chun cabhrú leat do luas reatha agus do
+      sceideal traenála a phleanáil.
+    externalAccess: nialas
+    texts:
+      label-kilometers: Ciliméadair
+      label-miles: Míle
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 Míle
+      label-20k: 20K
+      label-half-marathon: Leathmharatón
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: Maratón
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Gach 1 km
+      label-every-2-km: Gach 2 chiliméadar
+      label-every-5-km: Gach 5 chiliméadar
+      label-every-10-km: Gach 10 km
+      label-every-1-mile: Gach míle
+      label-every-2-miles: Gach 2 mhíle
+      label-every-5-miles: Gach 5 mhíle
+      label-unit: "Aonad:"
+      label-race: Rás
+      placeholder-minutes: Nóiméid
+      placeholder-seconds: Soicindí
+      label-checkpoints: "Seicphointí:"
+      label-estimated-finish-time: Am Críochnaithe Measta
+      title-projected-checkpoints: Seicphointí Réamh-mheasta
+      distance-unit: "Fad ({0}):"
+      pace-unitlabel: "Luas ({0}):"
+      custom-distance: Fad Saincheaptha
+      target: Sprioc
+      distance-unit-value: Fad ({0})
+      target-0: Sprioc
+  ssh-key-converter:
+    title: Tiontaire Formáid Eochrach SSH
+    description: Tiontaigh eochracha SSH idir formáidí éagsúla
+    externalAccess: nialas
+    texts:
+      label-auto-detect: Brath Uathoibríoch
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: CÚIG
+      label-pkcs8: PKCS8
+      label-source-format: Formáid Foinse
+      label-target-format: Formáid Sprioc
+      label-input-key: Eochair Ionchuir
+      placeholder-paste-ssh-key-here: Greamaigh eochair SSH anseo...
+      title-output-key: Eochair Aschuir
 locale-selector:
   select-a-language: Roghnaigh teanga
 collapsibleToolMenu:

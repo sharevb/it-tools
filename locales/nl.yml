@@ -193,6 +193,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Geef tekens op die van een token moeten worden geweigerd
       label-number-of-token-to-generate: Aantal te genereren tokens
       label-allow-ambiguous-characters: Maakt visueel ambigue tekens mogelijk.
+    tool:
+      texts:
+        very-strong: Zeer sterk
+        strong: Sterk
+        fair: Eerlijk
+        weak: Zwak
+        very-weak: Zeer zwak
   percentage-calculator:
     title: Percentage calculator
     description: Bereken eenvoudig percentages van de ene waarde naar een andere
@@ -3378,6 +3385,8 @@ tools:
       label-link-local-ipv6: "Link-Lokaal IPv6:"
       label-mac-address: "MAC-adres:"
       placeholder-type-a-mac-address: Typ een MAC-adres
+      error-invalid-mac-address: "Ongeldig MAC-adres: {0}"
+      placeholder-type-mac-address: Voer een MAC-adres in (per regel)
   many-units-converter:
     title: Converter voor veel eenheden
     description: Converteer alle soorten eenheden
@@ -3687,6 +3696,15 @@ tools:
         tekens worden gegenereerd. Probeer het aantal woorden te wijzigen."
       words-words: Woorden ({0})
       label-min-passphrase-len: "Minimale lengte van de wachtzin:"
+      tag-passphrase: Wachtwoordzin
+      tag-strength: Kracht
+      link-to-token-generator: Gebruik de Token Generator om wachtwoorden of tokens te genereren.
+      link-to-passphase-generator: Gebruik de wachtwoordgenerator om wachtwoorden te genereren.
+      very-weak: Zeer zwak
+      weak: Zwak
+      fair: Eerlijk
+      very-strong: Zeer sterk
+      strong: Sterk
   paste-as-markdown:
     title: Plakken als Markdown
     description: Cellen/tabellen en links uit klembordinhoud plakken als Markdown
@@ -6276,6 +6294,50 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Ongeldig cijfer "{0}" voor basis {1}.
+    bit-fields:
+      title: Bitvelden
+      hint: Posities beginnen bij 0 (LSB), gescheiden door komma's of spaties. Een
+        veld is een enkele bit (5) of een bereik (4-7 of 7:4).
+      label-positions: Bitposities
+      placeholder-positions: "bijv.: 2, 5, 12, 4-7"
+      ignored: "Genegeerd: {0}"
+      reason-negative: negatief
+      reason-invalid: geen positie
+      reason-too-large: boven 4095
+      reason-duplicate: duplicaat
+      strip-label: Delen van het getal. Met de pijltjestoetsen kun je een bit
+        verplaatsen, Enter schakelt een bit in of uit, Shift+Enter voegt een
+        veld toe.
+      bit-title: Bit {0}
+      bit-in-fields: in {0}
+      bit-selected-times: geselecteerd {0} keer
+      how-to: Klik op een bit om deze toe te voegen of te verwijderen. Sleep of houd
+        Shift ingedrukt en klik om een veld te selecteren.
+      legend-selected: gekozen
+      legend-multiple: meer dan eens
+      drawn-note: Toont bits 0 tot {0} van {1}. De tabel bevat elke gevraagde bit.
+      values-in: "Veldwaarden in:"
+      values-in-note: weergegeven voor velden
+      base-hex: Hex
+      base-octal: Octaal
+      base-base64: Basis64
+      base-custom: Aangepast
+      base-decimal: Decimale
+      custom-base: Aangepaste basis
+      header-field: Veld
+      header-binary: Binair
+      header-base-n: Basis {0}
+      header-dec: Dec
+      clear-all: Alles wissen
+      remove: Verwijder {0}
+      empty: Voer hierboven de bitposities in, of klik op de bits in de strook. Klik
+        op een waarde in de resultaten om deze te kopiëren.
+      also-in: ook in {0}
+      overlaps: overlapt {0}
+      copy-value: Kopieer {0}
+      copied: "Gekopieerd: {0}"
+      copy-values: Kopieer waarden
+      copy-as-text: Kopiëren als tekst
   menu-bar:
     text:
       fix-tables: Tabellen repareren
@@ -9805,6 +9867,24 @@ tools:
       tag-km: km
       tag-mile: mijl
       tag-calculate: Berekenen
+      marathon: Marathon
+      half-marathon: Halve marathon
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        'Twee van de volgende getallen moeten worden opgegeven: "tijd", "lengte"
+        en "tempo".\nSnelheid is alleen geldig als het tempo is opgegeven of
+        berekend.'
+      speed-0: Snelheid
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        Snelheid is alleen geldig wanneer (alleen) tempo wordt aangegeven of
+        berekend.
+      pace: Tempo
+      speed: Snelheid
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Snelheid is alleen
+        geldig wanneer (alleen) tempo wordt aangegeven of berekend.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        'Slechts twee van de volgende woorden mogen tegelijkertijd worden
+        opgegeven: "tijd", "lengte" en "tempo".'
   saml-parser:
     title: SAML-parser
     description: Detecteert SAML-invoer (Base64, DEFLATE of XML), parseert deze,
@@ -10355,6 +10435,58 @@ tools:
     texts:
       the-provided-xmls-are-the-same: De aangeleverde XML-bestanden zijn hetzelfde.
       only-show-differences: Toon alleen verschillen
+  running-planner:
+    title: Hardlooptempo planner
+    description: Een tool voor het plannen van je hardlooptempo en trainingsschema.
+    externalAccess: "null"
+    texts:
+      label-kilometers: Kilometers
+      label-miles: Mijlen
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 mijl
+      label-20k: 20K
+      label-half-marathon: Halve marathon
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: Marathon
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Elke 1 km
+      label-every-2-km: Elke 2 km
+      label-every-5-km: Elke 5 km
+      label-every-10-km: Elke 10 km
+      label-every-1-mile: Elke 1 mijl
+      label-every-2-miles: Elke 2 mijl
+      label-every-5-miles: Elke 5 mijl
+      label-unit: "Eenheid:"
+      label-race: Race
+      placeholder-minutes: Notulen
+      placeholder-seconds: Seconden
+      label-checkpoints: "Controlepunten:"
+      label-estimated-finish-time: Geschatte eindtijd
+      title-projected-checkpoints: Geplande controlepunten
+      distance-unit: "Afstand ({0}):"
+      pace-unitlabel: "Tempo ({0}):"
+      custom-distance: Aangepaste afstand
+      target: Doel
+      distance-unit-value: Afstand ({0})
+      target-0: Doel
+  ssh-key-converter:
+    title: SSH-sleutelformaatconverter
+    description: Converteer SSH-sleutels tussen verschillende formaten.
+    externalAccess: "null"
+    texts:
+      label-auto-detect: Automatische detectie
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: VIJF
+      label-pkcs8: PKCS8
+      label-source-format: Bronformaat
+      label-target-format: Doelformaat
+      label-input-key: Invoertoets
+      placeholder-paste-ssh-key-here: Plak hier de SSH-sleutel...
+      title-output-key: Uitvoersleutel
 about:
   alltools-title: Alle {toolsCount}-hulpmiddelen
   tools:

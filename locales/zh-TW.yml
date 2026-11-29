@@ -173,6 +173,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: 輸入要排除在令牌之外的字元
       label-number-of-token-to-generate: 要生成的令牌數量
       label-allow-ambiguous-characters: 允許使用視覺上模稜兩可的字元
+    tool:
+      texts:
+        very-strong: 非常強
+        strong: 強的
+        fair: 公平的
+        weak: 虛弱的
+        very-weak: 非常弱
   percentage-calculator:
     title: 百分比計算器
     description: 輕鬆計算從一個值到另一個值的百分比，或從百分比到值。
@@ -2748,6 +2755,8 @@ tools:
       label-link-local-ipv6: 鏈路本地 IPv6：
       label-mac-address: MAC 位址：
       placeholder-type-a-mac-address: 輸入 MAC 位址
+      error-invalid-mac-address: 無效的 MAC 位址：{0}
+      placeholder-type-mac-address: 輸入 MAC 位址（每行）
   many-units-converter:
     title: 多單位轉換器
     description: 轉換各種單位
@@ -3042,6 +3051,15 @@ tools:
       cannot-generate-a-passphrase-of-minlen-value-maxlen-value-characters-please-retry: "# 當前設定無法生成長度為 [{0} - {1}] 個字元的密碼短語，請嘗試更改單詞數限制"
       words-words: 單詞數（{0}）
       label-min-passphrase-len: 密碼短語最小長度：
+      tag-passphrase: 密碼短語
+      tag-strength: 力量
+      link-to-token-generator: 使用令牌產生器產生密碼或令牌
+      link-to-passphase-generator: 使用密碼短語產生器產生密碼短語
+      very-weak: 非常弱
+      weak: 虛弱的
+      fair: 公平的
+      very-strong: 非常強
+      strong: 強的
   paste-as-markdown:
     title: 貼上為 Markdown
     description: 將剪貼簿中的單元格/表格和連結貼上為 Markdown
@@ -5828,6 +5846,45 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: 對於 {1} 進位制，數字“{0}”無效。
+    bit-fields:
+      title: 位元域
+      hint: 位置從 0（最低有效位元）開始，用逗號或空格分隔。一個欄位可以是單一位元（5）或一個範圍（4-7 或 7:4）。
+      label-positions: 位元位置
+      placeholder-positions: 例如：2、5、12、4-7
+      ignored: 已忽略：{0}
+      reason-negative: 消極的
+      reason-invalid: 並非職位
+      reason-too-large: 4095 以上
+      reason-duplicate: 複製
+      strip-label: 數字的位。方向鍵移動，回車鍵切換位，Shift+回車鍵新增欄位。
+      bit-title: 位元 {0}
+      bit-in-fields: 在 {0}
+      bit-selected-times: 已選擇 {0} 次
+      how-to: 單擊即可新增或刪除字段。拖曳或按住 Shift 鍵並點選即可選取欄位。
+      legend-selected: 選定
+      legend-multiple: 不只一次
+      drawn-note: 顯示 {1} 的第 0 位到 {0} 位。此表包含所有請求的位元。
+      values-in: 欄位值：
+      values-in-note: 顯示欄位
+      base-hex: 十六進位
+      base-octal: 八進位
+      base-base64: Base64
+      base-custom: 風俗
+      base-decimal: 小數
+      custom-base: 客製化底座
+      header-field: 場地
+      header-binary: 二進位
+      header-base-n: 基數 {0}
+      header-dec: 12月
+      clear-all: 全部清除
+      remove: 移除 {0}
+      empty: 在上方輸入位位置，或點選條帶中的位元。點擊結果中的任意值即可複製。
+      also-in: 也存在於 {0}
+      overlaps: 重疊 {0}
+      copy-value: 複製 {0}
+      copied: 已複製：{0}
+      copy-values: 複製值
+      copy-as-text: 複製為文字
   menu-bar:
     text:
       fix-tables: 修復表格
@@ -9394,6 +9451,16 @@ tools:
       tag-km: 公里
       tag-mile: 英里
       tag-calculate: 計算
+      marathon: 馬拉松
+      half-marathon: 半程馬拉松
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated: 「時間」、「長度」和「速度」三者中必須提供兩項。 \n速度只有在給出或計算出速度時才有效。
+      speed-0: 速度
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: 速度僅在給出或計算出配速時才有效。
+      pace: 步伐
+      speed: 速度
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: 速度僅在給出或計算出配速時才有效。
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: 任何時候只能提供「時間」、「長度」和「節奏」中的兩個。
   saml-parser:
     title: SAML 解析器
     description: 檢測 SAML 輸入（Base64、DEFLATE 或
@@ -9898,6 +9965,58 @@ tools:
     texts:
       the-provided-xmls-are-the-same: 提供的 XML 檔案相同
       only-show-differences: 僅顯示差異
+  running-planner:
+    title: 跑步配速規劃器
+    description: 跑步配速規劃工具，幫助您規劃跑步配速和訓練計畫。
+    externalAccess: 無效的
+    texts:
+      label-kilometers: 公里
+      label-miles: 邁爾斯
+      label-5k: 5公里
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 英里
+      label-20k: 2萬
+      label-half-marathon: 半程馬拉松
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: 馬拉松
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: 每隔1公里
+      label-every-2-km: 每隔2公里
+      label-every-5-km: 每隔5公里
+      label-every-10-km: 每隔10公里
+      label-every-1-mile: 每隔1英里
+      label-every-2-miles: 每隔2英里
+      label-every-5-miles: 每隔5英里
+      label-unit: 單元：
+      label-race: 種族
+      placeholder-minutes: 分分鐘
+      placeholder-seconds: 秒
+      label-checkpoints: 檢查點：
+      label-estimated-finish-time: 預計完成時間
+      title-projected-checkpoints: 預計檢查點
+      distance-unit: 距離（{0}）：
+      pace-unitlabel: 速度（{0}）：
+      custom-distance: 自訂距離
+      target: 目標
+      distance-unit-value: 距離（{0}）
+      target-0: 目標
+  ssh-key-converter:
+    title: SSH金鑰格式轉換器
+    description: 在不同格式之間轉換 SSH 金鑰
+    externalAccess: 無效的
+    texts:
+      label-auto-detect: 自動偵測
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: 五
+      label-pkcs8: PKCS8
+      label-source-format: 來源格式
+      label-target-format: 目標格式
+      label-input-key: 輸入鍵
+      placeholder-paste-ssh-key-here: 請在此處貼上SSH密鑰…
+      title-output-key: 輸出鍵
 collapsibleToolMenu:
   text:
     expanding: 正在展開……

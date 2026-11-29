@@ -187,6 +187,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: 토큰에서 거부할 문자를 넣으세요
       label-number-of-token-to-generate: 생성할 토큰의 수
       label-allow-ambiguous-characters: 시각적으로 모호한 문자를 허용합니다
+    tool:
+      texts:
+        very-strong: 매우 강함
+        strong: 강한
+        fair: 공정한
+        weak: 약한
+        very-weak: 매우 약함
   percentage-calculator:
     title: 백분율 계산기
     description: 값-값, 백분율-값 계산을 손쉽게 수행합니다.
@@ -3166,6 +3173,8 @@ tools:
       label-link-local-ipv6: "링크-로컬 IPv6:"
       label-mac-address: "MAC 주소:"
       placeholder-type-a-mac-address: MAC 주소를 입력하세요
+      error-invalid-mac-address: "잘못된 MAC 주소: {0}"
+      placeholder-type-mac-address: MAC 주소를 한 줄에 하나씩 입력하세요.
   many-units-converter:
     title: 여러 단위 변환기
     description: 모든 종류의 단위를 변환합니다
@@ -3461,6 +3470,15 @@ tools:
       cannot-generate-a-passphrase-of-minlen-value-maxlen-value-characters-please-retry: "# 현재 설정으로는 [{0} - {1}] 문자의 암호를 생성할 수 없습니다. 단어 수를 변경해 보세요."
       words-words: 단어 ({0})
       label-min-passphrase-len: "최소 암호 길이:"
+      tag-passphrase: 암호문
+      tag-strength: 힘
+      link-to-token-generator: 토큰 생성기를 사용하여 비밀번호 또는 토큰을 생성하세요.
+      link-to-passphase-generator: 암호 생성기를 사용하여 암호를 생성하세요.
+      very-weak: 매우 약함
+      weak: 약한
+      fair: 공정한
+      very-strong: 매우 강함
+      strong: 강한
   paste-as-markdown:
     title: 마크다운으로 붙여넣기
     description: 클립보드 콘텐츠에서 셀/표 및 링크를 마크다운으로 붙여넣기
@@ -5912,6 +5930,45 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: '{1} 기준에 대한 숫자 "{0}"이(가) 잘못되었습니다.'
+    bit-fields:
+      title: 비트 필드
+      hint: 위치는 0(LSB)부터 시작하며 쉼표 또는 공백으로 구분됩니다. 필드는 단일 비트(5) 또는 범위(4-7 또는 7:4)입니다.
+      label-positions: 비트 위치
+      placeholder-positions: "예: 2, 5, 12, 4-7"
+      ignored: "무시됨: {0}"
+      reason-negative: 부정적인
+      reason-invalid: 직책이 아닙니다
+      reason-too-large: 4095 이상
+      reason-duplicate: 복제하다
+      strip-label: 숫자의 각 부분. 화살표 키는 이동, Enter 키는 부분 전환, Shift+Enter 키는 필드를 추가합니다.
+      bit-title: 비트 {0}
+      bit-in-fields: "{0}에서"
+      bit-selected-times: "{0}번 선택됨"
+      how-to: 클릭하여 추가하거나 제거하세요. 드래그하거나 Shift 키를 누른 상태에서 클릭하여 필드를 선택하세요.
+      legend-selected: 선택된
+      legend-multiple: 한 번 이상
+      drawn-note: "{1}의 0부터 {0}까지의 비트를 표시합니다. 표에는 요청된 모든 비트가 포함되어 있습니다."
+      values-in: "필드 값:"
+      values-in-note: 필드에 표시됨
+      base-hex: 마녀
+      base-octal: 8진수
+      base-base64: 베이스64
+      base-custom: 관습
+      base-decimal: 소수
+      custom-base: 맞춤형 베이스
+      header-field: 필드
+      header-binary: 이진수
+      header-base-n: 베이스 {0}
+      header-dec: 12월
+      clear-all: 모두 지우기
+      remove: "{0}을 제거하세요"
+      empty: 위쪽에 비트 위치를 입력하거나 스트립에서 비트를 클릭하세요. 결과에서 아무 값이나 클릭하면 해당 값을 복사할 수 있습니다.
+      also-in: 또한 {0}에도
+      overlaps: 겹치는 부분 {0}
+      copy-value: "{0} 복사"
+      copied: "복사됨: {0}"
+      copy-values: 값을 복사합니다
+      copy-as-text: 텍스트로 복사
   menu-bar:
     text:
       fix-tables: 테이블 고정
@@ -9316,6 +9373,18 @@ tools:
       tag-km: km
       tag-mile: 마일
       tag-calculate: 믿다
+      marathon: 마라톤
+      half-marathon: 하프 마라톤
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        '"시간", "길이", "속도" 중 두 가지를 반드시 입력해야 합니다. 속도는 속도(페이스)가 주어지거나 계산된 경우에만
+        유효합니다.'
+      speed-0: 속도
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: 속도는 페이스가 주어지거나 계산될 때만 유효합니다.
+      pace: 속도
+      speed: 속도
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: 속도는 페이스가 주어지거나 계산될 때만 유효합니다.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: '"시간", "길이", "속도" 중 두 가지만 동시에 제공할 수 있습니다.'
   saml-parser:
     title: SAML 파서
     description: SAML 입력(Base64, DEFLATE 또는 XML)을 감지하고, 구문 분석하고, 서명을 검증한 후, 발급자, 주체,
@@ -9828,6 +9897,58 @@ tools:
     texts:
       the-provided-xmls-are-the-same: 제공된 XML은 동일합니다.
       only-show-differences: 차이점만 표시하세요.
+  running-planner:
+    title: 달리기 페이스 플래너
+    description: 달리기 페이스 계획 도구는 달리기 페이스와 훈련 일정을 계획하는 데 도움을 줍니다.
+    externalAccess: 널
+    texts:
+      label-kilometers: 킬로미터
+      label-miles: 마일스
+      label-5k: 5천
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10마일
+      label-20k: 20K
+      label-half-marathon: 하프 마라톤
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: 마라톤
+      label-50k-ultra: 50K 울트라
+      label-every-1-km: 1km마다
+      label-every-2-km: 2km마다
+      label-every-5-km: 5km마다
+      label-every-10-km: 10km마다
+      label-every-1-mile: 1마일마다
+      label-every-2-miles: 2마일마다
+      label-every-5-miles: 5마일마다
+      label-unit: "단위:"
+      label-race: 경주
+      placeholder-minutes: 분
+      placeholder-seconds: 초
+      label-checkpoints: "검문소:"
+      label-estimated-finish-time: 예상 완료 시간
+      title-projected-checkpoints: 예상 검문소
+      distance-unit: "거리({0}):"
+      pace-unitlabel: "속도({0}):"
+      custom-distance: 사용자 지정 거리
+      target: 목표
+      distance-unit-value: 거리({0})
+      target-0: 목표
+  ssh-key-converter:
+    title: SSH 키 형식 변환기
+    description: SSH 키를 서로 다른 형식 간에 변환
+    externalAccess: 널
+    texts:
+      label-auto-detect: 자동 감지
+      label-openssh: 오픈SSH
+      label-rfc4716: RFC4716
+      label-pem: 다섯
+      label-pkcs8: PKCS8
+      label-source-format: 소스 형식
+      label-target-format: 대상 형식
+      label-input-key: 입력 키
+      placeholder-paste-ssh-key-here: SSH 키를 여기에 붙여넣으세요...
+      title-output-key: 출력 키
 about:
   alltools-title: 모든 {toolsCount}개 도구
   tools:

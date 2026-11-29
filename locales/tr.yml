@@ -196,6 +196,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Jetondan reddedilecek karakterleri koy
       label-number-of-token-to-generate: Üretilecek token sayısı
       label-allow-ambiguous-characters: Görsel olarak belirsiz karakterlere izin verir.
+    tool:
+      texts:
+        very-strong: Çok Güçlü
+        strong: Güçlü
+        fair: Adil
+        weak: Zayıf
+        very-weak: Çok Zayıf
   percentage-calculator:
     title: Yüzdelik Hesaplayıcı
     description: Kolayca yüzdelikleri hesapla.
@@ -3104,6 +3111,8 @@ tools:
       label-link-local-ipv6: "Bağlantı-Yerel IPv6:"
       label-mac-address: "MAC adresi:"
       placeholder-type-a-mac-address: Bir MAC adresi yazın
+      error-invalid-mac-address: "Geçersiz MAC adresi: {0}"
+      placeholder-type-mac-address: MAC adresini (her satıra) yazın.
   many-units-converter:
     title: Çok Birim Dönüştürücü
     description: Her türlü birimi dönüştürün
@@ -3417,6 +3426,15 @@ tools:
         oluşturulamıyor, kelime sayısını değiştirmeyi deneyin."
       words-words: Kelimeler ({0})
       label-min-passphrase-len: "Minimum parola uzunluğu:"
+      tag-passphrase: Parola
+      tag-strength: Kuvvet
+      link-to-token-generator: Parola veya belirteç oluşturmak için Belirteç Oluşturucu'yu kullanın.
+      link-to-passphase-generator: Parola Oluşturucu'yu kullanarak parola cümleleri oluşturun.
+      very-weak: Çok Zayıf
+      weak: Zayıf
+      fair: Adil
+      very-strong: Çok Güçlü
+      strong: Güçlü
   paste-as-markdown:
     title: Markdown olarak yapıştır
     description: Panodaki içerikten hücreleri/tabloları ve bağlantıları Markdown
@@ -6258,6 +6276,50 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: '{1} tabanı için geçersiz "{0}" rakamı.'
+    bit-fields:
+      title: Bit alanları
+      hint: Pozisyonlar 0'dan (en düşük anlamlı bit) başlar ve virgül veya boşluklarla
+        ayrılır. Bir alan tek bir bit (5) veya bir aralıktır (4-7 veya 7:4).
+      label-positions: Bit pozisyonları
+      placeholder-positions: "Örnek: 2, 5, 12, 4-7"
+      ignored: "Yok sayıldı: {0}"
+      reason-negative: negatif
+      reason-invalid: bir pozisyon değil
+      reason-too-large: 4095'in üzerinde
+      reason-duplicate: kopyalamak
+      strip-label: Sayıların bitleri. Ok tuşları hareket ettirir, Enter tuşu biti
+        değiştirir, Shift+Enter tuşu alan ekler.
+      bit-title: Bit {0}
+      bit-in-fields: "{0} içinde"
+      bit-selected-times: "{0} kez seçildi"
+      how-to: Eklemek veya kaldırmak için üzerine tıklayın. Bir alanı seçmek için
+        sürükleyin veya Shift+tıklayın.
+      legend-selected: seçildi
+      legend-multiple: birden fazla
+      drawn-note: "{1} dizisinin 0 ile {0} arasındaki bitleri gösteriliyor. Tablo,
+        istenen her biti içeriyor."
+      values-in: "Alan değerleri şunlardır:"
+      values-in-note: alanlar için gösterilmiştir
+      base-hex: Altıgen
+      base-octal: Sekizli
+      base-base64: Base64
+      base-custom: Gelenek
+      base-decimal: Ondalık
+      custom-base: Özel taban
+      header-field: Alan
+      header-binary: İkili
+      header-base-n: Taban {0}
+      header-dec: Aralık
+      clear-all: Tümünü temizle
+      remove: "{0}'ı kaldır"
+      empty: Yukarıdaki bit konumlarını yazın veya şeritteki bitlere tıklayın.
+        Sonuçlardaki herhangi bir değere tıklayarak kopyalayabilirsiniz.
+      also-in: ayrıca {0} içinde
+      overlaps: örtüşüyor {0}
+      copy-value: Kopyala {0}
+      copied: "Kopyalandı: {0}"
+      copy-values: Değerleri kopyala
+      copy-as-text: Metin olarak kopyala
   menu-bar:
     text:
       fix-tables: Tabloları düzeltin
@@ -9797,6 +9859,23 @@ tools:
       tag-km: km
       tag-mile: mil
       tag-calculate: Hesaplamak
+      marathon: Maraton
+      half-marathon: Yarı Maraton
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        '"Zaman", "süre" ve "tempo"dan ikisi belirtilmelidir. Hız, yalnızca
+        tempo verildiğinde veya hesaplandığında geçerlidir.'
+      speed-0: Hız
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        Hız, yalnızca (sadece) tempo verildiğinde veya hesaplandığında
+        geçerlidir.
+      pace: Adımlamak
+      speed: Hız
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Hız, yalnızca
+        (sadece) tempo verildiğinde veya hesaplandığında geçerlidir.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        '"Zaman", "süre" ve "tempo" seçeneklerinden yalnızca ikisi aynı anda
+        verilebilir.'
   saml-parser:
     title: SAML Ayrıştırıcısı
     description: SAML girdisini (Base64, DEFLATE veya XML) algılar, ayrıştırır,
@@ -10351,6 +10430,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Verilen XML dosyaları aynıdır.
       only-show-differences: Yalnızca farklılıkları göster
+  running-planner:
+    title: Koşu Hızı Planlayıcısı
+    description: Koşu temposu planlama aracı, koşu temponuzu ve antrenman
+      programınızı planlamanıza yardımcı olur.
+    externalAccess: hükümsüz
+    texts:
+      label-kilometers: Kilometreler
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: "10.000"
+      label-15k: 15K
+      label-10-mile: 10 Mil
+      label-20k: "20.000"
+      label-half-marathon: Yarı Maraton
+      label-25k: "25.000"
+      label-30k: "30.000"
+      label-marathon: Maraton
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Her 1 km'de bir
+      label-every-2-km: Her 2 km'de bir
+      label-every-5-km: Her 5 km'de bir
+      label-every-10-km: Her 10 km'de bir
+      label-every-1-mile: Her 1 milde bir
+      label-every-2-miles: Her 2 milde bir
+      label-every-5-miles: Her 5 milde bir
+      label-unit: "Birim:"
+      label-race: Irk
+      placeholder-minutes: Dakikalar
+      placeholder-seconds: Saniyeler
+      label-checkpoints: "Kontrol noktaları:"
+      label-estimated-finish-time: Tahmini Bitiş Süresi
+      title-projected-checkpoints: Planlanan Kontrol Noktaları
+      distance-unit: "Mesafe ({0}):"
+      pace-unitlabel: "Hız ({0}):"
+      custom-distance: Özel Mesafe
+      target: Hedef
+      distance-unit-value: Mesafe ({0})
+      target-0: Hedef
+  ssh-key-converter:
+    title: SSH Anahtar Biçimi Dönüştürücü
+    description: SSH anahtarlarını farklı formatlar arasında dönüştürün
+    externalAccess: hükümsüz
+    texts:
+      label-auto-detect: Otomatik Algılama
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: BEŞ
+      label-pkcs8: PKCS8
+      label-source-format: Kaynak Formatı
+      label-target-format: Hedef Biçim
+      label-input-key: Giriş Tuşu
+      placeholder-paste-ssh-key-here: SSH anahtarını buraya yapıştırın...
+      title-output-key: Çıkış Anahtarı
 about:
   alltools-title: Tüm {toolsCount} Araç
   tools:

@@ -194,6 +194,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Sæt tegn, der skal afvises, fra token
       label-number-of-token-to-generate: Antal tokens, der skal genereres
       label-allow-ambiguous-characters: Tillader visuelt tvetydige karakterer
+    tool:
+      texts:
+        very-strong: Meget stærk
+        strong: Stærk
+        fair: Retfærdig
+        weak: Svag
+        very-weak: Meget svag
   percentage-calculator:
     title: Procent lommeregner
     description: Udregn nemt procenter fra en værdi til en anden værdi, eller fra en
@@ -3338,6 +3345,8 @@ tools:
       label-link-local-ipv6: "Link-Lokal IPv6:"
       label-mac-address: "MAC-adresse:"
       placeholder-type-a-mac-address: Indtast en MAC-adresse
+      error-invalid-mac-address: "Ugyldig MAC-adresse: {0}"
+      placeholder-type-mac-address: Indtast en MAC-adresse (pr. linje)
   many-units-converter:
     title: Mange enheder konverter
     description: Konverter alle slags enheder
@@ -3644,6 +3653,15 @@ tools:
         indstillinger. Prøv at ændre antallet af ord."
       words-words: Ord ({0})
       label-min-passphrase-len: "Min. adgangskodelængde:"
+      tag-passphrase: Adgangskode
+      tag-strength: Styrke
+      link-to-token-generator: Brug Token Generator til at generere adgangskoder eller tokens
+      link-to-passphase-generator: Brug en adgangsfrasegenerator til at generere adgangsfaser
+      very-weak: Meget svag
+      weak: Svag
+      fair: Retfærdig
+      very-strong: Meget stærk
+      strong: Stærk
   paste-as-markdown:
     title: Indsæt som Markdown
     description: Indsæt celler/tabeller og links fra udklipsholderens indhold som Markdown
@@ -6206,6 +6224,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Ugyldigt ciffer "{0}" for base {1}.
+    bit-fields:
+      title: Bitfelter
+      hint: Positioner starter ved 0 (LSB), adskilt af kommaer eller mellemrum. Et
+        felt er en enkelt bit (5) eller et interval (4-7 eller 7:4).
+      label-positions: Bitpositioner
+      placeholder-positions: f.eks. 2, 5, 12, 4-7
+      ignored: "Ignoreret: {0}"
+      reason-negative: negativ
+      reason-invalid: ikke en stilling
+      reason-too-large: over 4095
+      reason-duplicate: duplikere
+      strip-label: Bits af tallet. Piletasterne bevæger sig, Enter slår til/fra en
+        smule, Shift+Enter tilføjer et felt.
+      bit-title: Bit {0}
+      bit-in-fields: i {0}
+      bit-selected-times: valgt {0} gange
+      how-to: Klik lidt for at tilføje eller fjerne det. Træk eller Shift+klik for et
+        felt.
+      legend-selected: udvalgte
+      legend-multiple: mere end én gang
+      drawn-note: Viser bits 0 til {0} af {1}. Tabellen indeholder alle de anmodede bits.
+      values-in: "Feltværdier i:"
+      values-in-note: vist for felter
+      base-hex: Hex
+      base-octal: Oktal
+      base-base64: Base64
+      base-custom: Skik
+      base-decimal: Decimaltal
+      custom-base: Brugerdefineret base
+      header-field: Felt
+      header-binary: Binær
+      header-base-n: Base {0}
+      header-dec: Dec.
+      clear-all: Ryd alt
+      remove: Fjern {0}
+      empty: Indtast bitpositioner ovenfor, eller klik på bits i strimlen. Klik på en
+        hvilken som helst værdi i resultaterne for at kopiere den.
+      also-in: også i {0}
+      overlaps: overlapninger {0}
+      copy-value: Kopiér {0}
+      copied: "Kopieret: {0}"
+      copy-values: Kopiér værdier
+      copy-as-text: Kopiér som tekst
   menu-bar:
     text:
       fix-tables: Fix tabeller
@@ -9710,6 +9771,18 @@ tools:
       tag-km: km
       tag-mile: mil
       tag-calculate: Beregne
+      marathon: Maraton
+      half-marathon: Halvmaraton
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        To af "tid", "længde" og "tempo" skal angives.\nHastighed er kun gyldig,
+        når tempo er angivet eller beregnet.
+      speed-0: Hastighed
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: Hastighed er kun gyldig, når (kun) tempo er angivet eller beregnet
+      pace: Tempo
+      speed: Hastighed
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Hastighed er kun gyldig, når (kun) tempo er angivet eller beregnet
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: Kun to af "tid", "længde" og "tempo" må angives ad gangen.
   saml-parser:
     title: SAML Parser
     description: Registrerer SAML-input (Base64, DEFLATE eller XML), analyserer,
@@ -10253,6 +10326,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: De angivne XML-filer er de samme
       only-show-differences: Vis kun forskelle
+  running-planner:
+    title: Løbetempoplanlægger
+    description: Værktøj til planlægning af løbetempo, der hjælper dig med at
+      planlægge dit løbetempo og din træningsplan.
+    externalAccess: nul
+    texts:
+      label-kilometers: Kilometer
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: "10.000"
+      label-15k: "15.000"
+      label-10-mile: 10 mil
+      label-20k: "20.000"
+      label-half-marathon: Halvmaraton
+      label-25k: "25.000"
+      label-30k: "30.000"
+      label-marathon: Maraton
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Hver 1 km
+      label-every-2-km: Hver 2 km
+      label-every-5-km: Hver 5 km
+      label-every-10-km: Hver 10 km
+      label-every-1-mile: Hver 1 mile
+      label-every-2-miles: Hver 3,6 km
+      label-every-5-miles: Hver 5 miles
+      label-unit: "Enhed:"
+      label-race: Race
+      placeholder-minutes: Minutter
+      placeholder-seconds: Sekunder
+      label-checkpoints: "Kontrolpunkter:"
+      label-estimated-finish-time: Forventet sluttid
+      title-projected-checkpoints: Projicerede kontrolpunkter
+      distance-unit: "Afstand ({0}):"
+      pace-unitlabel: "Tempo ({0}):"
+      custom-distance: Brugerdefineret afstand
+      target: Mål
+      distance-unit-value: Afstand ({0})
+      target-0: Mål
+  ssh-key-converter:
+    title: SSH-nøgleformatkonverter
+    description: Konverter SSH-nøgler mellem forskellige formater
+    externalAccess: nul
+    texts:
+      label-auto-detect: Automatisk registrering
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: FEM
+      label-pkcs8: PKCS8
+      label-source-format: Kildeformat
+      label-target-format: Målformat
+      label-input-key: Inputtast
+      placeholder-paste-ssh-key-here: Indsæt SSH-nøgle her...
+      title-output-key: Outputnøgle
 about:
   alltools-title: Alle {toolsCount} værktøjer
   tools:

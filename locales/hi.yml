@@ -199,6 +199,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: टोकन से अस्वीकार किए जाने वाले वर्ण डालें
       label-number-of-token-to-generate: उत्पन्न किए जाने वाले टोकन की संख्या
       label-allow-ambiguous-characters: दृष्टिगत रूप से अस्पष्ट वर्णों की अनुमति देता है
+    tool:
+      texts:
+        very-strong: बहुत मजबूत
+        strong: मज़बूत
+        fair: गोरा
+        weak: कमज़ोर
+        very-weak: बहुत कमजोर
   percentage-calculator:
     title: प्रतिशत कैलकुलेटर
     description: किसी मान से दूसरे मान तक या किसी प्रतिशत से किसी मान तक प्रतिशत की
@@ -2918,6 +2925,8 @@ tools:
       label-link-local-ipv6: "लिंक-लोकल आईपीवी6:"
       label-mac-address: "मैक पता:"
       placeholder-type-a-mac-address: MAC एड्रेस टाइप करें
+      error-invalid-mac-address: "अमान्य MAC पता: {0}"
+      placeholder-type-mac-address: प्रत्येक पंक्ति में एक MAC पता टाइप करें
   many-units-converter:
     title: कई इकाइयों का कनवर्टर
     description: सभी प्रकार की इकाइयों को परिवर्तित करें
@@ -3228,6 +3237,15 @@ tools:
         किया जा सकता, शब्दों की संख्या बदलने का प्रयास करें"
       words-words: शब्द ({0})
       label-min-passphrase-len: "न्यूनतम पासफ़्रेज़ लंबाई:"
+      tag-passphrase: पदबंध
+      tag-strength: ताकत
+      link-to-token-generator: पासवर्ड या टोकन जनरेट करने के लिए टोकन जनरेटर का उपयोग करें।
+      link-to-passphase-generator: पासफ़्रेज़ जनरेट करने के लिए पासफ़्रेज़ जनरेटर का उपयोग करें
+      very-weak: बहुत कमजोर
+      weak: कमज़ोर
+      fair: गोरा
+      very-strong: बहुत मजबूत
+      strong: मज़बूत
   paste-as-markdown:
     title: मार्कडाउन के रूप में पेस्ट करें
     description: क्लिपबोर्ड से सेल/टेबल और लिंक को मार्कडाउन के रूप में पेस्ट करें
@@ -6184,6 +6202,50 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: आधार {1} के लिए अमान्य अंक "{0}"।
+    bit-fields:
+      title: बिट फ़ील्ड
+      hint: स्थान 0 (LSB) से शुरू होते हैं, जो अल्पविराम या रिक्त स्थान से अलग होते
+        हैं। एक फ़ील्ड एक एकल बिट (5) या एक श्रेणी (4-7 या 7:4) होती है।
+      label-positions: बिट स्थितियाँ
+      placeholder-positions: "उदाहरण: 2, 5, 12, 4-7"
+      ignored: "अनदेखा: {0}"
+      reason-negative: नकारात्मक
+      reason-invalid: यह कोई पद नहीं है
+      reason-too-large: 4095 से ऊपर
+      reason-duplicate: डुप्लिकेट
+      strip-label: संख्या के अंश। तीर कुंजियाँ गति बढ़ाती हैं, एंटर एक अंश को बदलता
+        है, शिफ्ट+एंटर एक फ़ील्ड जोड़ता है।
+      bit-title: बिट {0}
+      bit-in-fields: "{0} में"
+      bit-selected-times: चयनित {0} बार
+      how-to: किसी भाग को जोड़ने या हटाने के लिए उस पर क्लिक करें। किसी फ़ील्ड के लिए
+        ड्रैग करें या Shift+क्लिक करें।
+      legend-selected: चयनित
+      legend-multiple: एक से ज्यादा बार
+      drawn-note: "{1} के बिट्स 0 से {0} तक प्रदर्शित किए जा रहे हैं। तालिका में
+        अनुरोधित प्रत्येक बिट शामिल है।"
+      values-in: "फ़ील्ड मान:"
+      values-in-note: फ़ील्ड के लिए दिखाया गया
+      base-hex: हेक्स
+      base-octal: अष्टभुजाकार
+      base-base64: बेस 64
+      base-custom: रिवाज़
+      base-decimal: दशमलव
+      custom-base: कस्टम आधार
+      header-field: मैदान
+      header-binary: द्विआधारी
+      header-base-n: आधार {0}
+      header-dec: दिसम्बर
+      clear-all: सभी साफ करें
+      remove: "{0} को हटाएँ"
+      empty: ऊपर बिट पोजीशन टाइप करें, या स्ट्रिप में बिट्स पर क्लिक करें। परिणामों
+        में किसी भी मान को कॉपी करने के लिए उस पर क्लिक करें।
+      also-in: "{0} में भी"
+      overlaps: ओवरलैप {0}
+      copy-value: प्रतिलिपि {0}
+      copied: "प्रतिलिपि किया गया: {0}"
+      copy-values: मानों की प्रतिलिपि बनाएँ
+      copy-as-text: टेक्स्ट के रूप में कॉपी करें
   menu-bar:
     text:
       fix-tables: टेबल ठीक करें
@@ -9877,6 +9939,20 @@ tools:
       tag-km: किमी
       tag-mile: मील
       tag-calculate: गणना
+      marathon: मैराथन
+      half-marathon: आधी दूरी तय करना
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        समय, लंबाई और गति में से किन्हीं दो का विवरण देना अनिवार्य है। गति तभी
+        मान्य होगी जब गति दी गई हो या उसकी गणना की गई हो।
+      speed-0: रफ़्तार
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: गति केवल तभी मान्य होती है जब (केवल) गति दी गई हो या उसकी गणना की गई हो।
+      pace: गति
+      speed: रफ़्तार
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: गति केवल तभी मान्य होती है जब (केवल) गति दी गई हो या उसकी गणना की गई हो।
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        किसी भी समय "समय", "अवधि" और "गति" में से केवल दो ही जानकारी प्रदान की
+        जा सकती हैं।
   saml-parser:
     title: SAML पार्सर
     description: यह SAML इनपुट (Base64, DEFLATE, या XML) का पता लगाता है, उसे पार्स
@@ -10428,6 +10504,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: दिए गए XML समान हैं।
       only-show-differences: केवल अंतर दिखाएँ
+  running-planner:
+    title: रनिंग पेस प्लानर
+    description: रनिंग पेस प्लानर टूल आपको अपनी रनिंग पेस और ट्रेनिंग शेड्यूल की
+      योजना बनाने में मदद करेगा।
+    externalAccess: व्यर्थ
+    texts:
+      label-kilometers: किलोमीटर
+      label-miles: मील
+      label-5k: 5के
+      label-10k: 10K
+      label-15k: 15 हज़ार
+      label-10-mile: 10 मील
+      label-20k: 20 हज़ार
+      label-half-marathon: आधी दूरी तय करना
+      label-25k: 25 हज़ार
+      label-30k: 30 हज़ार
+      label-marathon: मैराथन
+      label-50k-ultra: 50K अल्ट्रा
+      label-every-1-km: हर 1 किमी पर
+      label-every-2-km: हर 2 किलोमीटर पर
+      label-every-5-km: हर 5 किलोमीटर पर
+      label-every-10-km: हर 10 किलोमीटर पर
+      label-every-1-mile: हर 1 मील पर
+      label-every-2-miles: हर 2 मील पर
+      label-every-5-miles: हर 5 मील पर
+      label-unit: "इकाई:"
+      label-race: दौड़
+      placeholder-minutes: मिनट
+      placeholder-seconds: सेकंड
+      label-checkpoints: "चेकपॉइंट:"
+      label-estimated-finish-time: अनुमानित समापन समय
+      title-projected-checkpoints: अनुमानित चेकपॉइंट
+      distance-unit: "दूरी ({0}):"
+      pace-unitlabel: "गति ({0}):"
+      custom-distance: कस्टम दूरी
+      target: लक्ष्य
+      distance-unit-value: दूरी ({0})
+      target-0: लक्ष्य
+  ssh-key-converter:
+    title: एसएसएच कुंजी प्रारूप कनवर्टर
+    description: SSH कुंजी को विभिन्न प्रारूपों के बीच परिवर्तित करें
+    externalAccess: व्यर्थ
+    texts:
+      label-auto-detect: ऑटो का पता लगाने
+      label-openssh: OpenSSH
+      label-rfc4716: आरएफसी4716
+      label-pem: पाँच
+      label-pkcs8: पीकेसीएस8
+      label-source-format: स्रोत प्रारूप
+      label-target-format: लक्ष्य प्रारूप
+      label-input-key: इनपुट कुंजी
+      placeholder-paste-ssh-key-here: यहां SSH कुंजी पेस्ट करें...
+      title-output-key: आउटपुट कुंजी
 collapsibleToolMenu:
   text:
     expanding: विस्तार हो रहा है...

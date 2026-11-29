@@ -265,6 +265,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Geben Sie die zu verweigernden Zeichen aus dem Token ein
       label-number-of-token-to-generate: Anzahl der zu generierenden Token
       label-allow-ambiguous-characters: Ermöglicht visuell mehrdeutige Charaktere
+    tool:
+      texts:
+        very-strong: Sehr stark
+        strong: Stark
+        fair: Gerecht
+        weak: Schwach
+        very-weak: Sehr schwach
   percentage-calculator:
     title: Prozentrechner
     description: Berechne einfach Prozentsätze von einem Wert zu einem anderen Wert
@@ -3651,6 +3658,8 @@ tools:
       label-link-local-ipv6: "Link-Local IPv6:"
       label-mac-address: "MAC-Adresse:"
       placeholder-type-a-mac-address: Geben Sie eine MAC-Adresse ein
+      error-invalid-mac-address: "Ungültige MAC-Adresse: {0}"
+      placeholder-type-mac-address: Geben Sie eine MAC-Adresse ein (pro Zeile).
   many-units-converter:
     title: Viele Einheiten-Umrechner
     description: Konvertieren Sie alle Arten von Einheiten
@@ -3969,6 +3978,16 @@ tools:
         ändern."
       words-words: Wörter ({0})
       label-min-passphrase-len: "Minimale Passphraselänge:"
+      tag-passphrase: Passphrase
+      tag-strength: Stärke
+      link-to-token-generator: Verwenden Sie den Token-Generator, um Passwörter oder
+        Tokens zu generieren.
+      link-to-passphase-generator: Verwenden Sie den Passphrase-Generator, um Passphrasen zu generieren.
+      very-weak: Sehr schwach
+      weak: Schwach
+      fair: Gerecht
+      very-strong: Sehr stark
+      strong: Stark
   paste-as-markdown:
     title: Als Markdown einfügen
     description: Zellen/Tabellen und Links aus dem Inhalt der Zwischenablage als
@@ -6459,6 +6478,54 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Ungültige Ziffer &quot;{0}&quot; für Basis {1}.
+    bit-fields:
+      title: Bitfelder
+      hint: Die Positionen beginnen bei 0 (LSB) und sind durch Kommas oder Leerzeichen
+        getrennt. Ein Feld ist ein einzelnes Bit (5) oder ein Bereich (4-7 oder
+        7:4).
+      label-positions: Bitpositionen
+      placeholder-positions: "Beispiel: 2, 5, 12, 4-7"
+      ignored: "Ignoriert: {0}"
+      reason-negative: Negativ
+      reason-invalid: keine Position
+      reason-too-large: über 4095
+      reason-duplicate: Duplikat
+      strip-label: Teile der Zahl. Mit den Pfeiltasten wird bewegt, mit der
+        Eingabetaste wird ein Bit umgeschaltet, mit Umschalt+Eingabe wird ein
+        Feld hinzugefügt.
+      bit-title: Bit {0}
+      bit-in-fields: in {0}
+      bit-selected-times: "{0} Mal ausgewählt"
+      how-to: Klicken Sie leicht, um etwas hinzuzufügen oder zu entfernen. Ziehen Sie
+        ein Feld per Drag & Drop oder drücken Sie die Umschalttaste, um es
+        auszuwählen.
+      legend-selected: ausgewählt
+      legend-multiple: mehr als einmal
+      drawn-note: Es werden die Bits 0 bis {0} von {1} angezeigt. Die Tabelle enthält
+        jedes angeforderte Bit.
+      values-in: "Feldwerte in:"
+      values-in-note: angezeigt für Felder
+      base-hex: Verhexen
+      base-octal: Oktal
+      base-base64: Base64
+      base-custom: Brauch
+      base-decimal: Dezimal
+      custom-base: Benutzerdefinierte Basis
+      header-field: Feld
+      header-binary: Binär
+      header-base-n: Basis {0}
+      header-dec: Dezember
+      clear-all: Alles löschen
+      remove: Entferne {0}
+      empty: Geben Sie die Bitpositionen oben ein oder klicken Sie auf die Bits in der
+        Leiste. Klicken Sie auf einen beliebigen Wert in den Ergebnissen, um ihn
+        zu kopieren.
+      also-in: auch in {0}
+      overlaps: Überlappungen {0}
+      copy-value: Kopie {0}
+      copied: "Kopiert: {0}"
+      copy-values: Werte kopieren
+      copy-as-text: Als Text kopieren
   menu-bar:
     text:
       fix-tables: Fix-Tabellen
@@ -10022,6 +10089,25 @@ tools:
       tag-km: km
       tag-mile: Meile
       tag-calculate: Berechnen
+      marathon: Marathon
+      half-marathon: Halbmarathon
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        "Zwei der folgenden Angaben müssen gemacht werden: „Zeit“, „Länge“ oder
+        „Tempo“. Die Geschwindigkeitsangabe ist nur gültig, wenn das Tempo
+        angegeben oder berechnet wird."
+      speed-0: Geschwindigkeit
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        Die Geschwindigkeitsangabe ist nur gültig, wenn (ausschließlich) das
+        Tempo angegeben oder berechnet wird.
+      pace: Tempo
+      speed: Geschwindigkeit
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Die
+        Geschwindigkeitsangabe ist nur gültig, wenn (ausschließlich) das Tempo
+        angegeben oder berechnet wird.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        "Es dürfen jeweils nur zwei der folgenden Parameter angegeben werden:
+        „Zeit“, „Länge“ und „Tempo“."
   saml-parser:
     title: SAML-Parser
     description: Erkennt SAML-Eingaben (Base64, DEFLATE oder XML), analysiert sie,
@@ -10583,6 +10669,59 @@ tools:
     texts:
       the-provided-xmls-are-the-same: Die bereitgestellten XML-Dateien sind identisch.
       only-show-differences: Nur Unterschiede anzeigen
+  running-planner:
+    title: Lauftempo-Planer
+    description: Lauftempo-Planungstool, das Ihnen bei der Planung Ihres Lauftempos
+      und Ihres Trainingsplans hilft.
+    externalAccess: "null"
+    texts:
+      label-kilometers: Kilometer
+      label-miles: Meilen
+      label-5k: 5 km
+      label-10k: "10.000"
+      label-15k: "15.000"
+      label-10-mile: 10 Meilen
+      label-20k: "20.000"
+      label-half-marathon: Halbmarathon
+      label-25k: "25.000"
+      label-30k: "30.000"
+      label-marathon: Marathon
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Alle 1 km
+      label-every-2-km: Alle 2 km
+      label-every-5-km: Alle 5 km
+      label-every-10-km: Alle 10 km
+      label-every-1-mile: Alle 1 Meile
+      label-every-2-miles: Alle 2 Meilen
+      label-every-5-miles: Alle 5 Meilen
+      label-unit: "Einheit:"
+      label-race: Wettrennen
+      placeholder-minutes: Minuten
+      placeholder-seconds: Sekunden
+      label-checkpoints: "Kontrollpunkte:"
+      label-estimated-finish-time: Geschätzte Fertigstellungszeit
+      title-projected-checkpoints: Geplante Kontrollpunkte
+      distance-unit: "Distanz ({0}):"
+      pace-unitlabel: "Tempo ({0}):"
+      custom-distance: Benutzerdefinierte Distanz
+      target: Ziel
+      distance-unit-value: Distanz ({0})
+      target-0: Ziel
+  ssh-key-converter:
+    title: SSH-Schlüsselformat-Konverter
+    description: SSH-Schlüssel zwischen verschiedenen Formaten konvertieren
+    externalAccess: "null"
+    texts:
+      label-auto-detect: Automatische Erkennung
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: FÜNF
+      label-pkcs8: PKCS8
+      label-source-format: Quellformat
+      label-target-format: Zielformat
+      label-input-key: Eingabetaste
+      placeholder-paste-ssh-key-here: SSH-Schlüssel hier einfügen...
+      title-output-key: Ausgabeschlüssel
 locale-selector:
   select-a-language: Wählen Sie eine Sprache
 collapsibleToolMenu:
