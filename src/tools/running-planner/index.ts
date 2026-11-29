@@ -1,9 +1,10 @@
+import { translate as t } from '@/plugins/i18n.plugin';
 import { defineTool } from '../tool';
 
 export const tool = defineTool({
-  name: 'Running Pace Planner',
+  name: t('tools.running-planner.title'),
   path: '/running-planner',
-  description: 'Running pace planner tool to help you plan your running pace and training schedule.',
+  description: t('tools.running-planner.description'),
   keywords: ['running', 'pace', 'marathon', 'planner'],
   component: () => import('./running-planner.vue'),
   icon: defineAsyncComponent(() => import('@vicons/tabler/es/Run')),

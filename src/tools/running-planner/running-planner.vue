@@ -2,19 +2,19 @@
   <div>
     <n-grid :cols="24" :x-gap="16">
       <n-grid-item :span="6">
-        <n-form-item label="Unit:" label-placement="left">
+        <n-form-item :label="t('tools.running-planner.texts.label-unit')" label-placement="left">
           <n-select v-model:value="unit" :options="unitOptions" />
         </n-form-item>
       </n-grid-item>
 
       <n-grid-item :span="10">
-        <n-form-item label="Race:" label-placement="left">
+        <n-form-item :label="t('tools.running-planner.texts.label-race')" label-placement="left">
           <n-select :value="selectedRace" :options="raceOptions" clearable @update:value="onRaceSelect" />
         </n-form-item>
       </n-grid-item>
 
       <n-grid-item :span="8">
-        <n-form-item :label="`Distance (${unit}):`" label-placement="left">
+        <n-form-item :label="$t('tools.running-planner.texts.distance-unit', [unit])" label-placement="left">
           <n-input-number v-model:value="distance" :min="1" :max="100" :step="0.1" style="width: 100%" />
         </n-form-item>
       </n-grid-item>
@@ -22,12 +22,12 @@
 
     <n-grid :cols="24" :x-gap="16">
       <n-grid-item :span="12">
-        <n-form-item :label="`Pace (${unitLabel}):`" label-placement="left">
+        <n-form-item :label="$t('tools.running-planner.texts.pace-unitlabel', [unitLabel])" label-placement="left">
           <n-grid :cols="2" :x-gap="8">
             <n-grid-item>
               <n-input-number
                 v-model:value="paceMinutes"
-                placeholder="Minutes"
+                :placeholder="t('tools.running-planner.texts.placeholder-minutes')"
                 :min="0"
                 :max="30"
                 style="width: 100%"
@@ -37,7 +37,7 @@
             <n-grid-item>
               <n-input-number
                 v-model:value="paceSeconds"
-                placeholder="Seconds"
+                :placeholder="t('tools.running-planner.texts.placeholder-seconds')"
                 :min="0"
                 :max="59"
                 style="width: 100%"
@@ -48,7 +48,7 @@
       </n-grid-item>
 
       <n-grid-item :span="12">
-        <n-form-item label="Checkpoints:" label-placement="left">
+        <n-form-item :label="t('tools.running-planner.texts.label-checkpoints')" label-placement="left">
           <n-select v-model:value="splitInterval" :options="intervalOptions" />
         </n-form-item>
       </n-grid-item>
@@ -63,22 +63,27 @@
     <n-card>
       <n-grid :cols="2">
         <n-grid-item>
-          <n-statistic label="Race" :value="distanceName" />
+          <n-statistic :label="t('tools.running-planner.texts.label-race')" :value="distanceName" />
         </n-grid-item>
 
         <n-grid-item>
-          <n-statistic label="Estimated Finish Time" :value="estimatedFinishTime" />
+          <n-statistic
+            :label="t('tools.running-planner.texts.label-estimated-finish-time')"
+            :value="estimatedFinishTime"
+          />
         </n-grid-item>
       </n-grid>
     </n-card>
 
-    <n-card title="Projected Checkpoints">
+    <n-card :title="t('tools.running-planner.texts.title-projected-checkpoints')">
       <n-data-table :columns="columns" :data="rows" :pagination="{ pageSize: 20 }" :bordered="false" />
     </n-card>
   </div>
 </template>
 
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n';
+const { t } = useI18n();
 import { computed, h, ref } from 'vue';
 import { NTag, type DataTableColumns } from 'naive-ui';
 
@@ -99,63 +104,63 @@ const selectedRace = ref<string | null>('marathon');
 
 const unitOptions = [
   {
-    label: 'Kilometers',
+    label: t('tools.running-planner.texts.label-kilometers'),
     value: 'km',
   },
   {
-    label: 'Miles',
+    label: t('tools.running-planner.texts.label-miles'),
     value: 'mi',
   },
 ];
 
 const racePresets = [
   {
-    label: '5K',
+    label: t('tools.running-planner.texts.label-5k'),
     value: '5k',
     distanceKm: 5,
   },
   {
-    label: '10K',
+    label: t('tools.running-planner.texts.label-10k'),
     value: '10k',
     distanceKm: 10,
   },
   {
-    label: '15K',
+    label: t('tools.running-planner.texts.label-15k'),
     value: '15k',
     distanceKm: 15,
   },
   {
-    label: '10 Mile',
+    label: t('tools.running-planner.texts.label-10-mile'),
     value: '10mile',
     distanceKm: 16.09344,
   },
   {
-    label: '20K',
+    label: t('tools.running-planner.texts.label-20k'),
     value: '20k',
     distanceKm: 20,
   },
   {
-    label: 'Half Marathon',
+    label: t('tools.running-planner.texts.label-half-marathon'),
     value: 'half',
     distanceKm: 21.0975,
   },
   {
-    label: '25K',
+    label: t('tools.running-planner.texts.label-25k'),
     value: '25k',
     distanceKm: 25,
   },
   {
-    label: '30K',
+    label: t('tools.running-planner.texts.label-30k'),
     value: '30k',
     distanceKm: 30,
   },
   {
-    label: 'Marathon',
+    label: t('tools.running-planner.texts.label-marathon'),
     value: 'marathon',
     distanceKm: 42.195,
   },
   {
-    label: '50K Ultra',
+    label: t('tools.running-planner.texts.label-50k-ultra'),
     value: '50k',
     distanceKm: 50,
   },
@@ -215,33 +220,33 @@ const intervalOptions = computed(() => {
   return unit.value === 'km'
     ? [
         {
-          label: 'Every 1 km',
+          label: t('tools.running-planner.texts.label-every-1-km'),
           value: 1,
         },
         {
-          label: 'Every 2 km',
+          label: t('tools.running-planner.texts.label-every-2-km'),
           value: 2,
         },
         {
-          label: 'Every 5 km',
+          label: t('tools.running-planner.texts.label-every-5-km'),
           value: 5,
         },
         {
-          label: 'Every 10 km',
+          label: t('tools.running-planner.texts.label-every-10-km'),
           value: 10,
         },
       ]
     : [
         {
-          label: 'Every 1 mile',
+          label: t('tools.running-planner.texts.label-every-1-mile'),
           value: 1,
         },
         {
-          label: 'Every 2 miles',
+          label: t('tools.running-planner.texts.label-every-2-miles'),
           value: 2,
         },
         {
-          label: 'Every 5 miles',
+          label: t('tools.running-planner.texts.label-every-5-miles'),
           value: 5,
         },
       ];
@@ -254,7 +259,7 @@ const distanceName = computed(() => {
 
   const found = racePresets.find((race) => Math.abs(race.distanceKm - currentKm) < 0.1);
 
-  return found?.label ?? 'Custom Distance';
+  return found?.label ?? t('tools.running-planner.texts.custom-distance');
 });
 
 const paceVariants = computed(() => [
@@ -270,7 +275,7 @@ const paceVariants = computed(() => [
   },
   {
     key: 'target',
-    title: 'Target',
+    title: t('tools.running-planner.texts.target'),
     seconds: paceInSeconds.value,
   },
   {
@@ -324,7 +329,7 @@ const rows = computed(() => {
 const columns = computed<DataTableColumns<any>>(() => {
   const result: DataTableColumns<any> = [
     {
-      title: `Distance (${unit.value})`,
+      title: t('tools.running-planner.texts.distance-unit-value', [unit.value]),
       key: 'distance',
       width: 160,
       fixed: 'left',
@@ -349,7 +354,7 @@ const columns = computed<DataTableColumns<any>>(() => {
   paceVariants.value.forEach((variant) => {
     result.push({
       title:
-        variant.title === 'Target'
+        variant.title === t('tools.running-planner.texts.target-0')
           ? paceToLabel(variant.seconds)
           : `${variant.title} (${paceToLabel(variant.seconds)})`,
       key: variant.key,
