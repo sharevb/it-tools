@@ -56,14 +56,14 @@ function convert(list: string, options: ConvertOptions): string {
   const text = options.lowerCase ? sourceList.toLowerCase() : sourceList;
 
   let parts = text.split(splitRegExp);
+  if (options.trimItems) {
+    parts = parts.map((part) => part.trim());
+  }
   if (options.removeDuplicates) {
     parts = [...new Set(parts)];
   }
   if (options.reverseList) {
     parts = parts.reverse();
-  }
-  if (options.trimItems) {
-    parts = parts.map((part) => part.trim());
   }
   parts = parts
     .filter((part) => filterRegExp === null || filterRegExp?.test(part))
