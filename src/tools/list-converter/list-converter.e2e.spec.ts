@@ -37,6 +37,12 @@ test.describe('Tool - List converter', () => {
     expect(result.trim()).toEqual("'1', '2', '4', '3', '5'");
   });
 
+  test('removes duplicates after trimming whitespace', async ({ page }) => {
+    await page.getByTestId('input').fill('apple\n apple');
+
+    await expect(page.getByTestId('area-content')).toHaveText('apple');
+  });
+
   test('List input should be converted to column output and strip wrappers', async ({ page }) => {
     await page.getByTestId('input').fill("('test','test2')");
     await page.getByTestId('outputAsColumn').check();
