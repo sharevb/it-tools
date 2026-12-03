@@ -14,7 +14,9 @@ test.describe('Tool - Password generator', () => {
 
     await expect(password).toHaveValue(/^.{20}$/);
 
-    await page.getByRole('spinbutton').first().fill('32');
+    const lengthInput = page.getByPlaceholder('Please Input').first();
+    await lengthInput.fill('32');
+    await lengthInput.press('Enter');
     await expect(password).toHaveValue(/^.{32}$/);
   });
 });
