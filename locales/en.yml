@@ -171,6 +171,23 @@ tools:
       start: Start
       stop: Stop
       reset: Reset
+  password-generator:
+    title: Password generator
+    description: Generate secure random passwords locally with customizable character sets and length.
+    uppercase: Uppercase (ABC...)
+    lowercase: Lowercase (abc...)
+    numbers: Numbers (123...)
+    symbols: Symbols (!, #, $...)
+    length: Password length
+    count: Number of passwords to generate
+    excludeSimilar: Exclude similar characters (Il1O0o)
+    customCharacters: Additional characters
+    customCharactersPlaceholder: Add your own characters to the password alphabet
+    passwordPlaceholder: Your password...
+    copy: Copy
+    refresh: Generate new passwords
+    copied: Password copied to the clipboard
+    linkToPassphraseGenerator: Prefer memorable passwords? Try the passphrase generator
   token-generator:
     title: Token generator
     description: Generate random string with the chars you want, uppercase or
