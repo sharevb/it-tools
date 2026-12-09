@@ -4878,7 +4878,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: 密码短语（用于加密的证书/密钥库）...
       label-key-pem: 密钥（PEM）
       label-certificate-pem: 证书（PEM）
-      tag-please-provide-an-input-or-enter-the-good-password: 请提供输入或输入正确的密码短语！
     text:
       unable-to-get-private-key: 无法获取私钥。
   sip-auth:

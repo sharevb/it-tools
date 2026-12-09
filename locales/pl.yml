@@ -5082,7 +5082,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Hasło (do szyfrowanego certyfikatu/magazynu)...
       label-key-pem: Klucz (PEM)
       label-certificate-pem: Certyfikat (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Proszę wpisać dane wejściowe lub podać prawidłowe hasło!
     text:
       unable-to-get-private-key: Nie można uzyskać klucza prywatnego.
   sip-auth:

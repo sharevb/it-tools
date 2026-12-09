@@ -207,7 +207,7 @@ function onDownloadSelect(cert: ConvertedCertificate, block: OutputBlock, extens
 
 <template>
   <div>
-    <c-card>
+    <c-card :title="t('tools.ssl-cert-converter.texts.title-input')">
       <n-radio-group v-model:value="inputType" name="radiogroup" mb-2 flex justify-center>
         <n-space>
           <n-radio value="file" :label="t('tools.ssl-cert-converter.texts.label-file')" />
@@ -253,7 +253,7 @@ function onDownloadSelect(cert: ConvertedCertificate, block: OutputBlock, extens
     <n-divider />
 
     <c-alert v-if="!hasInput">
-      {{ t('tools.ssl-cert-converter.texts.tag-please-provide-an-input-or-enter-the-good-password') }}
+      {{ t('tools.ssl-cert-converter.texts.tag-please-provide-an-input') }}
     </c-alert>
 
     <div v-for="(cert, ix) in convertedCertificates" :key="ix" mb-6>

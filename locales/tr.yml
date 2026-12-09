@@ -5318,7 +5318,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Parola (şifrelenmiş sertifika/depolama için)...
       label-key-pem: Anahtar (PEM)
       label-certificate-pem: Sertifika (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Lütfen bir girdi sağlayın veya geçerli bir şifre girin!
     text:
       unable-to-get-private-key: Özel anahtar alınamıyor.
   sip-auth:

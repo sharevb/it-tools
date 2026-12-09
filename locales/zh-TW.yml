@@ -4856,7 +4856,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: 密碼短語（用於加密的證書/金鑰庫）...
       label-key-pem: 金鑰（PEM）
       label-certificate-pem: 證書（PEM）
-      tag-please-provide-an-input-or-enter-the-good-password: 請提供輸入或輸入正確的密碼短語！
     text:
       unable-to-get-private-key: 無法獲取私鑰。
   sip-auth:

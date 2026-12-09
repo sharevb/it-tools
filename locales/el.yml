@@ -5190,7 +5190,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Φράση πρόσβασης (για κρυπτογραφημένο πιστοποιητικό/αποθήκευση)...
       label-key-pem: Κλειδί (PEM)
       label-certificate-pem: Πιστοποιητικό (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Παρακαλώ δώστε μια πληροφορία ή εισάγετε τον σωστό κωδικό πρόσβασης!
     text:
       unable-to-get-private-key: Δεν είναι δυνατή η λήψη ιδιωτικού κλειδιού.
   sip-auth:

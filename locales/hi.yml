@@ -5145,7 +5145,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: पासफ़्रेज़ (एनक्रिप्टेड प्रमाणपत्र/भंडारण के लिए)...
       label-key-pem: कुंजी (पीईएम)
       label-certificate-pem: प्रमाणपत्र (पीईएम)
-      tag-please-provide-an-input-or-enter-the-good-password: कृपया जानकारी प्रदान करें या सही पासवर्ड दर्ज करें!
     text:
       unable-to-get-private-key: निजी कुंजी प्राप्त करने में असमर्थ।
   sip-auth:

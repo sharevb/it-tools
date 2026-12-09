@@ -4782,7 +4782,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Парольная фраза (для зашифрованного сертификата/хранилища)...
       label-key-pem: Ключ (PEM)
       label-certificate-pem: Сертификат (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Пожалуйста, введите данные или хороший пароль!
     text:
       unable-to-get-private-key: Не удалось получить закрытый ключ.
   stacktrace-prettier:

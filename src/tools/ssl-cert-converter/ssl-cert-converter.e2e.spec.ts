@@ -124,6 +124,8 @@ test.describe('Tool - SSL Certificate converter', () => {
   test('Asks for the passphrase only when the input needs one', async ({ page }) => {
     const passphrase = page.getByPlaceholder('Passphrase (for encrypted certificate/store)...');
     await expect(passphrase).toBeHidden();
+    await expect(page.getByText('Input', { exact: true })).toBeVisible();
+    await expect(page.getByText('Please provide an input.', { exact: true })).toBeVisible();
 
     // A plain certificate needs no passphrase.
     await page.locator('input[type=file]').setInputFiles({

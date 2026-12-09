@@ -5130,7 +5130,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Frasa sandi (untuk sertifikat/penyimpanan terenkripsi)...
       label-key-pem: Kunci (PEM)
       label-certificate-pem: Sertifikat (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Silakan berikan input atau masukkan kata sandi yang benar!
     text:
       unable-to-get-private-key: Tidak dapat memperoleh kunci pribadi.
   sip-auth:

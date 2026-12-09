@@ -4760,7 +4760,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Парольна фраза (для зашифрованого сертифіката/сховища)...
       label-key-pem: Ключ (PEM)
       label-certificate-pem: Сертифікат (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Будь ласка, введіть дані або введіть правильний пароль!
     text:
       unable-to-get-private-key: Не вдалося отримати закритий ключ.
   stacktrace-prettier:

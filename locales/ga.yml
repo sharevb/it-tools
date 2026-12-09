@@ -4756,7 +4756,6 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Frása faire (le haghaidh teastas/stórais chriptithe)...
       label-key-pem: Eochair (PEM)
       label-certificate-pem: Teastas (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Cuir isteach an focal faire ceart nó cuir isteach é!
     text:
       unable-to-get-private-key: Ní féidir eochair phríobháideach a fháil.
   stacktrace-prettier:
