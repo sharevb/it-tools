@@ -5565,6 +5565,9 @@ tools:
       status-entries-found: "Ingen sertifikater funnet | 1 sertifikat funnet | {count} sertifikater funnet"
       label-chain: "Sertifikatkjede (1 sertifikat) | Sertifikatkjede ({count} sertifikater)"
       label-untitled-certificate: "Sertifikat"
+      label-private-key: "Privat nøkkel"
+      status-keys-found: "1 privat nøkkel | {count} private nøkler"
+      key-encrypted-hint: "Denne nøkkelen er kryptert. Skriv inn passfrasen for å dekryptere den og koble den til det tilhørende sertifikatet."
     text:
       unable-to-get-private-key: Klarte ikke å hente privatnøkkel.
   sip-auth:

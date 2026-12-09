@@ -5077,6 +5077,9 @@ tools:
       status-entries-found: "Nenhum certificado encontrado | 1 certificado encontrado | {count} certificados encontrados"
       label-chain: "Cadeia de certificados (1 certificado) | Cadeia de certificados ({count} certificados)"
       label-untitled-certificate: "Certificado"
+      label-private-key: "Chave privada"
+      status-keys-found: "1 chave privada | {count} chaves privadas"
+      key-encrypted-hint: "Esta chave está cifrada. Introduza a respetiva frase-passe para a decifrar e associar ao certificado correspondente."
     text:
       unable-to-get-private-key: Não foi possível obter a chave privada.
   sip-auth:

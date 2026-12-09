@@ -4888,6 +4888,9 @@ tools:
       status-entries-found: "未找到证书 | 找到 1 个证书 | 找到 {count} 个证书"
       label-chain: "证书链（1 个证书） | 证书链（{count} 个证书）"
       label-untitled-certificate: "证书"
+      label-private-key: "私钥"
+      status-keys-found: "1 个私钥 | {count} 个私钥"
+      key-encrypted-hint: "此私钥已加密。请输入其口令以解密，并将其与对应的证书匹配。"
     text:
       unable-to-get-private-key: 无法获取私钥。
   sip-auth:

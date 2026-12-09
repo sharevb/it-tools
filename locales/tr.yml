@@ -5326,6 +5326,9 @@ tools:
       status-entries-found: "Sertifika bulunamadı | 1 sertifika bulundu | {count} sertifika bulundu"
       label-chain: "Sertifika zinciri (1 sertifika) | Sertifika zinciri ({count} sertifika)"
       label-untitled-certificate: "Sertifika"
+      label-private-key: "Özel anahtar"
+      status-keys-found: "1 özel anahtar | {count} özel anahtar"
+      key-encrypted-hint: "Bu anahtar şifrelenmiştir. Şifresini çözmek ve ilgili sertifikayla eşleştirmek için parolasını girin."
     text:
       unable-to-get-private-key: Özel anahtar alınamıyor.
   sip-auth:

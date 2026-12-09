@@ -5129,6 +5129,9 @@ tools:
       status-entries-found: "No se encontraron certificados | Se encontró 1 certificado | Se encontraron {count} certificados"
       label-chain: "Cadena de certificados (1 certificado) | Cadena de certificados ({count} certificados)"
       label-untitled-certificate: "Certificado"
+      label-private-key: "Clave privada"
+      status-keys-found: "1 clave privada | {count} claves privadas"
+      key-encrypted-hint: "Esta clave está cifrada. Introduce su frase de contraseña para descifrarla y asociarla con su certificado."
     text:
       unable-to-get-private-key: No se puede obtener la clave privada.
   sip-auth:

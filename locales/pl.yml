@@ -5090,6 +5090,9 @@ tools:
       status-entries-found: "Nie znaleziono żadnego certyfikatu | Znaleziono 1 certyfikat | Znaleziono certyfikaty: {count}"
       label-chain: "Łańcuch certyfikatów (1 certyfikat) | Łańcuch certyfikatów (liczba certyfikatów: {count})"
       label-untitled-certificate: "Certyfikat"
+      label-private-key: "Klucz prywatny"
+      status-keys-found: "1 klucz prywatny | Klucze prywatne: {count}"
+      key-encrypted-hint: "Ten klucz jest zaszyfrowany. Wprowadź jego hasło, aby go odszyfrować i dopasować do odpowiedniego certyfikatu."
     text:
       unable-to-get-private-key: Nie można uzyskać klucza prywatnego.
   sip-auth:

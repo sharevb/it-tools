@@ -5533,6 +5533,9 @@ tools:
       status-entries-found: "لم يتم العثور على أي شهادة | تم العثور على شهادة واحدة | عدد الشهادات التي تم العثور عليها: {count}"
       label-chain: "سلسلة الشهادات (شهادة واحدة) | سلسلة الشهادات (عدد الشهادات: {count})"
       label-untitled-certificate: "شهادة"
+      label-private-key: "مفتاح خاص"
+      status-keys-found: "مفتاح خاص واحد | عدد المفاتيح الخاصة: {count}"
+      key-encrypted-hint: "هذا المفتاح مشفر. أدخل عبارة المرور الخاصة به لفك تشفيره ومطابقته مع شهادته."
     text:
       unable-to-get-private-key: غير قادر على الحصول على المفتاح الخاص.
   sharepoint-decoder:

@@ -4866,6 +4866,9 @@ tools:
       status-entries-found: "未找到憑證 | 找到 1 張憑證 | 找到 {count} 張憑證"
       label-chain: "憑證鏈（1 張憑證） | 憑證鏈（{count} 張憑證）"
       label-untitled-certificate: "憑證"
+      label-private-key: "私密金鑰"
+      status-keys-found: "1 把私密金鑰 | {count} 把私密金鑰"
+      key-encrypted-hint: "此私密金鑰已加密。請輸入其通行片語以解密，並將其與對應的憑證配對。"
     text:
       unable-to-get-private-key: 無法獲取私鑰。
   sip-auth:

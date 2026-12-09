@@ -5798,6 +5798,9 @@ tools:
       status-entries-found: "Kein Zertifikat gefunden | 1 Zertifikat gefunden | {count} Zertifikate gefunden"
       label-chain: "Zertifikatskette (1 Zertifikat) | Zertifikatskette ({count} Zertifikate)"
       label-untitled-certificate: "Zertifikat"
+      label-private-key: "Privater Schlüssel"
+      status-keys-found: "1 privater Schlüssel | {count} private Schlüssel"
+      key-encrypted-hint: "Dieser Schlüssel ist verschlüsselt. Geben Sie die zugehörige Passphrase ein, um ihn zu entschlüsseln und dem passenden Zertifikat zuzuordnen."
     text:
       unable-to-get-private-key: Der private Schlüssel konnte nicht abgerufen werden.
   sip-auth:

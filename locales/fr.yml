@@ -6699,6 +6699,9 @@ tools:
       status-entries-found: "Aucun certificat trouvé | 1 certificat trouvé | {count} certificats trouvés"
       label-chain: "Chaîne de certificats (1 certificat) | Chaîne de certificats ({count} certificats)"
       label-untitled-certificate: "Certificat"
+      label-private-key: "Clé privée"
+      status-keys-found: "1 clé privée | {count} clés privées"
+      key-encrypted-hint: "Cette clé est chiffrée. Saisissez sa phrase secrète pour la déchiffrer et l’associer au certificat correspondant."
     title: Convertisseur de certificat SSL
   stacktrace-prettier:
     description: Mettez en surbrillance.

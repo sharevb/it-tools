@@ -5515,6 +5515,9 @@ tools:
       status-entries-found: "Ingen certifikater fundet | 1 certifikat fundet | {count} certifikater fundet"
       label-chain: "Certifikatkæde (1 certifikat) | Certifikatkæde ({count} certifikater)"
       label-untitled-certificate: "Certifikat"
+      label-private-key: "Privat nøgle"
+      status-keys-found: "1 privat nøgle | {count} private nøgler"
+      key-encrypted-hint: "Denne nøgle er krypteret. Indtast dens adgangsfrase for at dekryptere den og matche den med det tilhørende certifikat."
     text:
       unable-to-get-private-key: Kunne ikke hente den private nøgle.
   sip-auth:

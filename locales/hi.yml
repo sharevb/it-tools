@@ -5153,6 +5153,9 @@ tools:
       status-entries-found: "कोई प्रमाणपत्र नहीं मिला | 1 प्रमाणपत्र मिला | {count} प्रमाणपत्र मिले"
       label-chain: "प्रमाणपत्र शृंखला (1 प्रमाणपत्र) | प्रमाणपत्र शृंखला ({count} प्रमाणपत्र)"
       label-untitled-certificate: "प्रमाणपत्र"
+      label-private-key: "निजी कुंजी"
+      status-keys-found: "1 निजी कुंजी | {count} निजी कुंजियाँ"
+      key-encrypted-hint: "यह कुंजी एन्क्रिप्टेड है। इसे डिक्रिप्ट करने और संबंधित प्रमाणपत्र से मिलाने के लिए इसका पासफ़्रेज़ दर्ज करें।"
     text:
       unable-to-get-private-key: निजी कुंजी प्राप्त करने में असमर्थ।
   sip-auth:

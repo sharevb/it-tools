@@ -5138,6 +5138,9 @@ tools:
       status-entries-found: "Tidak ada sertifikat yang ditemukan | 1 sertifikat ditemukan | {count} sertifikat ditemukan"
       label-chain: "Rantai sertifikat (1 sertifikat) | Rantai sertifikat ({count} sertifikat)"
       label-untitled-certificate: "Sertifikat"
+      label-private-key: "Kunci privat"
+      status-keys-found: "1 kunci privat | {count} kunci privat"
+      key-encrypted-hint: "Kunci ini terenkripsi. Masukkan frasa sandinya untuk mendekripsi dan mencocokkannya dengan sertifikat yang sesuai."
     text:
       unable-to-get-private-key: Tidak dapat memperoleh kunci pribadi.
   sip-auth:
