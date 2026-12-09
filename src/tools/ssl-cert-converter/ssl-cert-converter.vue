@@ -217,11 +217,7 @@ function onDownloadSelect(cert: ConvertedCertificate, block: OutputBlock, extens
 
       <c-file-upload
         v-if="inputType === 'file'"
-        :title="
-          t(
-            'tools.ssl-cert-converter.texts.title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file',
-          )
-        "
+        :title="t('tools.ssl-cert-converter.texts.title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here')"
         @file-upload="onUpload"
       />
 

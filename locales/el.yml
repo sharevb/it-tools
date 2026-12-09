@@ -5181,9 +5181,7 @@ tools:
     texts:
       label-file: Αρχείο
       label-content: Περιεχόμενο
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Σύρετε και αποθέστε εδώ ένα αρχείο PEM, DER, JKS ή PKCS#12 ή κάντε κλικ
-        για να επιλέξετε ένα αρχείο
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Σύρετε και αποθέστε εδώ ένα αρχείο PEM, DER, JKS ή PKCS#12"
       label-paste-your-certificate-store: "Επικολλήστε το Πιστοποιητικό/Κατάστημά σας:"
       placeholder-your-certificate-store: Το Πιστοποιητικό/Κατάστημά σας...
       label-passphrase-for-encrypted-certificate-store: "Κωδικός πρόσβασης (για κρυπτογραφημένο πιστοποιητικό/αποθήκευση):"
