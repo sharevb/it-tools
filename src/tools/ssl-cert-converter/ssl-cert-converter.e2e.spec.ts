@@ -121,6 +121,40 @@ test.describe('Tool - SSL Certificate converter', () => {
     expect(fullChain.match(/-----BEGIN CERTIFICATE-----/g)).toHaveLength(3);
   });
 
+  test('Asks for the passphrase only when the input needs one', async ({ page }) => {
+    const passphrase = page.getByPlaceholder('Passphrase (for encrypted certificate/store)...');
+    await expect(passphrase).toBeHidden();
+
+    // A plain certificate needs no passphrase.
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'server.pem',
+      mimeType: 'application/x-pem-file',
+      buffer: Buffer.from(certificatePem),
+    });
+    await expect(page.getByTestId('status')).toContainText('File loaded: server.pem');
+    await expect(passphrase).toBeHidden();
+
+    // An encrypted store cannot be read without one; from then on the field stays.
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'store.p12',
+      mimeType: 'application/x-pkcs12',
+      buffer: Buffer.from(pkcs12Stores.leafWithChain, 'base64'),
+    });
+    await expect(page.getByTestId('status')).toContainText('Could not read store.p12');
+    await passphrase.fill(pkcs12Password);
+    await expect(page.getByTestId('status')).toContainText('File loaded: store.p12');
+    await expect(passphrase).toBeVisible();
+
+    await passphrase.fill('');
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'server.pem',
+      mimeType: 'application/x-pem-file',
+      buffer: Buffer.from(certificatePem),
+    });
+    await expect(page.getByTestId('status')).toContainText('File loaded: server.pem');
+    await expect(passphrase).toBeVisible();
+  });
+
   test('Converts pasted content', async ({ page }) => {
     await page.getByText('Content', { exact: true }).click();
     await page.getByPlaceholder('Your Certificate/Store...').fill(certificatePem);

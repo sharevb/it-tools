@@ -92,6 +92,17 @@ const status = computed(() => {
   };
 });
 
+/** The passphrase field appears once the input turns out to need one, and then stays. */
+const showPassphrase = ref(false);
+watch(
+  () => status.value?.type === 'error',
+  (unreadable) => {
+    if (unreadable) {
+      showPassphrase.value = true;
+    }
+  },
+);
+
 interface DownloadOption {
   extension: string;
   data: ArrayBuffer | Buffer | string;
@@ -227,15 +238,17 @@ function onDownloadSelect(cert: ConvertedCertificate, block: OutputBlock, extens
       <c-alert v-if="status" :type="status.type" :title="status.title" mt-3 data-test-id="status">
         {{ status.message }}
       </c-alert>
-    </c-card>
 
-    <c-input-text
-      v-model:value="passphrase"
-      :label="t('tools.ssl-cert-converter.texts.label-passphrase-for-encrypted-certificate-store')"
-      :placeholder="t('tools.ssl-cert-converter.texts.placeholder-passphrase-for-encrypted-certificate-store')"
-      type="password"
-      data-test-id="pass"
-    />
+      <c-input-text
+        v-if="showPassphrase"
+        v-model:value="passphrase"
+        :label="t('tools.ssl-cert-converter.texts.label-passphrase-for-encrypted-certificate-store')"
+        :placeholder="t('tools.ssl-cert-converter.texts.placeholder-passphrase-for-encrypted-certificate-store')"
+        type="password"
+        mt-3
+        data-test-id="pass"
+      />
+    </c-card>
 
     <n-divider />
 
