@@ -5146,9 +5146,6 @@ tools:
       label-key-pem: कुंजी (पीईएम)
       label-certificate-pem: प्रमाणपत्र (पीईएम)
       tag-please-provide-an-input-or-enter-the-good-password: कृपया जानकारी प्रदान करें या सही पासवर्ड दर्ज करें!
-      tag-download-der: डाउनलोड करें
-      tag-download-pem: पीईएम डाउनलोड करें
-      tag-download-key-pem: डाउनलोड कुंजी (PEM)
     text:
       unable-to-get-private-key: निजी कुंजी प्राप्त करने में असमर्थ।
   sip-auth:

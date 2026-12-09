@@ -5319,9 +5319,6 @@ tools:
       label-key-pem: Anahtar (PEM)
       label-certificate-pem: Sertifika (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Lütfen bir girdi sağlayın veya geçerli bir şifre girin!
-      tag-download-der: THE'yi indirin
-      tag-download-pem: PEM'i indirin
-      tag-download-key-pem: İndirme Anahtarı (PEM)
     text:
       unable-to-get-private-key: Özel anahtar alınamıyor.
   sip-auth:

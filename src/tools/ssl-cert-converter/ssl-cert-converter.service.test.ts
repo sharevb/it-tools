@@ -1,6 +1,6 @@
 import { Buffer } from 'node:buffer';
 import { describe, expect, it } from 'vitest';
-import { convertCertificate } from './ssl-cert-converter.service';
+import { convertCertificate, getCommonName, getDownloadBaseName } from './ssl-cert-converter.service';
 
 const formatsData = [
   {
@@ -49,4 +49,50 @@ describe('ssl-cert-converter', () => {
       expect(convertCertificate(input, pass)).toHaveLength(convertedCount);
     });
   }
+});
+
+describe('getDownloadBaseName', () => {
+  it('uses the alias of the entry', () => {
+    expect(getDownloadBaseName('my-server', 'store.p12')).toBe('my-server');
+  });
+
+  it('falls back to the uploaded file name for the default alias', () => {
+    expect(getDownloadBaseName('#default', 'server.der')).toBe('server');
+    expect(getDownloadBaseName('#default', 'archive.tar.der')).toBe('archive.tar');
+  });
+
+  it('falls back to "certificate" without alias or file name', () => {
+    expect(getDownloadBaseName('#default')).toBe('certificate');
+    expect(getDownloadBaseName(null, null)).toBe('certificate');
+    expect(getDownloadBaseName('', '')).toBe('certificate');
+  });
+
+  it('replaces characters that are unsafe in file names', () => {
+    expect(getDownloadBaseName('*.example.com')).toBe('_.example.com');
+    expect(getDownloadBaseName('My Server/CN')).toBe('My_Server_CN');
+  });
+});
+
+describe('getCommonName', () => {
+  it('reads the CN of a converted certificate', () => {
+    const der = formatsData.find(({ title }) => title === 'DER')!;
+    const [converted] = convertCertificate(der.input, der.pass)!;
+    expect(getCommonName(converted.pem)).toBe('localhost');
+  });
+
+  it('returns null without a parsable certificate', () => {
+    expect(getCommonName(null)).toBeNull();
+    expect(getCommonName('')).toBeNull();
+    expect(getCommonName('not a certificate')).toBeNull();
+  });
+});
+
+describe('PKCS#12 alias', () => {
+  // The subject of this certificate starts with C=..., which used to end up as the alias.
+  it('is the common name of the certificate, not the first subject attribute', () => {
+    const p12 = formatsData.find(({ title }) => title === 'P12')!;
+    const [converted] = convertCertificate(p12.input, p12.pass)!;
+    expect(converted.alias).toBe(getCommonName(converted.pem));
+    expect(converted.alias).not.toMatch(/^[A-Z]{2}$/);
+  });
 });

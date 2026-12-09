@@ -5131,9 +5131,6 @@ tools:
       label-key-pem: Kunci (PEM)
       label-certificate-pem: Sertifikat (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Silakan berikan input atau masukkan kata sandi yang benar!
-      tag-download-der: Unduh THE
-      tag-download-pem: Unduh PEM
-      tag-download-key-pem: Unduh Kunci (PEM)
     text:
       unable-to-get-private-key: Tidak dapat memperoleh kunci pribadi.
   sip-auth:

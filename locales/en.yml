@@ -5083,10 +5083,14 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Passphrase (for encrypted certificate/store)...
       label-key-pem: Key (PEM)
       label-certificate-pem: Certificate (PEM)
+      label-untitled-certificate: Certificate
       tag-please-provide-an-input-or-enter-the-good-password: Please provide an input or enter the good password!
-      tag-download-der: Download DER
-      tag-download-pem: Download PEM
-      tag-download-key-pem: Download Key (PEM)
+      status-file-loaded: "File loaded: {file}"
+      status-content-loaded: Content loaded
+      status-file-unreadable: "Could not read {file}"
+      status-content-unreadable: Could not read the content
+      status-unreadable-hint: Check that it is a PEM, DER, JKS or PKCS#12 file, and enter the passphrase if the file is encrypted.
+      status-entries-found: No certificate found | 1 certificate found | {count} certificates found
     text:
       unable-to-get-private-key: Unable to get private key.
   sip-auth:

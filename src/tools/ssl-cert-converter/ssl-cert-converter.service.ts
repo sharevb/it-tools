@@ -38,8 +38,22 @@ function getCertificateFromP12(p12: any) {
   const certificate = certData[forge.pki.oids.certBag][0];
 
   const pemCertificate = forge.pki.certificateToPem(certificate.cert);
-  const commonName = certificate.cert.subject.attributes[0].value;
+  // attributes[0] is the first RDN of the subject, which is usually the country (C), not the CN.
+  const commonName: string | undefined = certificate.cert.subject.getField('CN')?.value;
   return { pemCertificate, commonName };
+}
+
+/** Common Name (CN) of the subject of a PEM certificate, or null when it has none or cannot be parsed. */
+export function getCommonName(pemCertificate: string | null | undefined): string | null {
+  if (!pemCertificate) {
+    return null;
+  }
+  try {
+    const commonName = parseCertificate(pemCertificate, 'pem').subjects[0]?.get('cn');
+    return typeof commonName === 'string' && commonName ? commonName : null;
+  } catch {
+    return null;
+  }
 }
 
 export function convertCertificates(inputKeyOrCertificateValue: string | Buffer, password: string) {
@@ -102,7 +116,7 @@ export function convertCertificate(inputKeyOrCertificateValue: string | Buffer, 
   if (pkcs12) {
     return [
       {
-        alias: pkcs12.commonName,
+        alias: pkcs12.commonName || '#default',
         key: pkcs12.pemKey,
         der: canParse(pkcs12.pemCertificate, (pemCert) => parseCertificate(pemCert, 'pem').toBuffer('x509')),
         pem: pkcs12.pemCertificate,
@@ -134,4 +148,16 @@ export function convertCertificate(inputKeyOrCertificateValue: string | Buffer, 
   }
 
   return null;
+}
+
+/**
+ * Base name (without extension) for the downloaded files of one converted entry.
+ * Entries without a meaningful alias (a bare certificate is reported as `#default`) are named after
+ * the uploaded file instead. Characters that are not safe in file names (e.g. `*` in a wildcard CN)
+ * are replaced by `_`.
+ */
+export function getDownloadBaseName(alias: string | null | undefined, sourceFileName?: string | null) {
+  const fromSourceFile = sourceFileName?.replace(/\.[^.]*$/, '');
+  const name = alias && alias !== '#default' ? alias : fromSourceFile || 'certificate';
+  return name.trim().replace(/[^\w.-]+/g, '_') || 'certificate';
 }

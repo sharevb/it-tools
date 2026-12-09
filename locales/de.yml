@@ -5792,9 +5792,6 @@ tools:
       label-certificate-pem: Zertifikat (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Bitte geben Sie eine
         Eingabe ein oder geben Sie das richtige Passwort ein!
-      tag-download-der: Download DER
-      tag-download-pem: PEM herunterladen
-      tag-download-key-pem: Download-Schlüssel (PEM)
     text:
       unable-to-get-private-key: Der private Schlüssel konnte nicht abgerufen werden.
   sip-auth:

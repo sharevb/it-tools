@@ -5070,9 +5070,6 @@ tools:
       label-key-pem: Chave (PEM)
       label-certificate-pem: Certificado (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Por favor, forneça uma entrada ou insira uma senha correta!
-      tag-download-der: Baixar O
-      tag-download-pem: Baixar PEM
-      tag-download-key-pem: Chave de download (PEM)
     text:
       unable-to-get-private-key: Não foi possível obter a chave privada.
   sip-auth:

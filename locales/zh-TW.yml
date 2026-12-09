@@ -4857,9 +4857,6 @@ tools:
       label-key-pem: 金鑰（PEM）
       label-certificate-pem: 證書（PEM）
       tag-please-provide-an-input-or-enter-the-good-password: 請提供輸入或輸入正確的密碼短語！
-      tag-download-der: 下載 DER
-      tag-download-pem: 下載 PEM
-      tag-download-key-pem: 下載金鑰（PEM）
     text:
       unable-to-get-private-key: 無法獲取私鑰。
   sip-auth:

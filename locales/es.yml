@@ -5122,9 +5122,6 @@ tools:
       label-key-pem: Clave (PEM)
       label-certificate-pem: Certificado (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: ¡Por favor proporcione una entrada o ingrese la contraseña correcta!
-      tag-download-der: Descargar EL
-      tag-download-pem: Descargar PEM
-      tag-download-key-pem: Descargar clave (PEM)
     text:
       unable-to-get-private-key: No se puede obtener la clave privada.
   sip-auth:

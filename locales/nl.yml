@@ -5574,10 +5574,14 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Wachtwoordzin (voor gecodeerd certificaat/opslag)...
       label-key-pem: Sleutel (PEM)
       label-certificate-pem: Certificaat (PEM)
+      label-untitled-certificate: Certificaat
       tag-please-provide-an-input-or-enter-the-good-password: Geef een invoer of voer een goed wachtwoord in!
-      tag-download-der: Downloaden DE
-      tag-download-pem: PEM downloaden
-      tag-download-key-pem: Downloadsleutel (PEM)
+      status-file-loaded: "Bestand geladen: {file}"
+      status-content-loaded: Inhoud geladen
+      status-file-unreadable: "Kan {file} niet lezen"
+      status-content-unreadable: Kan de inhoud niet lezen
+      status-unreadable-hint: Controleer of het een PEM-, DER-, JKS- of PKCS#12-bestand is en vul de wachtwoordzin in als het bestand versleuteld is.
+      status-entries-found: Geen certificaat gevonden | 1 certificaat gevonden | {count} certificaten gevonden
     text:
       unable-to-get-private-key: Kan de privésleutel niet verkrijgen.
   sip-auth:

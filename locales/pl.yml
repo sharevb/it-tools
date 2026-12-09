@@ -5083,9 +5083,6 @@ tools:
       label-key-pem: Klucz (PEM)
       label-certificate-pem: Certyfikat (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Proszę wpisać dane wejściowe lub podać prawidłowe hasło!
-      tag-download-der: Pobierz THE
-      tag-download-pem: Pobierz PEM
-      tag-download-key-pem: Klucz do pobrania (PEM)
     text:
       unable-to-get-private-key: Nie można uzyskać klucza prywatnego.
   sip-auth:

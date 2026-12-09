@@ -5524,9 +5524,6 @@ tools:
       label-key-pem: المفتاح (PEM)
       label-certificate-pem: شهادة (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: يرجى تقديم مدخلات أو إدخال كلمة المرور الصحيحة!
-      tag-download-der: تنزيل THE
-      tag-download-pem: تنزيل PEM
-      tag-download-key-pem: مفتاح التنزيل (PEM)
     text:
       unable-to-get-private-key: غير قادر على الحصول على المفتاح الخاص.
   sharepoint-decoder:

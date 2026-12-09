@@ -5508,9 +5508,6 @@ tools:
       label-key-pem: Nøgle (PEM)
       label-certificate-pem: Certifikat (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Angiv venligst et input eller indtast den korrekte adgangskode!
-      tag-download-der: Download THE
-      tag-download-pem: Download PEM
-      tag-download-key-pem: Downloadnøgle (PEM)
     text:
       unable-to-get-private-key: Kunne ikke hente den private nøgle.
   sip-auth:

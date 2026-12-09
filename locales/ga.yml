@@ -4757,9 +4757,6 @@ tools:
       label-key-pem: Eochair (PEM)
       label-certificate-pem: Teastas (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Cuir isteach an focal faire ceart nó cuir isteach é!
-      tag-download-der: Íoslódáil AN
-      tag-download-pem: Íoslódáil PEM
-      tag-download-key-pem: Eochair Íoslódála (PEM)
     text:
       unable-to-get-private-key: Ní féidir eochair phríobháideach a fháil.
   stacktrace-prettier:

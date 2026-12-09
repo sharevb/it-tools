@@ -5551,9 +5551,6 @@ tools:
       label-key-pem: Chìa khóa (PEM)
       label-certificate-pem: Chứng chỉ (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Vui lòng cung cấp thông tin đầu vào hoặc nhập mật khẩu hợp lệ!
-      tag-download-der: Tải xuống THE
-      tag-download-pem: Tải xuống PEM
-      tag-download-key-pem: Tải xuống Khóa (PEM)
     text:
       unable-to-get-private-key: Không thể lấy được khóa riêng.
   sip-auth:

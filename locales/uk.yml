@@ -4761,9 +4761,6 @@ tools:
       label-key-pem: Ключ (PEM)
       label-certificate-pem: Сертифікат (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Будь ласка, введіть дані або введіть правильний пароль!
-      tag-download-der: Завантажити
-      tag-download-pem: Завантажити PEM
-      tag-download-key-pem: Ключ завантаження (PEM)
     text:
       unable-to-get-private-key: Не вдалося отримати закритий ключ.
   stacktrace-prettier:

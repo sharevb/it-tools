@@ -5558,9 +5558,6 @@ tools:
       label-key-pem: Nøkkel (PEM)
       label-certificate-pem: Sertifikat (PEM)
       tag-please-provide-an-input-or-enter-the-good-password: Vennligst skriv inn et inndata eller et godt passord!
-      tag-download-der: Last ned THE
-      tag-download-pem: Last ned PEM
-      tag-download-key-pem: Nedlastingsnøkkel (PEM)
     text:
       unable-to-get-private-key: Klarte ikke å hente privatnøkkel.
   sip-auth:
