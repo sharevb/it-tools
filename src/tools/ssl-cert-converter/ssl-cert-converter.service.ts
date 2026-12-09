@@ -8,39 +8,114 @@ import jks from 'jks-js';
 
 import { translate as t } from '@/plugins/i18n.plugin';
 
-function convertPKCS12ToPem(p12base64: forge.Bytes | forge.util.ByteBuffer, password: string) {
+/** One converted certificate (with its key, when the input holds one). */
+export interface ConvertedCertificate {
+  alias: string;
+  key: string | null;
+  der: Buffer | null;
+  pem: string | null;
+  /** Issuer chain (intermediates up to the root) as PEM, when the input contains it. */
+  chain: string[];
+}
+
+interface Pkcs12Entry {
+  commonName: string | undefined;
+  pemCertificate: string | null;
+  pemKey: string | null;
+  /** Issuer chain of the certificate (intermediates up to the root) as far as the store contains it, as PEM. */
+  pemChain: string[];
+}
+
+function sameLocalKeyId(a: forge.pkcs12.Bag, b: forge.pkcs12.Bag) {
+  const idA = a.attributes?.localKeyId?.[0];
+  const idB = b.attributes?.localKeyId?.[0];
+  return Boolean(idA) && idA === idB;
+}
+
+function keyMatchesCertificate(key: forge.pki.PrivateKey, certificate: forge.pki.Certificate) {
+  const publicKey = certificate.publicKey as Partial<forge.pki.rsa.PublicKey>;
+  const privateKey = key as Partial<forge.pki.rsa.PrivateKey>;
+  return Boolean(publicKey.n && privateKey.n && publicKey.n.equals(privateKey.n));
+}
+
+function isSelfSigned(certificate: forge.pki.Certificate) {
+  return certificate.isIssuer(certificate);
+}
+
+/** Follows the issuers of a certificate through the given candidates, stopping at a self-signed one. */
+function buildChain(certificate: forge.pki.Certificate, candidates: forge.pki.Certificate[]) {
+  const chain: forge.pki.Certificate[] = [];
+  let current = certificate;
+  while (!isSelfSigned(current)) {
+    const issuer = candidates.find(
+      (candidate) => candidate !== current && !chain.includes(candidate) && candidate.issued(current),
+    );
+    if (!issuer) {
+      break;
+    }
+    chain.push(issuer);
+    current = issuer;
+  }
+  return chain;
+}
+
+/**
+ * Reads every certificate and private key of a PKCS#12 store. Each private key is paired with its certificate (by
+ * localKeyId, else by public key), and every end-entity certificate gets the issuer chain the store contains.
+ * Certificates that only issue other certificates of the store appear in those chains, not as entries of their own.
+ */
+function convertPKCS12ToPem(p12base64: forge.Bytes | forge.util.ByteBuffer, password: string): Pkcs12Entry[] {
   const p12Asn1 = forge.asn1.fromDer(p12base64, false);
   const p12 = forge.pkcs12.pkcs12FromAsn1(p12Asn1, false, password);
 
-  const pemKey = getKeyFromP12(p12);
-  const { pemCertificate, commonName } = getCertificateFromP12(p12);
-
-  return { pemKey, pemCertificate, commonName };
-}
-
-function getKeyFromP12(p12: forge.pkcs12.Pkcs12Pfx) {
-  const keyData = p12.getBags({ bagType: forge.pki.oids.pkcs8ShroudedKeyBag });
-  let pkcs8Key = keyData[forge.pki.oids.pkcs8ShroudedKeyBag]![0];
-
-  if (!pkcs8Key) {
-    pkcs8Key = keyData[forge.pki.oids.keyBag]![0];
-  }
-
-  if (!pkcs8Key?.key) {
+  const certificateBags = (p12.getBags({ bagType: forge.pki.oids.certBag })[forge.pki.oids.certBag] ?? []).filter(
+    (bag) => bag.cert,
+  );
+  const keyBags = [
+    ...(p12.getBags({ bagType: forge.pki.oids.pkcs8ShroudedKeyBag })[forge.pki.oids.pkcs8ShroudedKeyBag] ?? []),
+    ...(p12.getBags({ bagType: forge.pki.oids.keyBag })[forge.pki.oids.keyBag] ?? []),
+  ];
+  if (keyBags.some((bag) => !bag.key)) {
+    // node-forge only reads RSA keys; dropping one silently would hand out a certificate without its key.
     throw new TypeError(t('tools.ssl-cert-converter.text.unable-to-get-private-key'));
   }
 
-  return forge.pki.privateKeyToPem(pkcs8Key.key);
-}
+  const certificates = certificateBags.map((bag) => bag.cert!);
+  const toEntry = (certificate: forge.pki.Certificate | undefined, key: forge.pki.PrivateKey | null): Pkcs12Entry => ({
+    commonName: certificate?.subject.getField('CN')?.value,
+    pemCertificate: certificate ? forge.pki.certificateToPem(certificate) : null,
+    pemKey: key ? forge.pki.privateKeyToPem(key) : null,
+    pemChain: certificate ? buildChain(certificate, certificates).map((c) => forge.pki.certificateToPem(c)) : [],
+  });
 
-function getCertificateFromP12(p12: any) {
-  const certData = p12.getBags({ bagType: forge.pki.oids.certBag });
-  const certificate = certData[forge.pki.oids.certBag][0];
+  const entries: Pkcs12Entry[] = [];
+  const pairedCertificates = new Set<forge.pki.Certificate>();
+  for (const keyBag of keyBags) {
+    const certificateBag =
+      certificateBags.find((bag) => !pairedCertificates.has(bag.cert!) && sameLocalKeyId(bag, keyBag)) ??
+      certificateBags.find(
+        (bag) => !pairedCertificates.has(bag.cert!) && keyMatchesCertificate(keyBag.key!, bag.cert!),
+      );
+    if (certificateBag) {
+      pairedCertificates.add(certificateBag.cert!);
+    }
+    entries.push(toEntry(certificateBag?.cert ?? undefined, keyBag.key!));
+  }
 
-  const pemCertificate = forge.pki.certificateToPem(certificate.cert);
-  // attributes[0] is the first RDN of the subject, which is usually the country (C), not the CN.
-  const commonName: string | undefined = certificate.cert.subject.getField('CN')?.value;
-  return { pemCertificate, commonName };
+  // Certificates without a key: only the end-entity ones, the issuers among them already show up in a chain.
+  for (const certificate of certificates) {
+    const issuesOthers = certificates.some(
+      (other) => other !== certificate && !isSelfSigned(other) && certificate.issued(other),
+    );
+    if (!pairedCertificates.has(certificate) && !issuesOthers) {
+      entries.push(toEntry(certificate, null));
+    }
+  }
+
+  if (!entries.length) {
+    throw new TypeError(t('tools.ssl-cert-converter.text.unable-to-get-private-key'));
+  }
+  return entries;
 }
 
 /** Common Name (CN) of the subject of a PEM certificate, or null when it has none or cannot be parsed. */
@@ -68,12 +143,7 @@ export function convertCertificates(inputKeyOrCertificateValue: string | Buffer,
   if (!parts.length) {
     return convertCertificate(inputKeyOrCertificateValue, password);
   }
-  let parsedPEMs: Array<{
-    alias: string;
-    key: string;
-    der: Certificate;
-    pem: string;
-  }> = [];
+  let parsedPEMs: ConvertedCertificate[] = [];
   for (let i = 0; i < parts.length; i += 2) {
     const pemPart = parts[i] + parts[i + 1];
     parsedPEMs = [...parsedPEMs, ...(convertCertificate(pemPart, password) || [])];
@@ -81,7 +151,10 @@ export function convertCertificates(inputKeyOrCertificateValue: string | Buffer,
   return parsedPEMs;
 }
 
-export function convertCertificate(inputKeyOrCertificateValue: string | Buffer, password: string) {
+export function convertCertificate(
+  inputKeyOrCertificateValue: string | Buffer,
+  password: string,
+): ConvertedCertificate[] | null {
   const canParse = (value: any, parseFunction: (value: any) => any) => {
     try {
       return parseFunction(value);
@@ -106,22 +179,22 @@ export function convertCertificate(inputKeyOrCertificateValue: string | Buffer, 
         key: null,
         der: canParse(cert, (c) => c.toBuffer('x509')),
         pem: cert.toString('pem'),
+        chain: [],
       },
     ];
   }
 
   const pkcs12 = canParse(inputKeyOrCertificateValue, (value) => {
     return convertPKCS12ToPem(forge.util.createBuffer(value, 'raw'), password);
-  });
+  }) as Pkcs12Entry[] | null;
   if (pkcs12) {
-    return [
-      {
-        alias: pkcs12.commonName || '#default',
-        key: pkcs12.pemKey,
-        der: canParse(pkcs12.pemCertificate, (pemCert) => parseCertificate(pemCert, 'pem').toBuffer('x509')),
-        pem: pkcs12.pemCertificate,
-      },
-    ];
+    return pkcs12.map((entry) => ({
+      alias: entry.commonName || '#default',
+      key: entry.pemKey,
+      der: canParse(entry.pemCertificate, (pemCert) => parseCertificate(pemCert, 'pem').toBuffer('x509')),
+      pem: entry.pemCertificate,
+      chain: entry.pemChain,
+    }));
   }
 
   const parsedJKS = canParse(inputKeyOrCertificateValue, (value) => {
@@ -135,6 +208,7 @@ export function convertCertificate(inputKeyOrCertificateValue: string | Buffer, 
           key: null,
           der: canParse(v, (pemCert) => parseCertificate(pemCert, 'pem').toBuffer('x509')),
           pem: v,
+          chain: [],
         };
       }
       const { cert, key } = v as { cert: string; key: string };
@@ -143,6 +217,7 @@ export function convertCertificate(inputKeyOrCertificateValue: string | Buffer, 
         key,
         der: canParse(cert, (pemCert) => parseCertificate(pemCert, 'pem').toBuffer('x509')),
         pem: cert,
+        chain: [],
       };
     });
   }

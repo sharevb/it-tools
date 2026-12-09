@@ -1,4 +1,6 @@
+import { readFile } from 'node:fs/promises';
 import { type Page, expect, test } from '@playwright/test';
+import { pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
 
 // Self-signed throwaway certificate (CN=it-tools-e2e), only used as test input.
 const certificatePem = `-----BEGIN CERTIFICATE-----
@@ -93,6 +95,30 @@ test.describe('Tool - SSL Certificate converter', () => {
     expect(await downloadAs(page, 'certificate-pem', '.crt')).toBe('rsa.example.com.crt');
     expect(await downloadAs(page, 'key-pem', '.key')).toBe('rsa.example.com.key');
     expect(await downloadAs(page, 'key-pem', '.key.pem')).toBe('rsa.example.com.key.pem');
+  });
+
+  test('Shows every leaf of a PKCS#12 store with its chain', async ({ page }) => {
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'bundle.pfx',
+      mimeType: 'application/x-pkcs12',
+      buffer: Buffer.from(pkcs12Stores.twoLeavesTwoKeys, 'base64'),
+    });
+    await page.getByPlaceholder('Passphrase (for encrypted certificate/store)...').fill(pkcs12Password);
+
+    await expect(page.getByTestId('status')).toContainText('2 certificates found');
+    await expect(page.getByTestId('certificate-title')).toHaveText(['www.example.com', 'mail.example.com']);
+
+    const chainSummaries = page.getByTestId('summary-chain-pem');
+    await page.getByText('Chain (2 certificates)').first().click();
+    await expect(chainSummaries.first()).toHaveText('Test Intermediate CA → Test Root CA');
+
+    const downloadPromise = page.waitForEvent('download');
+    await page.getByTestId('download-chain-pem').first().click();
+    await page.getByText('.fullchain.pem', { exact: true }).click();
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toBe('www.example.com.fullchain.pem');
+    const fullChain = await readFile(await download.path(), 'utf8');
+    expect(fullChain.match(/-----BEGIN CERTIFICATE-----/g)).toHaveLength(3);
   });
 
   test('Converts pasted content', async ({ page }) => {

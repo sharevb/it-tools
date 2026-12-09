@@ -1,6 +1,14 @@
 import { Buffer } from 'node:buffer';
 import { describe, expect, it } from 'vitest';
-import { convertCertificate, getCommonName, getDownloadBaseName } from './ssl-cert-converter.service';
+import * as forge from 'node-forge';
+import { pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
+import {
+  type ConvertedCertificate,
+  convertCertificate,
+  convertCertificates,
+  getCommonName,
+  getDownloadBaseName,
+} from './ssl-cert-converter.service';
 
 const formatsData = [
   {
@@ -94,5 +102,60 @@ describe('PKCS#12 alias', () => {
     const [converted] = convertCertificate(p12.input, p12.pass)!;
     expect(converted.alias).toBe(getCommonName(converted.pem));
     expect(converted.alias).not.toMatch(/^[A-Z]{2}$/);
+  });
+});
+
+describe('PKCS#12 stores with several certificates', () => {
+  const convert = (store: keyof typeof pkcs12Stores) =>
+    convertCertificates(Buffer.from(pkcs12Stores[store], 'base64'), pkcs12Password)!;
+
+  const keyMatchesCertificate = (keyPem: string, certificatePem: string) => {
+    const key = forge.pki.privateKeyFromPem(keyPem) as forge.pki.rsa.PrivateKey;
+    const certificate = forge.pki.certificateFromPem(certificatePem).publicKey as forge.pki.rsa.PublicKey;
+    return key.n.equals(certificate.n);
+  };
+
+  const summarize = (entries: ConvertedCertificate[]) =>
+    entries.map((entry) => ({
+      title: getCommonName(entry.pem),
+      keyMatches: entry.key ? keyMatchesCertificate(entry.key, entry.pem!) : null,
+      chain: entry.chain.map((certificate) => getCommonName(certificate)),
+    }));
+
+  const chain = ['Test Intermediate CA', 'Test Root CA'];
+
+  it('returns the leaf with its key and the chain of intermediates up to the root', () => {
+    expect(summarize(convert('leafWithChain'))).toEqual([{ title: 'www.example.com', keyMatches: true, chain }]);
+  });
+
+  it('pairs the key with its own certificate whatever the order, also without localKeyId', () => {
+    // This store used to come out as "Test Root CA" with the key of www.example.com.
+    expect(summarize(convert('chainBeforeLeafWithoutKeyId'))).toEqual([
+      { title: 'www.example.com', keyMatches: true, chain },
+    ]);
+  });
+
+  it('keeps an end-entity certificate without key as an entry of its own', () => {
+    expect(summarize(convert('twoLeavesOneKey'))).toEqual([
+      { title: 'www.example.com', keyMatches: true, chain },
+      { title: 'mail.example.com', keyMatches: null, chain },
+    ]);
+  });
+
+  it('returns every key with its own certificate', () => {
+    expect(summarize(convert('twoLeavesTwoKeys'))).toEqual([
+      { title: 'www.example.com', keyMatches: true, chain },
+      { title: 'mail.example.com', keyMatches: true, chain },
+    ]);
+  });
+
+  it('shows a store of CA certificates as the lowest one with its chain', () => {
+    expect(summarize(convert('caCertificatesOnly'))).toEqual([
+      { title: 'Test Intermediate CA', keyMatches: null, chain: ['Test Root CA'] },
+    ]);
+  });
+
+  it('fails on a wrong password', () => {
+    expect(convertCertificates(Buffer.from(pkcs12Stores.leafWithChain, 'base64'), 'wrong')).toBeNull();
   });
 });

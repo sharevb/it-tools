@@ -5573,6 +5573,7 @@ tools:
       label-passphrase-for-encrypted-certificate-store: "Wachtwoordzin (voor gecodeerd certificaat/opslag):"
       placeholder-passphrase-for-encrypted-certificate-store: Wachtwoordzin (voor gecodeerd certificaat/opslag)...
       label-key-pem: Sleutel (PEM)
+      label-chain: Keten (1 certificaat) | Keten ({count} certificaten)
       label-certificate-pem: Certificaat (PEM)
       label-untitled-certificate: Certificaat
       tag-please-provide-an-input-or-enter-the-good-password: Geef een invoer of voer een goed wachtwoord in!

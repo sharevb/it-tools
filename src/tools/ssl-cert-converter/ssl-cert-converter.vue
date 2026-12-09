@@ -3,7 +3,12 @@ import { Buffer } from 'node:buffer';
 import { useI18n } from 'vue-i18n';
 import Copy from '~icons/tabler/copy';
 import Download from '~icons/tabler/download';
-import { convertCertificates, getCommonName, getDownloadBaseName } from './ssl-cert-converter.service';
+import {
+  type ConvertedCertificate,
+  convertCertificates,
+  getCommonName,
+  getDownloadBaseName,
+} from './ssl-cert-converter.service';
 import { useCopy } from '@/composable/copy';
 import { formatBytes } from '@/utils/convert';
 
@@ -87,8 +92,6 @@ const status = computed(() => {
   };
 });
 
-type ConvertedCertificate = NonNullable<typeof convertedCertificates.value>[number];
-
 interface DownloadOption {
   extension: string;
   data: ArrayBuffer | Buffer | string;
@@ -96,8 +99,10 @@ interface DownloadOption {
 }
 
 interface OutputBlock {
-  id: 'certificate-pem' | 'key-pem';
+  id: 'certificate-pem' | 'key-pem' | 'chain-pem';
   label: string;
+  /** Short line shown above the content, e.g. the certificates of a chain. */
+  summary?: string;
   text: string;
   downloads: DownloadOption[];
 }
@@ -128,7 +133,7 @@ function blocksOf(cert: ConvertedCertificate): OutputBlock[] {
     if (cert.der) {
       downloads.push({
         extension: '.der',
-        data: Buffer.from(cert.der as unknown as Uint8Array),
+        data: cert.der,
         mimeType: 'application/x-x509-ca-cert',
       });
     }
@@ -147,6 +152,21 @@ function blocksOf(cert: ConvertedCertificate): OutputBlock[] {
       downloads: [
         { extension: '.key', data: cert.key, mimeType: 'application/x-pem-file' },
         { extension: '.key.pem', data: cert.key, mimeType: 'application/x-pem-file' },
+      ],
+    });
+  }
+  if (cert.chain.length) {
+    const chain = cert.chain.join('');
+    blocks.push({
+      id: 'chain-pem',
+      label: t('tools.ssl-cert-converter.texts.label-chain', { count: cert.chain.length }, cert.chain.length),
+      summary: cert.chain.map((certificate) => getCommonName(certificate) ?? '?').join(' → '),
+      text: chain,
+      downloads: [
+        { extension: '.chain.pem', data: chain, mimeType: 'application/x-pem-file' },
+        ...(cert.pem
+          ? [{ extension: '.fullchain.pem', data: cert.pem + chain, mimeType: 'application/x-pem-file' }]
+          : []),
       ],
     });
   }
@@ -275,6 +295,9 @@ function onDownloadSelect(cert: ConvertedCertificate, block: OutputBlock, extens
             </div>
           </template>
 
+          <div v-if="block.summary" mb-2 text-sm op-70 :data-test-id="`summary-${block.id}`">
+            {{ block.summary }}
+          </div>
           <textarea-copyable :value="block.text" copy-placement="none" word-wrap />
         </c-collapse>
       </c-card>

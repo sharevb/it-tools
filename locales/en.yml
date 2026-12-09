@@ -5082,6 +5082,7 @@ tools:
       label-passphrase-for-encrypted-certificate-store: "Passphrase (for encrypted certificate/store):"
       placeholder-passphrase-for-encrypted-certificate-store: Passphrase (for encrypted certificate/store)...
       label-key-pem: Key (PEM)
+      label-chain: Chain (1 certificate) | Chain ({count} certificates)
       label-certificate-pem: Certificate (PEM)
       label-untitled-certificate: Certificate
       tag-please-provide-an-input-or-enter-the-good-password: Please provide an input or enter the good password!
