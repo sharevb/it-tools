@@ -20,7 +20,8 @@ export const pkcs12Stores = {
 };
 
 // PEM files of the same hierarchy, plus an EC certificate (ec.example.com) issued by the same intermediate.
-// leafKeyEncrypted is leafKey as encrypted PKCS#8 (PBES2, AES-256-CBC) with password pkcs12Password.
+// leafKeyEncrypted is leafKey as encrypted PKCS#8 (PBES2, AES-256-CBC) with password pkcs12Password; leafKeyLegacy
+// (AES-256-CBC) and ecKeyLegacy (DES-EDE3-CBC) are leafKey and ecKey in the traditional "Proc-Type: 4,ENCRYPTED" form.
 export const pemFiles = {
   leafCertificate: `-----BEGIN CERTIFICATE-----
 MIIC+jCCAeICFHVkD6dKuwX4d93GFxaKUWKwOdujMA0GCSqGSIb3DQEBCwUAMDsx
@@ -163,5 +164,45 @@ MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgtMj95x2G6xdYJxzm
 vQcPm1fxidZbBW1hxo98/RKf/CyhRANCAAQl2XtnCOX8MplVW+zXJXthBRboyh2j
 xVX3fCkuQKJa0ko929c67UBI2Tg09cOn6u3HCypXtjKr5mPpFeyJqu8F
 -----END PRIVATE KEY-----
+`,
+  leafKeyLegacy: `-----BEGIN RSA PRIVATE KEY-----
+Proc-Type: 4,ENCRYPTED
+DEK-Info: AES-256-CBC,F724BBC1552BBDB23C6919C7C4701E0D
+
+etE+R1EfR92wKV9qcRU4Hxph14Sf5o1Jf8H86F7wmIjZzNi2VheNRnars2KcecT3
+7sYKtEVKBQKHK9VtWPZymxedPNUKeRqq6dBKuH1kSqW+nmYuefUXixnF3EJvAGm/
+dqpl/1nG4cm3aFvhDwXkJVqYNro669iPQLsryQ1bQ1U0M2hgxdMXSQuxUcnETfT7
+kb4YSGxKjFabiF3uU0H4fB7MKXZyFsO8gtE4qlJy92GBhVhgOosw0yInMkZvKtTb
+3gfe2CML168zMDNek84LH1Qvdr32ZigPyf0/opFrTmYOsaEDBKORet72KwKtXk1z
+ri4a3NxsiT/YBUPLrg7tokduWSCOIM1x5LZSNxo72LPCHpSoZHzlRNdFZ6UzQdNF
+AkDc23K5ovl3sdRlPZEXEEjqgGlCiov3DddcB6X2XcGEsm3uF+/RKzzk9WxUpYGy
+03lW5VQ6Fp+bbMISPrD2lCXoou0clO6cdWEeqvZu/uxmRhb/yRo6QqJn2L355gwF
+vDlGTJ3dVjlu6PBUI0eSVF54u/QbfNnjBqibXbvD4YOw8jZmi+qwST1dIY3B0r/l
+QqK7z1xgfpFm2WLx8zIM1gRjzJEP+e1/IF06avcCojx+Zp2jMfJUYqpDbWxMYxka
+xjrUIEU8bDRI0UUyvuTlUzTsmfSiaCXctUbdbekc/D1w/4SAVr5xEHfK3+Pjef6w
+XGGESsGSp4LA7UNlwT2ZDSSYKthC9XAX0KF5pkIKTlPCEDcb9Qrn/5ovyZKJaVjd
+ALkwIBktSGiQUF16f63eKQmrwVcUKJ1Eje5mga+KEaL7pJqfffu0YFgvWfSeUwXv
+qI7ivt/AGiKnKkWRptCxbJwdbVN/L2K9HwaxEaus0Ed9KkgLQLMSnPgBFUjFSEFS
+F39ZkFLYKvQPOb08z7SfP81AOiqLjUSObWDuJUR5XnXOxMAARJMjGaTePfzf2xFY
++6O8o8/Q7gxaX/DQV9HBaUXxhZk/LleWL+DL8Vy3bFdADOmP6SCVGfBAm2XSzVt1
+ypoJP9lXpNQku8++6tY1zbBFLOavzvD/HYAPz58AlKLl5MFOIVBwOpCAtXt/+pg3
+WB6hvf7nthLv63WUX06XlMDqWGMp6dTDg5sYuX33fyQ6idzKZdFaTZstz6MHDbQH
+DZcJ4l6+PzQqceBPj4NVhPxWm3IbUZ1Cv6LQYI+d0ovWW9ZqFE5/abO3HfyayZ9d
++xcggaUoSCkUG7kGQLnFzM5ryfJSJyT9aR2NcqCDm8bKMbo60xLVkbknVHGSA9db
+hTU1wCLIWquRIkES8DTOQtDN3fpBZupdsFq6tW2gZw4deKCnMezF3jMNOfwDuuJ+
+M17JjM9s5w6WaadRMTDjFTx26rXe5f3Leyje3z3+VcA+brUKdhb422Iif5UzF8BZ
+zRCQeET4P97/atuvij3q5OPLnSCWTStuqOC3hy3IvzaemvY02E9yyoNX8rL1Pwbt
+a5lp/6ETLaRNjesRTG2jhOVE1XxinNnepHkJqXw3b/3O+WUi/R5ZCbabT/vz+NBi
+JxBBBgdT4awymr7FyukriFY26SHUq7lGKY3F8jIv0S58j1jk3vlLurGkRidXw3Gv
+-----END RSA PRIVATE KEY-----
+`,
+  ecKeyLegacy: `-----BEGIN EC PRIVATE KEY-----
+Proc-Type: 4,ENCRYPTED
+DEK-Info: DES-EDE3-CBC,98C76C34004D37EC
+
+71ovy0+jCv+ahg6QHkcjBkNMyQBNqwH/mVuAAeHHrXg7oqXS+Zzmb0Wr2ytAX5EC
+sbXPq5Rn3XU7PsVyeXIEuyfgW33P7DtTCAN3oEFungFY0rDI1FUeqHnw4UmIiagT
+/7sp4DzcILbnlfQ81lgi2EdKCvyrtrT+A5f7yWw4a/4=
+-----END EC PRIVATE KEY-----
 `,
 };

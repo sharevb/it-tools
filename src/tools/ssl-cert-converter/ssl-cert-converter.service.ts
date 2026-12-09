@@ -185,6 +185,73 @@ function convertPKCS12ToPem(p12Der: forge.Bytes | forge.util.ByteBuffer, passwor
 
 const PEM_BLOCK = /-----BEGIN ([A-Z0-9 ]+)-----[\s\S]*?-----END \1-----/g;
 
+/** Ciphers of the DEK-Info header of a traditional encrypted PEM key ("Proc-Type: 4,ENCRYPTED"), with their key size. */
+const LEGACY_PEM_CIPHERS: Record<string, { algorithm: forge.cipher.Algorithm; keySize: number }> = {
+  'DES-CBC': { algorithm: 'DES-CBC', keySize: 8 },
+  'DES-EDE3-CBC': { algorithm: '3DES-CBC', keySize: 24 },
+  'AES-128-CBC': { algorithm: 'AES-CBC', keySize: 16 },
+  'AES-192-CBC': { algorithm: 'AES-CBC', keySize: 24 },
+  'AES-256-CBC': { algorithm: 'AES-CBC', keySize: 32 },
+};
+
+/**
+ * The key of a traditional encrypted PEM key: OpenSSL's EVP_BytesToKey with MD5 and one iteration, salted with the
+ * first 8 bytes of the IV.
+ */
+function deriveLegacyPemKey(password: string, salt: string, keySize: number): string {
+  let derived = '';
+  let block = '';
+  while (derived.length < keySize) {
+    block = forge.md.md5
+      .create()
+      .update(block + forge.util.encodeUtf8(password) + salt)
+      .digest()
+      .getBytes();
+    derived += block;
+  }
+  return derived.substring(0, keySize);
+}
+
+/**
+ * Decrypts an encrypted PEM private key, PKCS#8 ("ENCRYPTED PRIVATE KEY") or traditional ("Proc-Type: 4,ENCRYPTED"),
+ * into unencrypted PEM, or returns null when the passphrase is wrong or the encryption is not supported.
+ *
+ * sshpk can decrypt these keys too, but with a wrong passphrase it throws from a stream error event, outside of any
+ * try/catch, so node-forge decrypts and sshpk only ever reads the result.
+ */
+function decryptPemKey(block: string, password: string): string | null {
+  try {
+    const [message] = forge.pem.decode(block);
+    if (!message) {
+      return null;
+    }
+    if (message.type === 'ENCRYPTED PRIVATE KEY') {
+      const keyInfo = forge.pki.decryptPrivateKeyInfo(
+        forge.pki.encryptedPrivateKeyFromPem(block),
+        forge.util.encodeUtf8(password),
+      );
+      return keyInfo ? forge.pki.privateKeyInfoToPem(keyInfo) : null;
+    }
+    const cipher = message.dekInfo && LEGACY_PEM_CIPHERS[message.dekInfo.algorithm];
+    if (!cipher || !message.dekInfo?.parameters) {
+      return null;
+    }
+    const iv = forge.util.hexToBytes(message.dekInfo.parameters);
+    const decipher = forge.cipher.createDecipher(
+      cipher.algorithm,
+      deriveLegacyPemKey(password, iv.substring(0, 8), cipher.keySize),
+    );
+    decipher.start({ iv });
+    decipher.update(forge.util.createBuffer(message.body));
+    if (!decipher.finish()) {
+      return null;
+    }
+    return forge.pem.encode({ type: message.type, body: decipher.output.getBytes() });
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Reads the certificates and private keys of PEM text (a bundle, a fullchain file, a key next to its certificate) and
  * groups them like a PKCS#12 store. Text outside the PEM blocks, such as OpenSSL's "Bag Attributes", is ignored.
@@ -199,9 +266,10 @@ function convertPemBundle(text: string, password: string): ConvertedCertificate[
       } catch {}
     } else if (label!.endsWith('PRIVATE KEY')) {
       const encrypted = label === 'ENCRYPTED PRIVATE KEY' || block.includes('Proc-Type: 4,ENCRYPTED');
+      const readable = encrypted ? (password ? decryptPemKey(block, password) : null) : block;
       let parsed: PrivateKey | null = null;
       try {
-        parsed = parsePrivateKey(block, 'pem', password ? { passphrase: password } : undefined);
+        parsed = readable ? parsePrivateKey(readable, 'pem') : null;
       } catch {}
       keys.push({ text: `${block}\n`, parsed, encrypted });
     }

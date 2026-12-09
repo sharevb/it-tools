@@ -174,8 +174,17 @@ describe('PKCS#12 stores with several certificates', () => {
 });
 
 describe('PEM bundles', () => {
-  const { leafCertificate, intermediateCertificate, rootCertificate, leafKey, leafKeyEncrypted, ecCertificate, ecKey } =
-    pemFiles;
+  const {
+    leafCertificate,
+    intermediateCertificate,
+    rootCertificate,
+    leafKey,
+    leafKeyEncrypted,
+    leafKeyLegacy,
+    ecCertificate,
+    ecKey,
+    ecKeyLegacy,
+  } = pemFiles;
   const chain = ['Test Intermediate CA', 'Test Root CA'];
 
   const summarize = (entries: ConvertedCertificate[] | null) =>
@@ -219,6 +228,26 @@ describe('PEM bundles', () => {
       { title: null, key: leafKeyEncrypted, keyEncrypted: true, chain: [] },
       { title: 'www.example.com', key: null, keyEncrypted: false, chain: [] },
     ]);
+  });
+
+  it.each([
+    ['an RSA', leafKeyLegacy, leafCertificate, 'www.example.com'],
+    ['an EC', ecKeyLegacy, ecCertificate, 'ec.example.com'],
+  ])('decrypts %s key in the traditional "Proc-Type: 4,ENCRYPTED" form', (_, key, certificate, commonName) => {
+    const [entry] = convertCertificates(key + certificate, pkcs12Password)!;
+    expect(getCommonName(entry.pem)).toBe(commonName);
+    expect(entry.key).toContain('-----BEGIN PRIVATE KEY-----');
+    expect(entry.keyEncrypted).toBe(false);
+  });
+
+  it.each([
+    ['PKCS#8', leafKeyEncrypted],
+    ['traditional', leafKeyLegacy],
+  ])('rejects a wrong passphrase for a %s key without an uncaught error', (_, key) => {
+    for (const password of ['wrong', 'RG9Ob3RVc2VUaGlzU2VjcmV', `${pkcs12Password}x`]) {
+      const entries = convertCertificates(key + leafCertificate, password)!;
+      expect(entries.map((entry) => entry.keyEncrypted ?? false)).toEqual([true, false]);
+    }
   });
 
   it('reads EC certificates and keys', () => {
