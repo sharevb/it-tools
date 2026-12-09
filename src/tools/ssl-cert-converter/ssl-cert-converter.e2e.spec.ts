@@ -157,6 +157,20 @@ test.describe('Tool - SSL Certificate converter', () => {
     await expect(passphrase).toBeVisible();
   });
 
+  test('Reads a PKCS#12 store with an EC key', async ({ page }) => {
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'ec.pfx',
+      mimeType: 'application/x-pkcs12',
+      buffer: Buffer.from(pkcs12Stores.ecLeafWithChain, 'base64'),
+    });
+    await page.getByPlaceholder('Passphrase (for encrypted certificate/store)...').fill(pkcs12Password);
+
+    await expect(page.getByTestId('status')).toContainText('1 certificate found · 1 private key');
+    await expect(page.getByTestId('certificate-title')).toHaveText('ec.example.com');
+    await expect(page.getByText('Chain (1 certificate)')).toBeVisible();
+    expect(await downloadAs(page, 'key-pem', '.key')).toBe('ec.example.com.key');
+  });
+
   test('Treats an uploaded PEM bundle the same as pasted text', async ({ page }) => {
     const bundle =
       pemFiles.rootCertificate + pemFiles.leafKey + pemFiles.leafCertificate + pemFiles.intermediateCertificate;

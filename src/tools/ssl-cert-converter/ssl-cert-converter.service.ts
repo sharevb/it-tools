@@ -85,75 +85,102 @@ function groupCertificatesAndKeys<C, K>(certificates: C[], keys: K[], rules: Gro
   return groups;
 }
 
-interface Pkcs12Entry {
-  commonName: string | undefined;
-  pemCertificate: string | null;
-  pemKey: string | null;
-  /** Issuer chain of the certificate (intermediates up to the root) as far as the store contains it, as PEM. */
-  pemChain: string[];
-}
-
-function sameLocalKeyId(a: forge.pkcs12.Bag, b: forge.pkcs12.Bag) {
-  const idA = a.attributes?.localKeyId?.[0];
-  const idB = b.attributes?.localKeyId?.[0];
-  return Boolean(idA) && idA === idB;
-}
-
-function forgeKeyMatchesCertificate(key: forge.pki.PrivateKey, certificate: forge.pki.Certificate) {
-  const publicKey = certificate.publicKey as Partial<forge.pki.rsa.PublicKey>;
-  const privateKey = key as Partial<forge.pki.rsa.PrivateKey>;
-  return Boolean(publicKey.n && privateKey.n && publicKey.n.equals(privateKey.n));
-}
-
-/**
- * Reads every certificate and private key of a PKCS#12 store. Keys are paired with their certificate by localKeyId,
- * else by public key; see groupCertificatesAndKeys for how they are grouped.
- */
-function convertPKCS12ToPem(p12base64: forge.Bytes | forge.util.ByteBuffer, password: string): Pkcs12Entry[] {
-  const p12Asn1 = forge.asn1.fromDer(p12base64, false);
-  const p12 = forge.pkcs12.pkcs12FromAsn1(p12Asn1, false, password);
-
-  const certificateBags = (p12.getBags({ bagType: forge.pki.oids.certBag })[forge.pki.oids.certBag] ?? []).filter(
-    (bag) => bag.cert,
-  );
-  const keyBags = [
-    ...(p12.getBags({ bagType: forge.pki.oids.pkcs8ShroudedKeyBag })[forge.pki.oids.pkcs8ShroudedKeyBag] ?? []),
-    ...(p12.getBags({ bagType: forge.pki.oids.keyBag })[forge.pki.oids.keyBag] ?? []),
-  ];
-  if (keyBags.some((bag) => !bag.key)) {
-    // node-forge only reads RSA keys; dropping one silently would hand out a certificate without its key.
-    throw new TypeError(t('tools.ssl-cert-converter.text.unable-to-get-private-key'));
-  }
-
-  const groups = groupCertificatesAndKeys(certificateBags, keyBags, {
-    issued: (issuer, subject) => issuer.cert!.issued(subject.cert!),
-    isSelfSigned: (bag) => bag.cert!.isIssuer(bag.cert!),
-    keyBelongsTo: [
-      sameLocalKeyId,
-      (keyBag, certificateBag) => forgeKeyMatchesCertificate(keyBag.key!, certificateBag.cert!),
-    ],
-  });
-  if (!groups.length) {
-    throw new TypeError(t('tools.ssl-cert-converter.text.unable-to-get-private-key'));
-  }
-
-  return groups.map(({ certificate, key, chain }) => ({
-    commonName: certificate?.cert!.subject.getField('CN')?.value,
-    pemCertificate: certificate ? forge.pki.certificateToPem(certificate.cert!) : null,
-    pemKey: key ? forge.pki.privateKeyToPem(key.key!) : null,
-    pemChain: chain.map((bag) => forge.pki.certificateToPem(bag.cert!)),
-  }));
-}
-
 interface PemCertificate {
   text: string;
   parsed: Certificate;
+  /** PKCS#12 localKeyId attribute, which ties a certificate to its key inside a store. */
+  localKeyId?: string;
 }
 
 interface PemKey {
   text: string;
+  /** Null when sshpk cannot read the key: encrypted without the right passphrase, or an unsupported algorithm. */
   parsed: PrivateKey | null;
   encrypted: boolean;
+  localKeyId?: string;
+}
+
+/** Groups certificates and keys (see groupCertificatesAndKeys) using sshpk, which reads RSA as well as EC. */
+function groupPemObjects(certificates: PemCertificate[], keys: PemKey[]): ConvertedCertificate[] {
+  const fingerprintOf = (key: PrivateKey) => key.toPublic().fingerprint('sha256').toString();
+  const groups = groupCertificatesAndKeys(certificates, keys, {
+    issued: (issuer, subject) => {
+      try {
+        return subject.parsed.isSignedBy(issuer.parsed);
+      } catch {
+        return false;
+      }
+    },
+    isSelfSigned: (certificate) => certificate.parsed.issuer.equals(certificate.parsed.subjects[0]),
+    keyBelongsTo: [
+      (key, certificate) => Boolean(key.localKeyId) && key.localKeyId === certificate.localKeyId,
+      (key, certificate) =>
+        Boolean(key.parsed) &&
+        fingerprintOf(key.parsed!) === certificate.parsed.subjectKey.fingerprint('sha256').toString(),
+    ],
+  });
+
+  return groups.map(({ certificate, key, chain }) => ({
+    alias: getCommonName(certificate?.text) ?? '#default',
+    // A key that was decrypted is handed out decrypted, like the keys of a PKCS#12 store.
+    key: key ? (key.encrypted && key.parsed ? key.parsed.toString('pkcs8') : key.text) : null,
+    keyEncrypted: Boolean(key?.encrypted && !key.parsed),
+    der: certificate ? certificate.parsed.toBuffer('x509') : null,
+    pem: certificate ? certificate.text : null,
+    chain: chain.map((issuer) => issuer.text),
+  }));
+}
+
+/**
+ * Reads every certificate and private key of a PKCS#12 store. node-forge only opens and decrypts the store: it cannot
+ * read EC keys, so every certificate and key is handed to sshpk as PEM and grouped like a PEM bundle, with the
+ * store's localKeyId as the first way to pair a key with its certificate.
+ */
+function convertPKCS12ToPem(p12Der: forge.Bytes | forge.util.ByteBuffer, password: string): ConvertedCertificate[] {
+  const p12Asn1 = forge.asn1.fromDer(p12Der, false);
+  const p12 = forge.pkcs12.pkcs12FromAsn1(p12Asn1, false, password);
+  const bagsOfType = (bagType: string) => p12.getBags({ bagType })[bagType] ?? [];
+  const localKeyIdOf = (bag: forge.pkcs12.Bag): string | undefined => bag.attributes?.localKeyId?.[0];
+
+  const certificates: PemCertificate[] = [];
+  for (const bag of bagsOfType(forge.pki.oids.certBag)) {
+    // forge keeps the raw ASN.1 of a certificate it cannot read itself.
+    const text = bag.cert
+      ? forge.pki.certificateToPem(bag.cert)
+      : bag.asn1
+        ? forge.pem.encode({ type: 'CERTIFICATE', body: forge.asn1.toDer(bag.asn1).getBytes() })
+        : null;
+    if (text) {
+      try {
+        certificates.push({ text, parsed: parseCertificate(text, 'pem'), localKeyId: localKeyIdOf(bag) });
+      } catch {}
+    }
+  }
+
+  const keys: PemKey[] = [];
+  for (const bag of [...bagsOfType(forge.pki.oids.pkcs8ShroudedKeyBag), ...bagsOfType(forge.pki.oids.keyBag)]) {
+    // Likewise for keys: bag.asn1 is the decrypted PrivateKeyInfo of e.g. an EC key.
+    const text = bag.key
+      ? forge.pki.privateKeyToPem(bag.key)
+      : bag.asn1
+        ? forge.pki.privateKeyInfoToPem(bag.asn1)
+        : null;
+    if (!text) {
+      // Dropping a key silently would hand out a certificate without its key.
+      throw new TypeError(t('tools.ssl-cert-converter.text.unable-to-get-private-key'));
+    }
+    let parsed: PrivateKey | null = null;
+    try {
+      parsed = parsePrivateKey(text, 'pem');
+    } catch {}
+    keys.push({ text, parsed, encrypted: false, localKeyId: localKeyIdOf(bag) });
+  }
+
+  const entries = groupPemObjects(certificates, keys);
+  if (!entries.length) {
+    throw new TypeError(t('tools.ssl-cert-converter.text.unable-to-get-private-key'));
+  }
+  return entries;
 }
 
 const PEM_BLOCK = /-----BEGIN ([A-Z0-9 ]+)-----[\s\S]*?-----END \1-----/g;
@@ -180,35 +207,8 @@ function convertPemBundle(text: string, password: string): ConvertedCertificate[
     }
   }
 
-  const fingerprintOf = (key: PrivateKey) => key.toPublic().fingerprint('sha256').toString();
-  const groups = groupCertificatesAndKeys(certificates, keys, {
-    issued: (issuer, subject) => {
-      try {
-        return subject.parsed.isSignedBy(issuer.parsed);
-      } catch {
-        return false;
-      }
-    },
-    isSelfSigned: (certificate) => certificate.parsed.issuer.equals(certificate.parsed.subjects[0]),
-    keyBelongsTo: [
-      (key, certificate) =>
-        Boolean(key.parsed) &&
-        fingerprintOf(key.parsed!) === certificate.parsed.subjectKey.fingerprint('sha256').toString(),
-    ],
-  });
-  if (!groups.length) {
-    return null;
-  }
-
-  return groups.map(({ certificate, key, chain }) => ({
-    alias: '#default',
-    // A key that was decrypted is handed out decrypted, like the keys of a PKCS#12 store.
-    key: key ? (key.encrypted && key.parsed ? key.parsed.toString('pkcs8') : key.text) : null,
-    keyEncrypted: Boolean(key?.encrypted && !key.parsed),
-    der: certificate ? certificate.parsed.toBuffer('x509') : null,
-    pem: certificate ? certificate.text : null,
-    chain: chain.map((issuer) => issuer.text),
-  }));
+  const entries = groupPemObjects(certificates, keys);
+  return entries.length ? entries : null;
 }
 
 /** Whether binary input is in fact PEM text, e.g. an uploaded .pem or .crt file. */
@@ -284,15 +284,9 @@ export function convertCertificate(
 
   const pkcs12 = canParse(inputKeyOrCertificateValue, (value) => {
     return convertPKCS12ToPem(forge.util.createBuffer(value, 'raw'), password);
-  }) as Pkcs12Entry[] | null;
+  }) as ConvertedCertificate[] | null;
   if (pkcs12) {
-    return pkcs12.map((entry) => ({
-      alias: entry.commonName || '#default',
-      key: entry.pemKey,
-      der: canParse(entry.pemCertificate, (pemCert) => parseCertificate(pemCert, 'pem').toBuffer('x509')),
-      pem: entry.pemCertificate,
-      chain: entry.pemChain,
-    }));
+    return pkcs12;
   }
 
   const parsedJKS = canParse(inputKeyOrCertificateValue, (value) => {

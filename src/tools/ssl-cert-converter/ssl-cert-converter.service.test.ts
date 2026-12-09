@@ -1,6 +1,7 @@
 import { Buffer } from 'node:buffer';
 import { describe, expect, it } from 'vitest';
 import * as forge from 'node-forge';
+import { parseCertificate, parsePrivateKey } from 'sshpk';
 import { pemFiles, pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
 import {
   type ConvertedCertificate,
@@ -153,6 +154,18 @@ describe('PKCS#12 stores with several certificates', () => {
     expect(summarize(convert('caCertificatesOnly'))).toEqual([
       { title: 'Test Intermediate CA', keyMatches: null, chain: ['Test Root CA'] },
     ]);
+  });
+
+  it('reads a store with an EC key, which node-forge cannot read itself', () => {
+    const [entry, ...others] = convert('ecLeafWithChain');
+    expect(others).toEqual([]);
+    expect(getCommonName(entry.pem)).toBe('ec.example.com');
+    expect(entry.chain.map((certificate) => getCommonName(certificate))).toEqual(['Test Intermediate CA']);
+    const key = parsePrivateKey(entry.key!, 'pem');
+    expect(key.type).toBe('ecdsa');
+    expect(key.toPublic().fingerprint('sha256').toString()).toBe(
+      parseCertificate(entry.pem!, 'pem').subjectKey.fingerprint('sha256').toString(),
+    );
   });
 
   it('fails on a wrong password', () => {
