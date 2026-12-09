@@ -5091,6 +5091,9 @@ tools:
       status-content-unreadable: Could not read the content
       status-unreadable-hint: Check that it is a PEM, DER, JKS or PKCS#12 file, and enter the passphrase if the file is encrypted.
       status-entries-found: No certificate found | 1 certificate found | {count} certificates found
+      label-private-key: Private key
+      status-keys-found: 1 private key | {count} private keys
+      key-encrypted-hint: This key is encrypted. Enter its passphrase to decrypt it and match it with its certificate.
     text:
       unable-to-get-private-key: Unable to get private key.
   sip-auth:

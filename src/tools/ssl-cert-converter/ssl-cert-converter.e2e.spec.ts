@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { type Page, expect, test } from '@playwright/test';
-import { pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
+import { pemFiles, pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
 
 // Self-signed throwaway certificate (CN=it-tools-e2e), only used as test input.
 const certificatePem = `-----BEGIN CERTIFICATE-----
@@ -155,6 +155,57 @@ test.describe('Tool - SSL Certificate converter', () => {
     });
     await expect(page.getByTestId('status')).toContainText('File loaded: server.pem');
     await expect(passphrase).toBeVisible();
+  });
+
+  test('Treats an uploaded PEM bundle the same as pasted text', async ({ page }) => {
+    const bundle =
+      pemFiles.rootCertificate + pemFiles.leafKey + pemFiles.leafCertificate + pemFiles.intermediateCertificate;
+
+    const expectGrouped = async () => {
+      await expect(page.getByTestId('status')).toContainText('1 certificate found · 1 private key');
+      await expect(page.getByTestId('certificate-title')).toHaveText(['www.example.com']);
+      await expect(page.getByTestId('block-key-pem')).toHaveCount(1);
+      await expect(page.getByText('Chain (2 certificates)')).toBeVisible();
+    };
+
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'bundle.pem',
+      mimeType: 'application/x-pem-file',
+      buffer: Buffer.from(bundle),
+    });
+    await expectGrouped();
+
+    await page.getByText('Content', { exact: true }).click();
+    await page.getByPlaceholder('Your Certificate/Store...').fill(bundle);
+    await expectGrouped();
+  });
+
+  test('Offers a private key on its own for download', async ({ page }) => {
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'server.key',
+      mimeType: 'application/x-pem-file',
+      buffer: Buffer.from(pemFiles.leafKey),
+    });
+
+    await expect(page.getByTestId('status')).toContainText('1 private key');
+    await expect(page.getByTestId('certificate-title')).toHaveText('Private key');
+    expect(await downloadAs(page, 'key-pem', '.key')).toBe('server.key');
+  });
+
+  test('Explains an encrypted key until the passphrase is entered', async ({ page }) => {
+    await page.locator('input[type=file]').setInputFiles({
+      name: 'server.pem',
+      mimeType: 'application/x-pem-file',
+      buffer: Buffer.from(pemFiles.leafKeyEncrypted + pemFiles.leafCertificate),
+    });
+
+    await expect(page.getByTestId('certificate-title')).toHaveText(['Private key', 'www.example.com']);
+    await page.getByTestId('block-key-pem').getByText('Key (PEM)', { exact: true }).click();
+    await expect(page.getByTestId('summary-key-pem')).toContainText('This key is encrypted');
+
+    await page.getByPlaceholder('Passphrase (for encrypted certificate/store)...').fill(pkcs12Password);
+    await expect(page.getByTestId('certificate-title')).toHaveText(['www.example.com']);
+    await expect(page.getByTestId('block-key-pem')).toHaveCount(1);
   });
 
   test('Converts pasted content', async ({ page }) => {

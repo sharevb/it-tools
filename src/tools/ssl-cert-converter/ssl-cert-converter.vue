@@ -88,16 +88,19 @@ const status = computed(() => {
     title: file
       ? t('tools.ssl-cert-converter.texts.status-file-loaded', { file: source })
       : t('tools.ssl-cert-converter.texts.status-content-loaded'),
-    message: t('tools.ssl-cert-converter.texts.status-entries-found', { count }, count),
+    message: foundMessage(convertedCertificates.value ?? []),
   };
 });
 
-/** The passphrase field appears once the input turns out to need one, and then stays. */
+/**
+ * The passphrase field appears once the input turns out to need one, and then stays: when nothing could be read, or
+ * when a PEM key is encrypted (the certificate next to it can be read, so the status is not an error then).
+ */
 const showPassphrase = ref(false);
 watch(
-  () => status.value?.type === 'error',
-  (unreadable) => {
-    if (unreadable) {
+  () => status.value?.type === 'error' || Boolean(convertedCertificates.value?.some((entry) => entry.keyEncrypted)),
+  (needed) => {
+    if (needed) {
       showPassphrase.value = true;
     }
   },
@@ -118,8 +121,28 @@ interface OutputBlock {
   downloads: DownloadOption[];
 }
 
-/** Title of a converted entry: the certificate's CN, else its keystore alias, else the uploaded file name. */
+/** "2 certificates found · 1 private key": what the input turned out to contain. */
+function foundMessage(entries: ConvertedCertificate[]) {
+  const certificates = entries.filter((entry) => entry.pem).length;
+  const keys = entries.filter((entry) => entry.key).length;
+  const parts = [];
+  if (certificates || !keys) {
+    parts.push(t('tools.ssl-cert-converter.texts.status-entries-found', { count: certificates }, certificates));
+  }
+  if (keys) {
+    parts.push(t('tools.ssl-cert-converter.texts.status-keys-found', { count: keys }, keys));
+  }
+  return parts.join(' · ');
+}
+
+/**
+ * Title of a converted entry: the certificate's CN, else its keystore alias, else the uploaded file name.
+ * A private key without certificate is titled as such.
+ */
 function titleOf(cert: ConvertedCertificate) {
+  if (!cert.pem && cert.key) {
+    return t('tools.ssl-cert-converter.texts.label-private-key');
+  }
   const alias = cert.alias && cert.alias !== '#default' ? cert.alias : null;
   const fileName = inputType.value === 'file' ? uploadedFile.value?.name : null;
   return getCommonName(cert.pem) ?? alias ?? fileName ?? t('tools.ssl-cert-converter.texts.label-untitled-certificate');
@@ -159,6 +182,7 @@ function blocksOf(cert: ConvertedCertificate): OutputBlock[] {
     blocks.push({
       id: 'key-pem',
       label: t('tools.ssl-cert-converter.texts.label-key-pem'),
+      summary: cert.keyEncrypted ? t('tools.ssl-cert-converter.texts.key-encrypted-hint') : undefined,
       text: cert.key,
       downloads: [
         { extension: '.key', data: cert.key, mimeType: 'application/x-pem-file' },
@@ -184,13 +208,17 @@ function blocksOf(cert: ConvertedCertificate): OutputBlock[] {
   return blocks;
 }
 
+/** Downloads are named after the certificate; a key without certificate after the uploaded file. */
+function downloadBaseNameOf(cert: ConvertedCertificate, fileName: string | null | undefined) {
+  if (!cert.pem) {
+    return getDownloadBaseName(fileName ? '#default' : 'private-key', fileName);
+  }
+  return getDownloadBaseName(titleOf(cert), fileName);
+}
+
 function downloadBlock(cert: ConvertedCertificate, download: DownloadOption) {
   const fileName = inputType.value === 'file' ? uploadedFile.value?.name : null;
-  downloadFile(
-    download.data,
-    `${getDownloadBaseName(titleOf(cert), fileName)}${download.extension}`,
-    download.mimeType,
-  );
+  downloadFile(download.data, `${downloadBaseNameOf(cert, fileName)}${download.extension}`, download.mimeType);
 }
 
 function downloadMenuOf(block: OutputBlock) {

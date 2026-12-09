@@ -1,7 +1,7 @@
 import { Buffer } from 'node:buffer';
 import { describe, expect, it } from 'vitest';
 import * as forge from 'node-forge';
-import { pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
+import { pemFiles, pkcs12Password, pkcs12Stores } from './ssl-cert-converter.fixtures';
 import {
   type ConvertedCertificate,
   convertCertificate,
@@ -157,5 +157,71 @@ describe('PKCS#12 stores with several certificates', () => {
 
   it('fails on a wrong password', () => {
     expect(convertCertificates(Buffer.from(pkcs12Stores.leafWithChain, 'base64'), 'wrong')).toBeNull();
+  });
+});
+
+describe('PEM bundles', () => {
+  const { leafCertificate, intermediateCertificate, rootCertificate, leafKey, leafKeyEncrypted, ecCertificate, ecKey } =
+    pemFiles;
+  const chain = ['Test Intermediate CA', 'Test Root CA'];
+
+  const summarize = (entries: ConvertedCertificate[] | null) =>
+    entries?.map((entry) => ({
+      title: getCommonName(entry.pem),
+      key: entry.key,
+      keyEncrypted: entry.keyEncrypted ?? false,
+      chain: entry.chain.map((certificate) => getCommonName(certificate)),
+    }));
+
+  it('groups a fullchain file into the leaf with its chain', () => {
+    const fullchain = leafCertificate + intermediateCertificate + rootCertificate;
+    expect(summarize(convertCertificates(fullchain, ''))).toEqual([
+      { title: 'www.example.com', key: null, keyEncrypted: false, chain },
+    ]);
+  });
+
+  it('gives the same result for an uploaded file as for pasted text', () => {
+    const bundle = rootCertificate + leafKey + leafCertificate + intermediateCertificate;
+    const pasted = convertCertificates(bundle, '');
+    const uploaded = convertCertificates(Buffer.from(bundle, 'utf8'), '');
+    expect(summarize(uploaded)).toEqual(summarize(pasted));
+    expect(summarize(uploaded)).toEqual([{ title: 'www.example.com', key: leafKey, keyEncrypted: false, chain }]);
+  });
+
+  it('offers a private key on its own', () => {
+    expect(summarize(convertCertificates(leafKey, ''))).toEqual([
+      { title: null, key: leafKey, keyEncrypted: false, chain: [] },
+    ]);
+  });
+
+  it('pairs an encrypted key with its certificate once the passphrase is given, and hands it out decrypted', () => {
+    const [entry] = convertCertificates(leafKeyEncrypted + leafCertificate, pkcs12Password)!;
+    expect(getCommonName(entry.pem)).toBe('www.example.com');
+    expect(entry.key).toContain('-----BEGIN PRIVATE KEY-----');
+    expect(entry.keyEncrypted).toBe(false);
+  });
+
+  it('keeps an encrypted key it cannot read as an entry of its own', () => {
+    expect(summarize(convertCertificates(leafKeyEncrypted + leafCertificate, 'wrong'))).toEqual([
+      { title: null, key: leafKeyEncrypted, keyEncrypted: true, chain: [] },
+      { title: 'www.example.com', key: null, keyEncrypted: false, chain: [] },
+    ]);
+  });
+
+  it('reads EC certificates and keys', () => {
+    expect(summarize(convertCertificates(ecKey + ecCertificate + intermediateCertificate, ''))).toEqual([
+      { title: 'ec.example.com', key: ecKey, keyEncrypted: false, chain: ['Test Intermediate CA'] },
+    ]);
+  });
+
+  it('ignores text around the PEM blocks, like the Bag Attributes written by OpenSSL', () => {
+    const pem = formatsData.find(({ title }) => title === 'PEM')!;
+    const entries = convertCertificates(pem.input as string, pem.pass)!;
+    expect(entries.map((entry) => getCommonName(entry.pem))).toEqual([null, 'BadSSL Client Certificate']);
+    expect(entries[0].keyEncrypted).toBe(true);
+  });
+
+  it('returns null for text without certificates or keys', () => {
+    expect(convertCertificates('-----BEGIN CERTIFICATE-----\nnonsense\n-----END CERTIFICATE-----', '')).toBeNull();
   });
 });
