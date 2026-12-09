@@ -5121,6 +5121,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Frase segreta (per certificato/keystore cifrato)...
       label-key-pem: Chiave (PEM)
       label-certificate-pem: Certificato (PEM)
+      title-input: "Input"
+      tag-please-provide-an-input: "Fornisci dei dati di input."
+      status-file-loaded: "File caricato: {file}"
+      status-content-loaded: "Contenuto caricato"
+      status-file-unreadable: "Impossibile leggere {file}"
+      status-content-unreadable: "Impossibile leggere il contenuto"
+      status-unreadable-hint: "Verifica che il file sia in formato PEM, DER, JKS o PKCS#12 e inserisci la passphrase se è crittografato."
+      status-entries-found: "Nessun certificato trovato | 1 certificato trovato | {count} certificati trovati"
+      label-chain: "Catena di certificati (1 certificato) | Catena di certificati ({count} certificati)"
+      label-untitled-certificate: "Certificato"
     text:
       unable-to-get-private-key: Impossibile ottenere la chiave privata.
   sip-auth:

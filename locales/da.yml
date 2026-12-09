@@ -5507,6 +5507,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Adgangskode (til krypteret certifikat/lager)...
       label-key-pem: Nøgle (PEM)
       label-certificate-pem: Certifikat (PEM)
+      title-input: "Input"
+      tag-please-provide-an-input: "Angiv venligst et input."
+      status-file-loaded: "Fil indlæst: {file}"
+      status-content-loaded: "Indhold indlæst"
+      status-file-unreadable: "Kunne ikke læse {file}"
+      status-content-unreadable: "Kunne ikke læse indholdet"
+      status-unreadable-hint: "Kontrollér, at filen er i PEM-, DER-, JKS- eller PKCS#12-format, og indtast adgangsfrasen, hvis filen er krypteret."
+      status-entries-found: "Ingen certifikater fundet | 1 certifikat fundet | {count} certifikater fundet"
+      label-chain: "Certifikatkæde (1 certifikat) | Certifikatkæde ({count} certifikater)"
+      label-untitled-certificate: "Certifikat"
     text:
       unable-to-get-private-key: Kunne ikke hente den private nøgle.
   sip-auth:

@@ -5550,6 +5550,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Mật khẩu (cho chứng chỉ/lưu trữ được mã hóa)...
       label-key-pem: Chìa khóa (PEM)
       label-certificate-pem: Chứng chỉ (PEM)
+      title-input: "Dữ liệu đầu vào"
+      tag-please-provide-an-input: "Vui lòng cung cấp dữ liệu đầu vào."
+      status-file-loaded: "Đã tải tệp: {file}"
+      status-content-loaded: "Đã tải nội dung"
+      status-file-unreadable: "Không thể đọc {file}"
+      status-content-unreadable: "Không thể đọc nội dung"
+      status-unreadable-hint: "Kiểm tra xem tệp có định dạng PEM, DER, JKS hoặc PKCS#12 hay không và nhập cụm mật khẩu nếu tệp được mã hóa."
+      status-entries-found: "Không tìm thấy chứng chỉ nào | Tìm thấy 1 chứng chỉ | Tìm thấy {count} chứng chỉ"
+      label-chain: "Chuỗi chứng chỉ (1 chứng chỉ) | Chuỗi chứng chỉ ({count} chứng chỉ)"
+      label-untitled-certificate: "Chứng chỉ"
     text:
       unable-to-get-private-key: Không thể lấy được khóa riêng.
   sip-auth:

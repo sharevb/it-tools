@@ -4760,6 +4760,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Парольна фраза (для зашифрованого сертифіката/сховища)...
       label-key-pem: Ключ (PEM)
       label-certificate-pem: Сертифікат (PEM)
+      title-input: "Вхідні дані"
+      tag-please-provide-an-input: "Будь ласка, надайте вхідні дані."
+      status-file-loaded: "Файл завантажено: {file}"
+      status-content-loaded: "Вміст завантажено"
+      status-file-unreadable: "Не вдалося прочитати файл {file}"
+      status-content-unreadable: "Не вдалося прочитати вміст"
+      status-unreadable-hint: "Переконайтеся, що файл має формат PEM, DER, JKS або PKCS#12, і введіть парольну фразу, якщо файл зашифровано."
+      status-entries-found: "Сертифікатів не знайдено | Знайдено 1 сертифікат | Знайдено сертифікатів: {count}"
+      label-chain: "Ланцюжок сертифікатів (1 сертифікат) | Ланцюжок сертифікатів (кількість сертифікатів: {count})"
+      label-untitled-certificate: "Сертифікат"
     text:
       unable-to-get-private-key: Не вдалося отримати закритий ключ.
   stacktrace-prettier:

@@ -5190,6 +5190,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Φράση πρόσβασης (για κρυπτογραφημένο πιστοποιητικό/αποθήκευση)...
       label-key-pem: Κλειδί (PEM)
       label-certificate-pem: Πιστοποιητικό (PEM)
+      title-input: "Είσοδος"
+      tag-please-provide-an-input: "Παρακαλώ εισαγάγετε δεδομένα."
+      status-file-loaded: "Το αρχείο φορτώθηκε: {file}"
+      status-content-loaded: "Το περιεχόμενο φορτώθηκε"
+      status-file-unreadable: "Δεν ήταν δυνατή η ανάγνωση του αρχείου {file}"
+      status-content-unreadable: "Δεν ήταν δυνατή η ανάγνωση του περιεχομένου"
+      status-unreadable-hint: "Βεβαιωθείτε ότι το αρχείο είναι σε μορφή PEM, DER, JKS ή PKCS#12 και εισαγάγετε τη φράση πρόσβασης αν είναι κρυπτογραφημένο."
+      status-entries-found: "Δεν βρέθηκε κανένα πιστοποιητικό | Βρέθηκε 1 πιστοποιητικό | Βρέθηκαν {count} πιστοποιητικά"
+      label-chain: "Αλυσίδα πιστοποιητικών (1 πιστοποιητικό) | Αλυσίδα πιστοποιητικών ({count} πιστοποιητικά)"
+      label-untitled-certificate: "Πιστοποιητικό"
     text:
       unable-to-get-private-key: Δεν είναι δυνατή η λήψη ιδιωτικού κλειδιού.
   sip-auth:

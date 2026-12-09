@@ -4878,6 +4878,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: 密码短语（用于加密的证书/密钥库）...
       label-key-pem: 密钥（PEM）
       label-certificate-pem: 证书（PEM）
+      title-input: "输入"
+      tag-please-provide-an-input: "请提供输入内容。"
+      status-file-loaded: "文件已加载：{file}"
+      status-content-loaded: "内容已加载"
+      status-file-unreadable: "无法读取 {file}"
+      status-content-unreadable: "无法读取内容"
+      status-unreadable-hint: "请确认文件为 PEM、DER、JKS 或 PKCS#12 格式。如果文件已加密，请输入口令。"
+      status-entries-found: "未找到证书 | 找到 1 个证书 | 找到 {count} 个证书"
+      label-chain: "证书链（1 个证书） | 证书链（{count} 个证书）"
+      label-untitled-certificate: "证书"
     text:
       unable-to-get-private-key: 无法获取私钥。
   sip-auth:

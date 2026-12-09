@@ -5130,6 +5130,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Frasa sandi (untuk sertifikat/penyimpanan terenkripsi)...
       label-key-pem: Kunci (PEM)
       label-certificate-pem: Sertifikat (PEM)
+      title-input: "Masukan"
+      tag-please-provide-an-input: "Harap berikan masukan."
+      status-file-loaded: "File dimuat: {file}"
+      status-content-loaded: "Konten dimuat"
+      status-file-unreadable: "Tidak dapat membaca {file}"
+      status-content-unreadable: "Tidak dapat membaca konten"
+      status-unreadable-hint: "Pastikan file berformat PEM, DER, JKS, atau PKCS#12, lalu masukkan frasa sandi jika file terenkripsi."
+      status-entries-found: "Tidak ada sertifikat yang ditemukan | 1 sertifikat ditemukan | {count} sertifikat ditemukan"
+      label-chain: "Rantai sertifikat (1 sertifikat) | Rantai sertifikat ({count} sertifikat)"
+      label-untitled-certificate: "Sertifikat"
     text:
       unable-to-get-private-key: Tidak dapat memperoleh kunci pribadi.
   sip-auth:

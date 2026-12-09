@@ -5557,6 +5557,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Passordfrase (for kryptert sertifikat/lagring)...
       label-key-pem: Nøkkel (PEM)
       label-certificate-pem: Sertifikat (PEM)
+      title-input: "Inndata"
+      tag-please-provide-an-input: "Vennligst oppgi inndata."
+      status-file-loaded: "Fil lastet inn: {file}"
+      status-content-loaded: "Innhold lastet inn"
+      status-file-unreadable: "Kunne ikke lese {file}"
+      status-content-unreadable: "Kunne ikke lese innholdet"
+      status-unreadable-hint: "Kontroller at filen er i PEM-, DER-, JKS- eller PKCS#12-format, og skriv inn passfrasen hvis filen er kryptert."
+      status-entries-found: "Ingen sertifikater funnet | 1 sertifikat funnet | {count} sertifikater funnet"
+      label-chain: "Sertifikatkjede (1 sertifikat) | Sertifikatkjede ({count} sertifikater)"
+      label-untitled-certificate: "Sertifikat"
     text:
       unable-to-get-private-key: Klarte ikke å hente privatnøkkel.
   sip-auth:

@@ -4856,6 +4856,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: 密碼短語（用於加密的證書/金鑰庫）...
       label-key-pem: 金鑰（PEM）
       label-certificate-pem: 證書（PEM）
+      title-input: "輸入"
+      tag-please-provide-an-input: "請提供輸入內容。"
+      status-file-loaded: "檔案已載入：{file}"
+      status-content-loaded: "內容已載入"
+      status-file-unreadable: "無法讀取 {file}"
+      status-content-unreadable: "無法讀取內容"
+      status-unreadable-hint: "請確認檔案為 PEM、DER、JKS 或 PKCS#12 格式。如果檔案已加密，請輸入通行片語。"
+      status-entries-found: "未找到憑證 | 找到 1 張憑證 | 找到 {count} 張憑證"
+      label-chain: "憑證鏈（1 張憑證） | 憑證鏈（{count} 張憑證）"
+      label-untitled-certificate: "憑證"
     text:
       unable-to-get-private-key: 無法獲取私鑰。
   sip-auth:

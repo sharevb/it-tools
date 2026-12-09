@@ -5145,6 +5145,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: पासफ़्रेज़ (एनक्रिप्टेड प्रमाणपत्र/भंडारण के लिए)...
       label-key-pem: कुंजी (पीईएम)
       label-certificate-pem: प्रमाणपत्र (पीईएम)
+      title-input: "इनपुट"
+      tag-please-provide-an-input: "कृपया इनपुट प्रदान करें।"
+      status-file-loaded: "फ़ाइल लोड हो गई: {file}"
+      status-content-loaded: "सामग्री लोड हो गई"
+      status-file-unreadable: "{file} को पढ़ा नहीं जा सका"
+      status-content-unreadable: "सामग्री को पढ़ा नहीं जा सका"
+      status-unreadable-hint: "जाँचें कि फ़ाइल PEM, DER, JKS या PKCS#12 प्रारूप में है। यदि फ़ाइल एन्क्रिप्टेड है, तो पासफ़्रेज़ दर्ज करें।"
+      status-entries-found: "कोई प्रमाणपत्र नहीं मिला | 1 प्रमाणपत्र मिला | {count} प्रमाणपत्र मिले"
+      label-chain: "प्रमाणपत्र शृंखला (1 प्रमाणपत्र) | प्रमाणपत्र शृंखला ({count} प्रमाणपत्र)"
+      label-untitled-certificate: "प्रमाणपत्र"
     text:
       unable-to-get-private-key: निजी कुंजी प्राप्त करने में असमर्थ।
   sip-auth:

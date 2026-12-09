@@ -5082,6 +5082,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Hasło (do szyfrowanego certyfikatu/magazynu)...
       label-key-pem: Klucz (PEM)
       label-certificate-pem: Certyfikat (PEM)
+      title-input: "Dane wejściowe"
+      tag-please-provide-an-input: "Wprowadź dane wejściowe."
+      status-file-loaded: "Wczytano plik: {file}"
+      status-content-loaded: "Wczytano zawartość"
+      status-file-unreadable: "Nie można odczytać pliku {file}"
+      status-content-unreadable: "Nie można odczytać zawartości"
+      status-unreadable-hint: "Sprawdź, czy plik jest w formacie PEM, DER, JKS lub PKCS#12, i wprowadź hasło, jeśli plik jest zaszyfrowany."
+      status-entries-found: "Nie znaleziono żadnego certyfikatu | Znaleziono 1 certyfikat | Znaleziono certyfikaty: {count}"
+      label-chain: "Łańcuch certyfikatów (1 certyfikat) | Łańcuch certyfikatów (liczba certyfikatów: {count})"
+      label-untitled-certificate: "Certyfikat"
     text:
       unable-to-get-private-key: Nie można uzyskać klucza prywatnego.
   sip-auth:

@@ -4756,6 +4756,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Frása faire (le haghaidh teastas/stórais chriptithe)...
       label-key-pem: Eochair (PEM)
       label-certificate-pem: Teastas (PEM)
+      title-input: "Ionchur"
+      tag-please-provide-an-input: "Cuir sonraí ionchuir ar fáil."
+      status-file-loaded: "Comhad lódáilte: {file}"
+      status-content-loaded: "Ábhar lódáilte"
+      status-file-unreadable: "Níorbh fhéidir {file} a léamh"
+      status-content-unreadable: "Níorbh fhéidir an t-ábhar a léamh"
+      status-unreadable-hint: "Seiceáil gur comhad PEM, DER, JKS nó PKCS#12 é, agus cuir isteach an frása faire má tá an comhad criptithe."
+      status-entries-found: "Níor aimsíodh aon teastas | Aimsíodh 1 teastas | Aimsíodh {count} teastas"
+      label-chain: "Slabhra teastas (1 teastas) | Slabhra teastas ({count} teastas)"
+      label-untitled-certificate: "Teastas"
     text:
       unable-to-get-private-key: Ní féidir eochair phríobháideach a fháil.
   stacktrace-prettier:

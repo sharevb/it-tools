@@ -5318,6 +5318,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: Parola (şifrelenmiş sertifika/depolama için)...
       label-key-pem: Anahtar (PEM)
       label-certificate-pem: Sertifika (PEM)
+      title-input: "Girdi"
+      tag-please-provide-an-input: "Lütfen bir girdi sağlayın."
+      status-file-loaded: "Dosya yüklendi: {file}"
+      status-content-loaded: "İçerik yüklendi"
+      status-file-unreadable: "{file} okunamadı"
+      status-content-unreadable: "İçerik okunamadı"
+      status-unreadable-hint: "Dosyanın PEM, DER, JKS veya PKCS#12 biçiminde olduğunu kontrol edin ve dosya şifrelenmişse parola girin."
+      status-entries-found: "Sertifika bulunamadı | 1 sertifika bulundu | {count} sertifika bulundu"
+      label-chain: "Sertifika zinciri (1 sertifika) | Sertifika zinciri ({count} sertifika)"
+      label-untitled-certificate: "Sertifika"
     text:
       unable-to-get-private-key: Özel anahtar alınamıyor.
   sip-auth:

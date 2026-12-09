@@ -5523,6 +5523,16 @@ tools:
       placeholder-passphrase-for-encrypted-certificate-store: عبارة المرور (للشهادة/المخزن المشفر)...
       label-key-pem: المفتاح (PEM)
       label-certificate-pem: شهادة (PEM)
+      title-input: "الإدخال"
+      tag-please-provide-an-input: "يرجى توفير بيانات الإدخال."
+      status-file-loaded: "تم تحميل الملف: {file}"
+      status-content-loaded: "تم تحميل المحتوى"
+      status-file-unreadable: "تعذرت قراءة الملف {file}"
+      status-content-unreadable: "تعذرت قراءة المحتوى"
+      status-unreadable-hint: "تحقق من أن الملف بتنسيق PEM أو DER أو JKS أو PKCS#12، وأدخل عبارة المرور إذا كان الملف مشفرًا."
+      status-entries-found: "لم يتم العثور على أي شهادة | تم العثور على شهادة واحدة | عدد الشهادات التي تم العثور عليها: {count}"
+      label-chain: "سلسلة الشهادات (شهادة واحدة) | سلسلة الشهادات (عدد الشهادات: {count})"
+      label-untitled-certificate: "شهادة"
     text:
       unable-to-get-private-key: غير قادر على الحصول على المفتاح الخاص.
   sharepoint-decoder:
