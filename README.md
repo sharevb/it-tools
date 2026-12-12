@@ -112,7 +112,13 @@ After=network-online.target
 AutoUpdate=registry
 Image=ghcr.io/sharevb/it-tools:latest
 PublishPort=8080:8080
-Label=io.containers.autoupdate=registry
+
+# Health monitoring
+HealthCmd=CMD nc -z 127.0.0.1 8080
+HealthInterval=30s
+HealthTimeout=15s
+HealthRetries=5
+HealthStartPeriod=15s
 
 [Install]
 WantedBy=multi-user.target default.target
