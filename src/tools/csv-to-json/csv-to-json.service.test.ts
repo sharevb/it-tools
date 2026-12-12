@@ -75,6 +75,22 @@ describe('csv-to-json service', () => {
       expect(convertCsvToArray(csv)).toEqual([{ a: 'hello, world', b: '2' }]);
     });
 
+    it.each([false, true])('decodes doubled quotes inside quoted fields with typed values %s', (typedValues) => {
+      const csv = 'a,b\n"hello ""world"", again",2';
+
+      expect(convertCsvToArray(csv, typedValues)).toEqual([{ a: 'hello "world", again', b: typedValues ? 2 : '2' }]);
+    });
+
+    it('decodes a quoted field containing only an escaped quote', () => {
+      expect(convertCsvToArray('a,b\n"""",2')).toEqual([{ a: '"', b: '2' }]);
+    });
+
+    it('preserves consecutive backslash-escaped quotes in quoted fields', () => {
+      const csv = 'a,b\n' + String.raw`"hello \"\"world\"\", again",2`;
+
+      expect(convertCsvToArray(csv)).toEqual([{ a: 'hello ""world"", again', b: '2' }]);
+    });
+
     it('when a value contains an escaped double quote, the escape character is removed', () => {
       const csv = 'a,b\nhello \\"world\\",2';
 
