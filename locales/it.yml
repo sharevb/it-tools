@@ -5112,19 +5112,26 @@ tools:
     texts:
       label-file: File
       label-content: Contenuto
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Trascina un file PEM, DER, JKS o PKCS#12 qui, oppure clicca per
-        selezionare un file
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Trascina un file PEM, DER, JKS o PKCS#12 qui"
       label-paste-your-certificate-store: "Incolla il tuo Certificato/Keystore:"
       placeholder-your-certificate-store: Il tuo Certificato/Keystore...
       label-passphrase-for-encrypted-certificate-store: "Frase segreta (per certificato/keystore cifrato):"
       placeholder-passphrase-for-encrypted-certificate-store: Frase segreta (per certificato/keystore cifrato)...
       label-key-pem: Chiave (PEM)
       label-certificate-pem: Certificato (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Fornisci un input o inserisci la password corretta!
-      tag-download-der: Scarica DER
-      tag-download-pem: Scarica PEM
-      tag-download-key-pem: Scarica chiave (PEM)
+      title-input: "Input"
+      tag-please-provide-an-input: "Fornisci dei dati di input."
+      status-file-loaded: "File caricato: {file}"
+      status-content-loaded: "Contenuto caricato"
+      status-file-unreadable: "Impossibile leggere {file}"
+      status-content-unreadable: "Impossibile leggere il contenuto"
+      status-unreadable-hint: "Verifica che il file sia in formato PEM, DER, JKS o PKCS#12 e inserisci la passphrase se è crittografato."
+      status-entries-found: "Nessun certificato trovato | 1 certificato trovato | {count} certificati trovati"
+      label-chain: "Catena di certificati (1 certificato) | Catena di certificati ({count} certificati)"
+      label-untitled-certificate: "Certificato"
+      label-private-key: "Chiave privata"
+      status-keys-found: "1 chiave privata | {count} chiavi private"
+      key-encrypted-hint: "Questa chiave è crittografata. Inserisci la relativa passphrase per decrittografarla e associarla al certificato corrispondente."
     text:
       unable-to-get-private-key: Impossibile ottenere la chiave privata.
   sip-auth:

@@ -5781,20 +5781,26 @@ tools:
     texts:
       label-file: Datei
       label-content: Inhalt
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Ziehen Sie eine PEM-, DER-, JKS- oder PKCS#12-Datei hierher oder klicken
-        Sie, um eine Datei auszuwählen
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Ziehen Sie eine PEM-, DER-, JKS- oder PKCS#12-Datei hierher"
       label-paste-your-certificate-store: "Fügen Sie Ihr Zertifikat/Ihren Speicher ein:"
       placeholder-your-certificate-store: Ihr Zertifikat/Shop...
       label-passphrase-for-encrypted-certificate-store: "Passphrase (für verschlüsseltes Zertifikat/Speicher):"
       placeholder-passphrase-for-encrypted-certificate-store: Passphrase (für verschlüsseltes Zertifikat/Speicher) …
       label-key-pem: Schlüssel (PEM)
       label-certificate-pem: Zertifikat (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Bitte geben Sie eine
-        Eingabe ein oder geben Sie das richtige Passwort ein!
-      tag-download-der: Download DER
-      tag-download-pem: PEM herunterladen
-      tag-download-key-pem: Download-Schlüssel (PEM)
+      title-input: "Eingabe"
+      tag-please-provide-an-input: "Bitte geben Sie Daten ein."
+      status-file-loaded: "Datei geladen: {file}"
+      status-content-loaded: "Inhalt geladen"
+      status-file-unreadable: "{file} konnte nicht gelesen werden"
+      status-content-unreadable: "Der Inhalt konnte nicht gelesen werden"
+      status-unreadable-hint: "Prüfen Sie, ob es sich um eine PEM-, DER-, JKS- oder PKCS#12-Datei handelt, und geben Sie die Passphrase ein, falls die Datei verschlüsselt ist."
+      status-entries-found: "Kein Zertifikat gefunden | 1 Zertifikat gefunden | {count} Zertifikate gefunden"
+      label-chain: "Zertifikatskette (1 Zertifikat) | Zertifikatskette ({count} Zertifikate)"
+      label-untitled-certificate: "Zertifikat"
+      label-private-key: "Privater Schlüssel"
+      status-keys-found: "1 privater Schlüssel | {count} private Schlüssel"
+      key-encrypted-hint: "Dieser Schlüssel ist verschlüsselt. Geben Sie die zugehörige Passphrase ein, um ihn zu entschlüsseln und dem passenden Zertifikat zuzuordnen."
     text:
       unable-to-get-private-key: Der private Schlüssel konnte nicht abgerufen werden.
   sip-auth:

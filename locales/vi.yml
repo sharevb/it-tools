@@ -5543,17 +5543,26 @@ tools:
     texts:
       label-file: Tài liệu
       label-content: Nội dung
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file: Kéo và thả tệp PEM, DER, JKS hoặc PKCS#12 vào đây hoặc nhấp để chọn tệp
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Kéo và thả tệp PEM, DER, JKS hoặc PKCS#12 vào đây"
       label-paste-your-certificate-store: "Dán Chứng chỉ/Cửa hàng của bạn:"
       placeholder-your-certificate-store: Giấy chứng nhận/Cửa hàng của bạn...
       label-passphrase-for-encrypted-certificate-store: "Mật khẩu (cho chứng chỉ/lưu trữ được mã hóa):"
       placeholder-passphrase-for-encrypted-certificate-store: Mật khẩu (cho chứng chỉ/lưu trữ được mã hóa)...
       label-key-pem: Chìa khóa (PEM)
       label-certificate-pem: Chứng chỉ (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Vui lòng cung cấp thông tin đầu vào hoặc nhập mật khẩu hợp lệ!
-      tag-download-der: Tải xuống THE
-      tag-download-pem: Tải xuống PEM
-      tag-download-key-pem: Tải xuống Khóa (PEM)
+      title-input: "Dữ liệu đầu vào"
+      tag-please-provide-an-input: "Vui lòng cung cấp dữ liệu đầu vào."
+      status-file-loaded: "Đã tải tệp: {file}"
+      status-content-loaded: "Đã tải nội dung"
+      status-file-unreadable: "Không thể đọc {file}"
+      status-content-unreadable: "Không thể đọc nội dung"
+      status-unreadable-hint: "Kiểm tra xem tệp có định dạng PEM, DER, JKS hoặc PKCS#12 hay không và nhập cụm mật khẩu nếu tệp được mã hóa."
+      status-entries-found: "Không tìm thấy chứng chỉ nào | Tìm thấy 1 chứng chỉ | Tìm thấy {count} chứng chỉ"
+      label-chain: "Chuỗi chứng chỉ (1 chứng chỉ) | Chuỗi chứng chỉ ({count} chứng chỉ)"
+      label-untitled-certificate: "Chứng chỉ"
+      label-private-key: "Khóa riêng tư"
+      status-keys-found: "1 khóa riêng tư | {count} khóa riêng tư"
+      key-encrypted-hint: "Khóa này đã được mã hóa. Nhập cụm mật khẩu của khóa để giải mã và ghép khóa với chứng chỉ tương ứng."
     text:
       unable-to-get-private-key: Không thể lấy được khóa riêng.
   sip-auth:

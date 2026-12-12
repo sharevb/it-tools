@@ -5060,19 +5060,26 @@ tools:
     texts:
       label-file: Arquivo
       label-content: Contente
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Arraste e solte um arquivo PEM, DER, JKS ou PKCS#12 aqui ou clique para
-        selecionar um arquivo
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Arraste e largue um ficheiro PEM, DER, JKS ou PKCS#12 aqui"
       label-paste-your-certificate-store: "Cole seu Certificado/Loja:"
       placeholder-your-certificate-store: Seu Certificado/Loja...
       label-passphrase-for-encrypted-certificate-store: "Senha (para certificado/armazenamento criptografado):"
       placeholder-passphrase-for-encrypted-certificate-store: Senha (para certificado/armazenamento criptografado)...
       label-key-pem: Chave (PEM)
       label-certificate-pem: Certificado (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Por favor, forneça uma entrada ou insira uma senha correta!
-      tag-download-der: Baixar O
-      tag-download-pem: Baixar PEM
-      tag-download-key-pem: Chave de download (PEM)
+      title-input: "Entrada"
+      tag-please-provide-an-input: "Forneça dados de entrada."
+      status-file-loaded: "Ficheiro carregado: {file}"
+      status-content-loaded: "Conteúdo carregado"
+      status-file-unreadable: "Não foi possível ler {file}"
+      status-content-unreadable: "Não foi possível ler o conteúdo"
+      status-unreadable-hint: "Verifique se o ficheiro está no formato PEM, DER, JKS ou PKCS#12 e introduza a frase-passe se estiver cifrado."
+      status-entries-found: "Nenhum certificado encontrado | 1 certificado encontrado | {count} certificados encontrados"
+      label-chain: "Cadeia de certificados (1 certificado) | Cadeia de certificados ({count} certificados)"
+      label-untitled-certificate: "Certificado"
+      label-private-key: "Chave privada"
+      status-keys-found: "1 chave privada | {count} chaves privadas"
+      key-encrypted-hint: "Esta chave está cifrada. Introduza a respetiva frase-passe para a decifrar e associar ao certificado correspondente."
     text:
       unable-to-get-private-key: Não foi possível obter a chave privada.
   sip-auth:

@@ -5565,19 +5565,26 @@ tools:
     texts:
       label-file: Bestand
       label-content: Inhoud
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Sleep hier een PEM-, DER-, JKS- of PKCS#12-bestand naartoe of klik om
-        een bestand te selecteren
+      title-input: Invoer
+      tag-please-provide-an-input: Geef een invoer op.
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Sleep hier een PEM-, DER-, JKS- of PKCS#12-bestand naartoe"
       label-paste-your-certificate-store: "Plak uw certificaat/winkel:"
       placeholder-your-certificate-store: Uw certificaat/winkel...
       label-passphrase-for-encrypted-certificate-store: "Wachtwoordzin (voor gecodeerd certificaat/opslag):"
       placeholder-passphrase-for-encrypted-certificate-store: Wachtwoordzin (voor gecodeerd certificaat/opslag)...
       label-key-pem: Sleutel (PEM)
+      label-chain: Keten (1 certificaat) | Keten ({count} certificaten)
       label-certificate-pem: Certificaat (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Geef een invoer of voer een goed wachtwoord in!
-      tag-download-der: Downloaden DE
-      tag-download-pem: PEM downloaden
-      tag-download-key-pem: Downloadsleutel (PEM)
+      label-untitled-certificate: Certificaat
+      status-file-loaded: "Bestand geladen: {file}"
+      status-content-loaded: Inhoud geladen
+      status-file-unreadable: "Kan {file} niet lezen"
+      status-content-unreadable: Kan de inhoud niet lezen
+      status-unreadable-hint: Controleer of het een PEM-, DER-, JKS- of PKCS#12-bestand is en vul de wachtwoordzin in als het bestand versleuteld is.
+      status-entries-found: Geen certificaat gevonden | 1 certificaat gevonden | {count} certificaten gevonden
+      label-private-key: Privésleutel
+      status-keys-found: 1 privésleutel | {count} privésleutels
+      key-encrypted-hint: Deze sleutel is versleuteld. Vul de wachtwoordzin in om hem te ontsleutelen en aan zijn certificaat te koppelen.
     text:
       unable-to-get-private-key: Kan de privésleutel niet verkrijgen.
   sip-auth:
