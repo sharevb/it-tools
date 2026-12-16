@@ -4849,17 +4849,26 @@ tools:
     texts:
       label-file: 檔案
       label-content: 內容
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file: 拖放 PEM、DER、JKS 或 PKCS#12 檔案至此，或點選選擇檔案
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "拖放 PEM、DER、JKS 或 PKCS#12 檔案至此"
       label-paste-your-certificate-store: 貼上您的證書/金鑰庫：
       placeholder-your-certificate-store: 您的證書/金鑰庫...
       label-passphrase-for-encrypted-certificate-store: 密碼短語（用於加密的證書/金鑰庫）：
       placeholder-passphrase-for-encrypted-certificate-store: 密碼短語（用於加密的證書/金鑰庫）...
       label-key-pem: 金鑰（PEM）
       label-certificate-pem: 證書（PEM）
-      tag-please-provide-an-input-or-enter-the-good-password: 請提供輸入或輸入正確的密碼短語！
-      tag-download-der: 下載 DER
-      tag-download-pem: 下載 PEM
-      tag-download-key-pem: 下載金鑰（PEM）
+      title-input: "輸入"
+      tag-please-provide-an-input: "請提供輸入內容。"
+      status-file-loaded: "檔案已載入：{file}"
+      status-content-loaded: "內容已載入"
+      status-file-unreadable: "無法讀取 {file}"
+      status-content-unreadable: "無法讀取內容"
+      status-unreadable-hint: "請確認檔案為 PEM、DER、JKS 或 PKCS#12 格式。如果檔案已加密，請輸入通行片語。"
+      status-entries-found: "未找到憑證 | 找到 1 張憑證 | 找到 {count} 張憑證"
+      label-chain: "憑證鏈（1 張憑證） | 憑證鏈（{count} 張憑證）"
+      label-untitled-certificate: "憑證"
+      label-private-key: "私密金鑰"
+      status-keys-found: "1 把私密金鑰 | {count} 把私密金鑰"
+      key-encrypted-hint: "此私密金鑰已加密。請輸入其通行片語以解密，並將其與對應的憑證配對。"
     text:
       unable-to-get-private-key: 無法獲取私鑰。
   sip-auth:

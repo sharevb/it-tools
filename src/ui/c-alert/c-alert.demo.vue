@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-const variants = ['warning', 'error'] as const;
+const variants = ['warning', 'error', 'success'] as const;
 </script>
 
 <template>
