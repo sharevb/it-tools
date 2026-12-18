@@ -23,7 +23,15 @@ export async function fetchSchemaCatalog(catalogUrl: string): Promise<SchemaStor
   if (!catalogUrl) {
     return [];
   }
-  const catalog = await fetch(catalogUrl);
-  const catalogJson: { $schemaUrl: string; schemas: SchemaStore[]; version: number } = await catalog.json();
-  return catalogJson.schemas;
+  try {
+    const catalog = await fetch(catalogUrl);
+    if (!catalog.ok) {
+      return [];
+    }
+    const catalogJson: { $schemaUrl: string; schemas: SchemaStore[]; version: number } = await catalog.json();
+    return catalogJson.schemas ?? [];
+  }
+  catch {
+    return [];
+  }
 }

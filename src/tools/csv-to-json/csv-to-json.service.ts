@@ -19,10 +19,12 @@ function deserializeValue(value: string, tryParseValues: boolean): unknown {
     return undefined;
   }
 
-  const valueAsString = value.replace(/\\n/g, '\n').replace(/\\r/g, '\r').replace(/\\"/g, '"');
+  const isQuoted = value.startsWith('"') && value.endsWith('"');
+  const unquotedValue = isQuoted ? value.slice(1, -1).replace(/""/g, '"') : value;
+  const valueAsString = unquotedValue.replace(/\\n/g, '\n').replace(/\\r/g, '\r').replace(/\\"/g, '"');
 
-  if (valueAsString.startsWith('"') && valueAsString.endsWith('"')) {
-    return valueAsString.slice(1, -1);
+  if (isQuoted) {
+    return valueAsString;
   }
 
   if (!tryParseValues) {

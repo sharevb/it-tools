@@ -23,6 +23,14 @@ describe('list-converter', () => {
       expect(convert(input, options)).toEqual('"1", "2", "3", "4"');
     });
 
+    it('should compare trimmed items when removing duplicates', () => {
+      const input = 'apple\n apple';
+      const options: ConvertOptions = { itemsSeparator: ', ', removeDuplicates: true };
+
+      expect(convert(input, { ...options, trimItems: false })).toEqual('apple,  apple');
+      expect(convert(input, { ...options, trimItems: true })).toEqual('apple');
+    });
+
     it('should return an empty value for an empty input', () => {
       const options: ConvertOptions = {
         itemsSeparator: ', ',

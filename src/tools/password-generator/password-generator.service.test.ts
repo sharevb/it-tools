@@ -1,44 +1,58 @@
-import { describe, expect, it } from 'vitest';
-import { generatePassword } from './password-generator.service';
+import { describe, expect, it, vi } from 'vitest';
+import { createPassword } from './password-generator.service';
 
-describe('generatePassword', () => {
-  const defaultOptions = {
-    length: 12,
-    withLowercase: true,
-    withUppercase: true,
-    withNumbers: true,
-    withSymbols: true,
-  };
+describe('password-generator', () => {
+  it('uses the browser cryptographic random source', () => {
+    const spy = vi.spyOn(Math, 'random');
+    createPassword({ length: 64 });
+    expect(spy).not.toHaveBeenCalled();
+    spy.mockRestore();
+  });
 
-  it('generates a password with every enabled character type', () => {
-    const password = generatePassword(defaultOptions);
+  it('generates a password of the requested length', () => {
+    expect(createPassword({ length: 64 })).toHaveLength(64);
+  });
 
-    expect(password).toHaveLength(12);
-    expect(password).toMatch(/[a-z]/);
+  it('includes every selected character type', () => {
+    const password = createPassword({ length: 64, excludeSimilar: false });
+
     expect(password).toMatch(/[A-Z]/);
+    expect(password).toMatch(/[a-z]/);
     expect(password).toMatch(/[0-9]/);
-    expect(password).toMatch(/[!@#$%^&*()\-_=+\[\]{};:,.?/]/);
+    expect(password).toMatch(/[!@#$%^&*()\-_=+\[\]{};:,.<>?/]/);
   });
 
-  it('excludes requested characters', () => {
-    const password = generatePassword({ ...defaultOptions, excludedChars: 'aAZ0!' });
+  it('excludes visually similar characters by default', () => {
+    const password = createPassword({ length: 512, customCharacters: 'Il1O0o' });
 
-    expect(password).not.toMatch(/[aAZ0!]/);
+    expect(password).not.toMatch(/[Il1O0o]/);
   });
 
-  it('requires a length of at least four characters', () => {
-    expect(() => generatePassword({ ...defaultOptions, length: 3 })).toThrow(RangeError);
+  it('includes custom characters', () => {
+    const password = createPassword({
+      length: 4,
+      withUppercase: false,
+      withLowercase: false,
+      withNumbers: false,
+      withSymbols: false,
+      customCharacters: '甲乙丙丁',
+    });
+
+    expect(password).toMatch(/^[甲乙丙丁]{4}$/);
   });
 
-  it('rejects settings without usable characters', () => {
-    expect(() =>
-      generatePassword({
-        ...defaultOptions,
+  it('returns an empty string when no usable characters are selected', () => {
+    expect(
+      createPassword({
         withUppercase: false,
+        withLowercase: false,
         withNumbers: false,
         withSymbols: false,
-        excludedChars: 'abcdefghijklmnopqrstuvwxyz',
       }),
-    ).toThrow(RangeError);
+    ).toBe('');
+  });
+
+  it('returns an empty string when the length cannot include every selected type', () => {
+    expect(createPassword({ length: 3 })).toBe('');
   });
 });

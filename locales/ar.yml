@@ -176,6 +176,7 @@ tools:
     finance: تمويل
     default: تقصير
     toml: TOML
+    automation: الأتمتة
   password-strength-analyser:
     title: محلل قوة كلمة المرور
     description: اكتشف قوة كلمة المرور الخاصة بك باستخدام أداة التحليل هذه التي تعمل
@@ -241,6 +242,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: ضع الأحرف للرفض من الرمز
       label-number-of-token-to-generate: عدد الرموز المراد إنشاؤها
       label-allow-ambiguous-characters: يسمح باستخدام شخصيات ذات مظهر غامض
+    tool:
+      texts:
+        very-strong: قوي جداً
+        strong: قوي
+        fair: عدل
+        weak: ضعيف
+        very-weak: ضعيف جداً
   percentage-calculator:
     title: حاسبة النسب المئوية
     description: احسب النسب المئوية بسهولة بين قيمتين أو من نسبة إلى قيمة.
@@ -3406,6 +3414,8 @@ tools:
       label-link-local-ipv6: "رابط IPv6 المحلي:"
       label-mac-address: "عنوان MAC:"
       placeholder-type-a-mac-address: اكتب عنوان MAC
+      error-invalid-mac-address: "عنوان MAC غير صالح: {0}"
+      placeholder-type-mac-address: أدخل عنوان MAC (في كل سطر)
   many-units-converter:
     title: محول الوحدات المتعددة
     description: تحويل جميع أنواع الوحدات
@@ -3710,6 +3720,15 @@ tools:
         الحالية، حاول تغيير عدد الكلمات"
       words-words: الكلمات ({0})
       label-min-passphrase-len: "الحد الأدنى لطول عبارة المرور:"
+      tag-passphrase: عبارة المرور
+      tag-strength: قوة
+      link-to-token-generator: استخدم مولد الرموز المميزة لإنشاء كلمة مرور أو رموز مميزة
+      link-to-passphase-generator: استخدم مولد عبارات المرور لإنشاء عبارات المرور
+      very-weak: ضعيف جداً
+      weak: ضعيف
+      fair: عدل
+      very-strong: قوي جداً
+      strong: قوي
   paste-as-markdown:
     title: لصق كعلامة Markdown
     description: لصق الخلايا/الجداول والروابط من محتوى الحافظة بتنسيق Markdown
@@ -4836,6 +4855,7 @@ tools:
       label-permanent: دائم
       title-generated-fw-command: "أمر fw المُولَّد:"
       tag-const-zone-ref: منطقة ثابتة = مرجع
+      tooltip-remove: قم بإزالة هذا من القائمة
     title: مولد أوامر جدار الحماية
     description: إنشاء أوامر جدار الحماية (firewalld)
   fortune-wheel:
@@ -4853,6 +4873,11 @@ tools:
       tag-clear-all-options: مسح جميع الخيارات
       tag-no-options-added-yet-add-some-options-to-start-spinning: لم تتم إضافة أي خيارات بعد. أضف بعض الخيارات لبدء الدوران!
       tag-: ✕
+      wheel-options-wheeloptions-length: خيارات العجلات ({0})
+      spinning: الغزل...
+      spin-to-win: أدر العجلة واربح!
+      spin-the-wheel: أدر العجلة!
+      checkbox-remove-winner-after-spin: إزالة الفائز بعد الدوران
   fstab-generator:
     title: مولد FStab
     description: إنشاء سطر /etc/fstab
@@ -6151,6 +6176,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: رقم غير صالح &quot;{0}&quot; للقاعدة {1}.
+    bit-fields:
+      title: حقول البت
+      hint: تبدأ المواضع من 0 (أقل بتة)، مفصولة بفواصل أو مسافات. الحقل عبارة عن بتة
+        واحدة (5) أو نطاق (4-7 أو 7:4).
+      label-positions: مواقع البت
+      placeholder-positions: "مثال: 2، 5، 12، 4-7"
+      ignored: "تم تجاهله: {0}"
+      reason-negative: سلبي
+      reason-invalid: ليس منصباً
+      reason-too-large: أعلى من 4095
+      reason-duplicate: ينسخ
+      strip-label: أجزاء من الرقم. مفاتيح الأسهم للتحريك، مفتاح الإدخال (Enter) لتبديل
+        البت، مفتاح Shift+Enter لإضافة حقل.
+      bit-title: البت {0}
+      bit-in-fields: في {0}
+      bit-selected-times: تم الاختيار {0} مرة
+      how-to: انقر لإضافة عنصر أو إزالته. اسحب أو اضغط على مفتاح Shift مع النقر لتحديد
+        حقل.
+      legend-selected: تم الاختيار
+      legend-multiple: أكثر من مرة
+      drawn-note: يعرض الجدول البتات من 0 إلى {0} من {1}. ويتضمن الجدول كل بت مطلوب.
+      values-in: "قيم الحقول في:"
+      values-in-note: معروضة للحقول
+      base-hex: عرافة
+      base-octal: ثماني
+      base-base64: Base64
+      base-custom: مخصص
+      base-decimal: عشري
+      custom-base: قاعدة المواطنين
+      header-field: مجال
+      header-binary: ثنائي
+      header-base-n: الأساس {0}
+      header-dec: ديسمبر
+      clear-all: مسح الكل
+      remove: إزالة {0}
+      empty: اكتب مواضع البتات أعلاه، أو انقر على البتات في الشريط. انقر على أي قيمة
+        في النتائج لنسخها.
+      also-in: أيضًا في {0}
+      overlaps: يتداخل {0}
+      copy-value: انسخ {0}
+      copied: "تم النسخ: {0}"
+      copy-values: نسخ القيم
+      copy-as-text: انسخ كنص
   menu-bar:
     text:
       fix-tables: إصلاح الجداول
@@ -9110,6 +9178,10 @@ tools:
       label-azerty: أزيرتي
       label-dvorak: دفوراك
       label-colemak: كولماك
+    title: اختبار لوحة المفاتيح
+    description: اختبر مفاتيح لوحة المفاتيح وتأكد من عملها بشكل صحيح. يُعرض مؤشر
+      مرئي لكل ضغطة مفتاح، مع دعم مختلف تخطيطات لوحة المفاتيح.
+    externalAccess: باطل
   markdown-to-data:
     texts:
       label-paste-your-markdown-content: "ألصق محتوى Markdown الخاص بك:"
@@ -9624,6 +9696,18 @@ tools:
       tag-km: كم
       tag-mile: ميل
       tag-calculate: احسب
+      marathon: ماراثون
+      half-marathon: نصف ماراثون
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        يجب تحديد اثنين من "الوقت" و"الطول" و"السرعة". السرعة صالحة فقط عند
+        تحديد السرعة أو حسابها.
+      speed-0: سرعة
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: لا تُعتبر السرعة صالحة إلا عند تحديد أو حساب السرعة (فقط).
+      pace: خطوة
+      speed: سرعة
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: لا تُعتبر السرعة صالحة إلا عند تحديد أو حساب السرعة (فقط).
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: لا يُسمح بتقديم سوى اثنين من "الوقت" و"الطول" و"السرعة" في أي وقت
   saml-parser:
     title: محلل SAML
     description: يكتشف مدخلات SAML (Base64 أو DEFLATE أو XML)، ويحللها، ويتحقق من
@@ -9694,6 +9778,10 @@ tools:
       tag-copy-json-paths: انسخ مسارات JSON
       tag-generate-patch: إنشاء رقعة
       tag-apply-patch: قم بتطبيق التصحيح
+    title: أداة اختبار تصحيح JSON
+    description: أداة بسيطة لإنشاء واختبار تصحيحات JSON وفقًا لـ RFC 6902. وسرد
+      مسارات كائن JSON.
+    externalAccess: باطل
   ping:
     title: بينغ
     description: قم بإجراء اختبار اتصال (ping) لمجموعة من أسماء المضيفين أو عناوين
@@ -10024,6 +10112,195 @@ tools:
     description: اختبر مكبرات الصوت وسماعات الرأس بتشغيل أصوات اختبارية. اضبط مستوى
       الصوت وتحقق من وضوح الصوت.
     externalAccess: باطل
+  current-loop-4-20ma-converter:
+    title: محول 4-20 مللي أمبير
+    description: قم بتحويل تيار 4-20 مللي أمبير (أو 0-20 مللي أمبير) إلى قيمة هندسية
+      والعكس، باستخدام تشخيص حلقة NAMUR NE 43.
+    texts:
+      signal-label: حاضِر
+      label-4-20-ma: 4-20 مللي أمبير
+      label-0-20-ma: 0-20 مللي أمبير
+  voltage-0-10v-converter:
+    title: محول 0-10 فولت
+    description: قم بتحويل جهد 0-10 فولت، أو 2-10 فولت، أو 0-5 فولت، أو 1-5 فولت، أو
+      ±10 فولت إلى قيمة هندسية والعكس.
+    texts:
+      signal-label: الجهد االكهربى
+      label-0-10-v: 0-10 فولت
+      label-2-10-v: 2-10 فولت
+      label-0-5-v: 0-5 فولت
+      label-1-5-v: 1-5 فولت
+      label-10-v: ±10 فولت
+  analog-scaling-calculator:
+    title: آلة حاسبة للقياس التناظري
+    description: قم بتحويل قيمة تناظرية خام لوحدة التحكم المنطقية القابلة للبرمجة
+      (Siemens 0-27648، Schneider 0-10000، 12/15/16 بت...) إلى قيمة هندسية ثم
+      أعد تحويلها إلى قيمة هندسية.
+    texts:
+      signal-label: القيمة الخام
+      preset-siemens-unipolar: سيمنز S7 أحادي القطب (من 0 إلى 27648)
+      preset-siemens-bipolar: سيمنز S7 ثنائي القطب (-27648 إلى 27648)
+      preset-schneider: شنايدر M340/M580 (من 0 إلى 10000)
+      preset-12-bits: 12 بت (من 0 إلى 4095)
+      preset-15-bits: 15 بت (من 0 إلى 32767)
+      preset-16-bits: 16 بت (من 0 إلى 65535)
+  paste-image:
+    texts:
+      copy-image: انسخ الصورة
+      copy-as-base64: انسخ بصيغة base64
+      getoutputextension-image: .{0}
+      your-browser-cannot-encode-outputformats-image-outputformat-label-the-image-downloads-as-gettypelabel-image-output-type: لا يمكن لمتصفحك ترميز {0}. سيتم تنزيل الصورة كـ {1}.
+      formatsizedelta-originalsize-image-source-size-outputsize-image-output-size: ({0})
+      output-gettypelabel-image-output-type-formatbytes-image-output-size: "الناتج: {0}، {1}"
+      original-gettypelabel-image-source-type-formatbytes-image-source-size: "الأصل: {0}، {1}"
+      image-width-image-height-px: "{0} × {1} بكسل"
+      clear-all: مسح الكل
+      images-length-images-length-1-image-images-pasted-in-this-session: "{0} {1} تم لصقها في هذه الجلسة"
+      quality: "{0}%"
+      paste-from-clipboard: لصق من الحافظة
+      the-image-stays-in-your-browser-nothing-is-uploaded: تبقى الصورة في متصفحك. لا يتم تحميل أي شيء.
+      anywhere-on-this-page-to-paste-an-image: يمكنك لصق صورة في أي مكان على هذه الصفحة.
+      press: يضعط
+      the-browser-could-not-copy-the-base64-data-url-to-the-clipboard: لم يتمكن المتصفح من نسخ عنوان URL لبيانات base64 إلى الحافظة.
+      base64-data-url-copied-to-the-clipboard: تم نسخ رابط بيانات Base64 إلى الحافظة
+      the-browser-could-not-copy-the-image-to-the-clipboard: لم يتمكن المتصفح من نسخ الصورة إلى الحافظة.
+      image-copied-to-the-clipboard: تم نسخ الصورة إلى الحافظة
+      the-browser-could-not-read-the-clipboard: لم يتمكن المتصفح من قراءة الحافظة.
+      the-browser-blocked-clipboard-access-allow-it-in-the-site-settings-or-press-pasteshortcut:
+        قام المتصفح بحظر الوصول إلى الحافظة. اسمح بذلك في إعدادات الموقع، أو
+        اضغط على {0}.
+      your-browser-cannot-read-images-from-the-clipboard-with-a-button-press-pasteshortcut-instead:
+        لا يستطيع متصفحك قراءة الصور من الحافظة باستخدام زر. اضغط على {0} بدلاً
+        من ذلك.
+      the-browser-could-not-read-the-pasted-image: لم يتمكن المتصفح من قراءة الصورة الملصقة.
+      the-browser-could-not-convert-the-image: لم يتمكن المتصفح من تحويل الصورة.
+      the-clipboard-has-no-image-copy-an-image-then-try-again: لا توجد صورة في الحافظة. انسخ صورة، ثم حاول مرة أخرى.
+      ctrl-v: Ctrl + V
+      v: ⌘ + V
+    title: لصق الصورة
+    description: الصق صورة من الحافظة، وحوّلها إلى PNG أو JPEG أو WebP، ثم قم بتنزيلها.
+    externalAccess: باطل
+  whitespace-cleaner:
+    options:
+      texts:
+        convert-crlf-lf: تحويل CRLF → LF
+        lf-endings: نهايات LF
+        left-trim-lines-and-rejoin-paragraphs-for-reddit-discord-slack: قم بقص الأسطر من اليسار وأعد ربط الفقرات لـ Reddit و Discord و Slack
+        markdown-reddit: Markdown / Reddit
+        join-soft-wrapped-paragraphs: ضم الفقرات ذات الالتفاف المرن
+        smart-unwrap: فك التغليف الذكي
+        strip-from-patches: إزالة علامة الجمع والطرح {'@'}{'@'} من الرقع
+        diff-markers: علامات التفاضل
+        remove-common-leading-indent: إزالة المسافة البادئة المشتركة
+        indent: مسافة بادئة
+        collapse-2-blank-lines-into-1: قم بدمج سطرين فارغين أو أكثر في سطر واحد
+        blank-lines: خطوط فارغة
+        remove-end-of-line-whitespace: قم بإزالة المسافات البيضاء في نهاية السطر
+        trailing-space: مساحة خلفية
+        strip-prefixes: إزالة البادئات ●، ○، ⏺
+        bullet-markers: علامات الرصاص
+        remove-characters: إزالة الأحرف ─ │ └ ┐
+        box-drawing: رسم صندوقي
+        strip-color-escape-sequences: تسلسلات الهروب الملونة
+        ansi-codes: رموز ANSI
+        strip-1-2-1-t-prefixes: إزالة البادئات 1│، 2│، 1\\t
+        line-numbers: أرقام الأسطر
+    texts:
+      cleaning-options: خيارات التنظيف
+      ctrl-a-ctrl-c: ⌘/Ctrl+A · Ctrl+C
+      your-cleaned-output-will-appear-here: ستظهر مخرجاتك المنقحة هنا.
+      paste-fragmented-claude-code-output-here: ألصق هنا مخرجات كود كلود المجزأة...
+      sample: عينة
+      paste: لصق
+      copy-failed-the-output-is-selected-press-ctrl-c-to-copy-it: فشلت عملية النسخ. تم تحديد الملف الناتج. اضغط على Ctrl+C لنسخه.
+      copied-to-the-clipboard: تم نسخها إلى الحافظة.
+      the-clipboard-api-is-unavailable: واجهة برمجة تطبيقات الحافظة غير متاحة.
+      copy-failed: فشلت عملية النسخ
+      copied: تم النسخ ✓
+      stats-value-outputlines-lines-stats-value-outputchars-chars-stats-value-savedpercent: "{0} أسطر · {1} أحرف · −{2}%"
+      stats-value-inputlines-lines-stats-value-inputchars-chars: "{0} أسطر · {1} أحرف"
+    title: منظف المساحات البيضاء
+    description: "تنظيف مخرجات الطرفية ورمز كلود: إزالة أرقام الأسطر، ورموز ANSI،
+      ورسم المربعات، وعلامات التعداد النقطي، وعلامات الاختلاف، والمسافات البيضاء
+      الإضافية."
+    externalAccess: باطل
+  cli-banner-generator:
+    title: مولد لافتات واجهة سطر الأوامر
+    description: قم بإنشاء لافتات ASCII ورسالة اليوم (MOTD) لتطبيقات CLI أو المحطة
+      الطرفية أو جهاز التوجيه الخاص بك.
+    externalAccess: باطل
+    texts:
+      label-border-char: "رمز الحدود:"
+      placeholder-: "8"
+      label-width-min-20-max-200: "العرض (الحد الأدنى 20 - الحد الأقصى 200):"
+      label-banner-text: "نص الشعار:"
+      placeholder-enter-motd-banner-text-here: أدخل نص شعار رسالة اليوم هنا...
+      title-generated-banner: تم إنشاء لافتة
+  xml-diff:
+    title: مقارنة XML
+    description: قارن بين مستندين من نوع XML واحصل على الاختلافات بينهما.
+    texts:
+      message-invalid-xml-format: تنسيق XML غير صالح
+      label-your-first-xml: أول ملف XML خاص بك
+      placeholder-paste-your-first-xml-here: ألصق ملف XML الأول هنا...
+      label-your-xml-to-compare: ملف XML الخاص بك للمقارنة
+      placeholder-paste-your-xml-to-compare-here: ألصق ملف XML الخاص بك للمقارنة هنا...
+  xml-diff-viewer:
+    texts:
+      the-provided-xmls-are-the-same: ملفات XML المقدمة هي نفسها
+      only-show-differences: أظهر الاختلافات فقط
+  running-planner:
+    title: مخطط سرعة الجري
+    description: أداة تخطيط سرعة الجري لمساعدتك في تخطيط سرعة الجري وجدول التدريب.
+    externalAccess: باطل
+    texts:
+      label-kilometers: كيلومترات
+      label-miles: مايلز
+      label-5k: 5 كيلومترات
+      label-10k: 10 آلاف
+      label-15k: 15 ألف
+      label-10-mile: 10 أميال
+      label-20k: 20 ألف
+      label-half-marathon: نصف ماراثون
+      label-25k: 25K
+      label-30k: 30 ألف
+      label-marathon: ماراثون
+      label-50k-ultra: 50 ألف ألترا
+      label-every-1-km: كل كيلومتر واحد
+      label-every-2-km: كل 2 كم
+      label-every-5-km: كل 5 كيلومترات
+      label-every-10-km: كل 10 كيلومترات
+      label-every-1-mile: كل ميل واحد
+      label-every-2-miles: كل ميلين
+      label-every-5-miles: كل 5 أميال
+      label-unit: "وحدة:"
+      label-race: سباق
+      placeholder-minutes: دقائق
+      placeholder-seconds: ثوانٍ
+      label-checkpoints: "نقاط التفتيش:"
+      label-estimated-finish-time: الوقت المتوقع للانتهاء
+      title-projected-checkpoints: نقاط التفتيش المتوقعة
+      distance-unit: "المسافة ({0}):"
+      pace-unitlabel: "السرعة ({0}):"
+      custom-distance: المسافة المخصصة
+      target: هدف
+      distance-unit-value: المسافة ({0})
+      target-0: هدف
+  ssh-key-converter:
+    title: محول تنسيق مفتاح SSH
+    description: تحويل مفاتيح SSH بين تنسيقات مختلفة
+    externalAccess: باطل
+    texts:
+      label-auto-detect: الكشف التلقائي
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: خمسة
+      label-pkcs8: PKCS8
+      label-source-format: تنسيق المصدر
+      label-target-format: تنسيق الهدف
+      label-input-key: مفتاح الإدخال
+      placeholder-paste-ssh-key-here: ألصق مفتاح SSH هنا...
+      title-output-key: مفتاح الإخراج
 spanCopyable:
   copy: نسخ إلى الحافظة
   copied: تم النسخ!
@@ -10048,3 +10325,40 @@ collapsibleToolMenu:
     collapsing: ينهار...
     collapse-all-tools: طي جميع الأدوات
     expand-all-tools: عرض جميع الأدوات
+analogSignalConverter:
+  texts:
+    title-input: مدخل
+    title-parameters: حدود
+    title-output: الناتج
+    swap-direction: تبديل الاتجاه
+    status-ok: ضمن النطاق
+    copy-output: انسخ قيمة الإخراج
+    title-reference-points: نقاط مرجعية
+    label-signal-type: نوع الإشارة
+    preset-custom: مخصص
+    label-engineering-range: الحد الأدنى / الحد الأقصى للهندسة
+    label-engineering-unit: وحدة الهندسة
+    placeholder-unit: وحدة
+    error-signal-range: يجب أن تكون قيمة الإشارة الدنيا أقل من قيمة الإشارة القصوى.
+    error-engineering-range: يجب أن يكون الحد الأدنى للهندسة أقل من الحد الأقصى للهندسة.
+    label-engineering-value: القيمة الهندسية
+    label-rounded-signal: عدد صحيح مقرب
+    status-below-range: الإشارة خارج النطاق.
+    status-above-range: الإشارة أعلى من النطاق.
+    status-below-live-zero: الإشارة أقل من الصفر المباشر، تحقق من وجود سلك مقطوع أو مستشعر معطل.
+    engineering-below-range: إذا كانت القيمة أقل من النطاق الهندسي، فستكون الإشارة خارج النطاق.
+    engineering-above-range: إذا كانت القيمة أعلى من النطاق الهندسي، فستكون الإشارة خارج النطاق.
+    loop-status-failure-low: "فشل منخفض (≤ 3.6 مللي أمبير، NAMUR NE 43): حلقة
+      مكسورة، أو جهاز إرسال غير مزود بالطاقة أو معيب."
+    loop-status-uncertain-low: "بين 3.6 و 3.8 مللي أمبير: منطقة غير محددة، من
+      المحتمل حدوث عطل (NAMUR NE 43)."
+    loop-status-under-range: "النطاق الأدنى (من 3.8 إلى 4 مللي أمبير): يكون القياس
+      مشبعًا في أسفل النطاق."
+    loop-status-over-range: "تجاوز النطاق (20 إلى 20.5 مللي أمبير): يتم تشبع القياس عند أعلى النطاق."
+    loop-status-uncertain-high: "بين 20.5 و 21 مللي أمبير: منطقة غير محددة، من
+      المحتمل حدوث عطل (NAMUR NE 43)."
+    loop-status-failure-high: "فشل عالي (≥ 21 مللي أمبير، NAMUR NE 43): جهاز إرسال معيب أو دارة قصر."
+    label-formula: صيغة
+    formula-value: قيمة
+    formula-signal: إشارة
+    column-percent: يتراوح

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
 import InputCopyable from '../../components/InputCopyable.vue';
+import BitFields from './bit-fields.vue';
 import { convertBase, hasNumberPrefix, formatWithSpaces } from './integer-base-converter.model';
 import { getErrorMessageIfThrows } from '@/utils/error';
 import { useQueryParam } from '@/composable/queryParams';
@@ -63,6 +64,15 @@ function formattedConvert(args: Parameters<typeof convertBase>[0]) {
     return '';
   }
 }
+
+// The input as a number, for the bit fields section (null while the input is invalid)
+const inputValue = computed<bigint | null>(() => {
+  try {
+    return BigInt(convertBase({ value: input.value, fromBase: inputBase.value, toBase: 10 }));
+  } catch {
+    return null;
+  }
+});
 
 const error = computed(() =>
   getErrorMessageIfThrows(() =>
@@ -213,6 +223,9 @@ const error = computed(() =>
           :placeholder="`Base ${outputBase} will be here...`"
         />
       </div>
+
+      <n-divider />
+      <BitFields :value="inputValue" />
     </c-card>
   </div>
 </template>

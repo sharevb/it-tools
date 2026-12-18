@@ -187,13 +187,13 @@ export default defineConfig({
           process.env.VITE_PWA_FULL_PRECACHE === 'true' && !process.env.VITE_VERCEL_DEPLOY
             ? ['**\/*.{js,wasm,css,html}']
             : ['**\/*.{css,html}'],
-        globIgnores: ['**/index.html'],
         maximumFileSizeToCacheInBytes: 25 * 1024 ** 2,
         // Runtimes and data that only one tool needs and that are far too big to download up front, even for a full
         // precache: ffmpeg core (~31 MB), the ONNX runtime used by the transformers.js tools (~21 MB), tesseract
         // cores (~3.7 MB each) and OCR language data. They are fetched when their tool runs and kept by the runtime
         // caches below once used (OCR language data by tesseract.js itself, in IndexedDB).
         globIgnores: [
+          '**/index.html',
           '**/node_modules/**/*',
           '**/ffmpeg-core-*',
           '**/ort-wasm-simd-threaded*',

@@ -20,4 +20,20 @@ describe('schema-catalog', () => {
     expect(fetchSpy).not.toHaveBeenCalled();
     fetchSpy.mockRestore();
   });
+
+  it('returns an empty catalog when the request fails', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue({
+      ok: false,
+      status: 500,
+      json: async () => ({ schemas: [{ name: 'should-not-be-used' }] }),
+    } as Response);
+    expect(await fetchSchemaCatalog('https://intranet.example/catalog.json')).to.deep.equal([]);
+    fetchSpy.mockRestore();
+  });
+
+  it('returns an empty catalog when fetch throws', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockRejectedValue(new Error('network down'));
+    expect(await fetchSchemaCatalog('https://intranet.example/catalog.json')).to.deep.equal([]);
+    fetchSpy.mockRestore();
+  });
 });

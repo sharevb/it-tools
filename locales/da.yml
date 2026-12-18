@@ -126,6 +126,7 @@ tools:
     finance: Finansiere
     default: Misligholdelse
     toml: TOML
+    automation: Automatisering
   password-strength-analyser:
     title: Kodeords styrke analysator
     description: Afslør styrken af dit kodeord med denne client-side-only kodeords
@@ -193,6 +194,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Sæt tegn, der skal afvises, fra token
       label-number-of-token-to-generate: Antal tokens, der skal genereres
       label-allow-ambiguous-characters: Tillader visuelt tvetydige karakterer
+    tool:
+      texts:
+        very-strong: Meget stærk
+        strong: Stærk
+        fair: Retfærdig
+        weak: Svag
+        very-weak: Meget svag
   percentage-calculator:
     title: Procent lommeregner
     description: Udregn nemt procenter fra en værdi til en anden værdi, eller fra en
@@ -3337,6 +3345,8 @@ tools:
       label-link-local-ipv6: "Link-Lokal IPv6:"
       label-mac-address: "MAC-adresse:"
       placeholder-type-a-mac-address: Indtast en MAC-adresse
+      error-invalid-mac-address: "Ugyldig MAC-adresse: {0}"
+      placeholder-type-mac-address: Indtast en MAC-adresse (pr. linje)
   many-units-converter:
     title: Mange enheder konverter
     description: Konverter alle slags enheder
@@ -3643,6 +3653,15 @@ tools:
         indstillinger. Prøv at ændre antallet af ord."
       words-words: Ord ({0})
       label-min-passphrase-len: "Min. adgangskodelængde:"
+      tag-passphrase: Adgangskode
+      tag-strength: Styrke
+      link-to-token-generator: Brug Token Generator til at generere adgangskoder eller tokens
+      link-to-passphase-generator: Brug en adgangsfrasegenerator til at generere adgangsfaser
+      very-weak: Meget svag
+      weak: Svag
+      fair: Retfærdig
+      very-strong: Meget stærk
+      strong: Stærk
   paste-as-markdown:
     title: Indsæt som Markdown
     description: Indsæt celler/tabeller og links fra udklipsholderens indhold som Markdown
@@ -4784,6 +4803,7 @@ tools:
       label-permanent: Permanent
       title-generated-fw-command: "Genereret fw-kommando:"
       tag-const-zone-ref: konstant zone = ref
+      tooltip-remove: Fjern fra denne liste
     title: firewalld kommandolinjegenerator
     description: Generer firewalld-kommandolinjer
   fortune-wheel:
@@ -4803,6 +4823,11 @@ tools:
         Ingen muligheder tilføjet endnu. Tilføj nogle muligheder for at begynde
         at dreje!
       tag-: ✕
+      wheel-options-wheeloptions-length: Hjulindstillinger ({0})
+      spinning: Spinning...
+      spin-to-win: Spin for at vinde!
+      spin-the-wheel: Drej hjulet!
+      checkbox-remove-winner-after-spin: Fjern vinderen efter spin
   fstab-generator:
     title: FStab-generator
     description: Generer /etc/fstab-linjen
@@ -6199,6 +6224,49 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Ugyldigt ciffer "{0}" for base {1}.
+    bit-fields:
+      title: Bitfelter
+      hint: Positioner starter ved 0 (LSB), adskilt af kommaer eller mellemrum. Et
+        felt er en enkelt bit (5) eller et interval (4-7 eller 7:4).
+      label-positions: Bitpositioner
+      placeholder-positions: f.eks. 2, 5, 12, 4-7
+      ignored: "Ignoreret: {0}"
+      reason-negative: negativ
+      reason-invalid: ikke en stilling
+      reason-too-large: over 4095
+      reason-duplicate: duplikere
+      strip-label: Bits af tallet. Piletasterne bevæger sig, Enter slår til/fra en
+        smule, Shift+Enter tilføjer et felt.
+      bit-title: Bit {0}
+      bit-in-fields: i {0}
+      bit-selected-times: valgt {0} gange
+      how-to: Klik lidt for at tilføje eller fjerne det. Træk eller Shift+klik for et
+        felt.
+      legend-selected: udvalgte
+      legend-multiple: mere end én gang
+      drawn-note: Viser bits 0 til {0} af {1}. Tabellen indeholder alle de anmodede bits.
+      values-in: "Feltværdier i:"
+      values-in-note: vist for felter
+      base-hex: Hex
+      base-octal: Oktal
+      base-base64: Base64
+      base-custom: Skik
+      base-decimal: Decimaltal
+      custom-base: Brugerdefineret base
+      header-field: Felt
+      header-binary: Binær
+      header-base-n: Base {0}
+      header-dec: Dec.
+      clear-all: Ryd alt
+      remove: Fjern {0}
+      empty: Indtast bitpositioner ovenfor, eller klik på bits i strimlen. Klik på en
+        hvilken som helst værdi i resultaterne for at kopiere den.
+      also-in: også i {0}
+      overlaps: overlapninger {0}
+      copy-value: Kopiér {0}
+      copied: "Kopieret: {0}"
+      copy-values: Kopiér værdier
+      copy-as-text: Kopiér som tekst
   menu-bar:
     text:
       fix-tables: Fix tabeller
@@ -9182,6 +9250,11 @@ tools:
       label-azerty: AZERTY
       label-dvorak: DVORAK
       label-colemak: COLEMAK
+    title: Tastaturtester
+    description: Test dine tastaturtaster, og kontroller, om alle taster fungerer
+      korrekt. Visuel feedback for hvert tastetryk med understøttelse af
+      forskellige tastaturlayouts.
+    externalAccess: nul
   markdown-to-data:
     texts:
       label-paste-your-markdown-content: "Indsæt dit markdown-indhold:"
@@ -9698,6 +9771,18 @@ tools:
       tag-km: km
       tag-mile: mil
       tag-calculate: Beregne
+      marathon: Maraton
+      half-marathon: Halvmaraton
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        To af "tid", "længde" og "tempo" skal angives.\nHastighed er kun gyldig,
+        når tempo er angivet eller beregnet.
+      speed-0: Hastighed
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: Hastighed er kun gyldig, når (kun) tempo er angivet eller beregnet
+      pace: Tempo
+      speed: Hastighed
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: Hastighed er kun gyldig, når (kun) tempo er angivet eller beregnet
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time: Kun to af "tid", "længde" og "tempo" må angives ad gangen.
   saml-parser:
     title: SAML Parser
     description: Registrerer SAML-input (Base64, DEFLATE eller XML), analyserer,
@@ -9769,6 +9854,10 @@ tools:
       tag-copy-json-paths: Kopiér JSON-stier
       tag-generate-patch: Generer programrettelse
       tag-apply-patch: Påfør programrettelse
+    title: Json-patchtester
+    description: Et simpelt værktøj til at oprette og teste JSON-patches i henhold
+      til RFC 6902. Og liste stier til et JSON-objekt.
+    externalAccess: nul
   ping:
     title: Ping
     description: Ping et sæt værtsnavne, IP'er, CIDR eller IP-interval
@@ -10098,6 +10187,198 @@ tools:
     description: Test dine højttalere og hovedtelefoner ved at afspille testlyde.
       Juster lydstyrken, og kontroller lyden.
     externalAccess: nul
+  current-loop-4-20ma-converter:
+    title: 4-20 mA konverter
+    description: Konverter en 4-20 mA (eller 0-20 mA) strøm til en teknisk værdi og
+      tilbage igen med NAMUR NE 43 loopdiagnostik.
+    texts:
+      signal-label: Strøm
+      label-4-20-ma: 4-20 mA
+      label-0-20-ma: 0-20 mA
+  voltage-0-10v-converter:
+    title: 0-10 V konverter
+    description: Konverter en 0-10 V, 2-10 V, 0-5 V, 1-5 V eller ±10 V spænding til
+      en teknisk værdi og tilbage.
+    texts:
+      signal-label: Spænding
+      label-0-10-v: 0-10V
+      label-2-10-v: 2-10V
+      label-0-5-v: 0-5V
+      label-1-5-v: 1-5V
+      label-10-v: ±10V
+  analog-scaling-calculator:
+    title: Analog skaleringsberegner
+    description: Skalér en rå PLC analog værdi (Siemens 0-27648, Schneider 0-10000,
+      12/15/16 bits...) til en teknisk værdi og tilbage.
+    texts:
+      signal-label: Rå værdi
+      preset-siemens-unipolar: Siemens S7 unipolar (0 til 27648)
+      preset-siemens-bipolar: Siemens S7 bipolar (-27648 til 27648)
+      preset-schneider: Schneider M340/M580 (0 til 10000)
+      preset-12-bits: 12 bit (0 til 4095)
+      preset-15-bits: 15 bit (0 til 32767)
+      preset-16-bits: 16 bit (0 til 65535)
+  paste-image:
+    texts:
+      copy-image: Kopiér billede
+      copy-as-base64: Kopiér som base64
+      getoutputextension-image: .{0}
+      your-browser-cannot-encode-outputformats-image-outputformat-label-the-image-downloads-as-gettypelabel-image-output-type: Din browser kan ikke kode {0}. Billedet downloades som {1}.
+      formatsizedelta-originalsize-image-source-size-outputsize-image-output-size: ({0})
+      output-gettypelabel-image-output-type-formatbytes-image-output-size: "Udgang: {0}, {1}"
+      original-gettypelabel-image-source-type-formatbytes-image-source-size: "Oprindelig: {0}, {1}"
+      image-width-image-height-px: "{0} × {1} px"
+      clear-all: Ryd alt
+      images-length-images-length-1-image-images-pasted-in-this-session: "{0} {1} indsat i denne session"
+      quality: "{0}%"
+      paste-from-clipboard: Indsæt fra udklipsholder
+      the-image-stays-in-your-browser-nothing-is-uploaded: Billedet forbliver i din browser. Intet uploades.
+      anywhere-on-this-page-to-paste-an-image: hvor som helst på denne side for at indsætte et billede.
+      press: Trykke
+      the-browser-could-not-copy-the-base64-data-url-to-the-clipboard: Browseren kunne ikke kopiere base64-data-URL'en til udklipsholderen.
+      base64-data-url-copied-to-the-clipboard: Base64-data-URL kopieret til udklipsholderen
+      the-browser-could-not-copy-the-image-to-the-clipboard: Browseren kunne ikke kopiere billedet til udklipsholderen.
+      image-copied-to-the-clipboard: Billede kopieret til udklipsholderen
+      the-browser-could-not-read-the-clipboard: Browseren kunne ikke læse udklipsholderen.
+      the-browser-blocked-clipboard-access-allow-it-in-the-site-settings-or-press-pasteshortcut:
+        Browseren blokerede adgang til udklipsholderen. Tillad det i
+        webstedsindstillingerne, eller tryk på {0}.
+      your-browser-cannot-read-images-from-the-clipboard-with-a-button-press-pasteshortcut-instead:
+        Din browser kan ikke læse billeder fra udklipsholderen med en knap. Tryk
+        i stedet på {0}.
+      the-browser-could-not-read-the-pasted-image: Browseren kunne ikke læse det indsatte billede.
+      the-browser-could-not-convert-the-image: Browseren kunne ikke konvertere billedet.
+      the-clipboard-has-no-image-copy-an-image-then-try-again: Udklipsholderen har intet billede. Kopiér et billede, og prøv igen.
+      ctrl-v: Ctrl + V
+      v: ⌘ + V
+    title: Indsæt billede
+    description: Indsæt et billede fra dit udklipsholder, konverter det til PNG,
+      JPEG eller WebP, og download det.
+    externalAccess: nul
+  whitespace-cleaner:
+    options:
+      texts:
+        convert-crlf-lf: Konverter CRLF → LF
+        lf-endings: LF-slutninger
+        left-trim-lines-and-rejoin-paragraphs-for-reddit-discord-slack:
+          Venstrebeskæring af linjer og genforbind afsnit for Reddit, Discord,
+          Slack
+        markdown-reddit: Markdown / Reddit
+        join-soft-wrapped-paragraphs: Forbind afsnit med blød ombrydning
+        smart-unwrap: Smart udpakning
+        strip-from-patches: Fjern + - {'@'}{'@'} fra patches
+        diff-markers: Differencemarkører
+        remove-common-leading-indent: Fjern fælles indledende indrykning
+        indent: Indryk
+        collapse-2-blank-lines-into-1: Skjul 2+ tomme linjer til 1
+        blank-lines: Blanke linjer
+        remove-end-of-line-whitespace: Fjern mellemrum ved linjeslut
+        trailing-space: Efterfølgende plads
+        strip-prefixes: Fjern præfikser ●, ○, ⏺
+        bullet-markers: Punktmarkører
+        remove-characters: Fjern ─ │ └ ┐ tegn
+        box-drawing: Kassetegning
+        strip-color-escape-sequences: Fjern farve-escape-sekvenser
+        ansi-codes: ANSI-koder
+        strip-1-2-1-t-prefixes: Fjern præfikser 1│, 2│, 1\t
+        line-numbers: Linjenumre
+    texts:
+      cleaning-options: Rengøringsmuligheder
+      ctrl-a-ctrl-c: ⌘/Ctrl+A · Ctrl+C
+      your-cleaned-output-will-appear-here: Dit rensede output vil blive vist her.
+      paste-fragmented-claude-code-output-here: Indsæt fragmenteret Claude Code-output her…
+      sample: Prøve
+      paste: Indsæt
+      copy-failed-the-output-is-selected-press-ctrl-c-to-copy-it: Kopiering
+        mislykkedes. Outputtet er valgt. Tryk på Ctrl+C for at kopiere det.
+      copied-to-the-clipboard: Kopieret til udklipsholderen.
+      the-clipboard-api-is-unavailable: Udklipsholder-API'en er ikke tilgængelig.
+      copy-failed: Kopiering mislykkedes
+      copied: Kopieret ✓
+      stats-value-outputlines-lines-stats-value-outputchars-chars-stats-value-savedpercent: "{0} linjer · {1} tegn · −{2}%"
+      stats-value-inputlines-lines-stats-value-inputchars-chars: "{0} linjer · {1} tegn"
+    title: Rengøring af mellemrum
+    description: "Ren terminal og Claude Code output: strip linjenumre, ANSI-koder,
+      bokstegning, punktmarkører, diff-markører og ekstra mellemrum."
+    externalAccess: nul
+  cli-banner-generator:
+    title: CLI-bannergenerator
+    description: Generer ASCII-bannere, Dagens Besked (MOTD) til dine
+      CLI-applikationer, terminal eller router.
+    externalAccess: nul
+    texts:
+      label-border-char: "Kanttegn:"
+      placeholder-: "#"
+      label-width-min-20-max-200: "Bredde (min. 20 – maks. 200):"
+      label-banner-text: "Bannertekst:"
+      placeholder-enter-motd-banner-text-here: Indtast MOTD-bannertekst her...
+      title-generated-banner: Genereret banner
+  xml-diff:
+    title: XML-diff
+    description: Sammenlign to XML-dokumenter og find forskellene mellem dem.
+    texts:
+      message-invalid-xml-format: Ugyldigt XML-format
+      label-your-first-xml: Din første XML
+      placeholder-paste-your-first-xml-here: Indsæt din første XML her...
+      label-your-xml-to-compare: Din XML til sammenligning
+      placeholder-paste-your-xml-to-compare-here: Indsæt din XML for at sammenligne her...
+  xml-diff-viewer:
+    texts:
+      the-provided-xmls-are-the-same: De angivne XML-filer er de samme
+      only-show-differences: Vis kun forskelle
+  running-planner:
+    title: Løbetempoplanlægger
+    description: Værktøj til planlægning af løbetempo, der hjælper dig med at
+      planlægge dit løbetempo og din træningsplan.
+    externalAccess: nul
+    texts:
+      label-kilometers: Kilometer
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: "10.000"
+      label-15k: "15.000"
+      label-10-mile: 10 mil
+      label-20k: "20.000"
+      label-half-marathon: Halvmaraton
+      label-25k: "25.000"
+      label-30k: "30.000"
+      label-marathon: Maraton
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Hver 1 km
+      label-every-2-km: Hver 2 km
+      label-every-5-km: Hver 5 km
+      label-every-10-km: Hver 10 km
+      label-every-1-mile: Hver 1 mile
+      label-every-2-miles: Hver 3,6 km
+      label-every-5-miles: Hver 5 miles
+      label-unit: "Enhed:"
+      label-race: Race
+      placeholder-minutes: Minutter
+      placeholder-seconds: Sekunder
+      label-checkpoints: "Kontrolpunkter:"
+      label-estimated-finish-time: Forventet sluttid
+      title-projected-checkpoints: Projicerede kontrolpunkter
+      distance-unit: "Afstand ({0}):"
+      pace-unitlabel: "Tempo ({0}):"
+      custom-distance: Brugerdefineret afstand
+      target: Mål
+      distance-unit-value: Afstand ({0})
+      target-0: Mål
+  ssh-key-converter:
+    title: SSH-nøgleformatkonverter
+    description: Konverter SSH-nøgler mellem forskellige formater
+    externalAccess: nul
+    texts:
+      label-auto-detect: Automatisk registrering
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: FEM
+      label-pkcs8: PKCS8
+      label-source-format: Kildeformat
+      label-target-format: Målformat
+      label-input-key: Inputtast
+      placeholder-paste-ssh-key-here: Indsæt SSH-nøgle her...
+      title-output-key: Outputnøgle
 about:
   alltools-title: Alle {toolsCount} værktøjer
   tools:
@@ -10176,3 +10457,40 @@ collapsibleToolMenu:
     collapsing: Kollapser...
     collapse-all-tools: Skjul alle værktøjer
     expand-all-tools: Udvid alle værktøjer
+analogSignalConverter:
+  texts:
+    title-input: Input
+    title-parameters: Parametre
+    title-output: Produktion
+    swap-direction: Skift retning
+    status-ok: Inden for rækkevidde
+    copy-output: Kopiér outputværdien
+    title-reference-points: Referencepunkter
+    label-signal-type: Signaltype
+    preset-custom: Skik
+    label-engineering-range: Ingeniør min/maks
+    label-engineering-unit: Ingeniørenhed
+    placeholder-unit: Enhed
+    error-signal-range: Signalminimum skal være lavere end signalmaksimum.
+    error-engineering-range: Det tekniske min. skal være lavere end det tekniske maks.
+    label-engineering-value: Ingeniørværdi
+    label-rounded-signal: Afrundet (heltal)
+    status-below-range: Signalet er under intervallet.
+    status-above-range: Signalet er over intervallet.
+    status-below-live-zero: Signalet er under live zero, kontroller for en brudt
+      ledning eller en defekt sensor.
+    engineering-below-range: Værdien er under det tekniske område, signalet vil være uden for området.
+    engineering-above-range: Værdien er over det tekniske område, signalet vil være uden for området.
+    loop-status-failure-low: "Lav fejl (≤ 3,6 mA, NAMUR NE 43): brudt sløjfe,
+      strømløs eller defekt transmitter."
+    loop-status-uncertain-low: "Mellem 3,6 og 3,8 mA: udefineret zone, en fejl er
+      sandsynlig (NAMUR NE 43)."
+    loop-status-under-range: "Under område (3,8 til 4 mA): Målingen er mættet i bunden af området."
+    loop-status-over-range: "Over område (20 til 20,5 mA): målingen er mættet i toppen af området."
+    loop-status-uncertain-high: "Mellem 20,5 og 21 mA: udefineret zone, en fejl er
+      sandsynlig (NAMUR NE 43)."
+    loop-status-failure-high: "Høj fejl (≥ 21 mA, NAMUR NE 43): defekt transmitter eller kortslutning."
+    label-formula: Formel
+    formula-value: værdi
+    formula-signal: signal
+    column-percent: Rækkevidde

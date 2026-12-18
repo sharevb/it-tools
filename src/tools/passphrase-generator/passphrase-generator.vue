@@ -5,6 +5,10 @@ import { useCopy } from '@/composable/copy';
 import { useQueryParamOrStorage } from '@/composable/queryParams';
 import { computedRefreshable } from '@/composable/computedRefreshable';
 
+import { zxcvbn, zxcvbnOptions } from '@zxcvbn-ts/core';
+import * as zxcvbnCommonPackage from '@zxcvbn-ts/language-common';
+import * as zxcvbnEnPackage from '@zxcvbn-ts/language-en';
+
 const { t } = useI18n();
 
 const count = useQueryParamOrStorage({ name: 'count', storageName: 'pass-generator:count', defaultValue: 1 });
@@ -43,6 +47,43 @@ const [passphrases, refreshPassphrases] = computedRefreshable(() =>
   }).join('\n'),
 );
 
+const options = {
+  dictionary: {
+    ...zxcvbnCommonPackage.dictionary,
+    ...zxcvbnEnPackage.dictionary,
+  },
+  graphs: zxcvbnCommonPackage.adjacencyGraphs,
+  translations: zxcvbnEnPackage.translations,
+};
+zxcvbnOptions.setOptions(options);
+
+const passphrasesStrength = computed(() => {
+  return passphrases.value
+    .split('\n')
+    .filter((passphrase) => !passphrase.match(/^#/))
+    .map((passphrase) => {
+      const result = zxcvbn(passphrase);
+      const score = result.score;
+      const labels = [
+        t('tools.passphrase-generator.texts.very-weak'),
+        t('tools.passphrase-generator.texts.weak'),
+        t('tools.passphrase-generator.texts.fair'),
+        t('tools.passphrase-generator.texts.strong'),
+        t('tools.passphrase-generator.texts.very-strong'),
+      ];
+      const statuses = ['error', 'warning', 'info', 'success', 'success'] as const;
+      const percent = (score / 4) * 100;
+      const colorMap = ['#d32f2f', '#f57c00', '#fbc02d', '#388e3c', '#2e7d32'];
+      return {
+        passphrase,
+        percent,
+        label: labels[score],
+        status: statuses[score],
+        color: colorMap[score],
+      };
+    });
+});
+
 const { copy } = useCopy({
   source: passphrases,
   text: t('tools.passphrase-generator.texts.text-passphrase-s-copied-to-clipboard'),
@@ -51,6 +92,12 @@ const { copy } = useCopy({
 
 <template>
   <div>
+    <n-space justify="center" mb-3>
+      <c-link target="_blank" to="/token-generator">
+        {{ t('tools.passphrase-generator.texts.link-to-token-generator') }}
+      </c-link>
+    </n-space>
+
     <c-card>
       <n-space>
         <n-form-item :label="t('tools.passphrase-generator.texts.words-words', [words])" label-placement="left">
@@ -120,6 +167,30 @@ const { copy } = useCopy({
           {{ t('tools.passphrase-generator.texts.tag-refresh') }}
         </c-button>
       </div>
+
+      <n-table v-if="passphrasesStrength.length" mt-3>
+        <thead>
+          <tr>
+            <th>{{ t('tools.passphrase-generator.texts.tag-passphrase') }}</th>
+            <th>{{ t('tools.passphrase-generator.texts.tag-strength') }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="row in passphrasesStrength" :key="row.passphrase">
+            <td>{{ row.passphrase }}</td>
+            <td>
+              <n-progress
+                :percentage="row.percent"
+                :color="row.color"
+                :status="row.status"
+                indicator-placement="inside"
+              >
+                {{ row.percent }}% - {{ row.label }}
+              </n-progress>
+            </td>
+          </tr>
+        </tbody>
+      </n-table>
     </c-card>
   </div>
 </template>

@@ -40,7 +40,14 @@ RUN ./node_modules/.bin/vite build \
         -exec gzip -9 -n -k {} +
 
 # production stage
-FROM nginxinc/nginx-unprivileged:stable-alpine@sha256:f5116ed4606f3eb015dd4a8e28cb9b351476dc0ad4bc6e9f93b19cec130cdf03 AS production-stage
+FROM nginx/nginx-unprivileged:alpine AS production-stage
+
+# The base image can lag behind Alpine security fixes by days or weeks, and a release tag
+# is built once and never rebuilt, so pick up whatever is already fixed upstream at build
+# time. The base image runs as the unprivileged nginx user (uid 101): switch back to it.
+USER root
+RUN apk upgrade --no-cache
+USER 101
 
 LABEL maintainer="ShareVB <sharevb@gmail.com>" \
       org.opencontainers.image.authors="ShareVB <sharevb@gmail.com>"

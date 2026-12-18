@@ -191,6 +191,13 @@ tools:
       placeholder-put-characters-to-deny-from-token: Caratteri da escludere dal token
       label-number-of-token-to-generate: Numero di token da generare
       label-allow-ambiguous-characters: Consenti caratteri visivamente ambigui
+    tool:
+      texts:
+        very-strong: Molto forte
+        strong: Forte
+        fair: Giusto
+        weak: Debole
+        very-weak: Molto debole
   percentage-calculator:
     title: Calcolatore di percentuali
     description: Calcola facilmente le percentuali da un valore a un altro, o da una
@@ -2906,6 +2913,8 @@ tools:
       label-link-local-ipv6: "Link-Local IPv6:"
       label-mac-address: "Indirizzo MAC:"
       placeholder-type-a-mac-address: Digita un indirizzo MAC
+      error-invalid-mac-address: "Indirizzo MAC non valido: {0}"
+      placeholder-type-mac-address: Inserisci un indirizzo MAC (per riga)
   many-units-converter:
     title: Convertitore di molte unità
     description: Converti ogni tipo di unità
@@ -3213,6 +3222,15 @@ tools:
         impostazioni correnti, prova a modificare il numero di parole"
       words-words: Parole ({0})
       label-min-passphrase-len: "Lunghezza minima passphrase:"
+      tag-passphrase: Frase d'accesso
+      tag-strength: Forza
+      link-to-token-generator: Utilizza il Generatore di token per generare password o token
+      link-to-passphase-generator: Utilizza Passphrase Generator per generare passphrase
+      very-weak: Molto debole
+      weak: Debole
+      fair: Giusto
+      very-strong: Molto forte
+      strong: Forte
   paste-as-markdown:
     title: Incolla come Markdown
     description: Incolla celle/tabelle e link dal contenuto degli appunti come Markdown
@@ -4357,6 +4375,7 @@ tools:
       label-permanent: Permanente
       title-generated-fw-command: "Comando fw generato:"
       tag-const-zone-ref: const zone = ref
+      tooltip-remove: Rimuovi da questo elenco
   fortune-wheel:
     title: Ruota della fortuna
     description: Una ruota della fortuna configurabile
@@ -4372,6 +4391,11 @@ tools:
       tag-clear-all-options: Cancella tutte le opzioni
       tag-no-options-added-yet-add-some-options-to-start-spinning: Nessuna opzione aggiunta. Aggiungi qualche opzione per iniziare a girare!
       tag-: ✕
+      wheel-options-wheeloptions-length: Opzioni ruote ({0})
+      spinning: Filatura...
+      spin-to-win: Gira la ruota e vinci!
+      spin-the-wheel: Gira la ruota!
+      checkbox-remove-winner-after-spin: Rimuovere il vincitore dopo il giro
   fstab-generator:
     title: Generatore FStab
     description: Genera la riga /etc/fstab
@@ -5050,6 +5074,11 @@ tools:
       label-azerty: AZERTY
       label-dvorak: DVORAK
       label-colemak: COLEMAK
+    title: Tester della tastiera
+    description: Verifica il corretto funzionamento di tutti i tasti della tastiera.
+      Ricevi un feedback visivo per ogni tasto premuto, con supporto per diverse
+      configurazioni di tastiera.
+    externalAccess: nulla
   text-to-binary:
     title: Da testo a binario UTF-8
     description: Converti testo nella sua rappresentazione binaria UTF-8 e viceversa.
@@ -5264,6 +5293,7 @@ tools:
     finance: Finanza
     default: Predefinito
     toml: TOML
+    automation: Automazione
   websocket-tester:
     title: Tester Websocket
     description: Consente di testare le connessioni WebSocket
@@ -6137,6 +6167,50 @@ tools:
     model:
       text:
         invalid-digit-digit-for-base-finalfrombase: Cifra "{0}" non valida per la base {1}.
+    bit-fields:
+      title: Campi di bit
+      hint: Le posizioni iniziano da 0 (LSB), separate da virgole o spazi. Un campo è
+        un singolo bit (5) o un intervallo (4-7 o 7:4).
+      label-positions: Posizioni dei bit
+      placeholder-positions: "es: 2, 5, 12, 4-7"
+      ignored: "Ignorato: {0}"
+      reason-negative: negativo
+      reason-invalid: non una posizione
+      reason-too-large: oltre 4095
+      reason-duplicate: duplicato
+      strip-label: Frammenti del numero. I tasti freccia spostano, Invio
+        attiva/disattiva un bit, Maiusc+Invio aggiunge un campo.
+      bit-title: Bit {0}
+      bit-in-fields: in {0}
+      bit-selected-times: selezionato {0} volte
+      how-to: Fai clic su un elemento per aggiungerlo o rimuoverlo. Trascina o tieni
+        premuto Maiusc e fai clic per selezionare un campo.
+      legend-selected: selezionato
+      legend-multiple: più di una volta
+      drawn-note: Visualizzazione dei bit da 0 a {0} di {1}. La tabella include tutti
+        i bit richiesti.
+      values-in: "Valori dei campi in:"
+      values-in-note: mostrato per i campi
+      base-hex: Esadecimale
+      base-octal: Ottale
+      base-base64: Base64
+      base-custom: Costume
+      base-decimal: Decimale
+      custom-base: Base personalizzata
+      header-field: Campo
+      header-binary: Binario
+      header-base-n: Base {0}
+      header-dec: Dicembre
+      clear-all: Cancella tutto
+      remove: Rimuovi {0}
+      empty: Inserisci le posizioni dei bit qui sopra oppure fai clic sui bit nella
+        striscia. Fai clic su un valore qualsiasi nei risultati per copiarlo.
+      also-in: anche in {0}
+      overlaps: sovrapposizioni {0}
+      copy-value: Copia {0}
+      copied: "Copiato: {0}"
+      copy-values: Copia i valori
+      copy-as-text: Copia come testo
   menu-bar:
     text:
       fix-tables: Ripara le tabelle
@@ -9822,6 +9896,23 @@ tools:
       tag-km: km
       tag-mile: miglio
       tag-calculate: Calcola
+      marathon: Maratona
+      half-marathon: Mezza maratona
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        Devono essere forniti due tra "tempo", "lunghezza" e "andatura". La
+        velocità è valida solo se l'andatura è indicata o calcolata.
+      speed-0: Velocità
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0:
+        La velocità è valida solo quando (solo) viene fornito o calcolato il
+        passo.
+      pace: Ritmo
+      speed: Velocità
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: La velocità è valida
+        solo quando (solo) viene fornito o calcolato il passo.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        È possibile specificare solo due tra "tempo", "durata" e "ritmo" in
+        qualsiasi momento.
   saml-parser:
     title: Analizzatore SAML
     description: Rileva l'input SAML (Base64, DEFLATE o XML), lo analizza, ne valida
@@ -9893,6 +9984,10 @@ tools:
       tag-copy-json-paths: Copia i percorsi JSON
       tag-generate-patch: Genera la patch
       tag-apply-patch: Applica la patch
+    title: Tester di patch JSON
+    description: Uno strumento semplice per creare e testare patch JSON conformi a
+      RFC 6902. E per elencare i percorsi di un oggetto JSON.
+    externalAccess: nulla
   ping:
     title: Ping
     description: Ping a un insieme di hostname, IP, CIDR o intervalli IP
@@ -10211,9 +10306,246 @@ tools:
     description: Metti alla prova altoparlanti e cuffie riproducendo dei suoni di
       prova. Regola il volume e verifica la chiarezza dell'audio.
     externalAccess: nulla
+  current-loop-4-20ma-converter:
+    title: Convertitore 4-20 mA
+    description: Converti una corrente da 4-20 mA (o da 0-20 mA) in un valore
+      ingegneristico e viceversa, con la diagnostica di loop NAMUR NE 43.
+    texts:
+      signal-label: Attuale
+      label-4-20-ma: 4-20 mA
+      label-0-20-ma: 0-20 mA
+  voltage-0-10v-converter:
+    title: Convertitore da 0 a 10 V
+    description: Convertire una tensione di 0-10 V, 2-10 V, 0-5 V, 1-5 V o ±10 V in
+      un valore ingegneristico e viceversa.
+    texts:
+      signal-label: Voltaggio
+      label-0-10-v: 0-10V
+      label-2-10-v: 2-10V
+      label-0-5-v: 0-5V
+      label-1-5-v: 1-5V
+      label-10-v: ±10V
+  analog-scaling-calculator:
+    title: Calcolatrice analogica con scala graduata
+    description: Convertire un valore analogico grezzo di un PLC (Siemens 0-27648,
+      Schneider 0-10000, 12/15/16 bit...) in un valore ingegneristico e
+      viceversa.
+    texts:
+      signal-label: valore grezzo
+      preset-siemens-unipolar: Siemens S7 unipolare (da 0 a 27648)
+      preset-siemens-bipolar: Siemens S7 bipolare (-27648 a 27648)
+      preset-schneider: Schneider M340/M580 (da 0 a 10000)
+      preset-12-bits: 12 bit (da 0 a 4095)
+      preset-15-bits: 15 bit (da 0 a 32767)
+      preset-16-bits: 16 bit (da 0 a 65535)
+  paste-image:
+    texts:
+      copy-image: Copia immagine
+      copy-as-base64: Copia come base64
+      getoutputextension-image: .{0}
+      your-browser-cannot-encode-outputformats-image-outputformat-label-the-image-downloads-as-gettypelabel-image-output-type:
+        Il tuo browser non è in grado di codificare {0}. L'immagine verrà
+        scaricata come {1}.
+      formatsizedelta-originalsize-image-source-size-outputsize-image-output-size: ({0})
+      output-gettypelabel-image-output-type-formatbytes-image-output-size: "Output: {0}, {1}"
+      original-gettypelabel-image-source-type-formatbytes-image-source-size: "Originale: {0}, {1}"
+      image-width-image-height-px: "{0} × {1} px"
+      clear-all: Cancella tutto
+      images-length-images-length-1-image-images-pasted-in-this-session: "{0} {1} incollato in questa sessione"
+      quality: "{0}%"
+      paste-from-clipboard: Incolla dagli appunti
+      the-image-stays-in-your-browser-nothing-is-uploaded: L'immagine rimane nel tuo browser. Non viene caricato nulla.
+      anywhere-on-this-page-to-paste-an-image: È possibile incollare un'immagine in qualsiasi punto di questa pagina.
+      press: Premere
+      the-browser-could-not-copy-the-base64-data-url-to-the-clipboard: Il browser non è riuscito a copiare l'URL dei dati base64 negli appunti.
+      base64-data-url-copied-to-the-clipboard: URL dei dati Base64 copiato negli appunti
+      the-browser-could-not-copy-the-image-to-the-clipboard: Il browser non è riuscito a copiare l'immagine negli appunti.
+      image-copied-to-the-clipboard: Immagine copiata negli appunti
+      the-browser-could-not-read-the-clipboard: Il browser non è riuscito a leggere gli appunti.
+      the-browser-blocked-clipboard-access-allow-it-in-the-site-settings-or-press-pasteshortcut:
+        Il browser ha bloccato l'accesso agli appunti. Consentilo nelle
+        impostazioni del sito oppure premi {0}.
+      your-browser-cannot-read-images-from-the-clipboard-with-a-button-press-pasteshortcut-instead:
+        Il tuo browser non può leggere le immagini dagli appunti tramite un
+        pulsante. Premi invece {0}.
+      the-browser-could-not-read-the-pasted-image: Il browser non è riuscito a leggere l'immagine incollata.
+      the-browser-could-not-convert-the-image: Il browser non è riuscito a convertire l'immagine.
+      the-clipboard-has-no-image-copy-an-image-then-try-again: Gli appunti non contengono immagini. Copia un'immagine e riprova.
+      ctrl-v: Ctrl + V
+      v: ⌘ + V
+    title: Incolla l'immagine
+    description: Incolla un'immagine dagli appunti, convertila in PNG, JPEG o WebP e
+      scaricala.
+    externalAccess: nulla
+  whitespace-cleaner:
+    options:
+      texts:
+        convert-crlf-lf: Converti CRLF → LF
+        lf-endings: Finali LF
+        left-trim-lines-and-rejoin-paragraphs-for-reddit-discord-slack:
+          Taglia le righe a sinistra e riunisci i paragrafi per Reddit, Discord,
+          Slack
+        markdown-reddit: Markdown / Reddit
+        join-soft-wrapped-paragraphs: Unire i paragrafi a capo morbido
+        smart-unwrap: Smart unwrap
+        strip-from-patches: Rimuovi + - {'@'}{'@'} dalle patch
+        diff-markers: Marcatori differenziali
+        remove-common-leading-indent: Rimuovere il rientro iniziale comune
+        indent: Rientro
+        collapse-2-blank-lines-into-1: Comprimi 2 o più righe vuote in 1
+        blank-lines: Righe vuote
+        remove-end-of-line-whitespace: Rimuovere gli spazi bianchi a fine riga
+        trailing-space: spazio di trascinamento
+        strip-prefixes: Rimuovere i prefissi ●, ○, ⏺
+        bullet-markers: marcatori di proiettili
+        remove-characters: Rimuovi i caratteri ─ │ └ ┐
+        box-drawing: Disegno della scatola
+        strip-color-escape-sequences: Sequenze di fuga a colori a strisce
+        ansi-codes: Codici ANSI
+        strip-1-2-1-t-prefixes: Rimuovere i prefissi 1│, 2│, 1\\t
+        line-numbers: Numeri di riga
+    texts:
+      cleaning-options: Opzioni di pulizia
+      ctrl-a-ctrl-c: ⌘/Ctrl+A · Ctrl+C
+      your-cleaned-output-will-appear-here: Il risultato della pulizia verrà visualizzato qui.
+      paste-fragmented-claude-code-output-here: Incolla qui l'output frammentato del Codice Claude…
+      sample: Campione
+      paste: Impasto
+      copy-failed-the-output-is-selected-press-ctrl-c-to-copy-it: Copia non riuscita. L'output è selezionato. Premi Ctrl+C per copiarlo.
+      copied-to-the-clipboard: Copiato negli appunti.
+      the-clipboard-api-is-unavailable: L'API Appunti non è disponibile.
+      copy-failed: Copia non riuscita
+      copied: Copiato ✓
+      stats-value-outputlines-lines-stats-value-outputchars-chars-stats-value-savedpercent: "{0} righe · {1} caratteri · −{2}%"
+      stats-value-inputlines-lines-stats-value-inputchars-chars: "{0} righe · {1} caratteri"
+    title: Pulizia degli spazi bianchi
+    description: "Output pulito del terminale e del codice Claude: rimozione dei
+      numeri di riga, dei codici ANSI, del disegno del riquadro, dei marcatori a
+      punti elenco, dei marcatori di differenza e degli spazi bianchi extra."
+    externalAccess: nulla
+  cli-banner-generator:
+    title: Generatore di banner CLI
+    description: Genera banner ASCII e messaggi del giorno (MOTD) per le tue
+      applicazioni CLI, terminali o router.
+    externalAccess: nulla
+    texts:
+      label-border-char: "Carattere di confine:"
+      placeholder-: "#"
+      label-width-min-20-max-200: "Larghezza (min. 20 – max. 200):"
+      label-banner-text: "Testo del banner:"
+      placeholder-enter-motd-banner-text-here: Inserisci qui il testo del banner MOTD...
+      title-generated-banner: Banner generato
+  xml-diff:
+    title: Differenza XML
+    description: Confronta due documenti XML e individua le differenze tra di essi.
+    texts:
+      message-invalid-xml-format: Formato XML non valido
+      label-your-first-xml: Il tuo primo XML
+      placeholder-paste-your-first-xml-here: Incolla qui il tuo primo file XML...
+      label-your-xml-to-compare: Il tuo XML da confrontare
+      placeholder-paste-your-xml-to-compare-here: Incolla qui il tuo file XML da confrontare...
+  xml-diff-viewer:
+    texts:
+      the-provided-xmls-are-the-same: I file XML forniti sono gli stessi
+      only-show-differences: Mostra solo le differenze
+  running-planner:
+    title: Pianificatore del ritmo di corsa
+    description: Strumento per la pianificazione del ritmo di corsa, che ti aiuta a
+      programmare il tuo ritmo e il tuo programma di allenamento.
+    externalAccess: nulla
+    texts:
+      label-kilometers: Chilometri
+      label-miles: Miglia
+      label-5k: 5 km
+      label-10k: "10.000"
+      label-15k: "15.000"
+      label-10-mile: 10 miglia
+      label-20k: "20.000"
+      label-half-marathon: Mezza maratona
+      label-25k: "25.000"
+      label-30k: "30.000"
+      label-marathon: Maratona
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Ogni 1 km
+      label-every-2-km: Ogni 2 km
+      label-every-5-km: Ogni 5 km
+      label-every-10-km: Ogni 10 km
+      label-every-1-mile: Ogni miglio
+      label-every-2-miles: Ogni 2 miglia
+      label-every-5-miles: Ogni 5 miglia
+      label-unit: "Unità:"
+      label-race: Gara
+      placeholder-minutes: Minuti
+      placeholder-seconds: secondi
+      label-checkpoints: "Punti di controllo:"
+      label-estimated-finish-time: Tempo stimato di completamento
+      title-projected-checkpoints: Punti di controllo previsti
+      distance-unit: "Distanza ({0}):"
+      pace-unitlabel: "Ritmo ({0}):"
+      custom-distance: Distanza personalizzata
+      target: Bersaglio
+      distance-unit-value: Distanza ({0})
+      target-0: Bersaglio
+  ssh-key-converter:
+    title: Convertitore di formato chiave SSH
+    description: Convertire le chiavi SSH tra diversi formati
+    externalAccess: nulla
+    texts:
+      label-auto-detect: Rilevamento automatico
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: CINQUE
+      label-pkcs8: PKCS8
+      label-source-format: Formato sorgente
+      label-target-format: Formato di destinazione
+      label-input-key: Tasto di input
+      placeholder-paste-ssh-key-here: Incolla qui la chiave SSH...
+      title-output-key: Tasto di output
 collapsibleToolMenu:
   text:
     expanding: Espansione in corso...
     collapsing: Compressione in corso...
     collapse-all-tools: Comprimi tutti gli strumenti
     expand-all-tools: Espandi tutti gli strumenti
+analogSignalConverter:
+  texts:
+    title-input: Ingresso
+    title-parameters: Parametri
+    title-output: Produzione
+    swap-direction: Invertire la direzione
+    status-ok: Nel raggio d'azione
+    copy-output: Copia il valore di output
+    title-reference-points: Punti di riferimento
+    label-signal-type: Tipo di segnale
+    preset-custom: Costume
+    label-engineering-range: Ingegneria min / max
+    label-engineering-unit: Unità di ingegneria
+    placeholder-unit: Unità
+    error-signal-range: Il valore minimo del segnale deve essere inferiore al valore
+      massimo del segnale.
+    error-engineering-range: Il valore minimo ingegneristico deve essere inferiore
+      al valore massimo ingegneristico.
+    label-engineering-value: Valore ingegneristico
+    label-rounded-signal: Arrotondato (intero)
+    status-below-range: Il segnale è al di sotto della portata.
+    status-above-range: Il segnale è al di sopra del range.
+    status-below-live-zero: Il segnale è al di sotto dello zero della fase,
+      verificare la presenza di un filo interrotto o di un sensore difettoso.
+    engineering-below-range: Il valore è al di sotto dell'intervallo previsto, il
+      segnale sarà fuori intervallo.
+    engineering-above-range: Il valore è al di sopra dell'intervallo previsto, il
+      segnale sarà fuori intervallo.
+    loop-status-failure-low: "Guasto di basso valore (≤ 3,6 mA, NAMUR NE 43):
+      circuito interrotto, trasmettitore non alimentato o difettoso."
+    loop-status-uncertain-low: "Tra 3,6 e 3,8 mA: zona non definita, è probabile un guasto (NAMUR NE 43)."
+    loop-status-under-range: "Valore inferiore al limite (da 3,8 a 4 mA): la
+      misurazione è satura nella parte inferiore del range."
+    loop-status-over-range: "Fuori scala (da 20 a 20,5 mA): la misurazione è satura
+      nella parte superiore della gamma."
+    loop-status-uncertain-high: "Tra 20,5 e 21 mA: zona non definita, è probabile un guasto (NAMUR NE 43)."
+    loop-status-failure-high: "Guasto elevato (≥ 21 mA, NAMUR NE 43): trasmettitore
+      difettoso o cortocircuito."
+    label-formula: Formula
+    formula-value: valore
+    formula-signal: segnale
+    column-percent: Allineare

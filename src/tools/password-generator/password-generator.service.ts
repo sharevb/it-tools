@@ -1,81 +1,54 @@
-export interface PasswordOptions {
-  length: number;
-  withLowercase: boolean;
-  withUppercase: boolean;
-  withNumbers: boolean;
-  withSymbols: boolean;
-  excludedChars?: string;
-}
+import { randFromArray, randIndex, shuffleArrayMutate } from '@/utils/random';
 
-const characterSets = {
-  lowercase: 'abcdefghijklmnopqrstuvwxyz',
+const CHARACTER_SETS = {
   uppercase: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
+  lowercase: 'abcdefghijklmnopqrstuvwxyz',
   numbers: '0123456789',
-  symbols: '!@#$%^&*()-_=+[]{};:,.?/',
+  symbols: '!@#$%^&*()-_=+[]{};:,.<>?/',
 };
 
-function randomIndex(length: number): number {
-  const limit = Math.floor(0x100000000 / length) * length;
-  const values = new Uint32Array(1);
-
-  do {
-    crypto.getRandomValues(values);
-  } while (values[0] >= limit);
-
-  return values[0] % length;
-}
-
-function randomCharacter(characters: string): string {
-  return characters[randomIndex(characters.length)];
-}
-
-function shuffle(characters: string[]): string {
-  for (let index = characters.length - 1; index > 0; index -= 1) {
-    const targetIndex = randomIndex(index + 1);
-    [characters[index], characters[targetIndex]] = [characters[targetIndex], characters[index]];
-  }
-
-  return characters.join('');
-}
-
-export function generatePassword(options: PasswordOptions): string {
-  if (options.length < 4) {
-    throw new RangeError('Password length must be at least 4 characters.');
-  }
-
-  const excludedChars = options.excludedChars ?? '';
-  const selectedSets = [
-    options.withLowercase ? characterSets.lowercase : '',
-    options.withUppercase ? characterSets.uppercase : '',
-    options.withNumbers ? characterSets.numbers : '',
-    options.withSymbols ? characterSets.symbols : '',
+export function createPassword({
+  length = 20,
+  withUppercase = true,
+  withLowercase = true,
+  withNumbers = true,
+  withSymbols = true,
+  excludeSimilar = true,
+  customCharacters = '',
+}: {
+  length?: number;
+  withUppercase?: boolean;
+  withLowercase?: boolean;
+  withNumbers?: boolean;
+  withSymbols?: boolean;
+  excludeSimilar?: boolean;
+  customCharacters?: string;
+}) {
+  const excludedCharacters = excludeSimilar ? new Set('Il1O0o') : new Set<string>();
+  const characterSets = [
+    withUppercase ? CHARACTER_SETS.uppercase : '',
+    withLowercase ? CHARACTER_SETS.lowercase : '',
+    withNumbers ? CHARACTER_SETS.numbers : '',
+    withSymbols ? CHARACTER_SETS.symbols : '',
+    customCharacters,
   ]
-    .filter(Boolean)
     .map((characters) =>
-      characters
-        .split('')
-        .filter((character) => !excludedChars.includes(character))
+      Array.from(new Set(Array.from(characters)))
+        .filter((character) => !excludedCharacters.has(character))
         .join(''),
-    );
+    )
+    .filter(Boolean);
 
-  if (selectedSets.length === 0) {
-    throw new RangeError('Select at least one character type.');
+  const passwordLength = Math.max(0, Math.floor(length));
+  if (!characterSets.length || passwordLength < characterSets.length) {
+    return '';
   }
 
-  if (selectedSets.some((characters) => characters.length === 0)) {
-    throw new RangeError('Excluded characters remove every character from an enabled type.');
-  }
+  const alphabet = Array.from(new Set(characterSets.join('')));
+  const characters = characterSets.map((characters) => randFromArray(Array.from(characters)) as string);
+  characters.push(
+    ...Array.from({ length: passwordLength - characters.length }, () => alphabet[randIndex(alphabet.length)]),
+  );
 
-  if (options.length < selectedSets.length) {
-    throw new RangeError('Password length is shorter than the enabled character types.');
-  }
-
-  const allCharacters = selectedSets.join('');
-  const password = selectedSets.map(randomCharacter);
-
-  while (password.length < options.length) {
-    password.push(randomCharacter(allCharacters));
-  }
-
-  return shuffle(password);
+  return shuffleArrayMutate(characters).join('');
 }

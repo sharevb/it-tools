@@ -147,6 +147,7 @@ tools:
       label-jpeg: JPEG
       label-webp: WebP
   categories:
+    automation: Automatisme
     favorite-tools: Vos outils favoris
     crypto: Cryptographie
     converter: Convertisseur
@@ -177,6 +178,38 @@ tools:
     finance: Finance
     default: Défaut
     toml: TOML
+  current-loop-4-20ma-converter:
+    title: Convertisseur 4-20 mA
+    description: Convertir un courant 4-20 mA (ou 0-20 mA) en valeur physique et
+      inversement, avec le diagnostic de boucle NAMUR NE 43.
+    texts:
+      signal-label: Courant
+      label-4-20-ma: 4-20 mA
+      label-0-20-ma: 0-20 mA
+  voltage-0-10v-converter:
+    title: Convertisseur 0-10 V
+    description: Convertir une tension 0-10 V, 2-10 V, 0-5 V, 1-5 V ou ±10 V en
+      valeur physique et inversement.
+    texts:
+      signal-label: Tension
+      label-0-10-v: 0-10V
+      label-2-10-v: 2-10V
+      label-0-5-v: 0-5V
+      label-1-5-v: 1-5V
+      label-10-v: ±10V
+  analog-scaling-calculator:
+    title: Mise à l'échelle analogique
+    description: Convertir une valeur brute d'entrée analogique d'automate (Siemens
+      0-27648, Schneider 0-10000, 12/15/16 bits...) en valeur physique et
+      inversement.
+    texts:
+      signal-label: Valeur brute
+      preset-siemens-unipolar: Siemens S7 unipolaire (0 à 27648)
+      preset-siemens-bipolar: Siemens S7 bipolaire (-27648 à 27648)
+      preset-schneider: Schneider M340/M580 (0 à 10000)
+      preset-12-bits: 12 bits (0 à 4095)
+      preset-15-bits: 15 bits (0 à 32767)
+      preset-16-bits: 16 bits (0 à 65535)
   token-generator:
     title: Générateur de token
     description: Génère une chaîne aléatoire avec les caractères que vous voulez,
@@ -198,6 +231,13 @@ tools:
       label-number-of-token-to-generate: Nombre de jeton à générer
       placeholder-put-characters-to-deny-from-token: Mettez des personnages à nier à partir de jetons
       label-allow-ambiguous-characters: Autorise les caractères visuellement ambigus
+    tool:
+      texts:
+        very-strong: Très fort
+        strong: Fort
+        fair: Équitable
+        weak: Faible
+        very-weak: Très faible
   csv-to-json:
     title: CSV vers JSON
     description: Convertit les fichiers CSV en JSON avec détection automatique des en-têtes.
@@ -2118,6 +2158,7 @@ tools:
       label-no: Non
       placeholder-enter-the-service-port-protocol: Entrez le service / port / protocole
       title-generated-fw-command: "Commande FW générée :"
+      tooltip-remove: Retirer de cette liste
     title: générateur de ligne de commande firewalld
     description: Générer des lignes de commande firewalld
   floating-point-converter:
@@ -2304,6 +2345,11 @@ tools:
       title-move-down: Descendre
       title-move-up: Monter
       title-remove: Retirer
+      wheel-options-wheeloptions-length: Options de roue ({0})
+      spinning: Filage...
+      spin-to-win: Tournez pour gagner !
+      spin-the-wheel: Faites tourner la roue !
+      checkbox-remove-winner-after-spin: Retirer le gagnant après le tour
     title: Roue de fortune
   fstab-generator:
     texts:
@@ -3238,6 +3284,52 @@ tools:
       label-hexadecimal-size: Taille hexagonale
       label-base64-size: Taille Base64
       label-custom-size: Taille personnalisée
+    bit-fields:
+      title: Champs de bits
+      hint: Les positions commencent à 0 (bit de poids faible), séparées par des
+        virgules ou des espaces. Un champ est un bit unique (5) ou une plage
+        (4-7 ou 7:4).
+      label-positions: Positions des bits
+      placeholder-positions: "ex : 2, 5, 12, 4-7"
+      ignored: "Ignoré : {0}"
+      reason-negative: négatif
+      reason-invalid: pas une position
+      reason-too-large: au-dessus de 4095
+      reason-duplicate: double
+      strip-label: Bits du nombre. Les touches fléchées permettent de se déplacer,
+        Entrée inverse une valeur, Maj+Entrée ajoute un champ.
+      bit-title: Bit {0}
+      bit-in-fields: dans {0}
+      bit-selected-times: sélectionné {0} fois
+      how-to: Cliquez légèrement pour ajouter ou supprimer un élément. Faites glisser
+        ou cliquez en maintenant la touche Maj enfoncée pour sélectionner un
+        champ.
+      legend-selected: choisi
+      legend-multiple: plus d'une fois
+      drawn-note: Affichage des bits 0 à {0} de {1}. Le tableau inclut tous les bits
+        demandés.
+      values-in: "Valeurs des champs dans :"
+      values-in-note: affiché pour les champs
+      base-hex: Hex
+      base-octal: Octal
+      base-base64: Base64
+      base-custom: Coutume
+      base-decimal: Décimal
+      custom-base: Base personnalisée
+      header-field: Champ
+      header-binary: Binaire
+      header-base-n: Base {0}
+      header-dec: Déc
+      clear-all: Effacer tout
+      remove: Supprimer {0}
+      empty: Saisissez les positions des bits ci-dessus ou cliquez sur les bits dans
+        la bande. Cliquez sur une valeur dans les résultats pour la copier.
+      also-in: également dans {0}
+      overlaps: chevauchements {0}
+      copy-value: Copier {0}
+      copied: "Copié : {0}"
+      copy-values: Copier les valeurs
+      copy-as-text: Copier comme texte
   integers-to-ip:
     description: Convertir les entiers en IP
     texts:
@@ -4321,6 +4413,8 @@ tools:
       label-mac-address: "Adresse MAC :"
       placeholder-type-a-mac-address: Tapez une adresse MAC
       label-eui-64-ipv6-canonical-ieee-format: "EUI-64 FORMAT IEEE CANONIQUE IEEE :"
+      error-invalid-mac-address: "Adresse MAC invalide : {0}"
+      placeholder-type-mac-address: Saisissez une adresse MAC (par ligne)
     title: Convertisseur d'adresse MAC
   mac-address-generator:
     description: >-
@@ -5249,6 +5343,17 @@ tools:
         les paramètres actuels. Veuillez essayer de modifier le nombre de mots.
       words-words: Mots ({0})
       label-min-passphrase-len: "Longueur minimale du mot de passe :"
+      tag-passphrase: phrase de passe
+      tag-strength: Force
+      link-to-token-generator: Utilisez le générateur de jetons pour générer des mots
+        de passe ou des jetons.
+      link-to-passphase-generator: Utilisez le générateur de phrases de passe pour
+        générer les phrases de passe.
+      very-weak: Très faible
+      weak: Faible
+      fair: Équitable
+      very-strong: Très fort
+      strong: Fort
     title: Générateur de phrase passe
   password-strength-analyser:
     description: Découvrez la force de votre mot de passe avec cet analyseur de
@@ -9608,6 +9713,11 @@ tools:
       label-azerty: AZERTY
       label-dvorak: DVORAK
       label-colemak: COLEMAK
+    title: Testeur de clavier
+    description: Testez les touches de votre clavier et vérifiez leur bon
+      fonctionnement. Un retour visuel s'affiche pour chaque frappe, avec prise
+      en charge de différentes dispositions de clavier.
+    externalAccess: nul
   markdown-to-data:
     texts:
       label-paste-your-markdown-content: "Collez votre contenu Markdown :"
@@ -10129,6 +10239,21 @@ tools:
       tag-km: km
       tag-mile: mile
       tag-calculate: Calculer
+      marathon: Marathon
+      half-marathon: Semi-marathon
+      resulttype: "{0}:"
+      two-of-time-length-and-pace-must-be-provided-nspeed-is-only-valid-when-pace-is-given-or-calculated:
+        Deux des variables « temps », « longueur » et « allure » doivent être
+        fournies. La vitesse n'est valable que si l'allure est donnée ou
+        calculée.
+      speed-0: Vitesse
+      speed-is-only-valid-when-only-pace-is-given-or-calculated-0: La vitesse n'est valable que lorsque le rythme est donné ou calculé.
+      pace: Rythme
+      speed: Vitesse
+      speed-is-only-valid-when-only-pace-is-given-or-calculated: La vitesse n'est valable que lorsque le rythme est donné ou calculé.
+      only-two-of-time-length-and-pace-may-be-provided-at-any-time:
+        Seuls deux des paramètres « temps », « longueur » et « rythme » peuvent
+        être fournis à la fois.
   saml-parser:
     title: Analyseur SAML
     description: Détecte l'entrée SAML (Base64, DEFLATE ou XML), l'analyse, valide
@@ -10200,6 +10325,10 @@ tools:
       tag-copy-json-paths: Copier les chemins JSON
       tag-generate-patch: Générer un patch
       tag-apply-patch: Appliquer le patch
+    title: Testeur de correctifs JSON
+    description: Un outil simple pour créer et tester des correctifs JSON conformes
+      à la RFC 6902. Et lister les chemins d'un objet JSON.
+    externalAccess: nul
   ping:
     title: Ping
     description: Effectuer un ping sur un ensemble de noms d'hôtes, d'adresses IP,
@@ -10537,6 +10666,172 @@ tools:
     description: Testez vos haut-parleurs et votre casque en diffusant des sons de
       test. Réglez le volume et vérifiez la clarté audio.
     externalAccess: nul
+  paste-image:
+    texts:
+      copy-image: Copier l'image
+      copy-as-base64: Copier au format base64
+      getoutputextension-image: .{0}
+      your-browser-cannot-encode-outputformats-image-outputformat-label-the-image-downloads-as-gettypelabel-image-output-type:
+        Votre navigateur ne peut pas encoder {0}. L'image est téléchargée sous
+        la forme {1}.
+      formatsizedelta-originalsize-image-source-size-outputsize-image-output-size: ({0})
+      output-gettypelabel-image-output-type-formatbytes-image-output-size: "Résultat : {0}, {1}"
+      original-gettypelabel-image-source-type-formatbytes-image-source-size: "Original : {0}, {1}"
+      image-width-image-height-px: "{0} × {1} px"
+      clear-all: Effacer tout
+      images-length-images-length-1-image-images-pasted-in-this-session: "{0} {1} collé dans cette session"
+      quality: "{0}%"
+      paste-from-clipboard: Coller depuis le presse-papiers
+      the-image-stays-in-your-browser-nothing-is-uploaded: L'image reste dans votre navigateur. Rien n'est téléchargé.
+      anywhere-on-this-page-to-paste-an-image: Vous pouvez coller une image n'importe où sur cette page.
+      press: Presse
+      the-browser-could-not-copy-the-base64-data-url-to-the-clipboard:
+        Le navigateur n'a pas pu copier l'URL des données base64 dans le
+        presse-papiers.
+      base64-data-url-copied-to-the-clipboard: URL des données Base64 copiée dans le presse-papiers
+      the-browser-could-not-copy-the-image-to-the-clipboard: Le navigateur n'a pas pu copier l'image dans le presse-papiers.
+      image-copied-to-the-clipboard: Image copiée dans le presse-papiers
+      the-browser-could-not-read-the-clipboard: Le navigateur n'a pas pu lire le presse-papiers.
+      the-browser-blocked-clipboard-access-allow-it-in-the-site-settings-or-press-pasteshortcut:
+        Le navigateur a bloqué l'accès au presse-papiers. Autorisez-le dans les
+        paramètres du site ou appuyez sur {0}.
+      your-browser-cannot-read-images-from-the-clipboard-with-a-button-press-pasteshortcut-instead:
+        Votre navigateur ne peut pas lire les images du presse-papiers avec un
+        bouton. Appuyez plutôt sur {0}.
+      the-browser-could-not-read-the-pasted-image: Le navigateur n'a pas pu lire l'image collée.
+      the-browser-could-not-convert-the-image: Le navigateur n'a pas pu convertir l'image.
+      the-clipboard-has-no-image-copy-an-image-then-try-again: Le presse-papiers est vide. Copiez une image, puis réessayez.
+      ctrl-v: Ctrl + V
+      v: ⌘ + V
+    title: Coller l'image
+    description: Collez une image depuis votre presse-papiers, convertissez-la au
+      format PNG, JPEG ou WebP, puis téléchargez-la.
+    externalAccess: nul
+  whitespace-cleaner:
+    options:
+      texts:
+        convert-crlf-lf: Convertir CRLF → LF
+        lf-endings: terminaisons LF
+        left-trim-lines-and-rejoin-paragraphs-for-reddit-discord-slack:
+          Couper les lignes à gauche et fusionner les paragraphes pour Reddit,
+          Discord et Slack
+        markdown-reddit: Markdown / Reddit
+        join-soft-wrapped-paragraphs: Joindre les paragraphes à retour souple
+        smart-unwrap: Déballage intelligent
+        strip-from-patches: Supprimer + - {'@'}{'@'} des patchs
+        diff-markers: Marqueurs différentiels
+        remove-common-leading-indent: Supprimer le retrait commun
+        indent: Retrait
+        collapse-2-blank-lines-into-1: Réduire 2 lignes vides ou plus en 1
+        blank-lines: lignes vides
+        remove-end-of-line-whitespace: Supprimer les espaces de fin de ligne
+        trailing-space: Espace de traînée
+        strip-prefixes: Supprimer les préfixes ●, ○, ⏺
+        bullet-markers: Marqueurs de balles
+        remove-characters: Supprimer les caractères ─ │ └ ┐
+        box-drawing: Dessin en boîte
+        strip-color-escape-sequences: Séquences d'échappement de couleur de bande
+        ansi-codes: codes ANSI
+        strip-1-2-1-t-prefixes: Supprimer les préfixes 1│, 2│, 1\\t
+        line-numbers: Numéros de ligne
+    texts:
+      cleaning-options: options de nettoyage
+      ctrl-a-ctrl-c: ⌘/Ctrl+A · Ctrl+C
+      your-cleaned-output-will-appear-here: Votre fichier de sortie nettoyé apparaîtra ici.
+      paste-fragmented-claude-code-output-here: Collez ici le résultat fragmenté du code Claude…
+      sample: Échantillon
+      paste: Coller
+      copy-failed-the-output-is-selected-press-ctrl-c-to-copy-it: La copie a échoué.
+        Le fichier de sortie est sélectionné. Appuyez sur Ctrl+C pour le copier.
+      copied-to-the-clipboard: Copié dans le presse-papiers.
+      the-clipboard-api-is-unavailable: L'API Presse-papiers n'est pas disponible.
+      copy-failed: Échec de la copie
+      copied: Copié ✓
+      stats-value-outputlines-lines-stats-value-outputchars-chars-stats-value-savedpercent: "{0} lignes · {1} caractères · −{2}%"
+      stats-value-inputlines-lines-stats-value-inputchars-chars: "{0} lignes · {1} caractères"
+    title: Nettoyeur d'espaces blancs
+    description: "Sortie propre du terminal et du code Claude : numéros de ligne,
+      codes ANSI, dessin de boîte, marqueurs à puce, marqueurs de différence et
+      espaces blancs supplémentaires."
+    externalAccess: nul
+  cli-banner-generator:
+    title: Générateur de bannières CLI
+    description: Générez des bannières ASCII, Message du jour (MOTD) pour vos
+      applications CLI, terminal ou routeur.
+    externalAccess: nul
+    texts:
+      label-border-char: "Caractère de bordure :"
+      placeholder-: "#"
+      label-width-min-20-max-200: "Largeur (Min 20 – Max 200) :"
+      label-banner-text: "Texte de la bannière :"
+      placeholder-enter-motd-banner-text-here: Saisissez ici le texte de la bannière du message du jour...
+      title-generated-banner: Bannière générée
+  xml-diff:
+    title: Différence XML
+    description: Comparez deux documents XML et obtenez les différences entre eux.
+    texts:
+      message-invalid-xml-format: Format XML invalide
+      label-your-first-xml: Votre premier XML
+      placeholder-paste-your-first-xml-here: Collez votre premier code XML ici...
+      label-your-xml-to-compare: Votre XML à comparer
+      placeholder-paste-your-xml-to-compare-here: Collez votre code XML à comparer ici...
+  xml-diff-viewer:
+    texts:
+      the-provided-xmls-are-the-same: Les fichiers XML fournis sont identiques.
+      only-show-differences: Afficher uniquement les différences
+  running-planner:
+    title: Planificateur de rythme de course
+    description: Outil de planification de l'allure de course pour vous aider à
+      planifier votre allure de course et votre programme d'entraînement.
+    externalAccess: nul
+    texts:
+      label-kilometers: Kilomètres
+      label-miles: Miles
+      label-5k: 5K
+      label-10k: 10K
+      label-15k: 15K
+      label-10-mile: 10 miles
+      label-20k: 20K
+      label-half-marathon: Semi-marathon
+      label-25k: 25K
+      label-30k: 30K
+      label-marathon: Marathon
+      label-50k-ultra: 50K Ultra
+      label-every-1-km: Tous les 1 km
+      label-every-2-km: Tous les 2 km
+      label-every-5-km: Tous les 5 km
+      label-every-10-km: Tous les 10 km
+      label-every-1-mile: Tous les 1 mile
+      label-every-2-miles: Tous les 3,2 km
+      label-every-5-miles: Tous les 5 miles
+      label-unit: "Unité:"
+      label-race: Course
+      placeholder-minutes: Minutes
+      placeholder-seconds: Secondes
+      label-checkpoints: "Points de contrôle :"
+      label-estimated-finish-time: Heure de fin estimée
+      title-projected-checkpoints: Points de contrôle prévus
+      distance-unit: "Distance ({0}):"
+      pace-unitlabel: "Rythme ({0}) :"
+      custom-distance: Distance personnalisée
+      target: Cible
+      distance-unit-value: Distance ({0})
+      target-0: Cible
+  ssh-key-converter:
+    title: Convertisseur de format de clé SSH
+    description: Convertir des clés SSH entre différents formats
+    externalAccess: nul
+    texts:
+      label-auto-detect: Détection automatique
+      label-openssh: OpenSSH
+      label-rfc4716: RFC4716
+      label-pem: CINQ
+      label-pkcs8: PKCS8
+      label-source-format: Format source
+      label-target-format: Format cible
+      label-input-key: Touche d'entrée
+      placeholder-paste-ssh-key-here: Collez votre clé SSH ici...
+      title-output-key: Clé de sortie
 favoriteButton:
   add: Ajouter aux favoris
   remove: Retirer des favoris
@@ -10558,6 +10853,42 @@ textareaCopyable:
   download: Télécharger
 locale-selector:
   select-a-language: Sélectionnez une langue
+analogSignalConverter:
+  texts:
+    title-input: Entrée
+    title-parameters: Paramètres
+    title-output: Sortie
+    swap-direction: Inverser le sens
+    status-ok: Dans la plage
+    copy-output: Copier la valeur de sortie
+    title-reference-points: Points de référence
+    label-signal-type: Type de signal
+    preset-custom: Personnalisé
+    label-engineering-range: Plage physique min / max
+    label-engineering-unit: Unité physique
+    placeholder-unit: Unité
+    error-signal-range: Le min du signal doit être inférieur au max du signal.
+    error-engineering-range: Le min de la plage physique doit être inférieur au max.
+    label-engineering-value: Valeur physique
+    label-rounded-signal: Arrondi (entier)
+    status-below-range: Le signal est sous la plage.
+    status-above-range: Le signal est au-dessus de la plage.
+    status-below-live-zero: Le signal est sous le zéro décalé, vérifier une rupture
+      de fil ou un capteur en défaut.
+    engineering-below-range: La valeur est sous la plage physique, le signal sera hors plage.
+    engineering-above-range: La valeur est au-dessus de la plage physique, le signal sera hors plage.
+    loop-status-failure-low: "Défaut bas (≤ 3,6 mA, NAMUR NE 43) : boucle coupée,
+      transmetteur non alimenté ou en défaut."
+    loop-status-uncertain-low: "Entre 3,6 et 3,8 mA : zone indéterminée, défaut probable (NAMUR NE 43)."
+    loop-status-under-range: "Sous-échelle (3,8 à 4 mA) : mesure saturée en bas de plage."
+    loop-status-over-range: "Sur-échelle (20 à 20,5 mA) : mesure saturée en haut de plage."
+    loop-status-uncertain-high: "Entre 20,5 et 21 mA : zone indéterminée, défaut probable (NAMUR NE 43)."
+    loop-status-failure-high: "Défaut haut (≥ 21 mA, NAMUR NE 43) : transmetteur en
+      défaut ou court-circuit."
+    label-formula: Formule
+    formula-value: valeur
+    formula-signal: signal
+    column-percent: Plage
 collapsibleToolMenu:
   text:
     expanding: Réduire...

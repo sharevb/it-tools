@@ -56,3 +56,66 @@ export function convertMacCanonicalIEEE(mac: string): string {
 export function convertMacCISCO(mac: string): string {
   return convertMac(mac.toLocaleLowerCase(), 4, '.');
 }
+
+/**
+ * Validates MAC/EUI addresses.
+ *
+ * Supported formats:
+ * - XX:XX:XX:XX:XX:XX
+ * - XX-XX-XX-XX-XX-XX
+ * - XXXX.XXXX.XXXX
+ * - XXXXXXXXXXXX
+ *
+ * - XX:XX:XX:XX:XX:XX:XX:XX
+ * - XX-XX-XX-XX-XX-XX-XX-XX
+ * - XXXX.XXXX.XXXX.XXXX
+ * - XXXXXXXXXXXXXXXX
+ */
+export function isValidMacAddress(value: string): boolean {
+  if (!value?.trim()) {
+    return false;
+  }
+
+  const mac = value.trim();
+
+  // Raw hex (12 or 16 chars)
+  if (/^[0-9A-Fa-f]{12}$/.test(mac)) {
+    return true;
+  }
+
+  if (/^[0-9A-Fa-f]{16}$/.test(mac)) {
+    return true;
+  }
+
+  // Colon-separated EUI-48
+  if (/^(?:[0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$/.test(mac)) {
+    return true;
+  }
+
+  // Hyphen-separated EUI-48
+  if (/^(?:[0-9A-Fa-f]{2}-){5}[0-9A-Fa-f]{2}$/.test(mac)) {
+    return true;
+  }
+
+  // Colon-separated EUI-64
+  if (/^(?:[0-9A-Fa-f]{2}:){7}[0-9A-Fa-f]{2}$/.test(mac)) {
+    return true;
+  }
+
+  // Hyphen-separated EUI-64
+  if (/^(?:[0-9A-Fa-f]{2}-){7}[0-9A-Fa-f]{2}$/.test(mac)) {
+    return true;
+  }
+
+  // Cisco EUI-48
+  if (/^(?:[0-9A-Fa-f]{4}\.){2}[0-9A-Fa-f]{4}$/.test(mac)) {
+    return true;
+  }
+
+  // Cisco EUI-64
+  if (/^(?:[0-9A-Fa-f]{4}\.){3}[0-9A-Fa-f]{4}$/.test(mac)) {
+    return true;
+  }
+
+  return false;
+}
