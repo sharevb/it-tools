@@ -2,10 +2,10 @@ tools:
   x509-certificate-viewer:
     title: X509 certificate viewer
     description: Inspect X.509 certificates and PEM chains locally, including issuers, validity dates and SHA-256 fingerprints.
-    paste: Paste PEM
+    paste: Paste PEM or Base64
     file: Open file
-    upload: Drop a PEM chain or a single PEM or DER certificate here, or click to select a file
-    invalid: Could not read all certificates. Paste PEM certificate blocks or upload a PEM or single DER file.
+    upload: Drop a PEM chain or a single PEM, Base64 or DER certificate here, or click to select a file
+    invalid: Could not read all certificates. Paste a PEM chain or a Base64 certificate, or upload a PEM, Base64 or DER file.
     chain: 'The {count} detail cards follow the input order. Issuer matches use names only. Signatures and trust have not been verified.'
     diagram: Certificate chain
     issuerLink: Issuer name matches

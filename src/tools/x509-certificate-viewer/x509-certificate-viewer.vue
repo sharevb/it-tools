@@ -9,8 +9,8 @@ const file = ref<File>();
 const mode = ref<'paste' | 'file'>('paste');
 
 const result = computedAsync(async () => {
-  const input = mode.value === 'paste' ? pem.value.trim() : file.value;
-  if (!input) {
+  const input = mode.value === 'paste' ? pem.value : file.value;
+  if (!input || (typeof input === 'string' && !input.trim())) {
     return null;
   }
 

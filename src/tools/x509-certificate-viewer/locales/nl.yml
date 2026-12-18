@@ -2,10 +2,10 @@ tools:
   x509-certificate-viewer:
     title: X509-certificaatviewer
     description: Bekijk X.509-certificaten en PEM-certificaatketens lokaal, inclusief uitgevers, geldigheidsduur en SHA-256-vingerafdrukken.
-    paste: PEM plakken
+    paste: PEM of Base64 plakken
     file: Bestand openen
-    upload: Sleep een PEM-certificaatketen of een afzonderlijk PEM- of DER-certificaat hierheen of klik om een bestand te kiezen
-    invalid: Niet alle certificaten konden worden gelezen. Plak een of meer PEM-certificaten of upload een PEM-bestand of één DER-certificaat.
+    upload: Sleep een PEM-keten of één certificaat in PEM-, Base64- of DER-formaat hierheen of klik om een bestand te kiezen
+    invalid: Niet alle certificaten konden worden gelezen. Plak een PEM-keten of een Base64-certificaat of upload een PEM-, Base64- of DER-bestand.
     chain: 'De {count} certificaten staan hieronder in de volgorde van invoer. De koppelingen zijn alleen gebaseerd op namen. De handtekeningen en de betrouwbaarheid van de keten zijn niet gecontroleerd.'
     diagram: Certificaatketen
     issuerLink: De naam van de uitgever komt overeen met

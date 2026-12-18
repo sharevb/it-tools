@@ -36,6 +36,26 @@ describe('readCertificates', () => {
     expect(readCertificates(der.buffer)).toEqual([{ fields: expected, issuerMatches: [1] }]);
   });
 
+  it('reads bare single-line Base64 from pasted text and files', () => {
+    const base64 = pem.trim().split('\n').slice(1, -1).join('');
+    expect(readCertificates(base64)).toEqual(readCertificates(pem));
+    expect(readCertificates(new TextEncoder().encode(base64).buffer)).toEqual(readCertificates(pem));
+    expect(() => readCertificates(base64 + '!')).toThrow();
+  });
+
+  it.each(['\\n', '\\r\\n'])('expands literal %s in single-line certificates and chains', (ending) => {
+    const escaped = chain.replaceAll('\n', ending);
+    expect(readCertificates(escaped)).toEqual(readCertificates(chain));
+    expect(readCertificates(new TextEncoder().encode(escaped).buffer)).toEqual(readCertificates(chain));
+    const body = pem.trim().split('\n').slice(1, -1).join(ending);
+    expect(readCertificates(body)).toEqual(readCertificates(pem));
+    expect(readCertificates(escaped + '\n')).toEqual(readCertificates(chain));
+    const padded = '\r\n' + body + ending + '\n\n';
+    expect(readCertificates(padded)).toEqual(readCertificates(pem));
+    expect(readCertificates(new TextEncoder().encode(padded).buffer)).toEqual(readCertificates(pem));
+    expect(() => readCertificates(pem.trim().replace('\n', ending))).toThrow();
+  });
+
   it('links certificates by issuer name in pasted and uploaded chains', () => {
     const bundle = chain.replaceAll('\n', '\r\n');
     const result = readCertificates(bundle);

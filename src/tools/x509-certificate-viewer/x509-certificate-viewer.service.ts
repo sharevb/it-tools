@@ -2,12 +2,28 @@ import { Buffer } from 'node:buffer';
 import { md } from 'node-forge';
 import { parseCertificate } from 'sshpk';
 
+function readTextCertificates(input: string) {
+  // Strings copied from JSON or environment variables can contain escaped line endings.
+  const text = /[\r\n]/.test(input) ? input : input.replace(/(?:\\r)?\\n/g, '\n');
+  if (!text.trimStart().startsWith('-----BEGIN CERTIFICATE-----')) {
+    return [readCertificate(decodeBase64(text))];
+  }
+  return text
+    .trim()
+    .split(/(?=-----BEGIN CERTIFICATE-----)/)
+    .map((block) => readCertificate(decodePem(block)));
+}
+
 function decodePem(input: string) {
   const match = input.trim().match(/^-----BEGIN CERTIFICATE-----([A-Za-z0-9+/=\s]+)-----END CERTIFICATE-----$/);
   if (!match) {
     throw new Error('Expected a PEM certificate');
   }
-  const base64 = match[1].replace(/\s/g, '');
+  return decodeBase64(match[1]);
+}
+
+function decodeBase64(input: string) {
+  const base64 = input.replace(/\s/g, '');
   const der = Buffer.from(base64, 'base64');
   if (der.toString('base64') !== base64) {
     throw new Error('Invalid certificate encoding');
@@ -20,13 +36,7 @@ export function readCertificates(input: string | ArrayBuffer) {
   if (typeof input !== 'string' && new Uint8Array(input)[0] !== 0x30) {
     input = new TextDecoder().decode(input);
   }
-  const certificates =
-    typeof input === 'string'
-      ? input
-          .trim()
-          .split(/(?=-----BEGIN CERTIFICATE-----)/)
-          .map((block) => readCertificate(decodePem(block)))
-      : [readCertificate(Buffer.from(input))];
+  const certificates = typeof input === 'string' ? readTextCertificates(input.trim()) : [readCertificate(Buffer.from(input))];
 
   const subjects = new Map<string, number[]>();
   certificates.forEach(({ subject }, index) => {
