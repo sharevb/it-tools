@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: UUID dönüştürücü
+    description: Tireli veya tiresiz bir UUID'yi diğer yaygın SQL gösterimlerine ve tersine dönüştürür.
+
+    uuid: UUID
+    uuidhexupper: HEX gösterimi (büyük harf)
+    uuidhexlower: HEX gösterimi (küçük harf)
+    uuidversion: RFC Sürümü
+    input:
+      label: Girdiniz
+      placeholder: Tireli veya tiresiz UUID'niz

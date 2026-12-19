@@ -1,54 +1,53 @@
 "404":
-  notFound: 404 Not Found
-  sorry: Üzgünüm, bu sayfa yok gibi gözüküyor.
-  maybe: Öndellek aldatıcı birşeyler yapıyor olabilir. Sayfayı zorla-yenilemeye ne
-    dersin?
-  backHome: Ev'e geri dön
+  notFound: 404 Sayfa Bulunamadı
+  sorry: Üzgünüz, bu sayfa mevcut görünmüyor.
+  maybe: Önbellek sorun çıkarıyor olabilir. Sayfayı yeniden yüklemeyi deneyebilirsiniz.
+  backHome: Ana sayfaya dön
   page:
     text:
-      page-not-found-it-tools: Sayfa bulunamadı - BT Araçları
+      page-not-found-it-tools: Sayfa bulunamadı - IT-Tools
 home:
   categories:
-    newestTools: En yeni Araçlar
-    favoriteTools: Favori Araçların
-    allTools: Bütün Araçlar
-    favoritesDndToolTip: Favorileri yeniden sıralamak için sürükle ve bırak
+    newestTools: En Yeni Araçlar
+    favoriteTools: Favori Araçlarınız
+    allTools: Tüm Araçlar
+    favoritesDndToolTip: Favorileri yeniden sıralamak için sürükleyip bırakın
   subtitle: Geliştiriciler için kullanışlı araçlar
-  toggleMenu: Menüyü Aç-Kapa
-  home: Ev
+  toggleMenu: Menüyü aç/kapat
+  home: Ana sayfa
   uiLib: UI Kütüphanesi
-  support: IT-Tools'a bağışta bulunun
-  buyMeACoffee: Bi kahveni içerim
+  support: IT-Tools geliştirmesini destekleyin
+  buyMeACoffee: Bir kahve ısmarla
   follow:
-    title: IT-Tools'u sevdin mi?
-    p1: Bize bir yıldız ver
-    p2: yada bizi takip et
-    thankYou: Teşekkür Ederiz!
-    githubRepository: BT Araçları GitHub deposu
+    title: IT-Tools'u sevdiniz mi?
+    p1: Bize yıldız verin
+    p2: veya bizi takip edin
+    thankYou: Teşekkür ederiz!
+    githubRepository: IT-Tools GitHub deposu
     twitterXAccount: IT-Tools X hesabı
   nav:
-    about: IT-Tools  Hakkında
+    about: IT-Tools Hakkında
     aboutLabel: Hakkında
-    darkMode: Karanlık mod
-    lightMode: Aydınlık mod
-    mode: Modu değiştir
+    darkMode: Koyu mod
+    lightMode: Açık mod
+    mode: Temayı değiştir
     github: GitHub deposu
-    githubRepository: BT Araçları GitHub deposu
+    githubRepository: IT-Tools GitHub deposu
     twitterX: X hesabı
-    twitterXAccount: BT Araçları X hesabı
+    twitterXAccount: IT-Tools X hesabı
     language: Dil
     themeSystem: Sistem
-    themeLight: Işık
-    themeDark: Karanlık
+    themeLight: Açık
+    themeDark: Koyu
   loading-more-tools: Daha fazla araç yükleniyor...
   page:
     text:
       collection-of-handy-online-tools-for-developers-with-great-ux-it-tools-is-a-free-and-open-source-collection-of-handy-online-tools-for-developers-and-people-working-in-it:
         Geliştiriciler için harika bir kullanıcı deneyimi sunan kullanışlı
-        çevrimiçi araçlar koleksiyonu. BT Araçları, geliştiriciler ve BT
-        alanında çalışanlar için kullanışlı çevrimiçi araçlardan oluşan ücretsiz
-        ve açık kaynaklı bir koleksiyondur.
-      it-tools-handy-online-tools-for-developers: BT Araçları - Geliştiriciler için kullanışlı çevrimiçi araçlar
+        çevrimiçi araçlar koleksiyonu. IT-Tools, geliştiriciler ve BT alanında
+        çalışanlar için kullanışlı çevrimiçi araçlardan oluşan ücretsiz ve açık
+        kaynaklı bir koleksiyondur.
+      it-tools-handy-online-tools-for-developers: IT-Tools - Geliştiriciler için kullanışlı çevrimiçi araçlar
 favoriteButton:
   remove: Favorilerden kaldır
   add: Favorilere ekle
@@ -97,42 +96,59 @@ tools:
       label-jpeg: JPEG
       label-webp: WebP
   categories:
-    favorite-tools: Favori araçların
-    crypto: Crypto
+    favorite-tools: Favori araçlarınız
+    crypto: Kripto
     converter: Dönüştürücü
     web: Web
-    images and videos: Resim & Videolar
+    images and videos: Görsel ve Video
     development: Geliştirme
     network: Ağ
     math: Matematik
-    measurement: Ölçü
-    text: Yazı
+    measurement: Ölçüm
+    text: Metin
     data: Veri
     yaml: YAML
     pdf: PDF
     xml: XML
     maths: Matematik
-    markdown: İndirim
-    docker: Liman işçisi
+    markdown: Markdown
+    docker: Docker
     json: JSON
     datetime: Tarih/Saat
     gaming: Oyun
-    images: Görüntüler
-    generators: Jeneratörler
+    images: Görseller
+    generators: Oluşturucular
     converters: Dönüştürücüler
     barcodes: Barkodlar
     physics: Fizik
-    cheatsheets: Hile sayfaları
-    forensic: Adli
+    cheatsheets: Hızlı Başvuru
+    forensic: Adli Bilişim
     finance: Finans
     default: Varsayılan
     toml: TOML
     automation: Otomasyon
+  password-generator:
+    title: Şifre oluşturucu
+    description: Özelleştirilebilir karakter kümeleri ve uzunlukla yerel olarak güvenli rastgele şifreler oluşturun.
+    uppercase: Büyük harfler (ABC...)
+    lowercase: Küçük harfler (abc...)
+    numbers: Sayılar (123...)
+    symbols: "Semboller (!, #, $...)"
+    length: Şifre uzunluğu
+    count: Oluşturulacak şifre sayısı
+    excludeSimilar: Benzer karakterleri hariç tut (Il1O0o)
+    customCharacters: Ek karakterler
+    customCharactersPlaceholder: Şifre alfabesine kendi karakterlerinizi ekleyin
+    passwordPlaceholder: Şifreniz...
+    copy: Kopyala
+    refresh: Yeni şifreler oluştur
+    copied: Şifre panoya kopyalandı
+    linkToPassphraseGenerator: Akılda kalıcı şifreler mi tercih edersiniz? Parola cümlesi oluşturucuyu deneyin
   password-strength-analyser:
     title: Şifre gücü analizi
-    description: Şifrenin ne kadar güçlü olduğunu bu araçla birlikte analiz et ve
-      şifrenin ne kadar sürede kırıldığını öpren. Bu araç yerel olarak çalışır
-      yani şifrenin çalınmasından endişelenmene gerek yok.
+    description: Şifrenin ne kadar güçlü olduğunu bu araçla analiz edin ve
+      şifrenin ne kadar sürede kırılabileceğini öğrenin. Bu araç yerel olarak
+      çalışır, yani şifrenizin çalınmasından endişelenmenize gerek yok.
     texts:
       label-password-length: "Şifre uzunluğu:"
       label-entropy: "Entropi:"
@@ -187,12 +203,12 @@ tools:
     tokenPlaceholder: The token...
     copied: Token panoya kopyalandı
     button:
-      copy: Copyala
+      copy: Kopyala
       refresh: Yenile
     texts:
       label-denied-characters-ie-visually-similar-oo01li-or-punctuations:
-        Reddedilen Karakterler (yani görsel olarak benzer oO01lI veya noktalama
-        işaretleri)
+        Hariç tutulan karakterler (ör. görsel olarak benzer { oO01lI } veya
+        noktalama işaretleri)
       placeholder-put-characters-to-deny-from-token: Jetondan reddedilecek karakterleri koy
       label-number-of-token-to-generate: Üretilecek token sayısı
       label-allow-ambiguous-characters: Görsel olarak belirsiz karakterlere izin verir.
@@ -1492,7 +1508,7 @@ tools:
     description: Resmin genişliğini ve yüksekliğini değiştirin, önizleyin ve
       istediğiniz formatta indirin.
     texts:
-      label-custom: Gelenek
+      label-custom: Özel
       label-original: Orijinal
       label-21-9-ultrawide: 21:9 (Ultra Geniş)
       label-16-9-widescreen: 16:9 (Geniş Ekran)
@@ -2882,7 +2898,7 @@ tools:
       title-the-following-errors-occured: Aşağıdaki hatalar oluştu.
       tag-validation-successful: Doğrulama başarılı!
       label-no-validation: Doğrulama yok
-      label-custom: Gelenek
+      label-custom: Özel
       label-json-schema: "JSON şeması:"
       placeholder-paste-your-json-schema-here: JSON şemanızı buraya yapıştırın...
       title-schema-validation-errors: Şema Doğrulama Hataları
@@ -2913,7 +2929,7 @@ tools:
       title-the-following-errors-occured: Aşağıdaki hatalar oluştu
       tag-validation-successful: Doğrulama başarılı!
       label-no-validation: Doğrulama yok
-      label-custom: Gelenek
+      label-custom: Özel
       label-json-schema: "JSON şeması:"
       placeholder-paste-your-json-schema-here: JSON Şemanızı buraya yapıştırın...
       title-schema-validation-errors: Şema Doğrulama Hataları
@@ -3392,7 +3408,7 @@ tools:
       tag-see-raw-rtf: Raw RTF'ye bakın
       tag-see-rtf-converted-html: RTF dönüştürülmüş HTML'yi görün
       tag-attachment: EK
-      tag-download: İndirmek
+      tag-download: İndir
   parquets-reader:
     title: Parke dosyaları Okuyucu
     description: Parquet dosyasını JSON nesne dizileri olarak okuyun
@@ -3961,7 +3977,7 @@ tools:
       tag-category: Kategori
       tag-html: HTML
       tag-name: İsim
-      tag-gt-more-info: "&gt; Daha fazla bilgi"
+      tag-gt-more-info: Bu karakter hakkında daha fazla bilgi
   url-cleaner:
     title: URL Temizleyici
     description: Bir URL'den Temiz Reklam İzleyicisi, UTM, Facebook ve diğer reklam
@@ -4329,7 +4345,7 @@ tools:
       tag-dim: Loş
       tag-strikethrough: Üstü çizili
       tag-test: Test
-      tag-clear: Temizlemek
+      tag-clear: Temizle
   bash-memo:
     title: Bash Hile Sayfası
     description: Bash'in yaygın komutları
@@ -4745,15 +4761,15 @@ tools:
       tag-list-all-rules-including-their-line-number: Tüm kuralları satır numaralarıyla birlikte listeleyin
       tag-iptables-f: iptables -F
       tag-delete-existing-rules: Mevcut kuralları sil
-      tag-iptables-d-input-2: iptables -D GİRİŞ 2
+      tag-iptables-d-input-2: iptables -D INPUT 2
       tag-delete-the-second-rule-in-the-input-chain: INPUT zincirindeki ikinci kuralı silin
-      tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D ÖN YÖNLENDİRME 2
+      tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: NAT tablosundaki ikinci kuralı silin
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A GİRİŞ -s "&lt;ip adresi&gt;" -j BIRAK
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;ip adresi&gt;" -j DROP
       tag-block-a-specific-ip-address: Belirli bir IP adresini engelle
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
-        iptables -A GİRİŞİ -p tcp --dport 80 -m limit --limit 25/dakika
-        --limit-burst 100 -j KABUL ET
+        iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
+        --limit-burst 100 -j ACCEPT
       tag-limit-connections-to-25-per-minute-on-port-80-after-100-connections-have-been-reached:
         100 bağlantıya ulaşıldıktan sonra 80 numaralı portta bağlantıları
         dakikada 25 ile sınırlayın
@@ -5771,7 +5787,7 @@ tools:
     texts:
       placeholder-add-links-separated-by-new-lines: Yeni satırlarla ayrılmış bağlantılar ekleyin...
       tag-start-download: İndirmeye Başla
-      tag-clear: Temizlemek
+      tag-clear: Temizle
     service:
       text:
         failed-to-fetch-linkurl-0: "{0} alınamadı"
@@ -6064,7 +6080,7 @@ tools:
       title-all-headers: Tüm Başlıklar
       tag-see-content: İçeriğe bakın
       tag-attachment: EK
-      tag-download: İndirmek
+      tag-download: İndir
       label-subject: Ders
   user-agent-parser:
     title: Kullanıcı aracı ayrıştırıcısı
@@ -6272,7 +6288,7 @@ tools:
       placeholder-hexadecimal-version-will-be-here: Hexadecimal versiyonu da burada olacak...
       label-base64-64: Base64 (64)
       placeholder-base64-version-will-be-here: Base64 versiyonu da gelecek...
-      tag-custom: "Gelenek:"
+      tag-custom: "Özel:"
       label-space-separation: Uzay ayrımı
       label-binary-size: İkili boyut
       label-octal-size: Sekizli boyut
@@ -6310,7 +6326,7 @@ tools:
       base-hex: Altıgen
       base-octal: Sekizli
       base-base64: Base64
-      base-custom: Gelenek
+      base-custom: Özel
       base-decimal: Ondalık
       custom-base: Özel taban
       header-field: Alan
@@ -6531,7 +6547,7 @@ tools:
       title-the-following-errors-occured: Aşağıdaki hatalar oluştu
       label-prettified-version-of-your-yaml: YAML'nizin güzelleştirilmiş versiyonu
       label-no-validation: Doğrulama yok
-      label-custom: Gelenek
+      label-custom: Özel
       label-json-schema: "JSON şeması:"
       placeholder-paste-your-json-schema-here: JSON Şemanızı buraya yapıştırın...
       title-schema-validation-errors: Şema Doğrulama Hataları
@@ -6560,7 +6576,7 @@ tools:
       placeholder-paste-your-raw-json-here: Ham JSON'unuzu buraya yapıştırın...
       label-prettified-version-of-your-json: JSON'unuzun güzelleştirilmiş versiyonu
       label-no-validation: Doğrulama yok
-      label-custom: Gelenek
+      label-custom: Özel
       label-json-schema: "JSON şeması:"
       placeholder-paste-your-json-schema-here: JSON Şemanızı buraya yapıştırın...
       title-schema-validation-errors: Şema Doğrulama Hataları
@@ -7137,7 +7153,7 @@ tools:
     description: Markdown belgelerini canlı önizleme ve özel stil desteğiyle
       Word/DOCX belge biçimine dönüştürün.
     texts:
-      label-your-markdown-to-convert: "Dönüştürülecek indiriminiz:"
+      label-your-markdown-to-convert: "Dönüştürülecek Markdown içeriğiniz:"
       placeholder-put-your-markdown-content-here: Markdown içeriğinizi buraya koyun...
       tag-convert-to-docx-word: DOCX/Word'e dönüştür
   middle-endian-converter:
@@ -7954,7 +7970,7 @@ tools:
       tag-preview-chunks: Parçaların önizlemesi?
       tag-process-chunks: İşlem parçaları
       tag-download-all: Tümünü indir
-      tag-download: İndirmek
+      tag-download: İndir
     service:
       texts:
         unsupported-format-or-invalid-content: Desteklenmeyen format veya geçersiz içerik
@@ -9278,7 +9294,7 @@ tools:
       tag-generate-pdf: PDF oluştur
       tag-generate-pdfs: PDF dosyaları oluştur
       tag-url: URL
-      tag-download: İndirmek
+      tag-download: İndir
       tag-download-pdf: PDF dosyasını indir
       tag-failed: Arızalı
   shutdown-command-generator:
@@ -9805,7 +9821,7 @@ tools:
       tab-presets: Ön Ayarlar
       label-preset: "Ön ayar:"
       placeholder-choose-a-preset: Bir ön ayar seçin
-      tab-custom: Gelenek
+      tab-custom: Özel
       title-scan-options: Tarama Seçenekleri
       label-os-detection-o: İşletim Sistemi Algılama (-O)
       label-version-detection-sv: Sürüm Algılama (-sV)
@@ -9985,7 +10001,7 @@ tools:
     store:
       texts:
         pages: Sayfalar
-        learn-more-about-it-tools: BT araçları hakkında daha fazla bilgi edinin.
+        learn-more-about-it-tools: IT-Tools hakkında daha fazla bilgi edinin.
         actions-0: Eylemler
         report-a-bug-or-an-issue-to-help-improve-it-tools: it-tools'u geliştirmemize
           yardımcı olmak için bir hata veya sorun bildirin.
@@ -10487,14 +10503,40 @@ tools:
       label-pkcs8: PKCS8
       label-source-format: Kaynak Formatı
       label-target-format: Hedef Biçim
-      label-input-key: Giriş Tuşu
+      label-input-key: Giriş Anahtarı
       placeholder-paste-ssh-key-here: SSH anahtarını buraya yapıştırın...
       title-output-key: Çıkış Anahtarı
+  matter-qr-code-decoder:
+    title: Matter QR kod çözücü
+    description: >-
+      Bir Matter kurulum yükünü (MT:... QR kod metni) bileşenlerine ayırın:
+      manuel eşleştirme kodu, kurulum PIN'i, ayırıcı, üretici ve ürün
+      kimlikleri, keşif yetenekleri ve isteğe bağlı veriler.
+    texts:
+      label-matter-qr-code-payload: Matter QR kod yükü
+      placeholder-matter-qr-code-payload: 'MT:...'
+      hint-qr-code-decoder: 'Yalnızca QR kod görseline mi sahipsiniz? Metnini şu araçla okuyun:'
+      link-qr-code-decoder: QR Kod Çözücü
+      title-device: 'Cihaz {0}'
+      title-optional-data: İsteğe bağlı veriler
+      label-manual-pairing-code: Manuel eşleştirme kodu
+      label-long-manual-pairing-code: Manuel eşleştirme kodu (üretici/ürün kimliği ile)
+      label-passcode: Parola (kurulum PIN'i)
+      label-discriminator: Ayırıcı
+      label-short-discriminator: Kısa ayırıcı
+      label-vendor-id: Üretici kimliği
+      label-product-id: Ürün kimliği
+      label-commissioning-flow: Kurulum akışı
+      label-discovery-capabilities: Keşif yetenekleri
+      label-version: Sürüm
+      label-raw-payload: Ham yük (hex)
+      test-vendor: test üreticisi
+      none: Yok
 about:
   alltools-title: Tüm {toolsCount} Araç
   tools:
-    name: İsim
-    desc: Tanım
+    name: Ad
+    desc: Açıklama
     category: Kategori
   content-fork: >
     # IT-Tools Hakkında
@@ -10535,16 +10577,16 @@ about:
   import-favorites: Favorileri İçe Aktar
   export-favorites: Favorileri Dışa Aktar
   put-your-favorites-json-array-here: Favori JSON dizinizi buraya koyun...
-  import-button: İçe aktarmak
+  import-button: İçe aktar
   favorites-imported-successfully: Favoriler başarıyla içe aktarıldı!
   error-importing-favorites-e: "Favoriler içe aktarılırken hata oluştu: {0}"
   text:
     collection-of-handy-online-tools-for-developers-with-great-ux-it-tools-is-a-free-and-open-source-collection-of-handy-online-tools-for-developers-and-people-working-in-it:
       Geliştiriciler için harika bir kullanıcı deneyimi sunan kullanışlı
-      çevrimiçi araçlar koleksiyonu. BT Araçları, geliştiriciler ve BT alanında
+      çevrimiçi araçlar koleksiyonu. IT-Tools, geliştiriciler ve BT alanında
       çalışanlar için kullanışlı çevrimiçi araçlardan oluşan ücretsiz ve açık
       kaynaklı bir koleksiyondur.
-    about-it-tools: Hakkımızda - BT Araçları
+    about-it-tools: Hakkında - IT-Tools
 spanCopyable:
   copy: Panoya kopyala
   copied: Kopyalandı!
@@ -10555,18 +10597,18 @@ formatTransformer:
   input: Giriş
   input-placeholder: Giriş...
   output: Çıktı
-  download: İndirmek
-  viewer: İzleyici
+  download: İndir
+  viewer: Görüntüleyici
 textareaCopyable:
   copy: Panoya kopyala
   copied: Kopyalandı!
-  download: İndirmek
+  download: İndir
 locale-selector:
   select-a-language: Bir dil seçin
 collapsibleToolMenu:
   text:
-    expanding: Genişliyor...
-    collapsing: Çöküyor...
+    expanding: Genişletiliyor...
+    collapsing: Daraltılıyor...
     collapse-all-tools: Tüm Araçları Daralt
     expand-all-tools: Tüm Araçları Genişlet
 analogSignalConverter:
@@ -10579,7 +10621,7 @@ analogSignalConverter:
     copy-output: Çıktı değerini kopyala
     title-reference-points: Referans noktaları
     label-signal-type: Sinyal türü
-    preset-custom: Gelenek
+    preset-custom: Özel
     label-engineering-range: Mühendislik minimum/maksimum
     label-engineering-unit: Mühendislik birimi
     placeholder-unit: Birim
