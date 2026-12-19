@@ -19,7 +19,7 @@ const selectedNodes = computed(() => {
         [...xml.value.matchAll(/xmlns\:([^\=]+)\=["']([^"']+)["']/g)].map(([_, prefix, uri]) => [prefix, uri]),
       ),
     );
-    const result = select(xpath.value, doc);
+    const result = select(xpath.value, doc as never);
     return Array.isArray(result) ? result : [result];
   } catch (e: any) {
     return [e.toString()];

@@ -60,5 +60,13 @@ minimumReleaseAgeExclude:
   - underscore@1.13.8
   - ip-address@10.1.1
   - uuid@11.1.1
-  - '@iplookup/country-extra@1.0.20260711'
+  - '@iplookup/country-extra@1.0.20260711 || 1.0.20261218'
   - nanoid@6.0.0
+  - ethers@6.18.0
+  - htmlfy@1.1.1
+  - js-base64@3.9.11
+  - markdown-it@15.1.1
+  - cronstrue@3.71.0
+  - '@tabler/icons-vue@3.60.0'
+  - '@tabler/icons@3.60.0'
+  - countries-and-timezones@3.13.0
