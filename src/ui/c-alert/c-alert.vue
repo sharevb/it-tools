@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { useTheme } from './c-alert.theme';
 
-const props = withDefaults(defineProps<{ type?: 'warning' | 'error'; title?: string }>(), {
+const props = withDefaults(defineProps<{ type?: 'warning' | 'error' | 'success'; title?: string }>(), {
   type: 'warning',
   title: undefined,
 });

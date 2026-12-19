@@ -5309,19 +5309,26 @@ tools:
     texts:
       label-file: Dosya
       label-content: İçerik
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Bir PEM, DER, JKS veya PKCS#12 dosyasını buraya sürükleyip bırakın veya
-        bir dosya seçmek için tıklayın
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Bir PEM, DER, JKS veya PKCS#12 dosyasını buraya sürükleyip bırakın"
       label-paste-your-certificate-store: "Sertifikanızı/Mağazanızı yapıştırın:"
       placeholder-your-certificate-store: Sertifikanız/Mağazanız...
       label-passphrase-for-encrypted-certificate-store: "Şifre (şifrelenmiş sertifika/depolama için):"
       placeholder-passphrase-for-encrypted-certificate-store: Parola (şifrelenmiş sertifika/depolama için)...
       label-key-pem: Anahtar (PEM)
       label-certificate-pem: Sertifika (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Lütfen bir girdi sağlayın veya geçerli bir şifre girin!
-      tag-download-der: THE'yi indirin
-      tag-download-pem: PEM'i indirin
-      tag-download-key-pem: İndirme Anahtarı (PEM)
+      title-input: "Girdi"
+      tag-please-provide-an-input: "Lütfen bir girdi sağlayın."
+      status-file-loaded: "Dosya yüklendi: {file}"
+      status-content-loaded: "İçerik yüklendi"
+      status-file-unreadable: "{file} okunamadı"
+      status-content-unreadable: "İçerik okunamadı"
+      status-unreadable-hint: "Dosyanın PEM, DER, JKS veya PKCS#12 biçiminde olduğunu kontrol edin ve dosya şifrelenmişse parola girin."
+      status-entries-found: "Sertifika bulunamadı | 1 sertifika bulundu | {count} sertifika bulundu"
+      label-chain: "Sertifika zinciri (1 sertifika) | Sertifika zinciri ({count} sertifika)"
+      label-untitled-certificate: "Sertifika"
+      label-private-key: "Özel anahtar"
+      status-keys-found: "1 özel anahtar | {count} özel anahtar"
+      key-encrypted-hint: "Bu anahtar şifrelenmiştir. Şifresini çözmek ve ilgili sertifikayla eşleştirmek için parolasını girin."
     text:
       unable-to-get-private-key: Özel anahtar alınamıyor.
   sip-auth:

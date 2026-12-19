@@ -4747,19 +4747,26 @@ tools:
     texts:
       label-file: Comhad
       label-content: Ábhar
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Tarraing agus scaoil comhad PEM, DER, JKS nó PKCS#12 anseo, nó cliceáil
-        chun comhad a roghnú
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Tarraing agus scaoil comhad PEM, DER, JKS nó PKCS#12 anseo"
       label-paste-your-certificate-store: "Greamaigh do Theastas/Stóras:"
       placeholder-your-certificate-store: Do Theastas/Siopa...
       label-passphrase-for-encrypted-certificate-store: "Frása faire (le haghaidh teastas/stórais chriptithe):"
       placeholder-passphrase-for-encrypted-certificate-store: Frása faire (le haghaidh teastas/stórais chriptithe)...
       label-key-pem: Eochair (PEM)
       label-certificate-pem: Teastas (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Cuir isteach an focal faire ceart nó cuir isteach é!
-      tag-download-der: Íoslódáil AN
-      tag-download-pem: Íoslódáil PEM
-      tag-download-key-pem: Eochair Íoslódála (PEM)
+      title-input: "Ionchur"
+      tag-please-provide-an-input: "Cuir sonraí ionchuir ar fáil."
+      status-file-loaded: "Comhad lódáilte: {file}"
+      status-content-loaded: "Ábhar lódáilte"
+      status-file-unreadable: "Níorbh fhéidir {file} a léamh"
+      status-content-unreadable: "Níorbh fhéidir an t-ábhar a léamh"
+      status-unreadable-hint: "Seiceáil gur comhad PEM, DER, JKS nó PKCS#12 é, agus cuir isteach an frása faire má tá an comhad criptithe."
+      status-entries-found: "Níor aimsíodh aon teastas | Aimsíodh 1 teastas | Aimsíodh {count} teastas"
+      label-chain: "Slabhra teastas (1 teastas) | Slabhra teastas ({count} teastas)"
+      label-untitled-certificate: "Teastas"
+      label-private-key: "Eochair phríobháideach"
+      status-keys-found: "1 eochair phríobháideach | {count} eochair phríobháideacha"
+      key-encrypted-hint: "Tá an eochair seo criptithe. Cuir isteach a frása faire chun í a dhíchriptiú agus a mheaitseáil leis an teastas a fhreagraíonn di."
     text:
       unable-to-get-private-key: Ní féidir eochair phríobháideach a fháil.
   stacktrace-prettier:
