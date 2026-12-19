@@ -5230,17 +5230,26 @@ tools:
     texts:
       label-file: 파일
       label-content: 콘텐츠
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file: PEM, DER, JKS 또는 PKCS#12 파일을 여기로 끌어다 놓거나 클릭하여 파일을 선택하세요.
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "PEM, DER, JKS 또는 PKCS#12 파일을 여기로 끌어다 놓으세요"
       label-paste-your-certificate-store: "인증서/매장을 붙여넣으세요:"
       placeholder-your-certificate-store: 귀하의 인증서/매장...
       label-passphrase-for-encrypted-certificate-store: "암호문구(암호화된 인증서/저장소용):"
       placeholder-passphrase-for-encrypted-certificate-store: 암호문구(암호화된 인증서/저장소용)...
       label-key-pem: 키(PEM)
       label-certificate-pem: 인증서(PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: 입력 내용을 입력하거나 올바른 비밀번호를 입력하세요!
-      tag-download-der: 다운로드
-      tag-download-pem: PEM 다운로드
-      tag-download-key-pem: 다운로드 키(PEM)
+      title-input: "입력"
+      tag-please-provide-an-input: "입력 데이터를 제공해 주세요."
+      status-file-loaded: "파일 로드 완료: {file}"
+      status-content-loaded: "콘텐츠 로드 완료"
+      status-file-unreadable: "{file} 파일을 읽을 수 없습니다"
+      status-content-unreadable: "콘텐츠를 읽을 수 없습니다"
+      status-unreadable-hint: "파일이 PEM, DER, JKS 또는 PKCS#12 형식인지 확인하고, 암호화된 파일이라면 암호문을 입력하세요."
+      status-entries-found: "인증서를 찾을 수 없습니다 | 인증서 1개 발견 | 인증서 {count}개 발견"
+      label-chain: "인증서 체인 (인증서 1개) | 인증서 체인 (인증서 {count}개)"
+      label-untitled-certificate: "인증서"
+      label-private-key: "개인 키"
+      status-keys-found: "개인 키 1개 | 개인 키 {count}개"
+      key-encrypted-hint: "이 키는 암호화되어 있습니다. 암호문을 입력하여 키를 복호화하고 해당 인증서와 연결하세요."
     text:
       unable-to-get-private-key: 개인 키를 가져올 수 없습니다.
   sip-auth:

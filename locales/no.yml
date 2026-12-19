@@ -5548,19 +5548,26 @@ tools:
     texts:
       label-file: Fil
       label-content: Innhold
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Dra og slipp en PEM-, DER-, JKS- eller PKCS#12-fil hit, eller klikk for
-        å velge en fil.
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Dra og slipp en PEM-, DER-, JKS- eller PKCS#12-fil hit"
       label-paste-your-certificate-store: "Lim inn sertifikatet/butikken din:"
       placeholder-your-certificate-store: Ditt sertifikat/butikk...
       label-passphrase-for-encrypted-certificate-store: "Passordfrase (for kryptert sertifikat/lagring):"
       placeholder-passphrase-for-encrypted-certificate-store: Passordfrase (for kryptert sertifikat/lagring)...
       label-key-pem: Nøkkel (PEM)
       label-certificate-pem: Sertifikat (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Vennligst skriv inn et inndata eller et godt passord!
-      tag-download-der: Last ned THE
-      tag-download-pem: Last ned PEM
-      tag-download-key-pem: Nedlastingsnøkkel (PEM)
+      title-input: "Inndata"
+      tag-please-provide-an-input: "Vennligst oppgi inndata."
+      status-file-loaded: "Fil lastet inn: {file}"
+      status-content-loaded: "Innhold lastet inn"
+      status-file-unreadable: "Kunne ikke lese {file}"
+      status-content-unreadable: "Kunne ikke lese innholdet"
+      status-unreadable-hint: "Kontroller at filen er i PEM-, DER-, JKS- eller PKCS#12-format, og skriv inn passfrasen hvis filen er kryptert."
+      status-entries-found: "Ingen sertifikater funnet | 1 sertifikat funnet | {count} sertifikater funnet"
+      label-chain: "Sertifikatkjede (1 sertifikat) | Sertifikatkjede ({count} sertifikater)"
+      label-untitled-certificate: "Sertifikat"
+      label-private-key: "Privat nøkkel"
+      status-keys-found: "1 privat nøkkel | {count} private nøkler"
+      key-encrypted-hint: "Denne nøkkelen er kryptert. Skriv inn passfrasen for å dekryptere den og koble den til det tilhørende sertifikatet."
     text:
       unable-to-get-private-key: Klarte ikke å hente privatnøkkel.
   sip-auth:

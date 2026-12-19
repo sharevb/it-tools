@@ -6688,11 +6688,20 @@ tools:
       label-paste-your-certificate-store: "Collez votre certificat / magasin :"
       placeholder-passphrase-for-encrypted-certificate-store: Phrase passe (pour certificat / magasin crypté)…
       placeholder-your-certificate-store: Votre certificat / magasin…
-      tag-download-der: Télécharger Der
-      tag-download-key-pem: Télécharger Key (PEM)
-      tag-download-pem: Télécharger pem
-      tag-please-provide-an-input-or-enter-the-good-password: Veuillez fournir une entrée ou entrer le bon mot de passe !
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file: Faites glisser et déposez un pem, der, jks ou pkcs
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Faites glisser et déposez un fichier PEM, DER, JKS ou PKCS#12 ici"
+      title-input: "Entrée"
+      tag-please-provide-an-input: "Veuillez fournir des données d’entrée."
+      status-file-loaded: "Fichier chargé : {file}"
+      status-content-loaded: "Contenu chargé"
+      status-file-unreadable: "Impossible de lire {file}"
+      status-content-unreadable: "Impossible de lire le contenu"
+      status-unreadable-hint: "Vérifiez que le fichier est au format PEM, DER, JKS ou PKCS#12 et saisissez la phrase secrète s’il est chiffré."
+      status-entries-found: "Aucun certificat trouvé | 1 certificat trouvé | {count} certificats trouvés"
+      label-chain: "Chaîne de certificats (1 certificat) | Chaîne de certificats ({count} certificats)"
+      label-untitled-certificate: "Certificat"
+      label-private-key: "Clé privée"
+      status-keys-found: "1 clé privée | {count} clés privées"
+      key-encrypted-hint: "Cette clé est chiffrée. Saisissez sa phrase secrète pour la déchiffrer et l’associer au certificat correspondant."
     title: Convertisseur de certificat SSL
   stacktrace-prettier:
     description: Mettez en surbrillance.

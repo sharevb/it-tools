@@ -5073,19 +5073,26 @@ tools:
     texts:
       label-file: Plik
       label-content: Treść
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here-or-click-to-select-a-file:
-        Przeciągnij i upuść plik PEM, DER, JKS lub PKCS#12 tutaj lub kliknij,
-        aby wybrać plik
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Przeciągnij i upuść plik PEM, DER, JKS lub PKCS#12 tutaj"
       label-paste-your-certificate-store: "Wklej swój certyfikat/sklep:"
       placeholder-your-certificate-store: Twój certyfikat/sklep...
       label-passphrase-for-encrypted-certificate-store: "Hasło (dla szyfrowanego certyfikatu/magazynu):"
       placeholder-passphrase-for-encrypted-certificate-store: Hasło (do szyfrowanego certyfikatu/magazynu)...
       label-key-pem: Klucz (PEM)
       label-certificate-pem: Certyfikat (PEM)
-      tag-please-provide-an-input-or-enter-the-good-password: Proszę wpisać dane wejściowe lub podać prawidłowe hasło!
-      tag-download-der: Pobierz THE
-      tag-download-pem: Pobierz PEM
-      tag-download-key-pem: Klucz do pobrania (PEM)
+      title-input: "Dane wejściowe"
+      tag-please-provide-an-input: "Wprowadź dane wejściowe."
+      status-file-loaded: "Wczytano plik: {file}"
+      status-content-loaded: "Wczytano zawartość"
+      status-file-unreadable: "Nie można odczytać pliku {file}"
+      status-content-unreadable: "Nie można odczytać zawartości"
+      status-unreadable-hint: "Sprawdź, czy plik jest w formacie PEM, DER, JKS lub PKCS#12, i wprowadź hasło, jeśli plik jest zaszyfrowany."
+      status-entries-found: "Nie znaleziono żadnego certyfikatu | Znaleziono 1 certyfikat | Znaleziono certyfikaty: {count}"
+      label-chain: "Łańcuch certyfikatów (1 certyfikat) | Łańcuch certyfikatów (liczba certyfikatów: {count})"
+      label-untitled-certificate: "Certyfikat"
+      label-private-key: "Klucz prywatny"
+      status-keys-found: "1 klucz prywatny | Klucze prywatne: {count}"
+      key-encrypted-hint: "Ten klucz jest zaszyfrowany. Wprowadź jego hasło, aby go odszyfrować i dopasować do odpowiedniego certyfikatu."
     text:
       unable-to-get-private-key: Nie można uzyskać klucza prywatnego.
   sip-auth:
