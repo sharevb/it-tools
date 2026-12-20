@@ -79,10 +79,19 @@ describe('json-to-csv service', () => {
     it('when a value contains a comma, it is wrapped in double quotes', () => {
       const array = [{ a: 'hello, world', b: 2 }];
 
-      expect(convertArrayToCsv({ arrayOrObject: array })).toMatchInlineSnapshot(`
-        "a,b
-        "hello, world",2"
-      `);
+      expect(convertArrayToCsv({ arrayOrObject: array })).toBe('a,b\n"hello, world",2');
+    });
+
+    it('quotes header names without changing the keys used to read each row', () => {
+      const array = [{ 'last, first': 'Doe, Jane', 'say "hi"': 2 }];
+
+      expect(convertArrayToCsv({ arrayOrObject: array })).toBe('"last, first","say ""hi"""\n"Doe, Jane",2');
+    });
+
+    it('preserves embedded line breaks in headers and values', () => {
+      const array = [{ 'line\nbreak': 'one\r\ntwo', b: 'three\rfour' }];
+
+      expect(convertArrayToCsv({ arrayOrObject: array })).toBe('"line\nbreak",b\n"one\r\ntwo","three\rfour"');
     });
 
     it('when a value contains a double quote, it is escaped with another double quote', () => {
@@ -90,7 +99,7 @@ describe('json-to-csv service', () => {
 
       expect(convertArrayToCsv({ arrayOrObject: array })).toMatchInlineSnapshot(`
         "a,b
-        hello \\"world\\",2"
+        "hello ""world""",2"
       `);
     });
 
