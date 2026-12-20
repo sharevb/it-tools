@@ -377,6 +377,7 @@
     "turndown": "^7.2.4",
     "ua-parser-js": "^2.0.11",
     "ulid": "^3.0.2",
+    "unicode-confusables": "^0.1.1",
     "unicode-emoji-json": "^0.9.0",
     "unique-random": "^4.0.0",
     "units-converter": "^1.0.3",

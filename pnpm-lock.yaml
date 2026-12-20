@@ -1208,6 +1208,9 @@ importers:
       ulid:
         specifier: ^3.0.2
         version: 3.0.2
+      unicode-confusables:
+        specifier: ^0.1.1
+        version: 0.1.1
       unicode-emoji-json:
         specifier: ^0.9.0
         version: 0.9.0
@@ -11128,6 +11131,9 @@ packages:
   unicode-canonical-property-names-ecmascript@2.0.1:
     resolution: {integrity: sha512-dA8WbNeb2a6oQzAQ55YlT5vQAWGV9WXOsi3SskE3bcCdM0P4SDd+24zS/OCacdRq5BkdsRj9q3Pg6YyQoxIGqg==}
     engines: {node: '>=4'}
+
+  unicode-confusables@0.1.1:
+    resolution: {integrity: sha512-XTPBWmT88BDpXz9NycWk4KxDn+/AJmJYYaYBwuIH9119sopwk2E9GxU9azc+JNbhEsfiPul78DGocEihCp6MFQ==}
 
   unicode-emoji-json@0.9.0:
     resolution: {integrity: sha512-HdrQW/7SdbXUsTd8uTATv7LvQJkCSgbAgRCDCtOhQ6xn3EAx+xZHQtRniOXWJK3ywIqPegkNhP4U4EbuFsiQng==}
@@ -22346,6 +22352,8 @@ snapshots:
       hookable: 5.5.3
 
   unicode-canonical-property-names-ecmascript@2.0.1: {}
+
+  unicode-confusables@0.1.1: {}
 
   unicode-emoji-json@0.9.0: {}
 
