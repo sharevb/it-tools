@@ -1,11 +1,14 @@
 export { generateNumeronym };
 
-function generateNumeronym(word: string): string {
-  const wordLength = word.length;
+const segmenter =
+  typeof Intl.Segmenter === 'function' ? new Intl.Segmenter(undefined, { granularity: 'grapheme' }) : null;
 
-  if (wordLength <= 3) {
+function generateNumeronym(word: string): string {
+  const letters = segmenter ? Array.from(segmenter.segment(word), ({ segment }) => segment) : Array.from(word);
+
+  if (letters.length <= 3) {
     return word;
   }
 
-  return `${word.at(0)}${wordLength - 2}${word.at(-1)}`;
+  return `${letters.at(0)}${letters.length - 2}${letters.at(-1)}`;
 }
