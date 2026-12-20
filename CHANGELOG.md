@@ -2,6 +2,51 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## Version 2026.12.20
+
+### Features
+-  translate remaining (dcd1458)
+- **new tool**: add X509 certificate viewer with interactive chain diagram (#616) (55b88e6)
+- **new tool**: Text/URL Look-Alike Detector (ecf1e9a)
+- **ssl-cert-converter**: separate downloads, full PKCS#12 and PEM bundle support, EC keys (#613) (b42f88a)
+- **password-generator**: add secure password generator tool (#609) (0876ebb)
+- **new tool**: Matter QR code decoder (#604) (7576a4e)
+- **i18n**: add Indonesian (4e3b86b)
+- **integer base converter**: bit fields (#605) (4379630)
+- **Passphrase/Token Generators**: strength + interlink (9bc5d66)
+- **Running Pace**: Presets + new Running Planner tool (941312c)
+- **Mac Address Converter**: add address validation (4c721e3)
+- **new tool**: SSH Key Formats Converter (8e73a01)
+- **mac address converter**: multi line conversion (ea75c38)
+- **date time converter**: add Julian date YYYY/DDD (5a32236)
+
+### Bug fixes
+- **json-to-csv**: quote headers and escape fields consistently (bab7685)
+- **Amortization Calculator**: missing EUR (0123ba8)
+- **numeronym-generator**: count letters without splitting Unicode text (a1955f1)
+- **docker**: apply Alpine security updates at build time, hide nginx version (#615) (49096fa)
+- **csv-to-json**: decode doubled quotes in quoted fields (#611) (31c1be1)
+-  trim list items before deduplication (#607) (302a350)
+- **Fortune Wheel**: some string hashcode (4da5657)
+- **date time converter**: fix .net ticks matcher (c92e8b1)
+
+### Tests
+- **eta-calculator**: cover formatMsDuration- #1897 (0546ee0)
+
+### Chores
+-  scripts, translate missing in tools locales (8fc4ad5)
+-  update deps (6f5656b)
+-  add .gitattributes to enforce LF line endings (e754016)
+
+### Other
+-  quadlet healthcheck (#612) (c50de98)
+
+### I18n
+- **tr**: complete missing Turkish translations and fix core UI mistranslations (#617) (374abde)
+- **zh**: improve wording of Chinese translations (590ef7c)
+-  translate remaining (ef030cb)
+-  extract remaining (2b77e59)
+
 ## Version 2026.11.22
 
 ### Features
