@@ -1,0 +1,29 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Standart bağlama seçenekleri (rw, suid, dev, exec, auto, nouser, async).
+      noatime: Daha iyi performans için erişim zamanı güncellemelerini devre dışı bırakır.
+      nodiratime: Dizin erişim zamanı güncellemelerini devre dışı bırakır.
+      relatime: Erişim zamanını yalnızca dosya değiştirildiğinde veya yeniden başlatma sonrası erişildiğinde günceller.
+      ro: Dosya sistemini salt okunur olarak bağlar.
+      rw: Dosya sistemini okuma/yazma modunda bağlar.
+      sync: Daha iyi veri bütünlüğü için eşzamanlı yazar.
+      async: Daha iyi performans için eşzamansız yazar.
+      user: Normal kullanıcıların dosya sistemini bağlamasına izin verir.
+      nouser: Yalnızca root bağlayabilir.
+      exec: İkili dosyaların çalıştırılmasına izin verir.
+      noexec: İkili dosyaların çalıştırılmasını engeller (güvenlik önlemi).
+      errors-remount-ro: Hata durumunda salt okunur olarak yeniden bağlar.
+      auto: Sistem açılışında otomatik olarak bağlar.
+      noauto: Manuel bağlama gerektirir.
+      dev: Dosya sistemindeki karakter veya blok özel aygıtlarını yorumlar.
+      nodev: Dosya sistemindeki karakter veya blok özel aygıtlarını yorumlamaz.
+      suid: suid ve sgid bitlerinin çalışmasına izin verir.
+      nosuid: suid ve sgid bitlerinin çalışmasını engeller.
+      vers3: NFS protokolü sürüm 3'ü kullanır.
+      soft: Sunucuya ulaşılamazsa zaman aşımından sonra başarısız olur.
+      hard: Sunucuya ulaşılamazsa süresiz olarak yeniden dener.
+      rsize8192-wsize8192: Ayarlanabilir okuma/yazma arabellek boyutları.
+      sec-ntlm: NTLM güvenlik protokolünü kullanır.
+      size512m: tmpfs boyut sınırını belirler.
+      mode1777: tmpfs bağlama noktasındaki izinleri ayarlar.
