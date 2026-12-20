@@ -38,7 +38,9 @@
     "script:extract:desc": "node ./scripts/extract-tools-desc.mjs",
     "script:extract:strings": "node ./scripts/extract-tools-strings.mjs",
     "script:update:git-templates": "node ./scripts/update-git-templates.mjs",
-    "script:translate-missing": "node ./scripts/translate-missings.mjs -e ./locales/en.yml -t ./locales/*.yml",
+    "script:translate-missing": "pnpm script:translate-missing:global && pnpm script:translate-missing:tools",
+    "script:translate-missing:global": "node ./scripts/translate-missings.mjs -e ./locales/en.yml -t ./locales/*.yml",
+    "script:translate-missing:tools": "node ./scripts/translate-missings.mjs --tool-locales",
     "vue-i18n-extract": "vue-i18n-extract report --vueFiles 'src/**/*.?(ts|vue)' --languageFiles 'locales/*.yml'",
     "precommit": "pnpm install --ignore-scripts && pnpm lint:fix && pnpm typecheck"
   },
