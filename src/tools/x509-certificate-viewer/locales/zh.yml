@@ -6,7 +6,7 @@ tools:
     file: 打开文件
     upload: 在此处拖放 PEM 链或单个 PEM、Base64 或 DER 证书，或单击选择文件
     invalid: 无法读取所有证书。请粘贴 PEM 证书链或 Base64 证书，或上传 PEM、Base64 或 DER 文件。
-    chain: "{count} 详情卡按输入顺序排列。发卡机构匹配仅使用名称。签名和信任关系尚未验证。"
+    chain: '{count} 详情卡按输入顺序排列。发卡机构匹配仅使用名称。签名和信任关系尚未验证。'
     diagram: 证书链
     issuerLink: 发行人名称匹配
     possibleIssuers: 可能使用此名称的发行人

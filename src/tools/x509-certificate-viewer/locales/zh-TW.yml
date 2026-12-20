@@ -6,7 +6,7 @@ tools:
     file: 開啟文件
     upload: 在此處拖放 PEM 鍊或單一 PEM、Base64 或 DER 證書，或按一下選擇文件
     invalid: 無法讀取所有憑證。請貼上 PEM 證書鏈或 Base64 證書，或上傳 PEM、Base64 或 DER 檔案。
-    chain: "{count} 詳情卡依輸入順序排列。發卡機構比對僅使用名稱。簽名和信任關係尚未驗證。"
+    chain: '{count} 詳情卡依輸入順序排列。發卡機構比對僅使用名稱。簽名和信任關係尚未驗證。'
     diagram: 憑證鏈
     issuerLink: 發行人名稱匹配
     possibleIssuers: 可能使用此名稱的發行人

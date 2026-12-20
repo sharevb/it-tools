@@ -9,8 +9,8 @@ tools:
       eller klik for at vælge en fil
     invalid: Kunne ikke læse alle certifikater. Indsæt en PEM-kæde eller et
       Base64-certifikat, eller upload en PEM-, Base64- eller DER-fil.
-    chain: "{count}-detaljekortene følger inputrækkefølgen. Udstedermatches bruger
-      kun navne. Signaturer og tillid er ikke blevet bekræftet."
+    chain: '{count}-detaljekortene følger inputrækkefølgen. Udstedermatches bruger
+      kun navne. Signaturer og tillid er ikke blevet bekræftet.'
     diagram: Certifikatkæde
     issuerLink: Udstedernavnematch
     possibleIssuers: Mulige udstedere med dette navn
