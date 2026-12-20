@@ -1,0 +1,49 @@
+tools:
+  x509-certificate-viewer:
+    title: X509 certifikatfremviser
+    description: Inspicer X.509-certifikater og PEM-kæder lokalt, inklusive
+      udstedere, gyldighedsdatoer og SHA-256-fingeraftryk.
+    paste: Indsæt PEM eller Base64
+    file: Åbn fil
+    upload: Slip en PEM-kæde eller et enkelt PEM-, Base64- eller DER-certifikat her,
+      eller klik for at vælge en fil
+    invalid: Kunne ikke læse alle certifikater. Indsæt en PEM-kæde eller et
+      Base64-certifikat, eller upload en PEM-, Base64- eller DER-fil.
+    chain: "{count}-detaljekortene følger inputrækkefølgen. Udstedermatches bruger
+      kun navne. Signaturer og tillid er ikke blevet bekræftet."
+    diagram: Certifikatkæde
+    issuerLink: Udstedernavnematch
+    possibleIssuers: Mulige udstedere med dette navn
+    matches: Udstedernavnet matcher emnet i {numbers}
+    missing: Intet certifikat i denne pakke har et emne, der matcher denne udsteder.
+      Udstederen findes muligvis i din enheds tillidslager.
+    fields:
+      commonName: Almindeligt navn (CN)
+      subject: Emne
+      issuer: Udsteder
+      otherNames: Yderligere emnenavne
+      validFrom: Gyldig fra (UTC)
+      validUntil: Gyldig indtil (UTC)
+      serial: Serienummer (hex)
+      publicKey: Offentlig nøgle
+      fingerprint: SHA-256 fingeraftryk
+    hints:
+      commonName: Et navn i emnefeltet, ofte et domæne eller en organisation. For
+        websteder, tjek de alternative emnenavne for værtsnavnsdækning.
+      subject: Den identitet, som certifikatet blev udstedt til. Den kan indeholde et
+        almindeligt navn, en organisation og et land.
+      issuer: Navnet på den myndighed, der underskrev dette certifikat. Et matchende
+        navn alene bekræfter ikke underskriften.
+      otherNames: Yderligere identiteter læst fra emneudvidelsen (SAN), f.eks.
+        DNS-navne eller e-mailadresser.
+      validFrom: Det tidligste tidspunkt, hvor certifikatet kan accepteres, er i
+        koordineret universel tid (UTC).
+      validUntil: Sidste gang certifikatet kan accepteres, er i koordineret universel
+        tid (UTC).
+      serial: Et nummer tildelt af udstederen for at identificere dette certifikat,
+        vist i hexadecimal.
+      publicKey: Den offentlige nøglealgoritme og dens kurve eller nøglestørrelse i
+        bits. Den tilsvarende private nøgle forbliver hos nøgleindehaveren.
+      fingerprint: En SHA-256 hash af hele certifikatet. Sammenlign det med et
+        fingeraftryk fra en pålidelig kilde for at kontrollere, om det matcher
+        præcist.

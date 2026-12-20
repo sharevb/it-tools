@@ -5498,26 +5498,29 @@ tools:
     texts:
       label-file: Fil
       label-content: Tilfreds
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Træk og slip en PEM-, DER-, JKS- eller PKCS#12-fil hertil"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Træk og slip en PEM-, DER-, JKS- eller PKCS#12-fil hertil
       label-paste-your-certificate-store: "Indsæt dit certifikat/butik:"
       placeholder-your-certificate-store: Dit certifikat/din butik...
       label-passphrase-for-encrypted-certificate-store: "Adgangskode (til krypteret certifikat/lager):"
       placeholder-passphrase-for-encrypted-certificate-store: Adgangskode (til krypteret certifikat/lager)...
       label-key-pem: Nøgle (PEM)
       label-certificate-pem: Certifikat (PEM)
-      title-input: "Input"
-      tag-please-provide-an-input: "Angiv venligst et input."
+      title-input: Input
+      tag-please-provide-an-input: Angiv venligst et input.
       status-file-loaded: "Fil indlæst: {file}"
-      status-content-loaded: "Indhold indlæst"
-      status-file-unreadable: "Kunne ikke læse {file}"
-      status-content-unreadable: "Kunne ikke læse indholdet"
-      status-unreadable-hint: "Kontrollér, at filen er i PEM-, DER-, JKS- eller PKCS#12-format, og indtast adgangsfrasen, hvis filen er krypteret."
-      status-entries-found: "Ingen certifikater fundet | 1 certifikat fundet | {count} certifikater fundet"
-      label-chain: "Certifikatkæde (1 certifikat) | Certifikatkæde ({count} certifikater)"
-      label-untitled-certificate: "Certifikat"
-      label-private-key: "Privat nøgle"
-      status-keys-found: "1 privat nøgle | {count} private nøgler"
-      key-encrypted-hint: "Denne nøgle er krypteret. Indtast dens adgangsfrase for at dekryptere den og matche den med det tilhørende certifikat."
+      status-content-loaded: Indhold indlæst
+      status-file-unreadable: Kunne ikke læse {file}
+      status-content-unreadable: Kunne ikke læse indholdet
+      status-unreadable-hint: Kontrollér, at filen er i PEM-, DER-, JKS- eller
+        PKCS#12-format, og indtast adgangsfrasen, hvis filen er krypteret.
+      status-entries-found: Ingen certifikater fundet | 1 certifikat fundet | {count}
+        certifikater fundet
+      label-chain: Certifikatkæde (1 certifikat) | Certifikatkæde ({count} certifikater)
+      label-untitled-certificate: Certifikat
+      label-private-key: Privat nøgle
+      status-keys-found: 1 privat nøgle | {count} private nøgler
+      key-encrypted-hint: Denne nøgle er krypteret. Indtast dens adgangsfrase for at
+        dekryptere den og matche den med det tilhørende certifikat.
     text:
       unable-to-get-private-key: Kunne ikke hente den private nøgle.
   sip-auth:
@@ -10386,6 +10389,128 @@ tools:
       label-input-key: Inputtast
       placeholder-paste-ssh-key-here: Indsæt SSH-nøgle her...
       title-output-key: Outputnøgle
+  password-generator:
+    title: Adgangskodegenerator
+    description: Generer sikre, tilfældige adgangskoder lokalt med brugerdefinerede
+      tegnsæt og længder.
+    uppercase: Store bogstaver (ABC...)
+    lowercase: Små bogstaver (abc...)
+    numbers: Tal (123...)
+    symbols: Symboler (!,
+    length: Adgangskodelængde
+    count: Antal adgangskoder, der skal genereres
+    excludeSimilar: Udeluk lignende tegn (Il1O0o)
+    customCharacters: Yderligere tegn
+    customCharactersPlaceholder: Tilføj dine egne tegn til adgangskodalfabetet
+    passwordPlaceholder: Din adgangskode...
+    copy: Kopi
+    refresh: Generer nye adgangskoder
+    copied: Adgangskode kopieret til udklipsholderen
+    linkToPassphraseGenerator: Foretrækker du mindeværdige adgangskoder? Prøv adgangskodegeneratoren
+  matter-qr-code-decoder:
+    title: Matter QR-kodedekoder
+    description: "Afkod en Matter onboarding-nyttelast (MT:... QR-kodetekst) i dens
+      komponenter: manuel parringskode, adgangskode, diskriminator, leverandør-
+      og produkt-ID'er, registreringsfunktioner og valgfri data."
+    texts:
+      label-matter-qr-code-payload: Matter QR-kode nyttelast
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: Har du kun billedet af QR-koden? Læs teksten med
+      link-qr-code-decoder: QR-kodedekoder
+      title-device: Enhed {0}
+      title-optional-data: Valgfrie data
+      label-manual-pairing-code: Manuel parringskode
+      label-long-manual-pairing-code: Manuel parringskode (med leverandør-/produkt-ID)
+      label-passcode: Adgangskode (opsætnings-PIN)
+      label-discriminator: Diskriminator
+      label-short-discriminator: Kort diskriminator
+      label-vendor-id: Leverandør-ID
+      label-product-id: Produkt-ID
+      label-commissioning-flow: Idriftsættelsesflow
+      label-discovery-capabilities: Opdagelsesfunktioner
+      label-version: Version
+      label-raw-payload: Rå nyttelast (hex)
+      test-vendor: testleverandør
+      none: Ingen
+  look-alike-detector:
+    title: Look Alike-detektor
+    description: Registrerer lignende tegn i Unicode-tekst eller URL'er, hvilket
+      hjælper med at identificere potentielle phishing-forsøg eller visuelt
+      lignende tegn.
+    externalAccess: nul
+    texts:
+      label-reference-optional: "Reference (valgfri):"
+      title-result: Resultat
+      title-url-analysis: URL-analyse
+      label-hostname: Værtsnavn
+      label-unicode-hostname: Unicode-værtsnavn
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Internationaliseret domæne
+      label-reference-hostname: Referenceværtsnavn
+      label-exact-hostname-match: Præcis match af værtsnavn
+      title-detected-issues: Opdagede problemer
+      title-suspicious-characters: Mistænkelige karakterer
+      title-unicode-scripts: Unicode-scripts
+      title-look-alike-comparison: Look-alike-sammenligning
+      label-original: Original
+      label-reference: Reference
+      label-comparable-form: Sammenlignelig form
+      label-reference-form: Referenceformular
+      label-result: Resultat
+      tag-url-detector: URL-detektor
+      tag-unicode-detector: Unicode-detektor
+      tag-detect-mixed-unicode-scripts: Registrer blandede Unicode-scripts
+      tag-detect-invisible-and-formatting-characters: Registrer usynlige og formateringstegn
+      tag-detect-visually-confusable-characters: Registrer visuelt forvekslelige tegn
+      tag-analyze: Analysere
+      tag-load-example: Indlæs eksempel
+      tag-reset: Nulstil
+      tag-no-issues-detected-by-the-enabled-checks: Ingen problemer registreret af de aktiverede kontroller
+      tag-no-recognized-letter-scripts: Ingen genkendte bogstavskrifter
+      enter-a-legitimate-domain-or-url-to-compare-against: Indtast et legitimt domæne eller en legitim URL at sammenligne med.
+      enter-the-expected-text-to-compare-against: Indtast den forventede tekst, der skal sammenlignes med.
+      url-or-domain-to-analyze: "URL eller domæne, der skal analyseres:"
+      empty-url: Tom URL
+      unsupported-or-invalid-url: Ikke-understøttet eller ugyldig URL
+      internationalized-domain: Internationaliseret domæne
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Dette domæne indeholder en IDN-etiket kodet med Punycode.
+        Internationaliserede domæner er ikke i sagens natur skadelige, men deres
+        tegn bør inspiceres.
+      different-hostname: Forskelligt værtsnavn
+      the-entered-hostname-differs-from-the-reference-hostname: Det indtastede værtsnavn er forskelligt fra referenceværtsnavnet.
+      invalid-url: Ugyldig URL
+      enter-a-valid-http-or-https-url-or-hostname: Indtast en gyldig HTTP- eller HTTPS-URL eller et gyldigt værtsnavn.
+      multiple-unicode-scripts: Flere Unicode-scripts
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Fundne scripts: {0}. Blandede scripts kan indikere et forsøg på
+        forfalskning, selvom legitim flersproget tekst også kan bruge dem."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: "{0} usynlige tegn eller formateringstegn blev registreret."
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: "{0} potentielt forvirrende Unicode-tegn blev fundet."
+      text-to-analyze: "Tekst til analyse:"
+      text-to-analyze-placeholder: Indtast tekst, der indeholder Unicode-tegn
+      invisible-characters-detected: Usynlige tegn registreret
+      confusable-unicode-characters: Forvirrende Unicode-tegn
+      potential-impersonation-detected: Potentiel efterligning registreret
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Den indtastede værdi afviger fra referencen, men producerer den samme
+        normaliserede, lignende form.
+      high-risk-indicators-detected: Højrisikoindikatorer registreret
+      potentially-suspicious-content: Potentielt mistænkeligt indhold
+      no-suspicious-indicators-detected: Ingen mistænkelige indikatorer fundet
+      one-or-more-significant-warning-indicators-were-detected: En eller flere væsentlige advarselsindikatorer blev registreret.
+      some-characteristics-require-additional-verification: Nogle egenskaber kræver yderligere verifikation.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Der blev ikke fundet nogen problemer ved de aktiverede kontroller. Dette
+        bekræfter ikke, at indholdet er sikkert.
+      position: Position
+      character: Karakter
+      code-point: Kodepunkt
+      script: Manuskript
+      similar-to: Ligner
+      invisible: Usynlig
+      yes: Ja
+      no: Ingen
 about:
   alltools-title: Alle {toolsCount} værktøjer
   tools:

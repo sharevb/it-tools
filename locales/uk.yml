@@ -4751,26 +4751,30 @@ tools:
     texts:
       label-file: Файл
       label-content: Зміст
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Перетягніть сюди файл PEM, DER, JKS або PKCS#12"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Перетягніть сюди файл PEM, DER, JKS або PKCS#12
       label-paste-your-certificate-store: "Вставте свій сертифікат/магазин:"
       placeholder-your-certificate-store: Ваш сертифікат/магазин...
       label-passphrase-for-encrypted-certificate-store: "Парольна фраза (для зашифрованого сертифіката/сховища):"
       placeholder-passphrase-for-encrypted-certificate-store: Парольна фраза (для зашифрованого сертифіката/сховища)...
       label-key-pem: Ключ (PEM)
       label-certificate-pem: Сертифікат (PEM)
-      title-input: "Вхідні дані"
-      tag-please-provide-an-input: "Будь ласка, надайте вхідні дані."
+      title-input: Вхідні дані
+      tag-please-provide-an-input: Будь ласка, надайте вхідні дані.
       status-file-loaded: "Файл завантажено: {file}"
-      status-content-loaded: "Вміст завантажено"
-      status-file-unreadable: "Не вдалося прочитати файл {file}"
-      status-content-unreadable: "Не вдалося прочитати вміст"
-      status-unreadable-hint: "Переконайтеся, що файл має формат PEM, DER, JKS або PKCS#12, і введіть парольну фразу, якщо файл зашифровано."
-      status-entries-found: "Сертифікатів не знайдено | Знайдено 1 сертифікат | Знайдено сертифікатів: {count}"
-      label-chain: "Ланцюжок сертифікатів (1 сертифікат) | Ланцюжок сертифікатів (кількість сертифікатів: {count})"
-      label-untitled-certificate: "Сертифікат"
-      label-private-key: "Приватний ключ"
+      status-content-loaded: Вміст завантажено
+      status-file-unreadable: Не вдалося прочитати файл {file}
+      status-content-unreadable: Не вдалося прочитати вміст
+      status-unreadable-hint: Переконайтеся, що файл має формат PEM, DER, JKS або
+        PKCS#12, і введіть парольну фразу, якщо файл зашифровано.
+      status-entries-found: "Сертифікатів не знайдено | Знайдено 1 сертифікат |
+        Знайдено сертифікатів: {count}"
+      label-chain: "Ланцюжок сертифікатів (1 сертифікат) | Ланцюжок сертифікатів
+        (кількість сертифікатів: {count})"
+      label-untitled-certificate: Сертифікат
+      label-private-key: Приватний ключ
       status-keys-found: "1 приватний ключ | Приватних ключів: {count}"
-      key-encrypted-hint: "Цей ключ зашифровано. Введіть його парольну фразу, щоб розшифрувати ключ і зіставити його з відповідним сертифікатом."
+      key-encrypted-hint: Цей ключ зашифровано. Введіть його парольну фразу, щоб
+        розшифрувати ключ і зіставити його з відповідним сертифікатом.
     text:
       unable-to-get-private-key: Не вдалося отримати закритий ключ.
   stacktrace-prettier:
@@ -10486,6 +10490,130 @@ tools:
       label-input-key: Клавіша введення
       placeholder-paste-ssh-key-here: Вставте сюди SSH-ключ...
       title-output-key: Вихідний ключ
+  password-generator:
+    title: Генератор паролів
+    description: Генеруйте безпечні випадкові паролі локально з налаштовуваними
+      наборами символів та довжиною.
+    uppercase: Великі літери (ABC...)
+    lowercase: Нижній регістр (abc...)
+    numbers: Числа (123...)
+    symbols: Символи (!,
+    length: Довжина пароля
+    count: Кількість паролів для генерації
+    excludeSimilar: Виключити схожі символи (Il1O0o)
+    customCharacters: Додаткові персонажі
+    customCharactersPlaceholder: Додайте власні символи до алфавіту пароля
+    passwordPlaceholder: Ваш пароль...
+    copy: Копіювати
+    refresh: Генерувати нові паролі
+    copied: Пароль скопійовано в буфер обміну
+    linkToPassphraseGenerator: Віддаєте перевагу запам'ятовуваним паролям? Спробуйте
+      генератор парольних фраз
+  matter-qr-code-decoder:
+    title: Декодер QR-кодів Matter
+    description: "Розшифруйте корисне навантаження для адаптації Matter (текст
+      QR-коду MT:...) на його компоненти: код ручного сполучення, пароль,
+      дискримінатор, ідентифікатори постачальників та продуктів, можливості
+      виявлення та додаткові дані."
+    texts:
+      label-matter-qr-code-payload: Корисне навантаження QR-коду Matter
+      placeholder-matter-qr-code-payload: МТ:...
+      hint-qr-code-decoder: Маєте лише зображення QR-коду? Прочитайте його текст за допомогою
+      link-qr-code-decoder: Декодер QR-кодів
+      title-device: Пристрій {0}
+      title-optional-data: Додаткові дані
+      label-manual-pairing-code: Код ручного сполучення
+      label-long-manual-pairing-code: Код ручного сполучення (з ідентифікатором постачальника/продукту)
+      label-passcode: Пароль (PIN-код налаштування)
+      label-discriminator: Дискримінатор
+      label-short-discriminator: Короткий дискримінатор
+      label-vendor-id: Ідентифікатор постачальника
+      label-product-id: Ідентифікатор продукту
+      label-commissioning-flow: Послідовність введення в експлуатацію
+      label-discovery-capabilities: Можливості виявлення
+      label-version: Версія
+      label-raw-payload: Необроблене корисне значення (шістнадцяткове)
+      test-vendor: постачальник тестів
+      none: Жоден
+  look-alike-detector:
+    title: Детектор схожих рис
+    description: Виявляє схожі символи в тексті або URL-адресах Unicode, допомагаючи
+      виявляти потенційні спроби фішингу або візуально схожі символи.
+    externalAccess: нульовий
+    texts:
+      label-reference-optional: "Посилання (необов'язково):"
+      title-result: Результат
+      title-url-analysis: Аналіз URL-адрес
+      label-hostname: Ім'я хоста
+      label-unicode-hostname: Ім'я хоста в Юнікоді
+      label-ascii-punycode: ASCII / Пунікод
+      label-internationalized-domain: Інтернаціоналізований домен
+      label-reference-hostname: Ім'я хоста посилання
+      label-exact-hostname-match: Точна відповідність імені хоста
+      title-detected-issues: Виявлені проблеми
+      title-suspicious-characters: Підозрілі персонажі
+      title-unicode-scripts: Юнікодові скрипти
+      title-look-alike-comparison: Порівняння схожих
+      label-original: Оригінал
+      label-reference: Довідка
+      label-comparable-form: Порівнянна форма
+      label-reference-form: Довідкова форма
+      label-result: Результат
+      tag-url-detector: Детектор URL-адрес
+      tag-unicode-detector: Детектор Юнікоду
+      tag-detect-mixed-unicode-scripts: Виявлення змішаних скриптів Unicode
+      tag-detect-invisible-and-formatting-characters: Виявлення невидимих символів та символів форматування
+      tag-detect-visually-confusable-characters: Виявлення візуально плутаних символів
+      tag-analyze: Аналіз
+      tag-load-example: Приклад завантаження
+      tag-reset: Скинути
+      tag-no-issues-detected-by-the-enabled-checks: Увімкнені перевірки не виявили жодних проблем
+      tag-no-recognized-letter-scripts: Немає розпізнаних літерних шрифтів
+      enter-a-legitimate-domain-or-url-to-compare-against: Введіть легітимний домен або URL-адресу для порівняння.
+      enter-the-expected-text-to-compare-against: Введіть очікуваний текст для порівняння.
+      url-or-domain-to-analyze: "URL-адреса або домен для аналізу:"
+      empty-url: Порожня URL-адреса
+      unsupported-or-invalid-url: Непідтримувана або недійсна URL-адреса
+      internationalized-domain: Інтернаціоналізований домен
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Цей домен містить мітку IDN, закодовану за допомогою Punycode.
+        Інтернаціоналізовані домени не є шкідливими за своєю суттю, але їхні
+        символи слід перевірити.
+      different-hostname: Інше ім'я хоста
+      the-entered-hostname-differs-from-the-reference-hostname: Введене ім'я хоста відрізняється від імені хоста-посилання.
+      invalid-url: Недійсна URL-адреса
+      enter-a-valid-http-or-https-url-or-hostname: Введіть дійсну URL-адресу HTTP або HTTPS або ім'я хоста.
+      multiple-unicode-scripts: Кілька скриптів Unicode
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Виявлені скрипти: {0}. Змішані скрипти можуть свідчити про спробу
+        підробки, хоча легітимний багатомовний текст також може їх
+        використовувати."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Виявлено {0} невидимих символів або символів форматування.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Виявлено {0} потенційно заплутаних символів Unicode.
+      text-to-analyze: "Текст для аналізу:"
+      text-to-analyze-placeholder: Введіть текст, що містить символи Юнікоду
+      invisible-characters-detected: Виявлено невидимі символи
+      confusable-unicode-characters: Змішані символи Unicode
+      potential-impersonation-detected: Виявлено потенційну імітацію себе за іншу особу
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Введене значення відрізняється від посилання, але створює таку ж
+        нормалізовану схожу форму.
+      high-risk-indicators-detected: Виявлені показники високого ризику
+      potentially-suspicious-content: Потенційно підозрілий контент
+      no-suspicious-indicators-detected: Підозрілих ознак не виявлено
+      one-or-more-significant-warning-indicators-were-detected: Виявлено один або декілька важливих попереджувальних індикаторів.
+      some-characteristics-require-additional-verification: Деякі характеристики потребують додаткової перевірки.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Увімкнені перевірки не виявили жодних проблем. Це не підтверджує безпеку
+        вмісту.
+      position: Позиція
+      character: Персонаж
+      code-point: Кодова точка
+      script: Сценарій
+      similar-to: Схоже на
+      invisible: Невидимий
+      yes: Так
+      no: Ні
 spanCopyable:
   copy: Копіювати в буфер обміну
   copied: Скопійовано!

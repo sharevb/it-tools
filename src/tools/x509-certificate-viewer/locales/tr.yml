@@ -1,0 +1,52 @@
+tools:
+  x509-certificate-viewer:
+    title: X509 sertifika görüntüleyici
+    description: X.509 sertifikalarını ve PEM zincirlerini, düzenleyicileri,
+      geçerlilik tarihlerini ve SHA-256 parmak izlerini de içerecek şekilde
+      yerel olarak inceleyin.
+    paste: PEM veya Base64'ü yapıştırın
+    file: Dosyayı aç
+    upload: Buraya bir PEM zinciri veya tek bir PEM, Base64 veya DER sertifikası
+      sürükleyip bırakın veya bir dosya seçmek için tıklayın.
+    invalid: Tüm sertifikalar okunamadı. Lütfen bir PEM zinciri veya Base64
+      sertifikası yapıştırın veya bir PEM, Base64 veya DER dosyası yükleyin.
+    chain: '{count} adet detay kartı, giriş sırasını takip eder. Kartı veren kuruluş
+      yalnızca isimleri kullanır. İmzalar ve güven doğrulanmamıştır.'
+    diagram: Sertifika zinciri
+    issuerLink: İhraççı adı eşleşiyor
+    possibleIssuers: Bu isimle olası yayıncılar
+    matches: İhraççı adı, {numbers} konusuyla eşleşiyor.
+    missing: Bu paketteki sertifikalardan hiçbirinin konusu bu sertifika veren
+      kuruluşla eşleşmiyor. Sertifika veren kuruluş, cihazınızın güvenilir
+      sertifika deposunda olabilir.
+    fields:
+      commonName: Ortak ad (CN)
+      subject: Ders
+      issuer: İhraççı
+      otherNames: Ek konu adları
+      validFrom: Geçerlilik tarihi (UTC)
+      validUntil: Geçerlilik süresi (UTC)
+      serial: Seri numarası (hex)
+      publicKey: Genel anahtar
+      fingerprint: SHA-256 parmak izi
+    hints:
+      commonName: Konu başlığında yer alan bir isim, genellikle bir alan adı veya
+        kuruluş adıdır. Web siteleri için, ana bilgisayar adı kapsamı için konu
+        başlığındaki alternatif adları kontrol edin.
+      subject: Sertifikanın verildiği kimlik bilgisi. Bu bilgi, genel bir isim,
+        kuruluş ve ülke içerebilir.
+      issuer: Bu sertifikayı imzalayan yetkilinin adı. Yalnızca adın eşleşmesi imzanın
+        geçerliliğini doğrulamaz.
+      otherNames: Konu alternatif adı (SAN) uzantısından okunan ek kimlikler arasında
+        DNS adları veya e-posta adresleri yer alır.
+      validFrom: Sertifikanın kabul edilebileceği en erken saat, Eşgüdümlü Evrensel
+        Saat (UTC) cinsinden.
+      validUntil: Sertifikanın kabul edilebileceği son zaman, Eşgüdümlü Evrensel Zaman
+        (UTC) cinsindendir.
+      serial: Sertifikayı tanımlayan, düzenleyici tarafından atanmış ve onaltılık
+        sistemde gösterilen bir numara.
+      publicKey: Açık anahtar algoritması ve eğrisi veya bit cinsinden anahtar boyutu.
+        Buna karşılık gelen özel anahtar, anahtar sahibinde kalır.
+      fingerprint: Sertifikanın tamamının SHA-256 özeti. Tam eşleşme olup olmadığını
+        kontrol etmek için güvenilir bir kaynaktan alınan parmak iziyle
+        karşılaştırın.

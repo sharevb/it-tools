@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Bộ chuyển đổi UUID
+    description: Chuyển đổi UUID có và không có dấu gạch ngang sang các ký hiệu SQL
+      thông dụng khác và ngược lại.
+    uuid: UUID
+    uuidhexupper: Ký hiệu HEX (chữ hoa)
+    uuidhexlower: Ký hiệu HEX (chữ thường)
+    uuidversion: Phiên bản RFC
+    input:
+      label: Thông tin đầu vào của bạn
+      placeholder: UUID của bạn có/không có dấu gạch ngang

@@ -1,0 +1,30 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Standaard mount-opties (rw, suid, dev, exec, auto, nouser, async).
+      noatime: Voorkomt updates van de toegangstijd voor betere prestaties.
+      nodiratime: Voorkomt updates van de toegangstijd tot de directory.
+      relatime: De toegangstijd wordt alleen bijgewerkt wanneer deze na een herstart
+        is gewijzigd of geopend.
+      ro: Het bestandssysteem als alleen-lezen koppelen.
+      rw: Het bestandssysteem als lees-/schrijfbaar koppelen.
+      sync: Schrijft synchroon voor betere integriteit.
+      async: Schrijft asynchroon voor betere prestaties.
+      user: Sta normale gebruikers toe om het bestandssysteem te koppelen.
+      nouser: Alleen root kan het apparaat koppelen.
+      exec: Maakt de uitvoering van binaire bestanden mogelijk.
+      noexec: Schakelt de uitvoering van binaire bestanden uit (beveiligingsmaatregel).
+      errors-remount-ro: Herstel de mount als alleen-lezen bij fouten.
+      auto: Wordt automatisch gekoppeld bij het opstarten.
+      noauto: Handmatige montage is vereist.
+      dev: Interpreteer speciale teken- of blokapparaten op het bestandssysteem.
+      nodev: Interpreteer geen speciale tekens of blokken op het bestandssysteem.
+      suid: Sta de werking van suid- en sgid-bits toe.
+      nosuid: Blokkeer de werking van de suid- en sgid-bits.
+      vers3: Gebruik NFS-protocolversie 3.
+      soft: De bewerking mislukt na een time-out als de server niet bereikbaar is.
+      hard: Herhaal de poging oneindig lang als de server niet bereikbaar is.
+      rsize8192-wsize8192: Instelbare lees-/schrijfbuffergroottes.
+      sec-ntlm: Gebruik het NTLM-beveiligingsprotocol.
+      size512m: Definieer de maximale grootte voor tmpfs.
+      mode1777: Stel de machtigingen in voor de tmpfs-mount.

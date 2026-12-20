@@ -1,0 +1,51 @@
+tools:
+  x509-certificate-viewer:
+    title: Trình xem chứng chỉ X509
+    description: Kiểm tra chứng chỉ X.509 và chuỗi PEM cục bộ, bao gồm tổ chức phát
+      hành, ngày hiệu lực và dấu vân tay SHA-256.
+    paste: Dán định dạng PEM hoặc Base64
+    file: Mở tệp
+    upload: Kéo thả chuỗi PEM hoặc một chứng chỉ PEM, Base64 hoặc DER duy nhất vào
+      đây, hoặc nhấp để chọn tệp.
+    invalid: Không thể đọc tất cả chứng chỉ. Vui lòng dán chuỗi PEM hoặc chứng chỉ
+      Base64, hoặc tải lên tệp PEM, Base64 hoặc DER.
+    chain: Các thẻ chi tiết {count} được hiển thị theo thứ tự nhập liệu. Thông tin
+      người phát hành chỉ sử dụng tên. Chữ ký và độ tin cậy chưa được xác minh.
+    diagram: Chuỗi chứng chỉ
+    issuerLink: Tên tổ chức phát hành trùng khớp
+    possibleIssuers: Các tổ chức phát hành tiềm năng có tên này
+    matches: Tên tổ chức phát hành trùng khớp với chủ đề của {numbers}
+    missing: Không có chứng chỉ nào trong gói này có chủ thể trùng khớp với tổ chức
+      phát hành này. Tổ chức phát hành có thể nằm trong kho chứng chỉ tin cậy
+      của thiết bị của bạn.
+    fields:
+      commonName: Tên thông dụng (CN)
+      subject: Chủ thể
+      issuer: Bên phát hành
+      otherNames: Tên môn học bổ sung
+      validFrom: Có hiệu lực từ (UTC)
+      validUntil: Có hiệu lực đến (UTC)
+      serial: Số sê-ri (hệ thập lục phân)
+      publicKey: Khóa công khai
+      fingerprint: Dấu vân tay SHA-256
+    hints:
+      commonName: Tên trong chủ thể, thường là tên miền hoặc tổ chức. Đối với trang
+        web, hãy kiểm tra tên thay thế chủ thể để xem phạm vi bao phủ tên máy
+        chủ.
+      subject: Thông tin về người được cấp chứng chỉ. Thông tin này có thể bao gồm tên
+        thông dụng, tổ chức và quốc gia.
+      issuer: Tên của cơ quan có thẩm quyền đã ký chứng chỉ này. Chỉ riêng việc trùng
+        tên không đủ để xác minh chữ ký.
+      otherNames: Các thông tin nhận dạng bổ sung được đọc từ phần mở rộng tên thay
+        thế chủ thể (SAN), chẳng hạn như tên DNS hoặc địa chỉ email.
+      validFrom: Thời điểm sớm nhất chứng chỉ có thể được chấp nhận, tính theo Giờ
+        Phối hợp Quốc tế (UTC).
+      validUntil: Thời hạn cuối cùng để chứng chỉ được chấp nhận là theo Giờ Phối hợp
+        Quốc tế (UTC).
+      serial: Số hiệu do tổ chức phát hành chỉ định để nhận dạng chứng chỉ này, được
+        hiển thị dưới dạng hệ thập lục phân.
+      publicKey: Thuật toán khóa công khai và đường cong hoặc kích thước khóa tính
+        bằng bit. Khóa riêng tương ứng vẫn thuộc về người giữ khóa.
+      fingerprint: Mã băm SHA-256 của toàn bộ chứng chỉ. So sánh nó với dấu vân tay từ
+        một nguồn đáng tin cậy để kiểm tra xem có trùng khớp chính xác hay
+        không.

@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Tiontaire UUID
+    description: Tiontaíonn sé UUID le fleiscín agus gan é go nótaí coitianta SQL
+      eile agus ar ais.
+    uuid: UUID
+    uuidhexupper: Nótaíocht heicsidheachúlach (uachtarach)
+    uuidhexlower: Nótaíocht heicsidheachúlach (níos ísle)
+    uuidversion: Leagan RFC
+    input:
+      label: Do Chuid Ionchuir
+      placeholder: Do UUID le/gan fleiscín

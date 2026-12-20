@@ -1,0 +1,51 @@
+tools:
+  x509-certificate-viewer:
+    title: Przeglądarka certyfikatów X509
+    description: Przeprowadź lokalną inspekcję certyfikatów X.509 i łańcuchów PEM, w
+      tym wystawców, dat ważności i odcisków palców SHA-256.
+    paste: Wklej PEM lub Base64
+    file: Otwórz plik
+    upload: Upuść tutaj łańcuch PEM lub pojedynczy certyfikat PEM, Base64 lub DER
+      albo kliknij, aby wybrać plik
+    invalid: Nie udało się odczytać wszystkich certyfikatów. Wklej łańcuch PEM lub
+      certyfikat Base64 albo prześlij plik PEM, Base64 lub DER.
+    chain: Karty szczegółów {count} są zgodne z kolejnością wprowadzania danych.
+      Dopasowywanie wystawców odbywa się wyłącznie za pomocą nazw. Podpisy i
+      zaufanie nie zostały zweryfikowane.
+    diagram: Łańcuch certyfikatów
+    issuerLink: Nazwa wystawcy jest zgodna
+    possibleIssuers: Możliwi wystawcy o tej nazwie
+    matches: Nazwa wystawcy jest zgodna z tematem {numbers}
+    missing: Żaden certyfikat w tym pakiecie nie ma tematu odpowiadającego temu
+      wystawcy. Wystawca może znajdować się w magazynie zaufanych certyfikatów
+      Twojego urządzenia.
+    fields:
+      commonName: Nazwa zwyczajowa (CN)
+      subject: Temat
+      issuer: Emitent
+      otherNames: Dodatkowe nazwy podmiotów
+      validFrom: Ważne od (UTC)
+      validUntil: Ważne do (UTC)
+      serial: Numer seryjny (szesnastkowy)
+      publicKey: Klucz publiczny
+      fingerprint: Odcisk palca SHA-256
+    hints:
+      commonName: Nazwa w temacie, często domena lub organizacja. W przypadku stron
+        internetowych sprawdź alternatywne nazwy tematu pod kątem dostępności
+        nazwy hosta.
+      subject: Tożsamość, której wydano certyfikat. Może obejmować imię i nazwisko,
+        nazwę organizacji i kraj.
+      issuer: Nazwa organu, który podpisał ten certyfikat. Sama zgodna nazwa nie
+        potwierdza autentyczności podpisu.
+      otherNames: Dodatkowe tożsamości odczytane z rozszerzenia alternatywnej nazwy
+        podmiotu (SAN), takie jak nazwy DNS lub adresy e-mail.
+      validFrom: Najwcześniejszy czas, o którym certyfikat może zostać zaakceptowany,
+        podany w formacie UTC (Coordinated Universal Time).
+      validUntil: Ostatni moment, w którym certyfikat może zostać zaakceptowany, to
+        czas uniwersalny koordynowany (UTC).
+      serial: Numer przypisany przez wystawcę w celu identyfikacji tego certyfikatu,
+        wyświetlany w systemie szesnastkowym.
+      publicKey: Algorytm klucza publicznego i jego krzywa lub rozmiar klucza w
+        bitach. Odpowiedni klucz prywatny pozostaje u posiadacza klucza.
+      fingerprint: Skrót SHA-256 całego certyfikatu. Porównaj go z odciskiem palca z
+        zaufanego źródła, aby sprawdzić dokładne dopasowanie.

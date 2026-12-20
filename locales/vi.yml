@@ -5543,26 +5543,29 @@ tools:
     texts:
       label-file: Tài liệu
       label-content: Nội dung
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Kéo và thả tệp PEM, DER, JKS hoặc PKCS#12 vào đây"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Kéo và thả tệp PEM, DER, JKS hoặc PKCS#12 vào đây
       label-paste-your-certificate-store: "Dán Chứng chỉ/Cửa hàng của bạn:"
       placeholder-your-certificate-store: Giấy chứng nhận/Cửa hàng của bạn...
       label-passphrase-for-encrypted-certificate-store: "Mật khẩu (cho chứng chỉ/lưu trữ được mã hóa):"
       placeholder-passphrase-for-encrypted-certificate-store: Mật khẩu (cho chứng chỉ/lưu trữ được mã hóa)...
       label-key-pem: Chìa khóa (PEM)
       label-certificate-pem: Chứng chỉ (PEM)
-      title-input: "Dữ liệu đầu vào"
-      tag-please-provide-an-input: "Vui lòng cung cấp dữ liệu đầu vào."
+      title-input: Dữ liệu đầu vào
+      tag-please-provide-an-input: Vui lòng cung cấp dữ liệu đầu vào.
       status-file-loaded: "Đã tải tệp: {file}"
-      status-content-loaded: "Đã tải nội dung"
-      status-file-unreadable: "Không thể đọc {file}"
-      status-content-unreadable: "Không thể đọc nội dung"
-      status-unreadable-hint: "Kiểm tra xem tệp có định dạng PEM, DER, JKS hoặc PKCS#12 hay không và nhập cụm mật khẩu nếu tệp được mã hóa."
-      status-entries-found: "Không tìm thấy chứng chỉ nào | Tìm thấy 1 chứng chỉ | Tìm thấy {count} chứng chỉ"
-      label-chain: "Chuỗi chứng chỉ (1 chứng chỉ) | Chuỗi chứng chỉ ({count} chứng chỉ)"
-      label-untitled-certificate: "Chứng chỉ"
-      label-private-key: "Khóa riêng tư"
-      status-keys-found: "1 khóa riêng tư | {count} khóa riêng tư"
-      key-encrypted-hint: "Khóa này đã được mã hóa. Nhập cụm mật khẩu của khóa để giải mã và ghép khóa với chứng chỉ tương ứng."
+      status-content-loaded: Đã tải nội dung
+      status-file-unreadable: Không thể đọc {file}
+      status-content-unreadable: Không thể đọc nội dung
+      status-unreadable-hint: Kiểm tra xem tệp có định dạng PEM, DER, JKS hoặc PKCS#12
+        hay không và nhập cụm mật khẩu nếu tệp được mã hóa.
+      status-entries-found: Không tìm thấy chứng chỉ nào | Tìm thấy 1 chứng chỉ | Tìm
+        thấy {count} chứng chỉ
+      label-chain: Chuỗi chứng chỉ (1 chứng chỉ) | Chuỗi chứng chỉ ({count} chứng chỉ)
+      label-untitled-certificate: Chứng chỉ
+      label-private-key: Khóa riêng tư
+      status-keys-found: 1 khóa riêng tư | {count} khóa riêng tư
+      key-encrypted-hint: Khóa này đã được mã hóa. Nhập cụm mật khẩu của khóa để giải
+        mã và ghép khóa với chứng chỉ tương ứng.
     text:
       unable-to-get-private-key: Không thể lấy được khóa riêng.
   sip-auth:
@@ -10453,6 +10456,128 @@ tools:
       label-input-key: Phím nhập
       placeholder-paste-ssh-key-here: Dán khóa SSH vào đây...
       title-output-key: Phím đầu ra
+  password-generator:
+    title: Trình tạo mật khẩu
+    description: Tạo mật khẩu ngẫu nhiên an toàn cục bộ với bộ ký tự và độ dài có
+      thể tùy chỉnh.
+    uppercase: Chữ in hoa (ABC...)
+    lowercase: Chữ thường (abc...)
+    numbers: Số (123...)
+    symbols: Biểu tượng (!,
+    length: Độ dài mật khẩu
+    count: Số lượng mật khẩu cần tạo
+    excludeSimilar: Loại trừ các ký tự tương tự (Il1O0o)
+    customCharacters: Các ký tự bổ sung
+    customCharactersPlaceholder: Thêm các ký tự của riêng bạn vào bảng chữ cái mật khẩu.
+    passwordPlaceholder: Mật khẩu của bạn...
+    copy: Sao chép
+    refresh: Tạo mật khẩu mới
+    copied: Mật khẩu đã được sao chép vào clipboard
+    linkToPassphraseGenerator: Bạn muốn mật khẩu dễ nhớ hơn? Hãy thử công cụ tạo mật khẩu.
+  matter-qr-code-decoder:
+    title: Bộ giải mã mã QR Matter
+    description: "Giải mã dữ liệu đầu vào Matter (MT:... văn bản mã QR) thành các
+      thành phần: mã ghép nối thủ công, mật mã, mã phân biệt, ID nhà cung cấp và
+      sản phẩm, khả năng khám phá và dữ liệu tùy chọn."
+    texts:
+      label-matter-qr-code-payload: Dữ liệu mã QR
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: Chỉ có hình ảnh mã QR? Đọc văn bản của nó bằng...
+      link-qr-code-decoder: Bộ giải mã mã QR
+      title-device: Thiết bị {0}
+      title-optional-data: Dữ liệu tùy chọn
+      label-manual-pairing-code: Mã ghép nối thủ công
+      label-long-manual-pairing-code: Mã ghép nối thủ công (bao gồm ID nhà cung cấp/sản phẩm)
+      label-passcode: Mật mã (mã PIN cài đặt)
+      label-discriminator: Kẻ phân biệt
+      label-short-discriminator: Bộ phân biệt ngắn
+      label-vendor-id: Mã nhà cung cấp
+      label-product-id: Mã sản phẩm
+      label-commissioning-flow: Quy trình vận hành
+      label-discovery-capabilities: Khả năng khám phá
+      label-version: Phiên bản
+      label-raw-payload: Dữ liệu thô (hex)
+      test-vendor: nhà cung cấp thử nghiệm
+      none: Không có
+  look-alike-detector:
+    title: Máy dò vật thể giống nhau
+    description: Phát hiện các ký tự trông giống nhau trong văn bản Unicode hoặc
+      URL, giúp xác định các nỗ lực lừa đảo tiềm tàng hoặc các ký tự có hình
+      thức tương tự.
+    externalAccess: vô giá trị
+    texts:
+      label-reference-optional: "Tham khảo (tùy chọn):"
+      title-result: Kết quả
+      title-url-analysis: Phân tích URL
+      label-hostname: Tên máy chủ
+      label-unicode-hostname: Tên máy chủ Unicode
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Miền quốc tế hóa
+      label-reference-hostname: Tên máy chủ tham chiếu
+      label-exact-hostname-match: Tên máy chủ trùng khớp chính xác
+      title-detected-issues: Các vấn đề đã phát hiện
+      title-suspicious-characters: Các nhân vật đáng ngờ
+      title-unicode-scripts: Các hệ chữ viết Unicode
+      title-look-alike-comparison: So sánh tương tự
+      label-original: Nguyên bản
+      label-reference: Thẩm quyền giải quyết
+      label-comparable-form: Hình thức tương đương
+      label-reference-form: Mẫu tham khảo
+      label-result: Kết quả
+      tag-url-detector: Công cụ phát hiện URL
+      tag-unicode-detector: Công cụ dò tìm Unicode
+      tag-detect-mixed-unicode-scripts: Phát hiện các hệ chữ viết Unicode hỗn hợp
+      tag-detect-invisible-and-formatting-characters: Phát hiện các ký tự ẩn và ký tự định dạng
+      tag-detect-visually-confusable-characters: Phát hiện các ký tự dễ gây nhầm lẫn về mặt thị giác
+      tag-analyze: Phân tích
+      tag-load-example: Tải ví dụ
+      tag-reset: Cài lại
+      tag-no-issues-detected-by-the-enabled-checks: Không phát hiện vấn đề nào trong quá trình kiểm tra đã được kích hoạt.
+      tag-no-recognized-letter-scripts: Không có hệ thống chữ viết được công nhận.
+      enter-a-legitimate-domain-or-url-to-compare-against: Nhập một tên miền hoặc URL hợp lệ để so sánh.
+      enter-the-expected-text-to-compare-against: Nhập đoạn văn bản dự kiến để so sánh.
+      url-or-domain-to-analyze: "URL hoặc tên miền cần phân tích:"
+      empty-url: URL trống
+      unsupported-or-invalid-url: URL không được hỗ trợ hoặc không hợp lệ
+      internationalized-domain: Miền quốc tế hóa
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Tên miền này chứa nhãn IDN được mã hóa bằng Punycode. Tên miền quốc tế
+        hóa không nhất thiết là độc hại, nhưng cần kiểm tra các ký tự của chúng.
+      different-hostname: Tên máy chủ khác
+      the-entered-hostname-differs-from-the-reference-hostname: Tên máy chủ đã nhập khác với tên máy chủ tham chiếu.
+      invalid-url: URL không hợp lệ
+      enter-a-valid-http-or-https-url-or-hostname: Nhập URL hoặc tên máy chủ HTTP hoặc HTTPS hợp lệ.
+      multiple-unicode-scripts: Nhiều hệ chữ viết Unicode
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Các tập lệnh được phát hiện: {0}. Các tập lệnh hỗn hợp có thể cho thấy
+        một nỗ lực giả mạo, mặc dù văn bản đa ngôn ngữ hợp pháp cũng có thể sử
+        dụng chúng."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Đã phát hiện {0} ký tự ẩn hoặc ký tự định dạng.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Đã phát hiện {0} ký tự Unicode có khả năng gây nhầm lẫn.
+      text-to-analyze: "Văn bản cần phân tích:"
+      text-to-analyze-placeholder: Nhập văn bản có chứa ký tự Unicode
+      invisible-characters-detected: Đã phát hiện các ký tự ẩn
+      confusable-unicode-characters: Các ký tự Unicode dễ gây nhầm lẫn
+      potential-impersonation-detected: Phát hiện hành vi mạo danh tiềm ẩn
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Giá trị nhập vào khác với giá trị tham chiếu nhưng tạo ra cùng một dạng
+        chuẩn hóa tương tự.
+      high-risk-indicators-detected: Phát hiện các dấu hiệu rủi ro cao
+      potentially-suspicious-content: Nội dung có khả năng đáng ngờ
+      no-suspicious-indicators-detected: Không phát hiện dấu hiệu đáng ngờ nào.
+      one-or-more-significant-warning-indicators-were-detected: Đã phát hiện một hoặc nhiều dấu hiệu cảnh báo quan trọng.
+      some-characteristics-require-additional-verification: Một số đặc điểm cần được xác minh thêm.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Các bước kiểm tra đã kích hoạt không phát hiện ra vấn đề gì. Điều này
+        không có nghĩa là nội dung đó an toàn.
+      position: Chức vụ
+      character: Tính cách
+      code-point: Điểm mã
+      script: Kịch bản
+      similar-to: Tương tự như
+      invisible: Vô hình
+      yes: Đúng
+      no: KHÔNG
 spanCopyable:
   copy: Sao chép vào bảng tạm
   copied: Đã sao chép!

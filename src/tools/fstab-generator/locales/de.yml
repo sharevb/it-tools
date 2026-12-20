@@ -1,0 +1,33 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Standard-Mount-Optionen (rw, suid, dev, exec, auto, nouser, async).
+      noatime: Verhindert Aktualisierungen der Zugriffszeit, um eine bessere Leistung
+        zu erzielen.
+      nodiratime: Verhindert Aktualisierungen der Verzeichniszugriffszeit.
+      relatime: Die Zugriffszeit wird nur aktualisiert, wenn sie nach einem Neustart
+        geändert oder aufgerufen wird.
+      ro: Dateisystem als schreibgeschützt einbinden.
+      rw: Dateisystem als Lese-/Schreibdatei einbinden.
+      sync: Schreibt synchron für bessere Datenintegrität.
+      async: Schreibt asynchron für eine bessere Leistung.
+      user: Erlauben Sie normalen Benutzern, das Dateisystem einzubinden.
+      nouser: Nur root kann mounten.
+      exec: Ermöglicht die Ausführung von Binärdateien.
+      noexec: Deaktiviert die Ausführung von Binärdateien (Sicherheitsmaßnahme).
+      errors-remount-ro: Bei Fehlern als schreibgeschützt neu einbinden.
+      auto: Automatische Einbindung beim Systemstart.
+      noauto: Manuelle Montage erforderlich.
+      dev: Interpretiere spezielle Zeichen- oder Blockgeräte im Dateisystem.
+      nodev: Zeichen oder spezielle Geräte im Dateisystem dürfen nicht interpretiert
+        oder blockiert werden.
+      suid: Erlaube den Betrieb von suid- und sgid-Bits.
+      nosuid: Blockiert die Funktion der suid- und sgid-Bits.
+      vers3: Verwenden Sie das NFS-Protokoll Version 3.
+      soft: Fehler nach Zeitüberschreitung, wenn der Server nicht erreichbar ist.
+      hard: Sollte der Server nicht erreichbar sein, wird der Vorgang unbegrenzt
+        wiederholt.
+      rsize8192-wsize8192: Anpassbare Lese-/Schreibpuffergrößen.
+      sec-ntlm: Verwenden Sie das NTLM-Sicherheitsprotokoll.
+      size512m: tmpfs-Größenbeschränkung definieren.
+      mode1777: Berechtigungen für die tmpfs-Einbindung festlegen.

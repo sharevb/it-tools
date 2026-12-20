@@ -4747,26 +4747,28 @@ tools:
     texts:
       label-file: Comhad
       label-content: Ábhar
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Tarraing agus scaoil comhad PEM, DER, JKS nó PKCS#12 anseo"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Tarraing agus scaoil comhad PEM, DER, JKS nó PKCS#12 anseo
       label-paste-your-certificate-store: "Greamaigh do Theastas/Stóras:"
       placeholder-your-certificate-store: Do Theastas/Siopa...
       label-passphrase-for-encrypted-certificate-store: "Frása faire (le haghaidh teastas/stórais chriptithe):"
       placeholder-passphrase-for-encrypted-certificate-store: Frása faire (le haghaidh teastas/stórais chriptithe)...
       label-key-pem: Eochair (PEM)
       label-certificate-pem: Teastas (PEM)
-      title-input: "Ionchur"
-      tag-please-provide-an-input: "Cuir sonraí ionchuir ar fáil."
+      title-input: Ionchur
+      tag-please-provide-an-input: Cuir sonraí ionchuir ar fáil.
       status-file-loaded: "Comhad lódáilte: {file}"
-      status-content-loaded: "Ábhar lódáilte"
-      status-file-unreadable: "Níorbh fhéidir {file} a léamh"
-      status-content-unreadable: "Níorbh fhéidir an t-ábhar a léamh"
-      status-unreadable-hint: "Seiceáil gur comhad PEM, DER, JKS nó PKCS#12 é, agus cuir isteach an frása faire má tá an comhad criptithe."
-      status-entries-found: "Níor aimsíodh aon teastas | Aimsíodh 1 teastas | Aimsíodh {count} teastas"
-      label-chain: "Slabhra teastas (1 teastas) | Slabhra teastas ({count} teastas)"
-      label-untitled-certificate: "Teastas"
-      label-private-key: "Eochair phríobháideach"
-      status-keys-found: "1 eochair phríobháideach | {count} eochair phríobháideacha"
-      key-encrypted-hint: "Tá an eochair seo criptithe. Cuir isteach a frása faire chun í a dhíchriptiú agus a mheaitseáil leis an teastas a fhreagraíonn di."
+      status-content-loaded: Ábhar lódáilte
+      status-file-unreadable: Níorbh fhéidir {file} a léamh
+      status-content-unreadable: Níorbh fhéidir an t-ábhar a léamh
+      status-unreadable-hint: Seiceáil gur comhad PEM, DER, JKS nó PKCS#12 é, agus
+        cuir isteach an frása faire má tá an comhad criptithe.
+      status-entries-found: Níor aimsíodh aon teastas | Aimsíodh 1 teastas | Aimsíodh {count} teastas
+      label-chain: Slabhra teastas (1 teastas) | Slabhra teastas ({count} teastas)
+      label-untitled-certificate: Teastas
+      label-private-key: Eochair phríobháideach
+      status-keys-found: 1 eochair phríobháideach | {count} eochair phríobháideacha
+      key-encrypted-hint: Tá an eochair seo criptithe. Cuir isteach a frása faire chun
+        í a dhíchriptiú agus a mheaitseáil leis an teastas a fhreagraíonn di.
     text:
       unable-to-get-private-key: Ní féidir eochair phríobháideach a fháil.
   stacktrace-prettier:
@@ -10598,6 +10600,132 @@ tools:
       label-input-key: Eochair Ionchuir
       placeholder-paste-ssh-key-here: Greamaigh eochair SSH anseo...
       title-output-key: Eochair Aschuir
+  password-generator:
+    title: Gineadóir pasfhocal
+    description: Gin pasfhocail randamacha slána go háitiúil le tacair charachtar
+      agus fad saincheaptha.
+    uppercase: Cás Uachtarach (ABC...)
+    lowercase: Litir Bheag (abc...)
+    numbers: Uimhreacha (123...)
+    symbols: Siombailí (!,
+    length: Fad an phasfhocail
+    count: Líon na bpasfhocal le giniúint
+    excludeSimilar: Eisiamh carachtair chomhchosúla (Il1O0o)
+    customCharacters: Carachtair bhreise
+    customCharactersPlaceholder: Cuir do charachtair féin leis an aibítir pasfhocail
+    passwordPlaceholder: Do phasfhocal...
+    copy: Cóipeáil
+    refresh: Pasfhocail nua a ghiniúint
+    copied: Pasfhocal cóipeáilte chuig an ghearrthaisce
+    linkToPassphraseGenerator: An fearr leat pasfhocail mheabhraithe? Bain triail as
+      an gineadóir frásaí faire
+  matter-qr-code-decoder:
+    title: Díchódóir cód QR Matter
+    description: "Díchódaigh ualach ionduchtaithe Matter (MT:... téacs cód QR) ina
+      chomhpháirteanna: cód péireála láimhe, paschód, idirdhealaitheoir,
+      aitheantóirí díoltóra agus táirge, cumais fionnachtana agus sonraí
+      roghnacha."
+    texts:
+      label-matter-qr-code-payload: Ualaigh chód QR Matter
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: An bhfuil íomhá an chóid QR amháin agat? Léigh a théacs leis an
+      link-qr-code-decoder: Díchódóir Cód QR
+      title-device: Gléas {0}
+      title-optional-data: Sonraí roghnacha
+      label-manual-pairing-code: Cód péireála láimhe
+      label-long-manual-pairing-code: Cód péireála láimhe (leis an aitheantas díoltóra/táirge)
+      label-passcode: Paschód (PIN socraithe)
+      label-discriminator: Idirdhealaitheoir
+      label-short-discriminator: Idirdhealaitheoir gearr
+      label-vendor-id: Aitheantas Díoltóra
+      label-product-id: Aitheantas Táirge
+      label-commissioning-flow: Sreabhadh coimisiúnaithe
+      label-discovery-capabilities: Cumais fionnachtana
+      label-version: Leagan
+      label-raw-payload: Ualach amh (heicsidheachúlach)
+      test-vendor: díoltóir tástála
+      none: Dada
+  look-alike-detector:
+    title: Brathadóir Cosúil
+    description: Braitheann sé carachtair chosúla i dtéacs Unicode nó in URLanna,
+      rud a chabhraíonn le hiarrachtaí fioscaireachta féideartha nó carachtair
+      atá cosúil le radharc a aithint.
+    externalAccess: nialas
+    texts:
+      label-reference-optional: "Tagairt (roghnach):"
+      title-result: Toradh
+      title-url-analysis: Anailís URL
+      label-hostname: Ainm óstach
+      label-unicode-hostname: Ainm óstach Unicode
+      label-ascii-punycode: ASCII / Cód Puny
+      label-internationalized-domain: Fearann idirnáisiúnaithe
+      label-reference-hostname: Ainm óstach tagartha
+      label-exact-hostname-match: Comhoiriúnú beacht ainm óstach
+      title-detected-issues: Fadhbanna Braite
+      title-suspicious-characters: Carachtair Amhrasacha
+      title-unicode-scripts: Scripteanna Unicode
+      title-look-alike-comparison: Comparáid Chosúil
+      label-original: Bunaidh
+      label-reference: Tagairt
+      label-comparable-form: Foirm inchomparáide
+      label-reference-form: Foirm tagartha
+      label-result: Toradh
+      tag-url-detector: Brathadóir URL
+      tag-unicode-detector: Brathadóir Unicode
+      tag-detect-mixed-unicode-scripts: Braith scripteanna Unicode measctha
+      tag-detect-invisible-and-formatting-characters: Braith carachtair dofheicthe agus formáidithe
+      tag-detect-visually-confusable-characters: Braith carachtair a bhfuil mearbhall amhairc orthu
+      tag-analyze: Anailís
+      tag-load-example: Luchtaigh sampla
+      tag-reset: Athshocraigh
+      tag-no-issues-detected-by-the-enabled-checks: Níor braitheadh aon fhadhbanna leis na seiceálacha cumasaithe
+      tag-no-recognized-letter-scripts: Gan aon scripteanna litreacha aitheanta
+      enter-a-legitimate-domain-or-url-to-compare-against: Cuir isteach fearann nó URL dlisteanach le comparáid a dhéanamh leis.
+      enter-the-expected-text-to-compare-against: Cuir isteach an téacs a bhfuiltear
+        ag súil leis le comparáid a dhéanamh leis.
+      url-or-domain-to-analyze: "URL nó fearann le hanailísiú:"
+      empty-url: URL folamh
+      unsupported-or-invalid-url: URL neamhthacaithe nó neamhbhailí
+      internationalized-domain: Fearann idirnáisiúnaithe
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Tá lipéad IDN ionchódaithe ag baint úsáide as Punycode sa fhearann seo.
+        Níl fearainn idirnáisiúnaithe mailíseach ó dhúchas, ach ba cheart a
+        gcarachtair a iniúchadh.
+      different-hostname: Ainm óstach difriúil
+      the-entered-hostname-differs-from-the-reference-hostname: Tá an t-ainm óstach a iontráladh difriúil ón ainm óstach tagartha.
+      invalid-url: URL neamhbhailí
+      enter-a-valid-http-or-https-url-or-hostname: Cuir isteach URL nó ainm óstach bailí HTTP nó HTTPS.
+      multiple-unicode-scripts: Il-scripteanna Unicode
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Scripteanna braite: {0}. Is féidir le scripteanna measctha iarracht
+        bhréagadóireachta a léiriú, cé go bhféadfadh téacs ilteangach
+        dlisteanach iad a úsáid freisin."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Braitheadh {0} carachtar(í) dofheicthe nó formáidithe.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Braitheadh {0} carachtar Unicode a d'fhéadfadh mearbhall a chur orthu.
+      text-to-analyze: "Téacs le hanailísiú:"
+      text-to-analyze-placeholder: Cuir isteach téacs ina bhfuil carachtair Unicode
+      invisible-characters-detected: Carachtair dofheicthe braite
+      confusable-unicode-characters: Carachtair Unicode mearbhallta
+      potential-impersonation-detected: Braitheadh breathnóireacht fhéideartha
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Tá an luach iontráilte difriúil ón tagairt ach tá an fhoirm chéanna
+        normalaithe ann.
+      high-risk-indicators-detected: Táscairí ardriosca braite
+      potentially-suspicious-content: Ábhar a d'fhéadfadh a bheith amhrasach
+      no-suspicious-indicators-detected: Níor braitheadh aon táscairí amhrasacha
+      one-or-more-significant-warning-indicators-were-detected: Braitheadh táscaire rabhaidh suntasach amháin nó níos mó.
+      some-characteristics-require-additional-verification: Éilíonn roinnt tréithe fíorú breise.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Níor aimsíodh aon fhadhbanna leis na seiceálacha cumasaithe. Ní
+        chruthaíonn sé seo go bhfuil an t-ábhar sábháilte.
+      position: Seasamh
+      character: Carachtar
+      code-point: Pointe cóid
+      script: Script
+      similar-to: Cosúil le
+      invisible: Dofheicthe
+      yes: Tá
+      no: Níl
 locale-selector:
   select-a-language: Roghnaigh teanga
 collapsibleToolMenu:

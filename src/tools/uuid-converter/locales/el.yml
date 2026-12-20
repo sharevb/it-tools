@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Μετατροπέας UUID
+    description: Μετατρέπει ένα UUID με και χωρίς παύλα σε άλλες κοινές
+      σημειογραφίες SQL και αντίστροφα.
+    uuid: UUID
+    uuidhexupper: Σημειογραφία HEX (άνω)
+    uuidhexlower: Σημειογραφία HEX (χαμηλότερη)
+    uuidversion: Έκδοση RFC
+    input:
+      label: Η συμβολή σας
+      placeholder: Το UUID σας με/χωρίς παύλα

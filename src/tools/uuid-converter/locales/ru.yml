@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: конвертер UUID
+    description: Преобразует UUID с дефисом и без него в другие распространенные
+      SQL-обозначения и обратно.
+    uuid: UUID
+    uuidhexupper: Шестнадцатеричная запись (вверху)
+    uuidhexlower: Шестнадцатеричная запись (нижняя)
+    uuidversion: Версия RFC
+    input:
+      label: Ваш вклад
+      placeholder: Ваш UUID с дефисом или без него.

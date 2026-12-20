@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Konwerter UUID
+    description: Konwertuje UUID z myślnikiem i bez niego na inne powszechnie
+      stosowane notacje SQL i odwrotnie.
+    uuid: Identyfikator UUID
+    uuidhexupper: Notacja HEX (góra)
+    uuidhexlower: Notacja HEX (dolna)
+    uuidversion: Wersja RFC
+    input:
+      label: Twój wkład
+      placeholder: Twój UUID z/bez myślnika

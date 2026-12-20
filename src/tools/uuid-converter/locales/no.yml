@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: UUID-konverter
+    description: Konverterer en UUID med og uten bindestrek til andre vanlige
+      SQL-notasjoner og tilbake.
+    uuid: UUID
+    uuidhexupper: HEX-notasjon (øvre)
+    uuidhexlower: HEX-notasjon (nedre)
+    uuidversion: RFC-versjon
+    input:
+      label: Dine innspill
+      placeholder: Din UUID med/uten bindestrek

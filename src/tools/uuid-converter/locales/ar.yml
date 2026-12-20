@@ -1,0 +1,11 @@
+tools:
+  uuid-converter:
+    title: محول UUID
+    description: يحول UUID مع وبدون واصلة إلى صيغ SQL الشائعة الأخرى والعكس.
+    uuid: UUID
+    uuidhexupper: الترميز السداسي العشري (أعلى)
+    uuidhexlower: الترميز السداسي العشري (الأصغر)
+    uuidversion: إصدار RFC
+    input:
+      label: رأيك
+      placeholder: معرّفك الفريد العالمي (UUID) مع/بدون واصلة

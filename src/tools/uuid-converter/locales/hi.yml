@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: UUID कनवर्टर
+    description: यह एक UUID को हाइफ़न सहित और बिना हाइफ़न के अन्य सामान्य SQL नोटेशन
+      में परिवर्तित करता है और वापस भी परिवर्तित कर सकता है।
+    uuid: यूयूआईडी
+    uuidhexupper: हेक्स नोटेशन (ऊपरी)
+    uuidhexlower: हेक्स संकेतन (निचला भाग)
+    uuidversion: आरएफसी संस्करण
+    input:
+      label: आपका सुझाव
+      placeholder: आपका UUID (हाइफ़न सहित/बिना)

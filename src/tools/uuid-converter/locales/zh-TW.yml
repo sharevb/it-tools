@@ -1,0 +1,11 @@
+tools:
+  uuid-converter:
+    title: UUID轉換器
+    description: 將連字號或不含連字號的 UUID 與其他常見的 SQL 表示法轉換，反之亦然。
+    uuid: UUID
+    uuidhexupper: 十六進位表示法（上）
+    uuidhexlower: 十六進位表示法（低位）
+    uuidversion: RFC 版本
+    input:
+      label: 您的意見
+      placeholder: 您的 UUID（帶/不帶連字號）

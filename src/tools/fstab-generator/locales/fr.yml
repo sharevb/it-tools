@@ -1,0 +1,33 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Options de montage standard (rw, suid, dev, exec, auto, nouser, async).
+      noatime: Empêche les mises à jour du temps d'accès pour de meilleures
+        performances.
+      nodiratime: Empêche les mises à jour de l'heure d'accès au répertoire.
+      relatime: L'heure d'accès aux mises à jour n'est prise en compte que lors de la
+        modification ou de l'accès après un redémarrage.
+      ro: Monter le système de fichiers en lecture seule.
+      rw: Monter le système de fichiers en lecture/écriture.
+      sync: Écriture synchrone pour une meilleure intégrité.
+      async: Écriture asynchrone pour de meilleures performances.
+      user: Autoriser les utilisateurs normaux à monter le système de fichiers.
+      nouser: Seul l'administrateur peut monter le montage.
+      exec: Permet l'exécution de fichiers binaires.
+      noexec: Désactive l'exécution des fichiers binaires (mesure de sécurité).
+      errors-remount-ro: Remonter en lecture seule en cas d'erreur.
+      auto: Montage automatique au démarrage.
+      noauto: Nécessite un montage manuel.
+      dev: Interpréter les périphériques spéciaux de type caractère ou bloc sur le
+        système de fichiers.
+      nodev: Ne pas interpréter les caractères ni bloquer les périphériques spéciaux
+        du système de fichiers.
+      suid: Autoriser le fonctionnement des bits suid et sgid.
+      nosuid: Bloquez le fonctionnement des bits suid et sgid.
+      vers3: Utilisez le protocole NFS version 3.
+      soft: Échec après expiration du délai si le serveur est injoignable.
+      hard: Réessayez indéfiniment si le serveur est injoignable.
+      rsize8192-wsize8192: Tailles de tampon de lecture/écriture réglables.
+      sec-ntlm: Utilisez le protocole de sécurité NTLM.
+      size512m: Définir la limite de taille de tmpfs.
+      mode1777: Définir les permissions sur le montage tmpfs.

@@ -1,0 +1,31 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Opsi pemasangan standar (rw, suid, dev, exec, auto, nouser, async).
+      noatime: Mencegah pembaruan waktu akses untuk kinerja yang lebih baik.
+      nodiratime: Mencegah pembaruan waktu akses direktori.
+      relatime: Pembaruan waktu akses hanya dilakukan saat dimodifikasi atau diakses
+        setelah reboot.
+      ro: Pasang sistem file sebagai hanya baca.
+      rw: Pasang sistem file sebagai baca/tulis.
+      sync: Menulis secara sinkron untuk integritas yang lebih baik.
+      async: Menulis secara asinkron untuk performa yang lebih baik.
+      user: Izinkan pengguna biasa untuk memasang sistem file.
+      nouser: Hanya root yang dapat melakukan mount.
+      exec: Memungkinkan eksekusi file biner.
+      noexec: Menonaktifkan eksekusi file biner (tindakan keamanan).
+      errors-remount-ro: Lakukan pemasangan ulang sebagai mode baca saja jika terjadi kesalahan.
+      auto: Terpasang secara otomatis saat booting.
+      noauto: Membutuhkan pemasangan manual.
+      dev: Menginterpretasikan perangkat khusus karakter atau blok pada sistem file.
+      nodev: Jangan menginterpretasikan perangkat khusus karakter atau blok pada
+        sistem file.
+      suid: Izinkan pengoperasian bit suid dan sgid.
+      nosuid: Blokir pengoperasian bit suid dan sgid.
+      vers3: Gunakan protokol NFS versi 3.
+      soft: Gagal setelah waktu habis jika server tidak dapat dijangkau.
+      hard: Coba lagi tanpa batas waktu jika server tidak dapat dijangkau.
+      rsize8192-wsize8192: Ukuran buffer baca/tulis yang dapat disesuaikan.
+      sec-ntlm: Gunakan protokol keamanan NTLM.
+      size512m: Tentukan batas ukuran tmpfs.
+      mode1777: Atur izin pada mount tmpfs.

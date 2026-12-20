@@ -5181,26 +5181,31 @@ tools:
     texts:
       label-file: Αρχείο
       label-content: Περιεχόμενο
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Σύρετε και αποθέστε εδώ ένα αρχείο PEM, DER, JKS ή PKCS#12"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Σύρετε και αποθέστε εδώ ένα αρχείο PEM, DER, JKS ή PKCS#12
       label-paste-your-certificate-store: "Επικολλήστε το Πιστοποιητικό/Κατάστημά σας:"
       placeholder-your-certificate-store: Το Πιστοποιητικό/Κατάστημά σας...
       label-passphrase-for-encrypted-certificate-store: "Κωδικός πρόσβασης (για κρυπτογραφημένο πιστοποιητικό/αποθήκευση):"
       placeholder-passphrase-for-encrypted-certificate-store: Φράση πρόσβασης (για κρυπτογραφημένο πιστοποιητικό/αποθήκευση)...
       label-key-pem: Κλειδί (PEM)
       label-certificate-pem: Πιστοποιητικό (PEM)
-      title-input: "Είσοδος"
-      tag-please-provide-an-input: "Παρακαλώ εισαγάγετε δεδομένα."
+      title-input: Είσοδος
+      tag-please-provide-an-input: Παρακαλώ εισαγάγετε δεδομένα.
       status-file-loaded: "Το αρχείο φορτώθηκε: {file}"
-      status-content-loaded: "Το περιεχόμενο φορτώθηκε"
-      status-file-unreadable: "Δεν ήταν δυνατή η ανάγνωση του αρχείου {file}"
-      status-content-unreadable: "Δεν ήταν δυνατή η ανάγνωση του περιεχομένου"
-      status-unreadable-hint: "Βεβαιωθείτε ότι το αρχείο είναι σε μορφή PEM, DER, JKS ή PKCS#12 και εισαγάγετε τη φράση πρόσβασης αν είναι κρυπτογραφημένο."
-      status-entries-found: "Δεν βρέθηκε κανένα πιστοποιητικό | Βρέθηκε 1 πιστοποιητικό | Βρέθηκαν {count} πιστοποιητικά"
-      label-chain: "Αλυσίδα πιστοποιητικών (1 πιστοποιητικό) | Αλυσίδα πιστοποιητικών ({count} πιστοποιητικά)"
-      label-untitled-certificate: "Πιστοποιητικό"
-      label-private-key: "Ιδιωτικό κλειδί"
-      status-keys-found: "1 ιδιωτικό κλειδί | {count} ιδιωτικά κλειδιά"
-      key-encrypted-hint: "Αυτό το κλειδί είναι κρυπτογραφημένο. Εισαγάγετε τη φράση πρόσβασης για να το αποκρυπτογραφήσετε και να το αντιστοιχίσετε με το πιστοποιητικό του."
+      status-content-loaded: Το περιεχόμενο φορτώθηκε
+      status-file-unreadable: Δεν ήταν δυνατή η ανάγνωση του αρχείου {file}
+      status-content-unreadable: Δεν ήταν δυνατή η ανάγνωση του περιεχομένου
+      status-unreadable-hint: Βεβαιωθείτε ότι το αρχείο είναι σε μορφή PEM, DER, JKS ή
+        PKCS#12 και εισαγάγετε τη φράση πρόσβασης αν είναι κρυπτογραφημένο.
+      status-entries-found: Δεν βρέθηκε κανένα πιστοποιητικό | Βρέθηκε 1 πιστοποιητικό
+        | Βρέθηκαν {count} πιστοποιητικά
+      label-chain: Αλυσίδα πιστοποιητικών (1 πιστοποιητικό) | Αλυσίδα πιστοποιητικών
+        ({count} πιστοποιητικά)
+      label-untitled-certificate: Πιστοποιητικό
+      label-private-key: Ιδιωτικό κλειδί
+      status-keys-found: 1 ιδιωτικό κλειδί | {count} ιδιωτικά κλειδιά
+      key-encrypted-hint: Αυτό το κλειδί είναι κρυπτογραφημένο. Εισαγάγετε τη φράση
+        πρόσβασης για να το αποκρυπτογραφήσετε και να το αντιστοιχίσετε με το
+        πιστοποιητικό του.
     text:
       unable-to-get-private-key: Δεν είναι δυνατή η λήψη ιδιωτικού κλειδιού.
   sip-auth:
@@ -10769,6 +10774,135 @@ tools:
       label-input-key: Πλήκτρο εισαγωγής
       placeholder-paste-ssh-key-here: Επικολλήστε το κλειδί SSH εδώ...
       title-output-key: Κλειδί εξόδου
+  password-generator:
+    title: Γεννήτρια κωδικών πρόσβασης
+    description: Δημιουργήστε ασφαλείς τυχαίους κωδικούς πρόσβασης τοπικά με
+      προσαρμόσιμα σύνολα χαρακτήρων και μήκος.
+    uppercase: Κεφαλαία γράμματα (ABC...)
+    lowercase: Πεζά γράμματα (abc...)
+    numbers: Αριθμοί (123...)
+    symbols: Σύμβολα (!,
+    length: Μήκος κωδικού πρόσβασης
+    count: Αριθμός κωδικών πρόσβασης προς δημιουργία
+    excludeSimilar: Εξαίρεση παρόμοιων χαρακτήρων (Il1O0o)
+    customCharacters: Επιπλέον χαρακτήρες
+    customCharactersPlaceholder: Προσθέστε τους δικούς σας χαρακτήρες στο αλφάβητο των κωδικών πρόσβασης
+    passwordPlaceholder: Ο κωδικός πρόσβασής σας...
+    copy: Αντίγραφο
+    refresh: Δημιουργία νέων κωδικών πρόσβασης
+    copied: Ο κωδικός πρόσβασης αντιγράφηκε στο πρόχειρο
+    linkToPassphraseGenerator: Προτιμάτε αξιομνημόνευτους κωδικούς πρόσβασης;
+      Δοκιμάστε τη γεννήτρια κωδικών πρόσβασης που σας επιτρέπει να θυμάστε
+      εύκολα; Δοκιμάστε τη γεννήτρια κωδικών πρόσβασης.
+  matter-qr-code-decoder:
+    title: Αποκωδικοποιητής κωδικών QR Matter
+    description: "Αποκωδικοποιήστε ένα φορτίο ενσωμάτωσης Matter (MT:... κείμενο
+      κωδικού QR) στα στοιχεία του: κωδικός μη αυτόματης σύζευξης, κωδικός
+      πρόσβασης, διακριτικό, αναγνωριστικά προμηθευτή και προϊόντος, δυνατότητες
+      εντοπισμού και προαιρετικά δεδομένα."
+    texts:
+      label-matter-qr-code-payload: Φορτίο κωδικού QR Matter
+      placeholder-matter-qr-code-payload: ΜΤ:...
+      hint-qr-code-decoder: Έχετε μόνο την εικόνα του κωδικού QR; Διαβάστε το κείμενό της με το
+      link-qr-code-decoder: Αποκωδικοποιητής κωδικών QR
+      title-device: Συσκευή {0}
+      title-optional-data: Προαιρετικά δεδομένα
+      label-manual-pairing-code: Κωδικός χειροκίνητης σύζευξης
+      label-long-manual-pairing-code: Κωδικός χειροκίνητης σύζευξης (με αναγνωριστικό προμηθευτή/προϊόντος)
+      label-passcode: Κωδικός πρόσβασης (ρύθμιση PIN)
+      label-discriminator: Διευκρινιστής
+      label-short-discriminator: Σύντομος διακριτής
+      label-vendor-id: Αναγνωριστικό προμηθευτή
+      label-product-id: Αναγνωριστικό προϊόντος
+      label-commissioning-flow: Ροή θέσης σε λειτουργία
+      label-discovery-capabilities: Δυνατότητες ανακάλυψης
+      label-version: Εκδοχή
+      label-raw-payload: Ακατέργαστο ωφέλιμο φορτίο (δεκαεξαδικό)
+      test-vendor: δοκιμαστικός προμηθευτής
+      none: Κανένας
+  look-alike-detector:
+    title: Ανιχνευτής ομοιότητας
+    description: Εντοπίζει χαρακτήρες που μοιάζουν σε κείμενο ή URL Unicode,
+      βοηθώντας στον εντοπισμό πιθανών προσπαθειών ηλεκτρονικού "ψαρέματος"
+      (phishing) ή οπτικά παρόμοιων χαρακτήρων.
+    externalAccess: άκυρος
+    texts:
+      label-reference-optional: "Αναφορά (προαιρετικό):"
+      title-result: Αποτέλεσμα
+      title-url-analysis: Ανάλυση URL
+      label-hostname: Όνομα κεντρικού υπολογιστή
+      label-unicode-hostname: Όνομα κεντρικού υπολογιστή Unicode
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Διεθνοποιημένος τομέας
+      label-reference-hostname: Όνομα κεντρικού υπολογιστή αναφοράς
+      label-exact-hostname-match: Ακριβής αντιστοίχιση ονόματος κεντρικού υπολογιστή
+      title-detected-issues: Εντοπισμένα προβλήματα
+      title-suspicious-characters: Ύποπτοι Χαρακτήρες
+      title-unicode-scripts: Σενάρια Unicode
+      title-look-alike-comparison: Σύγκριση παρόμοιων
+      label-original: Πρωτότυπο
+      label-reference: Αναφορά
+      label-comparable-form: Συγκρίσιμη μορφή
+      label-reference-form: Φόρμα αναφοράς
+      label-result: Αποτέλεσμα
+      tag-url-detector: Ανιχνευτής URL
+      tag-unicode-detector: Ανιχνευτής Unicode
+      tag-detect-mixed-unicode-scripts: Εντοπισμός μικτών σεναρίων Unicode
+      tag-detect-invisible-and-formatting-characters: Εντοπισμός αόρατων χαρακτήρων και χαρακτήρων μορφοποίησης
+      tag-detect-visually-confusable-characters: Εντοπίστε οπτικά συγκεχυμένους χαρακτήρες
+      tag-analyze: Αναλύω
+      tag-load-example: Φόρτωση παραδείγματος
+      tag-reset: Επαναφορά
+      tag-no-issues-detected-by-the-enabled-checks: Δεν εντοπίστηκαν προβλήματα από τους ενεργοποιημένους ελέγχους
+      tag-no-recognized-letter-scripts: Δεν υπάρχουν αναγνωρισμένα γράμματα
+      enter-a-legitimate-domain-or-url-to-compare-against: Εισαγάγετε έναν νόμιμο τομέα ή διεύθυνση URL για σύγκριση.
+      enter-the-expected-text-to-compare-against: Εισαγάγετε το αναμενόμενο κείμενο με το οποίο θα γίνει η σύγκριση.
+      url-or-domain-to-analyze: "URL ή τομέας προς ανάλυση:"
+      empty-url: Κενή διεύθυνση URL
+      unsupported-or-invalid-url: Μη υποστηριζόμενη ή μη έγκυρη διεύθυνση URL
+      internationalized-domain: Διεθνοποιημένος τομέας
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Αυτός ο τομέας περιέχει μια ετικέτα IDN κωδικοποιημένη με χρήση
+        Punycode. Οι διεθνοποιημένοι τομείς δεν είναι εγγενώς κακόβουλοι, αλλά
+        οι χαρακτήρες τους θα πρέπει να ελέγχονται.
+      different-hostname: Διαφορετικό όνομα κεντρικού υπολογιστή
+      the-entered-hostname-differs-from-the-reference-hostname: Το όνομα κεντρικού
+        υπολογιστή που καταχωρήθηκε διαφέρει από το όνομα κεντρικού υπολογιστή
+        αναφοράς.
+      invalid-url: Μη έγκυρη διεύθυνση URL
+      enter-a-valid-http-or-https-url-or-hostname: Εισαγάγετε μια έγκυρη διεύθυνση URL
+        ή όνομα κεντρικού υπολογιστή HTTP ή HTTPS.
+      multiple-unicode-scripts: Πολλαπλά σενάρια Unicode
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Εντοπισμένα σενάρια: {0}. Τα μικτά σενάρια μπορούν να υποδηλώνουν μια
+        προσπάθεια πλαστογράφησης, αν και μπορεί επίσης να τα χρησιμοποιούν και
+        νόμιμα πολύγλωσσα κείμενα."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Εντοπίστηκαν {0} αόρατοι ή μορφοποιημένοι χαρακτήρες.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Εντοπίστηκαν {0} χαρακτήρες Unicode που ενδεχομένως να προκαλούν σύγχυση.
+      text-to-analyze: "Κείμενο προς ανάλυση:"
+      text-to-analyze-placeholder: Εισαγάγετε κείμενο που περιέχει χαρακτήρες Unicode
+      invisible-characters-detected: Εντοπίστηκαν αόρατοι χαρακτήρες
+      confusable-unicode-characters: Μπερδεμένοι χαρακτήρες Unicode
+      potential-impersonation-detected: Εντοπίστηκε πιθανή πλαστοπροσωπία
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Η τιμή που εισάγεται διαφέρει από την αναφορά, αλλά παράγει την ίδια
+        κανονικοποιημένη μορφή που μοιάζει με αυτήν.
+      high-risk-indicators-detected: Εντοπίστηκαν δείκτες υψηλού κινδύνου
+      potentially-suspicious-content: Πιθανώς ύποπτο περιεχόμενο
+      no-suspicious-indicators-detected: Δεν εντοπίστηκαν ύποπτοι δείκτες
+      one-or-more-significant-warning-indicators-were-detected: Εντοπίστηκαν μία ή περισσότερες σημαντικές προειδοποιητικές ενδείξεις.
+      some-characteristics-require-additional-verification: Ορισμένα χαρακτηριστικά απαιτούν πρόσθετη επαλήθευση.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Δεν βρέθηκαν προβλήματα από τους ενεργοποιημένους ελέγχους. Αυτό δεν
+        επιβεβαιώνει ότι το περιεχόμενο είναι ασφαλές.
+      position: Θέση
+      character: Χαρακτήρας
+      code-point: Σημείο κώδικα
+      script: Γραφή
+      similar-to: Παρόμοιο με
+      invisible: Αόρατος
+      yes: Ναί
+      no: Οχι
 collapsibleToolMenu:
   text:
     expanding: Επέκταση...

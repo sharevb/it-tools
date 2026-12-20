@@ -4849,26 +4849,26 @@ tools:
     texts:
       label-file: 檔案
       label-content: 內容
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "拖放 PEM、DER、JKS 或 PKCS#12 檔案至此"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: 拖放 PEM、DER、JKS 或 PKCS#12 檔案至此
       label-paste-your-certificate-store: 貼上您的證書/金鑰庫：
       placeholder-your-certificate-store: 您的證書/金鑰庫...
       label-passphrase-for-encrypted-certificate-store: 密碼短語（用於加密的證書/金鑰庫）：
       placeholder-passphrase-for-encrypted-certificate-store: 密碼短語（用於加密的證書/金鑰庫）...
       label-key-pem: 金鑰（PEM）
       label-certificate-pem: 證書（PEM）
-      title-input: "輸入"
-      tag-please-provide-an-input: "請提供輸入內容。"
-      status-file-loaded: "檔案已載入：{file}"
-      status-content-loaded: "內容已載入"
-      status-file-unreadable: "無法讀取 {file}"
-      status-content-unreadable: "無法讀取內容"
-      status-unreadable-hint: "請確認檔案為 PEM、DER、JKS 或 PKCS#12 格式。如果檔案已加密，請輸入通行片語。"
-      status-entries-found: "未找到憑證 | 找到 1 張憑證 | 找到 {count} 張憑證"
-      label-chain: "憑證鏈（1 張憑證） | 憑證鏈（{count} 張憑證）"
-      label-untitled-certificate: "憑證"
-      label-private-key: "私密金鑰"
-      status-keys-found: "1 把私密金鑰 | {count} 把私密金鑰"
-      key-encrypted-hint: "此私密金鑰已加密。請輸入其通行片語以解密，並將其與對應的憑證配對。"
+      title-input: 輸入
+      tag-please-provide-an-input: 請提供輸入內容。
+      status-file-loaded: 檔案已載入：{file}
+      status-content-loaded: 內容已載入
+      status-file-unreadable: 無法讀取 {file}
+      status-content-unreadable: 無法讀取內容
+      status-unreadable-hint: 請確認檔案為 PEM、DER、JKS 或 PKCS#12 格式。如果檔案已加密，請輸入通行片語。
+      status-entries-found: 未找到憑證 | 找到 1 張憑證 | 找到 {count} 張憑證
+      label-chain: 憑證鏈（1 張憑證） | 憑證鏈（{count} 張憑證）
+      label-untitled-certificate: 憑證
+      label-private-key: 私密金鑰
+      status-keys-found: 1 把私密金鑰 | {count} 把私密金鑰
+      key-encrypted-hint: 此私密金鑰已加密。請輸入其通行片語以解密，並將其與對應的憑證配對。
     text:
       unable-to-get-private-key: 無法獲取私鑰。
   sip-auth:
@@ -10026,6 +10026,114 @@ tools:
       label-input-key: 輸入鍵
       placeholder-paste-ssh-key-here: 請在此處貼上SSH密鑰…
       title-output-key: 輸出鍵
+  password-generator:
+    title: 密碼產生器
+    description: 使用可自訂的字元集和長度，在本地產生安全的隨機密碼。
+    uppercase: 大寫字母（ABC...）
+    lowercase: 小寫字母（abc...）
+    numbers: 數字（123...）
+    symbols: 符號（!，
+    length: 密碼長度
+    count: 要產生的密碼數量
+    excludeSimilar: 排除相似字元（Il1O0o）
+    customCharacters: 附加角色
+    customCharactersPlaceholder: 在密碼字母表中新增自訂字符
+    passwordPlaceholder: 您的密碼…
+    copy: 複製
+    refresh: 產生新密碼
+    copied: 密碼已複製到剪貼簿
+    linkToPassphraseGenerator: 想要設定容易記住的密碼？試試密碼短語產生器吧。
+  matter-qr-code-decoder:
+    title: Matter二維碼解碼器
+    description: 將 Matter 入職有效載荷（MT:... 二維碼文字）解碼為以下元件：手動配對碼、密碼、鑑別器、供應商和產品 ID、發現功能和可選資料。
+    texts:
+      label-matter-qr-code-payload: Matter二維碼有效載荷
+      placeholder-matter-qr-code-payload: 公噸：...
+      hint-qr-code-decoder: 只有二維碼圖片？用掃描器讀取上面的文字
+      link-qr-code-decoder: QR 圖碼解碼器
+      title-device: 設備 {0}
+      title-optional-data: 可選數據
+      label-manual-pairing-code: 手動配對碼
+      label-long-manual-pairing-code: 手動配對碼（含廠商/產品 ID）
+      label-passcode: 密碼（設定PIN碼）
+      label-discriminator: 歧視者
+      label-short-discriminator: 短鑑別器
+      label-vendor-id: 供應商 ID
+      label-product-id: 產品 ID
+      label-commissioning-flow: 偵錯流程
+      label-discovery-capabilities: 發現能力
+      label-version: 版本
+      label-raw-payload: 原始有效載荷（十六進制）
+      test-vendor: 測試供應商
+      none: 沒有任何
+  look-alike-detector:
+    title: 相似度檢測器
+    description: 偵測 Unicode 文字或 URL 中的相似字符，幫助識別潛在的網路釣魚嘗試或視覺上相似的字符。
+    externalAccess: 無效的
+    texts:
+      label-reference-optional: 參考資料（可選）：
+      title-result: 結果
+      title-url-analysis: URL 分析
+      label-hostname: 主機名稱
+      label-unicode-hostname: Unicode 主機名
+      label-ascii-punycode: ASCII/Punycode
+      label-internationalized-domain: 國際化域名
+      label-reference-hostname: 參考主機名
+      label-exact-hostname-match: 主機名稱完全匹配
+      title-detected-issues: 檢測到的問題
+      title-suspicious-characters: 可疑人物
+      title-unicode-scripts: Unicode 腳本
+      title-look-alike-comparison: 相似度比較
+      label-original: 原來的
+      label-reference: 參考
+      label-comparable-form: 類似形式
+      label-reference-form: 參考表格
+      label-result: 結果
+      tag-url-detector: URL偵測器
+      tag-unicode-detector: Unicode偵測器
+      tag-detect-mixed-unicode-scripts: 檢測混合的Unicode腳本
+      tag-detect-invisible-and-formatting-characters: 偵測不可見字元和格式化字符
+      tag-detect-visually-confusable-characters: 檢測視覺上容易混淆的字符
+      tag-analyze: 分析
+      tag-load-example: 載入範例
+      tag-reset: 重置
+      tag-no-issues-detected-by-the-enabled-checks: 已啟用的檢查未偵測到任何問題。
+      tag-no-recognized-letter-scripts: 沒有可識別的字母腳本
+      enter-a-legitimate-domain-or-url-to-compare-against: 請輸入一個合法的網域名稱或網址進行比對。
+      enter-the-expected-text-to-compare-against: 請輸入要比較的預期文字。
+      url-or-domain-to-analyze: 要分析的網址或網域名稱：
+      empty-url: 空網址
+      unsupported-or-invalid-url: 不支援或無效的 URL
+      internationalized-domain: 國際化域名
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected: 此網域包含一個使用 Punycode 編碼的 IDN 標籤。國際化域名本身並非惡意，但其字元應進行檢查。
+      different-hostname: 不同的主機名
+      the-entered-hostname-differs-from-the-reference-hostname: 輸入的主機名稱與參考主機名稱不同。
+      invalid-url: 無效的URL
+      enter-a-valid-http-or-https-url-or-hostname: 請輸入有效的HTTP或HTTPS網址或主機名稱。
+      multiple-unicode-scripts: 多種Unicode腳本
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them: 偵測到的腳本：{0}。混合腳本可能表示欺騙嘗試，但合法的多語言文字也可能使用它們。
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: 偵測到 {0} 個不可見字元或格式化字元。
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: 偵測到 {0} 個可能造成混淆的 Unicode 字元。
+      text-to-analyze: 待分析文本：
+      text-to-analyze-placeholder: 請輸入包含 Unicode 字元的文本
+      invisible-characters-detected: 檢測到不可見字符
+      confusable-unicode-characters: 易混淆的Unicode字符
+      potential-impersonation-detected: 偵測到潛在的冒名頂替行為
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form: 輸入的值與參考值不同，但產生的標準化後的形式相同。
+      high-risk-indicators-detected: 偵測到高風險指標
+      potentially-suspicious-content: 可能存在可疑內容
+      no-suspicious-indicators-detected: 未偵測到可疑跡象
+      one-or-more-significant-warning-indicators-were-detected: 偵測到一項或多項重要預警指標。
+      some-characteristics-require-additional-verification: 某些特徵需要進一步驗證。
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe: 已啟用的檢查未發現任何問題。但這並不意味著內容是安全的。
+      position: 位置
+      character: 特點
+      code-point: 代碼點
+      script: 腳本
+      similar-to: 類似
+      invisible: 無形的
+      yes: 是的
+      no: 不
 collapsibleToolMenu:
   text:
     expanding: 正在展開……

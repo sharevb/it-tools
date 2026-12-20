@@ -1,0 +1,48 @@
+tools:
+  x509-certificate-viewer:
+    title: X509 sertifikatvisning
+    description: Inspiser X.509-sertifikater og PEM-kjeder lokalt, inkludert
+      utstedere, gyldighetsdatoer og SHA-256-fingeravtrykk.
+    paste: Lim inn PEM eller Base64
+    file: Åpne filen
+    upload: Slipp en PEM-kjede eller et enkelt PEM-, Base64- eller DER-sertifikat
+      her, eller klikk for å velge en fil.
+    invalid: Kunne ikke lese alle sertifikatene. Lim inn en PEM-kjede eller et
+      Base64-sertifikat, eller last opp en PEM-, Base64- eller DER-fil.
+    chain: Detaljkortene for {count} følger inndatarekkefølgen. Utstedertreff bruker
+      kun navn. Signaturer og tillit er ikke bekreftet.
+    diagram: Sertifikatkjede
+    issuerLink: Samsvar mellom utstedernavn
+    possibleIssuers: Mulige utstedere med dette navnet
+    matches: Utstedernavnet samsvarer med emnet i {numbers}
+    missing: Ingen sertifikater i denne pakken har et emne som samsvarer med denne
+      utstederen. Utstederen kan være i enhetens klarerte lager.
+    fields:
+      commonName: Vanlig navn (CN)
+      subject: Tema
+      issuer: Utsteder
+      otherNames: Ytterligere emnenavn
+      validFrom: Gyldig fra (UTC)
+      validUntil: Gyldig til (UTC)
+      serial: Serienummer (heks)
+      publicKey: Offentlig nøkkel
+      fingerprint: SHA-256 fingeravtrykk
+    hints:
+      commonName: Et navn i emnefeltet, ofte et domene eller en organisasjon. For
+        nettsteder, sjekk alternative navn i emnefeltet for vertsnavndekning.
+      subject: Identiteten som sertifikatet ble utstedt til. Den kan inneholde et
+        vanlig navn, en organisasjon og et land.
+      issuer: Navnet på myndigheten som signerte dette sertifikatet. Et samsvarende
+        navn alene bekrefter ikke signaturen.
+      otherNames: Ytterligere identiteter lest fra emnets alternative navn
+        (SAN)-utvidelse, for eksempel DNS-navn eller e-postadresser.
+      validFrom: Det tidligste tidspunktet sertifikatet kan aksepteres, i koordinert
+        universell tid (UTC).
+      validUntil: Siste gang sertifikatet kan godtas, er i koordinert universell tid (UTC).
+      serial: Et nummer tildelt av utstederen for å identifisere dette sertifikatet,
+        vist i heksadesimal.
+      publicKey: Den offentlige nøkkelalgoritmen og dens kurve eller nøkkelstørrelse i
+        biter. Den tilhørende private nøkkelen forblir hos nøkkelinnehaveren.
+      fingerprint: En SHA-256-hash av hele sertifikatet. Sammenlign det med et
+        fingeravtrykk fra en pålitelig kilde for å sjekke om det er et nøyaktig
+        samsvar.

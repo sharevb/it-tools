@@ -1,17 +1,22 @@
 tools:
   x509-certificate-viewer:
     title: X509 certificate viewer
-    description: Inspect X.509 certificates and PEM chains locally, including issuers, validity dates and SHA-256 fingerprints.
+    description: Inspect X.509 certificates and PEM chains locally, including
+      issuers, validity dates and SHA-256 fingerprints.
     paste: Paste PEM or Base64
     file: Open file
-    upload: Drop a PEM chain or a single PEM, Base64 or DER certificate here, or click to select a file
-    invalid: Could not read all certificates. Paste a PEM chain or a Base64 certificate, or upload a PEM, Base64 or DER file.
-    chain: 'The {count} detail cards follow the input order. Issuer matches use names only. Signatures and trust have not been verified.'
+    upload: Drop a PEM chain or a single PEM, Base64 or DER certificate here, or
+      click to select a file
+    invalid: Could not read all certificates. Paste a PEM chain or a Base64
+      certificate, or upload a PEM, Base64 or DER file.
+    chain: The {count} detail cards follow the input order. Issuer matches use names
+      only. Signatures and trust have not been verified.
     diagram: Certificate chain
     issuerLink: Issuer name matches
     possibleIssuers: Possible issuers with this name
-    matches: 'Issuer name matches the subject of {numbers}'
-    missing: No certificate in this bundle has a subject matching this issuer. The issuer may be in your device’s trust store.
+    matches: Issuer name matches the subject of {numbers}
+    missing: No certificate in this bundle has a subject matching this issuer. The
+      issuer may be in your device’s trust store.
     fields:
       commonName: Common name (CN)
       subject: Subject
@@ -23,12 +28,21 @@ tools:
       publicKey: Public key
       fingerprint: SHA-256 fingerprint
     hints:
-      commonName: A name in the subject, often a domain or organization. For websites, check the subject alternative names for hostname coverage.
-      subject: The identity the certificate was issued to. It can include a common name, organization and country.
-      issuer: The name of the authority that signed this certificate. A matching name alone does not verify the signature.
-      otherNames: Additional identities read from the subject alternative name (SAN) extension, such as DNS names or email addresses.
-      validFrom: The earliest time the certificate can be accepted, in Coordinated Universal Time (UTC).
-      validUntil: The last time the certificate can be accepted, in Coordinated Universal Time (UTC).
-      serial: A number assigned by the issuer to identify this certificate, shown in hexadecimal.
-      publicKey: The public key algorithm and its curve or key size in bits. The corresponding private key stays with the key holder.
-      fingerprint: A SHA-256 hash of the entire certificate. Compare it with a fingerprint from a trusted source to check for an exact match.
+      commonName: A name in the subject, often a domain or organization. For websites,
+        check the subject alternative names for hostname coverage.
+      subject: The identity the certificate was issued to. It can include a common
+        name, organization and country.
+      issuer: The name of the authority that signed this certificate. A matching name
+        alone does not verify the signature.
+      otherNames: Additional identities read from the subject alternative name (SAN)
+        extension, such as DNS names or email addresses.
+      validFrom: The earliest time the certificate can be accepted, in Coordinated
+        Universal Time (UTC).
+      validUntil: The last time the certificate can be accepted, in Coordinated
+        Universal Time (UTC).
+      serial: A number assigned by the issuer to identify this certificate, shown in
+        hexadecimal.
+      publicKey: The public key algorithm and its curve or key size in bits. The
+        corresponding private key stays with the key holder.
+      fingerprint: A SHA-256 hash of the entire certificate. Compare it with a
+        fingerprint from a trusted source to check for an exact match.

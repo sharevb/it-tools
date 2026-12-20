@@ -1,0 +1,49 @@
+tools:
+  x509-certificate-viewer:
+    title: Penampil sertifikat X509
+    description: Periksa sertifikat X.509 dan rantai PEM secara lokal, termasuk
+      penerbit, tanggal validitas, dan sidik jari SHA-256.
+    paste: Pasta PEM atau Base64
+    file: Buka berkas
+    upload: Seret rantai PEM atau sertifikat PEM, Base64, atau DER tunggal di sini,
+      atau klik untuk memilih file.
+    invalid: Tidak semua sertifikat dapat dibaca. Tempelkan rantai PEM atau
+      sertifikat Base64, atau unggah file PEM, Base64, atau DER.
+    chain: Kartu detail {count} mengikuti urutan input. Pencocokan penerbit hanya
+      menggunakan nama. Tanda tangan dan kepercayaan belum diverifikasi.
+    diagram: Rantai sertifikat
+    issuerLink: Nama penerbit cocok
+    possibleIssuers: Kemungkinan penerbit dengan nama ini
+    matches: Nama penerbit sesuai dengan subjek {angka}
+    missing: Tidak ada sertifikat dalam bundel ini yang memiliki subjek yang cocok
+      dengan penerbit ini. Penerbit mungkin ada di penyimpanan tepercaya
+      perangkat Anda.
+    fields:
+      commonName: Nama umum (CN)
+      subject: Subjek
+      issuer: Penerbit
+      otherNames: Nama mata pelajaran tambahan
+      validFrom: Berlaku mulai (UTC)
+      validUntil: Berlaku hingga (UTC)
+      serial: Nomor seri (heksadesimal)
+      publicKey: Kunci publik
+      fingerprint: Sidik jari SHA-256
+    hints:
+      commonName: Nama dalam subjek, seringkali berupa domain atau organisasi. Untuk
+        situs web, periksa nama alternatif subjek untuk cakupan nama host.
+      subject: Identitas yang tercantum pada sertifikat tersebut. Informasi ini dapat
+        mencakup nama umum, organisasi, dan negara.
+      issuer: Nama lembaga yang menandatangani sertifikat ini. Kesamaan nama saja
+        tidak memverifikasi keaslian tanda tangan.
+      otherNames: Identitas tambahan yang dibaca dari ekstensi nama alternatif subjek
+        (SAN), seperti nama DNS atau alamat email.
+      validFrom: Waktu paling awal sertifikat dapat diterima, dalam Waktu Universal
+        Terkoordinasi (UTC).
+      validUntil: Waktu terakhir sertifikat dapat diterima adalah berdasarkan Waktu
+        Universal Terkoordinasi (UTC).
+      serial: Nomor yang diberikan oleh penerbit untuk mengidentifikasi sertifikat
+        ini, ditampilkan dalam format heksadesimal.
+      publicKey: Algoritma kunci publik dan kurva atau ukuran kuncinya dalam bit.
+        Kunci privat yang bersangkutan tetap berada di tangan pemegang kunci.
+      fingerprint: Hash SHA-256 dari keseluruhan sertifikat. Bandingkan dengan sidik
+        jari dari sumber tepercaya untuk memeriksa kecocokan yang tepat.

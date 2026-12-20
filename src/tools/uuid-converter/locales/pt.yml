@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Conversor de UUID
+    description: Converte um UUID com e sem hífen para outras notações SQL comuns e
+      vice-versa.
+    uuid: UUID
+    uuidhexupper: Notação HEX (maiúsculas)
+    uuidhexlower: Notação HEX (minúsculas)
+    uuidversion: Versão RFC
+    input:
+      label: Sua contribuição
+      placeholder: Seu UUID com/sem hífen

@@ -4773,26 +4773,30 @@ tools:
     texts:
       label-file: Файл
       label-content: Содержание
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Перетащите сюда файл PEM, DER, JKS или PKCS#12"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Перетащите сюда файл PEM, DER, JKS или PKCS#12
       label-paste-your-certificate-store: "Вставьте свой сертификат/хранилище:"
       placeholder-your-certificate-store: Ваш сертификат/магазин...
       label-passphrase-for-encrypted-certificate-store: "Парольная фраза (для зашифрованного сертификата/хранилища):"
       placeholder-passphrase-for-encrypted-certificate-store: Парольная фраза (для зашифрованного сертификата/хранилища)...
       label-key-pem: Ключ (PEM)
       label-certificate-pem: Сертификат (PEM)
-      title-input: "Входные данные"
-      tag-please-provide-an-input: "Пожалуйста, предоставьте входные данные."
+      title-input: Входные данные
+      tag-please-provide-an-input: Пожалуйста, предоставьте входные данные.
       status-file-loaded: "Файл загружен: {file}"
-      status-content-loaded: "Содержимое загружено"
-      status-file-unreadable: "Не удалось прочитать файл {file}"
-      status-content-unreadable: "Не удалось прочитать содержимое"
-      status-unreadable-hint: "Убедитесь, что файл имеет формат PEM, DER, JKS или PKCS#12, и введите парольную фразу, если файл зашифрован."
-      status-entries-found: "Сертификаты не найдены | Найден 1 сертификат | Найдено сертификатов: {count}"
-      label-chain: "Цепочка сертификатов (1 сертификат) | Цепочка сертификатов (число сертификатов: {count})"
-      label-untitled-certificate: "Сертификат"
-      label-private-key: "Закрытый ключ"
+      status-content-loaded: Содержимое загружено
+      status-file-unreadable: Не удалось прочитать файл {file}
+      status-content-unreadable: Не удалось прочитать содержимое
+      status-unreadable-hint: Убедитесь, что файл имеет формат PEM, DER, JKS или
+        PKCS#12, и введите парольную фразу, если файл зашифрован.
+      status-entries-found: "Сертификаты не найдены | Найден 1 сертификат | Найдено
+        сертификатов: {count}"
+      label-chain: "Цепочка сертификатов (1 сертификат) | Цепочка сертификатов (число
+        сертификатов: {count})"
+      label-untitled-certificate: Сертификат
+      label-private-key: Закрытый ключ
       status-keys-found: "1 закрытый ключ | Закрытых ключей: {count}"
-      key-encrypted-hint: "Этот ключ зашифрован. Введите его парольную фразу, чтобы расшифровать ключ и сопоставить его с соответствующим сертификатом."
+      key-encrypted-hint: Этот ключ зашифрован. Введите его парольную фразу, чтобы
+        расшифровать ключ и сопоставить его с соответствующим сертификатом.
     text:
       unable-to-get-private-key: Не удалось получить закрытый ключ.
   stacktrace-prettier:
@@ -10545,6 +10549,130 @@ tools:
       label-input-key: Клавиша ввода
       placeholder-paste-ssh-key-here: Вставьте SSH-ключ сюда...
       title-output-key: Выходной ключ
+  password-generator:
+    title: Генератор паролей
+    description: Генерируйте безопасные случайные пароли локально с настраиваемым
+      набором символов и длиной.
+    uppercase: Заглавные буквы (ABC...)
+    lowercase: Строчные буквы (abc...)
+    numbers: Числа (123...)
+    symbols: Символы (!,
+    length: длина пароля
+    count: Количество паролей для генерации
+    excludeSimilar: Исключить похожие символы (Il1O0o)
+    customCharacters: Дополнительные персонажи
+    customCharactersPlaceholder: Добавьте свои собственные символы в алфавит паролей.
+    passwordPlaceholder: Ваш пароль...
+    copy: Копия
+    refresh: Сгенерировать новые пароли
+    copied: Пароль скопирован в буфер обмена
+    linkToPassphraseGenerator: Предпочитаете запоминающиеся пароли? Попробуйте генератор кодовых фраз.
+  matter-qr-code-decoder:
+    title: Декодер QR-кодов Matter
+    description: "Расшифруйте полезную нагрузку для регистрации в Matter (текст
+      QR-кода MT:...) и разложите ее на составляющие: код для ручного
+      сопряжения, пароль, дискриминатор, идентификаторы поставщика и продукта,
+      возможности обнаружения и дополнительные данные."
+    texts:
+      label-matter-qr-code-payload: Полезная нагрузка QR-кода Matter
+      placeholder-matter-qr-code-payload: МТ:...
+      hint-qr-code-decoder: Есть только изображение QR-кода? Прочитайте его текст с помощью...
+      link-qr-code-decoder: Декодер QR-кода
+      title-device: Устройство {0}
+      title-optional-data: Дополнительные данные
+      label-manual-pairing-code: Код сопряжения, вводимый вручную
+      label-long-manual-pairing-code: Код сопряжения, вводимый вручную (с идентификатором поставщика/продукта)
+      label-passcode: Код доступа (установка PIN-кода)
+      label-discriminator: Дискриминатор
+      label-short-discriminator: Короткий дискриминатор
+      label-vendor-id: Идентификатор поставщика
+      label-product-id: Идентификатор продукта
+      label-commissioning-flow: Процесс ввода в эксплуатацию
+      label-discovery-capabilities: Возможности обнаружения
+      label-version: Версия
+      label-raw-payload: Исходный набор данных (в шестнадцатеричном формате)
+      test-vendor: поставщик тестирования
+      none: Никто
+  look-alike-detector:
+    title: Детектор сходства
+    description: Обнаруживает похожие символы в тексте Unicode или URL-адресах,
+      помогая выявлять потенциальные фишинговые атаки или визуально схожие
+      символы.
+    externalAccess: нулевой
+    texts:
+      label-reference-optional: "Ссылка (необязательно):"
+      title-result: Результат
+      title-url-analysis: Анализ URL-адресов
+      label-hostname: Имя хоста
+      label-unicode-hostname: Имя хоста в формате Unicode
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Интернационализированный домен
+      label-reference-hostname: Укажите имя хоста
+      label-exact-hostname-match: Точное совпадение имени хоста
+      title-detected-issues: Выявленные проблемы
+      title-suspicious-characters: Подозрительные персонажи
+      title-unicode-scripts: Скрипты Юникода
+      title-look-alike-comparison: Сравнение похожих товаров
+      label-original: Оригинал
+      label-reference: Ссылка
+      label-comparable-form: Сравнимая форма
+      label-reference-form: Форма для рекомендаций
+      label-result: Результат
+      tag-url-detector: Детектор URL-адресов
+      tag-unicode-detector: Детектор Юникода
+      tag-detect-mixed-unicode-scripts: Обнаружение смешанных шрифтов Unicode
+      tag-detect-invisible-and-formatting-characters: Обнаружение невидимых и форматирующих символов.
+      tag-detect-visually-confusable-characters: Обнаружение визуально неоднозначных символов
+      tag-analyze: Анализ
+      tag-load-example: Пример загрузки
+      tag-reset: Перезагрузить
+      tag-no-issues-detected-by-the-enabled-checks: Включенные проверки не выявили никаких проблем.
+      tag-no-recognized-letter-scripts: Не существует признанных шрифтов для написания писем.
+      enter-a-legitimate-domain-or-url-to-compare-against: Введите легитимный домен или URL-адрес для сравнения.
+      enter-the-expected-text-to-compare-against: Введите ожидаемый текст для сравнения.
+      url-or-domain-to-analyze: "URL или домен для анализа:"
+      empty-url: Пустой URL
+      unsupported-or-invalid-url: Неподдерживаемый или недействительный URL-адрес
+      internationalized-domain: Интернационализированный домен
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Этот домен содержит метку IDN, закодированную с помощью Punycode.
+        Интернационализированные домены сами по себе не являются вредоносными,
+        но их символы следует проверять.
+      different-hostname: Другое имя хоста
+      the-entered-hostname-differs-from-the-reference-hostname: Введенное имя хоста отличается от эталонного имени хоста.
+      invalid-url: Неверный URL
+      enter-a-valid-http-or-https-url-or-hostname: Введите действительный HTTP или HTTPS URL-адрес или имя хоста.
+      multiple-unicode-scripts: Множество символов Unicode
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Обнаружено скриптов: {0}. Использование смешанных скриптов может
+        указывать на попытку подмены, хотя легитимный многоязычный текст также
+        может их использовать."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Обнаружены невидимые или форматирующие символы {0}.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Обнаружены потенциально вводящие в заблуждение символы Юникода (0).
+      text-to-analyze: "Текст для анализа:"
+      text-to-analyze-placeholder: Введите текст, содержащий символы Юникода.
+      invisible-characters-detected: Обнаружены невидимые символы
+      confusable-unicode-characters: Символы Юникода, которые легко спутать друг с другом
+      potential-impersonation-detected: Выявлена потенциальная попытка выдачи себя за другое лицо.
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Введенное значение отличается от эталонного, но дает тот же
+        нормализованный аналог.
+      high-risk-indicators-detected: Выявлены индикаторы высокого риска
+      potentially-suspicious-content: Потенциально подозрительный контент
+      no-suspicious-indicators-detected: Подозрительных признаков не обнаружено.
+      one-or-more-significant-warning-indicators-were-detected: Были выявлены один или несколько значимых предупреждающих индикаторов.
+      some-characteristics-require-additional-verification: Некоторые характеристики требуют дополнительной проверки.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Включенные проверки не выявили никаких проблем. Это не означает, что
+        контент безопасен.
+      position: Позиция
+      character: Характер
+      code-point: Кодовая точка
+      script: Сценарий
+      similar-to: Аналогично
+      invisible: Невидимый
+      yes: Да
+      no: Нет
 spanCopyable:
   copy: Копировать в буфер обмена
   copied: Скопировано!

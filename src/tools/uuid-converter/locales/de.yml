@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: UUID-Konverter
+    description: Konvertiert eine UUID mit und ohne Bindestrich in andere gängige
+      SQL-Notationen und zurück.
+    uuid: UUID
+    uuidhexupper: HEX-Notation (Großbuchstaben)
+    uuidhexlower: HEX-Notation (kleinere)
+    uuidversion: RFC-Version
+    input:
+      label: Ihre Eingabe
+      placeholder: Ihre UUID mit/ohne Bindestrich

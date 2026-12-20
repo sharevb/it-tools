@@ -2,9 +2,11 @@ tools:
   fstab-generator:
     options:
       defaults: Standart bağlama seçenekleri (rw, suid, dev, exec, auto, nouser, async).
-      noatime: Daha iyi performans için erişim zamanı güncellemelerini devre dışı bırakır.
+      noatime: Daha iyi performans için erişim zamanı güncellemelerini devre dışı
+        bırakır.
       nodiratime: Dizin erişim zamanı güncellemelerini devre dışı bırakır.
-      relatime: Erişim zamanını yalnızca dosya değiştirildiğinde veya yeniden başlatma sonrası erişildiğinde günceller.
+      relatime: Erişim zamanını yalnızca dosya değiştirildiğinde veya yeniden başlatma
+        sonrası erişildiğinde günceller.
       ro: Dosya sistemini salt okunur olarak bağlar.
       rw: Dosya sistemini okuma/yazma modunda bağlar.
       sync: Daha iyi veri bütünlüğü için eşzamanlı yazar.

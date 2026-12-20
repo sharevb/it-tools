@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Конвертер UUID
+    description: Перетворює UUID з дефісом та без нього в інші поширені позначення
+      SQL і навпаки.
+    uuid: Універсальний ідентифікатор користувача
+    uuidhexupper: Шістнадцяткове позначення (верхнє)
+    uuidhexlower: Шістнадцяткове позначення (нижнє)
+    uuidversion: Версія RFC
+    input:
+      label: Ваш внесок
+      placeholder: Ваш UUID з/без дефісу

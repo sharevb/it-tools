@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Convertitore UUID
+    description: Converte un UUID, con e senza trattino, in altre notazioni SQL
+      comuni e viceversa.
+    uuid: UUID
+    uuidhexupper: Notazione HEX (in alto)
+    uuidhexlower: Notazione HEX (in basso)
+    uuidversion: Versione RFC
+    input:
+      label: Il tuo input
+      placeholder: Il tuo UUID con/senza trattino

@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: convertidor UUID
+    description: Convierte un UUID con y sin guion a otras notaciones SQL comunes y
+      viceversa.
+    uuid: UUID
+    uuidhexupper: Notación hexadecimal (mayúscula)
+    uuidhexlower: Notación hexadecimal (minúscula)
+    uuidversion: Versión RFC
+    input:
+      label: Tu opinión
+      placeholder: Tu UUID con o sin guion

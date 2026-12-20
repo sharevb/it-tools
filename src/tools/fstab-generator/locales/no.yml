@@ -1,0 +1,30 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Standard monteringsalternativer (rw, suid, dev, exec, auto, nouser,
+        async).
+      noatime: Forhindrer oppdateringer av tilgangstid for bedre ytelse.
+      nodiratime: Forhindrer oppdateringer av katalogtilgangstidspunkt.
+      relatime: Oppdaterer tilgangstid bare når den endres eller åpnes etter omstart.
+      ro: Monter filsystemet som skrivebeskyttet.
+      rw: Monter filsystemet som lese/skrive.
+      sync: Skriver synkront for bedre integritet.
+      async: Skriver asynkront for bedre ytelse.
+      user: Tillat vanlige brukere å montere filsystemet.
+      nouser: Bare root kan montere.
+      exec: Tillater kjøring av binærfiler.
+      noexec: Deaktiverer kjøring av binærfiler (sikkerhetstiltak).
+      errors-remount-ro: Monter på nytt som skrivebeskyttet ved feil.
+      auto: Monteres automatisk ved oppstart.
+      noauto: Krever manuell montering.
+      dev: Tolke tegn- eller blokkeringsenheter for spesielle enheter på filsystemet.
+      nodev: Ikke tolk tegn eller blokker spesielle enheter på filsystemet.
+      suid: Tillat drift av suid- og sgid-biter.
+      nosuid: Blokker driften av suid- og sgid-biter.
+      vers3: Bruk NFS-protokoll versjon 3.
+      soft: Mislykkes etter tidsavbrudd hvis serveren ikke kan nås.
+      hard: Prøv på nytt på ubestemt tid hvis serveren ikke kan nås.
+      rsize8192-wsize8192: Justerbare lese-/skrivebufferstørrelser.
+      sec-ntlm: Bruk NTLM-sikkerhetsprotokollen.
+      size512m: Definer størrelsesgrensen for tmpfs.
+      mode1777: Angi tillatelser på tmpfs-montering.

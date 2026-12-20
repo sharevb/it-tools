@@ -1,17 +1,24 @@
 tools:
   x509-certificate-viewer:
     title: X509-certificaatviewer
-    description: Bekijk X.509-certificaten en PEM-certificaatketens lokaal, inclusief uitgevers, geldigheidsduur en SHA-256-vingerafdrukken.
+    description: Bekijk X.509-certificaten en PEM-certificaatketens lokaal,
+      inclusief uitgevers, geldigheidsduur en SHA-256-vingerafdrukken.
     paste: PEM of Base64 plakken
     file: Bestand openen
-    upload: Sleep een PEM-keten of één certificaat in PEM-, Base64- of DER-formaat hierheen of klik om een bestand te kiezen
-    invalid: Niet alle certificaten konden worden gelezen. Plak een PEM-keten of een Base64-certificaat of upload een PEM-, Base64- of DER-bestand.
-    chain: 'De {count} certificaten staan hieronder in de volgorde van invoer. De koppelingen zijn alleen gebaseerd op namen. De handtekeningen en de betrouwbaarheid van de keten zijn niet gecontroleerd.'
+    upload: Sleep een PEM-keten of één certificaat in PEM-, Base64- of DER-formaat
+      hierheen of klik om een bestand te kiezen
+    invalid: Niet alle certificaten konden worden gelezen. Plak een PEM-keten of een
+      Base64-certificaat of upload een PEM-, Base64- of DER-bestand.
+    chain: De {count} certificaten staan hieronder in de volgorde van invoer. De
+      koppelingen zijn alleen gebaseerd op namen. De handtekeningen en de
+      betrouwbaarheid van de keten zijn niet gecontroleerd.
     diagram: Certificaatketen
     issuerLink: De naam van de uitgever komt overeen met
     possibleIssuers: Mogelijke uitgevers met deze naam
-    matches: 'De naam van de uitgever komt overeen met het onderwerp van {numbers}.'
-    missing: Geen enkel certificaat in deze bundel heeft de naam van deze uitgever als onderwerp. Het certificaat van de uitgever staat mogelijk al op je apparaat bij de vertrouwde certificaten.
+    matches: De naam van de uitgever komt overeen met het onderwerp van {numbers}.
+    missing: Geen enkel certificaat in deze bundel heeft de naam van deze uitgever
+      als onderwerp. Het certificaat van de uitgever staat mogelijk al op je
+      apparaat bij de vertrouwde certificaten.
     fields:
       commonName: Algemene naam (CN)
       subject: Onderwerp
@@ -23,12 +30,23 @@ tools:
       publicKey: Openbare sleutel
       fingerprint: SHA-256-vingerafdruk
     hints:
-      commonName: Een naam in het onderwerp, vaak een domeinnaam of organisatienaam. Kijk bij de alternatieve namen voor welke hostnamen het certificaat geldt.
-      subject: De identiteit waarvoor het certificaat is uitgegeven. Dit veld kan onder meer een algemene naam, organisatie en land bevatten.
-      issuer: De naam van de instantie die dit certificaat heeft ondertekend. Een overeenkomende naam alleen bewijst niet dat de handtekening geldig is.
-      otherNames: Aanvullende identiteiten uit de extensie Subject Alternative Name (SAN), zoals DNS-namen of e-mailadressen.
-      validFrom: Het eerste tijdstip waarop het certificaat kan worden geaccepteerd, uitgedrukt in UTC.
-      validUntil: Het laatste tijdstip waarop het certificaat kan worden geaccepteerd, uitgedrukt in UTC.
-      serial: Een nummer dat de uitgever aan dit certificaat heeft toegekend om het te identificeren. Het wordt hexadecimaal weergegeven.
-      publicKey: Het algoritme van de openbare sleutel en de bijbehorende curve of sleutellengte in bits. De privésleutel blijft bij de sleutelhouder.
-      fingerprint: Een SHA-256-hash van het volledige certificaat. Vergelijk deze met de vingerafdruk van een vertrouwde bron om te controleren of het om exact hetzelfde certificaat gaat.
+      commonName: Een naam in het onderwerp, vaak een domeinnaam of organisatienaam.
+        Kijk bij de alternatieve namen voor welke hostnamen het certificaat
+        geldt.
+      subject: De identiteit waarvoor het certificaat is uitgegeven. Dit veld kan
+        onder meer een algemene naam, organisatie en land bevatten.
+      issuer: De naam van de instantie die dit certificaat heeft ondertekend. Een
+        overeenkomende naam alleen bewijst niet dat de handtekening geldig is.
+      otherNames: Aanvullende identiteiten uit de extensie Subject Alternative Name
+        (SAN), zoals DNS-namen of e-mailadressen.
+      validFrom: Het eerste tijdstip waarop het certificaat kan worden geaccepteerd,
+        uitgedrukt in UTC.
+      validUntil: Het laatste tijdstip waarop het certificaat kan worden geaccepteerd,
+        uitgedrukt in UTC.
+      serial: Een nummer dat de uitgever aan dit certificaat heeft toegekend om het te
+        identificeren. Het wordt hexadecimaal weergegeven.
+      publicKey: Het algoritme van de openbare sleutel en de bijbehorende curve of
+        sleutellengte in bits. De privésleutel blijft bij de sleutelhouder.
+      fingerprint: Een SHA-256-hash van het volledige certificaat. Vergelijk deze met
+        de vingerafdruk van een vertrouwde bron om te controleren of het om
+        exact hetzelfde certificaat gaat.

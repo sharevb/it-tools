@@ -1,7 +1,8 @@
 "404":
   notFound: 404 Sayfa Bulunamadı
   sorry: Üzgünüz, bu sayfa mevcut görünmüyor.
-  maybe: Önbellek sorun çıkarıyor olabilir. Sayfayı yeniden yüklemeyi deneyebilirsiniz.
+  maybe: Önbellek sorun çıkarıyor olabilir. Sayfayı yeniden yüklemeyi
+    deneyebilirsiniz.
   backHome: Ana sayfaya dön
   page:
     text:
@@ -129,7 +130,8 @@ tools:
     automation: Otomasyon
   password-generator:
     title: Şifre oluşturucu
-    description: Özelleştirilebilir karakter kümeleri ve uzunlukla yerel olarak güvenli rastgele şifreler oluşturun.
+    description: Özelleştirilebilir karakter kümeleri ve uzunlukla yerel olarak
+      güvenli rastgele şifreler oluşturun.
     uppercase: Büyük harfler (ABC...)
     lowercase: Küçük harfler (abc...)
     numbers: Sayılar (123...)
@@ -143,12 +145,13 @@ tools:
     copy: Kopyala
     refresh: Yeni şifreler oluştur
     copied: Şifre panoya kopyalandı
-    linkToPassphraseGenerator: Akılda kalıcı şifreler mi tercih edersiniz? Parola cümlesi oluşturucuyu deneyin
+    linkToPassphraseGenerator: Akılda kalıcı şifreler mi tercih edersiniz? Parola
+      cümlesi oluşturucuyu deneyin
   password-strength-analyser:
     title: Şifre gücü analizi
-    description: Şifrenin ne kadar güçlü olduğunu bu araçla analiz edin ve
-      şifrenin ne kadar sürede kırılabileceğini öğrenin. Bu araç yerel olarak
-      çalışır, yani şifrenizin çalınmasından endişelenmenize gerek yok.
+    description: Şifrenin ne kadar güçlü olduğunu bu araçla analiz edin ve şifrenin
+      ne kadar sürede kırılabileceğini öğrenin. Bu araç yerel olarak çalışır,
+      yani şifrenizin çalınmasından endişelenmenize gerek yok.
     texts:
       label-password-length: "Şifre uzunluğu:"
       label-entropy: "Entropi:"
@@ -5325,26 +5328,28 @@ tools:
     texts:
       label-file: Dosya
       label-content: İçerik
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Bir PEM, DER, JKS veya PKCS#12 dosyasını buraya sürükleyip bırakın"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Bir PEM, DER, JKS veya PKCS#12 dosyasını buraya sürükleyip bırakın
       label-paste-your-certificate-store: "Sertifikanızı/Mağazanızı yapıştırın:"
       placeholder-your-certificate-store: Sertifikanız/Mağazanız...
       label-passphrase-for-encrypted-certificate-store: "Şifre (şifrelenmiş sertifika/depolama için):"
       placeholder-passphrase-for-encrypted-certificate-store: Parola (şifrelenmiş sertifika/depolama için)...
       label-key-pem: Anahtar (PEM)
       label-certificate-pem: Sertifika (PEM)
-      title-input: "Girdi"
-      tag-please-provide-an-input: "Lütfen bir girdi sağlayın."
+      title-input: Girdi
+      tag-please-provide-an-input: Lütfen bir girdi sağlayın.
       status-file-loaded: "Dosya yüklendi: {file}"
-      status-content-loaded: "İçerik yüklendi"
+      status-content-loaded: İçerik yüklendi
       status-file-unreadable: "{file} okunamadı"
-      status-content-unreadable: "İçerik okunamadı"
-      status-unreadable-hint: "Dosyanın PEM, DER, JKS veya PKCS#12 biçiminde olduğunu kontrol edin ve dosya şifrelenmişse parola girin."
-      status-entries-found: "Sertifika bulunamadı | 1 sertifika bulundu | {count} sertifika bulundu"
-      label-chain: "Sertifika zinciri (1 sertifika) | Sertifika zinciri ({count} sertifika)"
-      label-untitled-certificate: "Sertifika"
-      label-private-key: "Özel anahtar"
-      status-keys-found: "1 özel anahtar | {count} özel anahtar"
-      key-encrypted-hint: "Bu anahtar şifrelenmiştir. Şifresini çözmek ve ilgili sertifikayla eşleştirmek için parolasını girin."
+      status-content-unreadable: İçerik okunamadı
+      status-unreadable-hint: Dosyanın PEM, DER, JKS veya PKCS#12 biçiminde olduğunu
+        kontrol edin ve dosya şifrelenmişse parola girin.
+      status-entries-found: Sertifika bulunamadı | 1 sertifika bulundu | {count} sertifika bulundu
+      label-chain: Sertifika zinciri (1 sertifika) | Sertifika zinciri ({count} sertifika)
+      label-untitled-certificate: Sertifika
+      label-private-key: Özel anahtar
+      status-keys-found: 1 özel anahtar | {count} özel anahtar
+      key-encrypted-hint: Bu anahtar şifrelenmiştir. Şifresini çözmek ve ilgili
+        sertifikayla eşleştirmek için parolasını girin.
     text:
       unable-to-get-private-key: Özel anahtar alınamıyor.
   sip-auth:
@@ -10508,16 +10513,15 @@ tools:
       title-output-key: Çıkış Anahtarı
   matter-qr-code-decoder:
     title: Matter QR kod çözücü
-    description: >-
-      Bir Matter kurulum yükünü (MT:... QR kod metni) bileşenlerine ayırın:
-      manuel eşleştirme kodu, kurulum PIN'i, ayırıcı, üretici ve ürün
-      kimlikleri, keşif yetenekleri ve isteğe bağlı veriler.
+    description: "Bir Matter kurulum yükünü (MT:... QR kod metni) bileşenlerine
+      ayırın: manuel eşleştirme kodu, kurulum PIN'i, ayırıcı, üretici ve ürün
+      kimlikleri, keşif yetenekleri ve isteğe bağlı veriler."
     texts:
       label-matter-qr-code-payload: Matter QR kod yükü
-      placeholder-matter-qr-code-payload: 'MT:...'
-      hint-qr-code-decoder: 'Yalnızca QR kod görseline mi sahipsiniz? Metnini şu araçla okuyun:'
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: "Yalnızca QR kod görseline mi sahipsiniz? Metnini şu araçla okuyun:"
       link-qr-code-decoder: QR Kod Çözücü
-      title-device: 'Cihaz {0}'
+      title-device: Cihaz {0}
       title-optional-data: İsteğe bağlı veriler
       label-manual-pairing-code: Manuel eşleştirme kodu
       label-long-manual-pairing-code: Manuel eşleştirme kodu (üretici/ürün kimliği ile)
@@ -10532,6 +10536,86 @@ tools:
       label-raw-payload: Ham yük (hex)
       test-vendor: test üreticisi
       none: Yok
+  look-alike-detector:
+    title: Benzerlik Dedektörü
+    description: Unicode metinlerde veya URL'lerde birbirine benzeyen karakterleri
+      tespit ederek, potansiyel kimlik avı girişimlerini veya görsel olarak
+      benzer karakterleri belirlemeye yardımcı olur.
+    externalAccess: hükümsüz
+    texts:
+      label-reference-optional: "Referans (isteğe bağlı):"
+      title-result: Sonuç
+      title-url-analysis: URL Analizi
+      label-hostname: Ana bilgisayar adı
+      label-unicode-hostname: Unicode ana bilgisayar adı
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Uluslararasılaştırılmış alan adı
+      label-reference-hostname: Referans ana bilgisayar adı
+      label-exact-hostname-match: Tam ana bilgisayar adı eşleşmesi
+      title-detected-issues: Tespit Edilen Sorunlar
+      title-suspicious-characters: Şüpheli Karakterler
+      title-unicode-scripts: Unicode Yazı Sistemleri
+      title-look-alike-comparison: Benzerlik Karşılaştırması
+      label-original: Orijinal
+      label-reference: Referans
+      label-comparable-form: Karşılaştırılabilir form
+      label-reference-form: Referans formu
+      label-result: Sonuç
+      tag-url-detector: URL Dedektörü
+      tag-unicode-detector: Unicode Dedektörü
+      tag-detect-mixed-unicode-scripts: Karışık Unicode yazı tiplerini tespit et
+      tag-detect-invisible-and-formatting-characters: Görünmez ve biçimlendirme karakterlerini algıla
+      tag-detect-visually-confusable-characters: Görsel olarak karıştırılabilecek karakterleri tespit et
+      tag-analyze: Analiz et
+      tag-load-example: Örnek yükle
+      tag-reset: Sıfırla
+      tag-no-issues-detected-by-the-enabled-checks: Etkinleştirilen kontrollerde herhangi bir sorun tespit edilmedi.
+      tag-no-recognized-letter-scripts: Hiçbir tanınmış yazı sistemi yok.
+      enter-a-legitimate-domain-or-url-to-compare-against: Karşılaştırmak istediğiniz geçerli bir alan adı veya URL girin.
+      enter-the-expected-text-to-compare-against: Karşılaştırılacak beklenen metni girin.
+      url-or-domain-to-analyze: "Analiz edilecek URL veya alan adı:"
+      empty-url: Boş URL
+      unsupported-or-invalid-url: Desteklenmeyen veya geçersiz URL
+      internationalized-domain: Uluslararasılaştırılmış alan adı
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Bu alan adı, Punycode kullanılarak kodlanmış bir IDN etiketi
+        içermektedir. Uluslararasılaştırılmış alan adları doğası gereği kötü
+        amaçlı değildir, ancak karakterleri incelenmelidir.
+      different-hostname: Farklı ana bilgisayar adı
+      the-entered-hostname-differs-from-the-reference-hostname: Girilen ana bilgisayar adı, referans ana bilgisayar adından farklı.
+      invalid-url: Geçersiz URL
+      enter-a-valid-http-or-https-url-or-hostname: Geçerli bir HTTP veya HTTPS URL'si veya ana bilgisayar adı girin.
+      multiple-unicode-scripts: Birden fazla Unicode yazı sistemi
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Tespit edilen yazı tipleri: {0}. Karışık yazı tipleri, sahtekarlık
+        girişimini gösterebilir; ancak meşru çok dilli metinler de bunları
+        kullanabilir."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: "{0} görünmez veya biçimlendirme karakteri tespit edildi."
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: "{0} potansiyel olarak kafa karıştırıcı Unicode karakteri tespit edildi."
+      text-to-analyze: "Analiz edilecek metin:"
+      text-to-analyze-placeholder: Unicode karakterler içeren metin girin.
+      invisible-characters-detected: Görünmez karakterler tespit edildi
+      confusable-unicode-characters: Karıştırılabilir Unicode karakterleri
+      potential-impersonation-detected: Potansiyel kimlik hırsızlığı tespit edildi.
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Girilen değer referans değerinden farklı olsa da, aynı
+        normalleştirilmiş, benzer görünümlü formu üretir.
+      high-risk-indicators-detected: Yüksek risk göstergeleri tespit edildi
+      potentially-suspicious-content: Potansiyel olarak şüpheli içerik
+      no-suspicious-indicators-detected: Şüpheli herhangi bir gösterge tespit edilmedi.
+      one-or-more-significant-warning-indicators-were-detected: Bir veya daha fazla önemli uyarı göstergesi tespit edildi.
+      some-characteristics-require-additional-verification: Bazı özelliklerin ek doğrulamaya ihtiyacı vardır.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        Yapılan kontrollerde herhangi bir sorun bulunmadı. Ancak bu, içeriğin
+        güvenli olduğu anlamına gelmez.
+      position: Konum
+      character: Karakter
+      code-point: Kod noktası
+      script: Senaryo
+      similar-to: Benzer şekilde
+      invisible: Görünmez
+      yes: Evet
+      no: HAYIR
 about:
   alltools-title: Tüm {toolsCount} Araç
   tools:

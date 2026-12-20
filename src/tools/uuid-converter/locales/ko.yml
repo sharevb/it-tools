@@ -1,0 +1,11 @@
+tools:
+  uuid-converter:
+    title: UUID 변환기
+    description: 하이픈이 있거나 없는 UUID를 다른 일반적인 SQL 표기법으로 변환하고 그 반대로도 변환합니다.
+    uuid: UUID
+    uuidhexupper: HEX 표기법(대문자)
+    uuidhexlower: HEX 표기법(소문자)
+    uuidversion: RFC 버전
+    input:
+      label: 입력
+      placeholder: 하이픈이 있거나 없는 UUID

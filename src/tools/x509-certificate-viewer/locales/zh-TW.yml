@@ -1,0 +1,34 @@
+tools:
+  x509-certificate-viewer:
+    title: X509證書檢視器
+    description: 在本地檢查 X.509 憑證和 PEM 鏈，包括頒發者、有效期限和 SHA-256 指紋。
+    paste: 貼上 PEM 或 Base64 格式文件
+    file: 開啟文件
+    upload: 在此處拖放 PEM 鍊或單一 PEM、Base64 或 DER 證書，或按一下選擇文件
+    invalid: 無法讀取所有憑證。請貼上 PEM 證書鏈或 Base64 證書，或上傳 PEM、Base64 或 DER 檔案。
+    chain: "{count} 詳情卡依輸入順序排列。發卡機構比對僅使用名稱。簽名和信任關係尚未驗證。"
+    diagram: 憑證鏈
+    issuerLink: 發行人名稱匹配
+    possibleIssuers: 可能使用此名稱的發行人
+    matches: 發行人名稱與 {numbers} 的主題匹配
+    missing: 此證書包中沒有與此頒發者相符的主題的證書。頒發者可能位於您裝置的信任儲存區中。
+    fields:
+      commonName: 通用名稱（CN）
+      subject: 主題
+      issuer: 發行人
+      otherNames: 其他學科名稱
+      validFrom: 生效日期（UTC）
+      validUntil: 有效期至（UTC）
+      serial: 序號（十六進位）
+      publicKey: 公鑰
+      fingerprint: SHA-256指紋
+    hints:
+      commonName: 郵件主題中包含名稱，通常是網域名稱或組織機構名稱。對於網站，請檢查主題的備用名稱，以確保主機名稱覆蓋範圍。
+      subject: 證書頒發物件的識別資訊。它可以包含常用姓名、組織機構和國家。
+      issuer: 簽署此證書的機構名稱。僅名稱匹配並不能驗證簽名的真實性。
+      otherNames: 從主題備用名稱 (SAN) 擴充功能讀取的其他身份，例如 DNS 名稱或電子郵件地址。
+      validFrom: 證書可接受的最早時間，以協調世界時 (UTC) 為準。
+      validUntil: 證書可接受的最後時間，以協調世界時 (UTC) 為準。
+      serial: 頒發機構所指派的用於識別此憑證的編號，以十六進位顯示。
+      publicKey: 公鑰演算法及其曲線或金鑰長度（以位元為單位）。對應的私鑰由密鑰持有者保管。
+      fingerprint: 對整個憑證進行 SHA-256 雜湊運算。將其與來自可信來源的指紋進行比較，以檢查是否完全匹配。

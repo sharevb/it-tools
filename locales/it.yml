@@ -5112,26 +5112,31 @@ tools:
     texts:
       label-file: File
       label-content: Contenuto
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Trascina un file PEM, DER, JKS o PKCS#12 qui"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Trascina un file PEM, DER, JKS o PKCS#12 qui
       label-paste-your-certificate-store: "Incolla il tuo Certificato/Keystore:"
       placeholder-your-certificate-store: Il tuo Certificato/Keystore...
       label-passphrase-for-encrypted-certificate-store: "Frase segreta (per certificato/keystore cifrato):"
       placeholder-passphrase-for-encrypted-certificate-store: Frase segreta (per certificato/keystore cifrato)...
       label-key-pem: Chiave (PEM)
       label-certificate-pem: Certificato (PEM)
-      title-input: "Input"
-      tag-please-provide-an-input: "Fornisci dei dati di input."
+      title-input: Input
+      tag-please-provide-an-input: Fornisci dei dati di input.
       status-file-loaded: "File caricato: {file}"
-      status-content-loaded: "Contenuto caricato"
-      status-file-unreadable: "Impossibile leggere {file}"
-      status-content-unreadable: "Impossibile leggere il contenuto"
-      status-unreadable-hint: "Verifica che il file sia in formato PEM, DER, JKS o PKCS#12 e inserisci la passphrase se è crittografato."
-      status-entries-found: "Nessun certificato trovato | 1 certificato trovato | {count} certificati trovati"
-      label-chain: "Catena di certificati (1 certificato) | Catena di certificati ({count} certificati)"
-      label-untitled-certificate: "Certificato"
-      label-private-key: "Chiave privata"
-      status-keys-found: "1 chiave privata | {count} chiavi private"
-      key-encrypted-hint: "Questa chiave è crittografata. Inserisci la relativa passphrase per decrittografarla e associarla al certificato corrispondente."
+      status-content-loaded: Contenuto caricato
+      status-file-unreadable: Impossibile leggere {file}
+      status-content-unreadable: Impossibile leggere il contenuto
+      status-unreadable-hint: Verifica che il file sia in formato PEM, DER, JKS o
+        PKCS#12 e inserisci la passphrase se è crittografato.
+      status-entries-found: Nessun certificato trovato | 1 certificato trovato |
+        {count} certificati trovati
+      label-chain: Catena di certificati (1 certificato) | Catena di certificati
+        ({count} certificati)
+      label-untitled-certificate: Certificato
+      label-private-key: Chiave privata
+      status-keys-found: 1 chiave privata | {count} chiavi private
+      key-encrypted-hint: Questa chiave è crittografata. Inserisci la relativa
+        passphrase per decrittografarla e associarla al certificato
+        corrispondente.
     text:
       unable-to-get-private-key: Impossibile ottenere la chiave privata.
   sip-auth:
@@ -10508,6 +10513,132 @@ tools:
       label-input-key: Tasto di input
       placeholder-paste-ssh-key-here: Incolla qui la chiave SSH...
       title-output-key: Tasto di output
+  password-generator:
+    title: Generatore di password
+    description: Genera localmente password casuali sicure con set di caratteri e
+      lunghezza personalizzabili.
+    uppercase: Maiuscole (ABC...)
+    lowercase: Minuscolo (abc...)
+    numbers: Numeri (123...)
+    symbols: Simboli (!,
+    length: lunghezza della password
+    count: Numero di password da generare
+    excludeSimilar: Escludi caratteri simili (Il1O0o)
+    customCharacters: Personaggi aggiuntivi
+    customCharactersPlaceholder: Aggiungi i tuoi caratteri all'alfabeto delle password
+    passwordPlaceholder: La tua password...
+    copy: Copia
+    refresh: Genera nuove password
+    copied: Password copiata negli appunti
+    linkToPassphraseGenerator: Preferisci password facili da ricordare? Prova il generatore di passphrase.
+  matter-qr-code-decoder:
+    title: Decodificatore di codici QR Matter
+    description: "Decodifica un payload di onboarding Matter (MT:... testo del
+      codice QR) nei suoi componenti: codice di abbinamento manuale, codice di
+      accesso, discriminatore, ID fornitore e prodotto, funzionalità di
+      rilevamento e dati opzionali."
+    texts:
+      label-matter-qr-code-payload: Payload del codice QR Matter
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: Hai solo l'immagine del codice QR? Leggi il suo testo con
+      link-qr-code-decoder: Decodificatore di codici QR
+      title-device: Dispositivo {0}
+      title-optional-data: Dati facoltativi
+      label-manual-pairing-code: Codice di abbinamento manuale
+      label-long-manual-pairing-code: Codice di abbinamento manuale (con ID fornitore/prodotto)
+      label-passcode: Codice di accesso (PIN di impostazione)
+      label-discriminator: Discriminatore
+      label-short-discriminator: Discriminatore corto
+      label-vendor-id: ID fornitore
+      label-product-id: ID prodotto
+      label-commissioning-flow: Flusso di messa in servizio
+      label-discovery-capabilities: Capacità di scoperta
+      label-version: Versione
+      label-raw-payload: Dati grezzi (esadecimali)
+      test-vendor: fornitore di test
+      none: Nessuno
+  look-alike-detector:
+    title: Rilevatore di sosia
+    description: Rileva caratteri simili in testi Unicode o URL, contribuendo a
+      identificare potenziali tentativi di phishing o caratteri visivamente
+      simili.
+    externalAccess: nulla
+    texts:
+      label-reference-optional: "Riferimento (facoltativo):"
+      title-result: Risultato
+      title-url-analysis: Analisi URL
+      label-hostname: Nome host
+      label-unicode-hostname: Nome host Unicode
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Dominio internazionalizzato
+      label-reference-hostname: Nome host di riferimento
+      label-exact-hostname-match: Corrispondenza esatta del nome host
+      title-detected-issues: Problemi rilevati
+      title-suspicious-characters: Personaggi sospetti
+      title-unicode-scripts: Script Unicode
+      title-look-alike-comparison: Confronto tra sosia
+      label-original: Originale
+      label-reference: Riferimento
+      label-comparable-form: Forma comparabile
+      label-reference-form: Modulo di riferimento
+      label-result: Risultato
+      tag-url-detector: Rilevatore di URL
+      tag-unicode-detector: Rilevatore Unicode
+      tag-detect-mixed-unicode-scripts: Rileva script Unicode misti
+      tag-detect-invisible-and-formatting-characters: Rileva i caratteri invisibili e di formattazione
+      tag-detect-visually-confusable-characters: Individuare caratteri visivamente confondibili
+      tag-analyze: Analizzare
+      tag-load-example: Esempio di caricamento
+      tag-reset: Reset
+      tag-no-issues-detected-by-the-enabled-checks: Nessun problema rilevato dai controlli abilitati
+      tag-no-recognized-letter-scripts: Nessun alfabeto riconosciuto
+      enter-a-legitimate-domain-or-url-to-compare-against: Inserisci un dominio o un URL valido con cui confrontarlo.
+      enter-the-expected-text-to-compare-against: Inserisci il testo previsto con cui effettuare il confronto.
+      url-or-domain-to-analyze: "URL o dominio da analizzare:"
+      empty-url: URL vuoto
+      unsupported-or-invalid-url: URL non supportato o non valido
+      internationalized-domain: Dominio internazionalizzato
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Questo dominio contiene un'etichetta IDN codificata utilizzando
+        Punycode. I domini internazionalizzati non sono intrinsecamente dannosi,
+        ma è opportuno esaminarne i caratteri.
+      different-hostname: Nome host diverso
+      the-entered-hostname-differs-from-the-reference-hostname: Il nome host inserito è diverso dal nome host di riferimento.
+      invalid-url: URL non valido
+      enter-a-valid-http-or-https-url-or-hostname: Inserisci un URL o un nome host HTTP o HTTPS valido.
+      multiple-unicode-scripts: Molteplici script Unicode
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Script rilevati: {0}. L'utilizzo di script misti può indicare un
+        tentativo di spoofing, sebbene anche testi multilingue legittimi possano
+        farne uso."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Sono stati rilevati {0} caratteri invisibili o di formattazione.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected:
+        Sono stati rilevati {0} caratteri Unicode potenzialmente fonte di
+        confusione.
+      text-to-analyze: "Testo da analizzare:"
+      text-to-analyze-placeholder: Inserisci il testo contenente caratteri Unicode
+      invisible-characters-detected: Caratteri invisibili rilevati
+      confusable-unicode-characters: Caratteri Unicode confondibili
+      potential-impersonation-detected: Rilevato potenziale caso di usurpazione di identità
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        Il valore inserito differisce dal riferimento, ma produce la stessa
+        forma normalizzata simile.
+      high-risk-indicators-detected: Rilevati indicatori di alto rischio
+      potentially-suspicious-content: Contenuto potenzialmente sospetto
+      no-suspicious-indicators-detected: Nessun indicatore sospetto rilevato
+      one-or-more-significant-warning-indicators-were-detected: È stato rilevato uno o più indicatori di allarme significativi.
+      some-characteristics-require-additional-verification: Alcune caratteristiche richiedono ulteriori verifiche.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        I controlli abilitati non hanno rilevato alcun problema. Ciò non
+        garantisce che il contenuto sia sicuro.
+      position: Posizione
+      character: Carattere
+      code-point: Punto di codice
+      script: Sceneggiatura
+      similar-to: Corrispondenza
+      invisible: Invisibile
+      yes: SÌ
+      no: NO
 collapsibleToolMenu:
   text:
     expanding: Espansione in corso...

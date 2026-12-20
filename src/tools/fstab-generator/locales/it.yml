@@ -1,0 +1,33 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Opzioni di montaggio standard (rw, suid, dev, exec, auto, nouser, async).
+      noatime: Impedisce l'aggiornamento dell'orario di accesso per prestazioni
+        migliori.
+      nodiratime: Impedisce l'aggiornamento dell'orario di accesso alla directory.
+      relatime: Aggiorna l'orario di accesso solo quando viene modificato o quando vi
+        si accede dopo il riavvio.
+      ro: Monta il filesystem in modalità di sola lettura.
+      rw: Monta il filesystem in modalità lettura/scrittura.
+      sync: Scrittura sincrona per una maggiore integrità.
+      async: Scrive in modo asincrono per prestazioni migliori.
+      user: Consentire agli utenti normali di montare il filesystem.
+      nouser: Solo l'utente root può montare il mount.
+      exec: Consente l'esecuzione di file binari.
+      noexec: Disabilita l'esecuzione dei file binari (misura di sicurezza).
+      errors-remount-ro: Rimonta in modalità di sola lettura in caso di errori.
+      auto: Montaggio automatico all'avvio.
+      noauto: Richiede montaggio manuale.
+      dev: Interpretare i dispositivi speciali di tipo carattere o blocco nel file
+        system.
+      nodev: Non interpretare i caratteri o i dispositivi speciali di blocco sul file
+        system.
+      suid: Consenti il funzionamento dei bit suid e sgid.
+      nosuid: Blocca il funzionamento dei bit suid e sgid.
+      vers3: Utilizzare la versione 3 del protocollo NFS.
+      soft: Se il server non è raggiungibile, l'operazione fallisce dopo il timeout.
+      hard: Se il server non è raggiungibile, riprova indefinitamente.
+      rsize8192-wsize8192: Dimensioni del buffer di lettura/scrittura regolabili.
+      sec-ntlm: Utilizzare il protocollo di sicurezza NTLM.
+      size512m: Definisci il limite di dimensione di tmpfs.
+      mode1777: Imposta i permessi per il mount tmpfs.

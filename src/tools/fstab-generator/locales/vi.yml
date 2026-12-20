@@ -1,0 +1,33 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Các tùy chọn gắn kết tiêu chuẩn (rw, suid, dev, exec, auto, nouser,
+        async).
+      noatime: Ngăn chặn việc cập nhật thời gian truy cập để cải thiện hiệu suất.
+      nodiratime: Ngăn chặn việc cập nhật thời gian truy cập thư mục.
+      relatime: Thời gian truy cập cập nhật chỉ được sử dụng khi được sửa đổi hoặc
+        truy cập sau khi khởi động lại hệ thống.
+      ro: Gắn hệ thống tập tin ở chế độ chỉ đọc.
+      rw: Gắn kết hệ thống tập tin ở chế độ đọc/ghi.
+      sync: Ghi dữ liệu đồng bộ để đảm bảo tính toàn vẹn tốt hơn.
+      async: Ghi dữ liệu bất đồng bộ để đạt hiệu suất tốt hơn.
+      user: Cho phép người dùng thông thường gắn kết hệ thống tập tin.
+      nouser: Chỉ người dùng root mới có thể gắn kết.
+      exec: Cho phép thực thi các tập tin nhị phân.
+      noexec: Vô hiệu hóa việc thực thi các tập tin nhị phân (biện pháp bảo mật).
+      errors-remount-ro: Khi xảy ra lỗi, hãy gắn lại phân vùng ở chế độ chỉ đọc.
+      auto: Tự động gắn kết khi khởi động.
+      noauto: Cần phải lắp đặt thủ công.
+      dev: Giải thích các thiết bị đặc biệt dạng ký tự hoặc khối trên hệ thống tập
+        tin.
+      nodev: Không được diễn giải ký tự hoặc chặn các thiết bị đặc biệt trên hệ thống
+        tập tin.
+      suid: Cho phép hoạt động của các bit suid và sgid.
+      nosuid: Chặn hoạt động của các bit suid và sgid.
+      vers3: Sử dụng giao thức NFS phiên bản 3.
+      soft: Thất bại sau khi hết thời gian chờ nếu không thể truy cập máy chủ.
+      hard: Nếu không thể truy cập máy chủ, hãy thử lại vô thời hạn.
+      rsize8192-wsize8192: Kích thước bộ đệm đọc/ghi có thể điều chỉnh.
+      sec-ntlm: Sử dụng giao thức bảo mật NTLM.
+      size512m: Xác định giới hạn kích thước của tmpfs.
+      mode1777: Thiết lập quyền truy cập trên phân vùng tmpfs.

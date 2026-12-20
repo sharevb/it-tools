@@ -1,0 +1,33 @@
+tools:
+  fstab-generator:
+    options:
+      defaults: Roghanna gléasta caighdeánacha (rw, suid, dev, exec, auto, nouser,
+        async).
+      noatime: Cuireann sé cosc ar nuashonruithe ama rochtana chun feidhmíocht níos
+        fearr a bhaint amach.
+      nodiratime: Cuireann sé cosc ar nuashonruithe ag am rochtana eolaire.
+      relatime: Ní nuashonraítear am rochtana ach amháin nuair a dhéantar é a mhodhnú
+        nó nuair a dhéantar rochtain air tar éis atosaithe.
+      ro: Suiteáil an córas comhad mar léigh amháin.
+      rw: Suiteáil córas comhad mar léamh/scríobh.
+      sync: Scríobhann go sioncrónach le haghaidh sláine níos fearr.
+      async: Scríobhann sé go neamhshioncrónach le haghaidh feidhmíochta níos fearr.
+      user: Lig d'úsáideoirí gnáth an córas comhad a fheistiú.
+      nouser: Ní féidir ach le root gléasadh.
+      exec: Ceadaíonn sé forghníomhú comhaid dhénártha.
+      noexec: Díchumasaíonn sé forghníomhú comhad dénártha (beart slándála).
+      errors-remount-ro: Athshuiteáil mar léigh amháin má tharlaíonn earráidí.
+      auto: Suiteáil go huathoibríoch ag tosaithe.
+      noauto: Éilíonn sé suiteáil láimhe.
+      dev: Léirmhínigh gléasanna speisialta carachtar nó bloc ar an gcóras comhad.
+      nodev: Ná déan léirmhíniú ar charachtair ná ar fheistí speisialta blocála ar an
+        gcóras comhad.
+      suid: Ceadaigh oibriú giotán suid, agus sgid.
+      nosuid: Cuir bac ar oibriú na ngiotán suid agus sgid.
+      vers3: Úsáid leagan 3 den phrótacal NFS.
+      soft: Teip tar éis an ama istigh mura féidir teacht ar an bhfreastalaí.
+      hard: Déan iarracht eile gan teorainn ama mura bhfuil an freastalaí inrochtana.
+      rsize8192-wsize8192: Méideanna maoláin léite/scríofa inchoigeartaithe.
+      sec-ntlm: Bain úsáid as prótacal slándála NTLM.
+      size512m: Sainmhínigh teorainn méide tmpfs.
+      mode1777: Socraigh ceadanna ar fheistiú tmpfs.

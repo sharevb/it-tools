@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: Konverter UUID
+    description: Mengonversi UUID dengan dan tanpa tanda hubung ke notasi SQL umum
+      lainnya dan sebaliknya.
+    uuid: UUID
+    uuidhexupper: Notasi HEX (huruf besar)
+    uuidhexlower: Notasi HEX (huruf kecil)
+    uuidversion: Versi RFC
+    input:
+      label: Masukan Anda
+      placeholder: UUID Anda dengan/tanpa tanda hubung

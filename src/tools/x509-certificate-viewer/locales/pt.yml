@@ -1,0 +1,52 @@
+tools:
+  x509-certificate-viewer:
+    title: Visualizador de certificados X509
+    description: Inspecione localmente os certificados X.509 e as cadeias PEM,
+      incluindo emissores, datas de validade e impressões digitais SHA-256.
+    paste: Pasta PEM ou Base64
+    file: Abrir arquivo
+    upload: Arraste e solte aqui uma cadeia PEM ou um único certificado PEM, Base64
+      ou DER, ou clique para selecionar um arquivo.
+    invalid: Não foi possível ler todos os certificados. Cole uma cadeia PEM ou um
+      certificado Base64, ou carregue um arquivo PEM, Base64 ou DER.
+    chain: Os {count} cartões de detalhes seguem a ordem de entrada. As
+      correspondências do emissor usam apenas nomes. Assinaturas e confiança não
+      foram verificadas.
+    diagram: Cadeia de certificados
+    issuerLink: O nome do emissor corresponde
+    possibleIssuers: Possíveis emissores com este nome
+    matches: O nome do emissor corresponde ao assunto de {numbers}
+    missing: Nenhum certificado neste pacote possui um assunto que corresponda a
+      esta emissora. A emissora pode estar no repositório de certificados
+      confiáveis do seu dispositivo.
+    fields:
+      commonName: Nome comum (CN)
+      subject: Assunto
+      issuer: Emissor
+      otherNames: Nomes de assunto adicionais
+      validFrom: Válido a partir de (UTC)
+      validUntil: Válido até (UTC)
+      serial: Número de série (hexadecimal)
+      publicKey: Chave pública
+      fingerprint: Impressão digital SHA-256
+    hints:
+      commonName: Um nome no assunto, geralmente um domínio ou organização. Para
+        sites, verifique os nomes alternativos do assunto para cobertura de
+        nomes de host.
+      subject: A identidade para a qual o certificado foi emitido. Pode incluir um
+        nome comum, a organização e o país.
+      issuer: O nome da autoridade que assinou este certificado. A simples
+        correspondência do nome não verifica a autenticidade da assinatura.
+      otherNames: Identidades adicionais são lidas a partir da extensão do nome
+        alternativo do assunto (SAN), como nomes DNS ou endereços de e-mail.
+      validFrom: O horário mais cedo em que o certificado pode ser aceito, em Tempo
+        Universal Coordenado (UTC).
+      validUntil: O último horário em que o certificado pode ser aceito é no Tempo
+        Universal Coordenado (UTC).
+      serial: Um número atribuído pela entidade emissora para identificar este
+        certificado, apresentado em hexadecimal.
+      publicKey: O algoritmo de chave pública e sua curva ou tamanho da chave em bits.
+        A chave privada correspondente permanece com o detentor da chave.
+      fingerprint: Um hash SHA-256 de todo o certificado. Compare-o com a impressão
+        digital de uma fonte confiável para verificar se há uma correspondência
+        exata.

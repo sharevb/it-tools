@@ -5516,26 +5516,29 @@ tools:
     texts:
       label-file: ملف
       label-content: محتوى
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "اسحب وأفلِت ملف PEM أو DER أو JKS أو PKCS#12 هنا"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: اسحب وأفلِت ملف PEM أو DER أو JKS أو PKCS#12 هنا
       label-paste-your-certificate-store: "ألصق شهادتك/متجرك:"
       placeholder-your-certificate-store: شهادتك/متجرك...
       label-passphrase-for-encrypted-certificate-store: "عبارة المرور (للشهادة/المخزن المشفر):"
       placeholder-passphrase-for-encrypted-certificate-store: عبارة المرور (للشهادة/المخزن المشفر)...
       label-key-pem: المفتاح (PEM)
       label-certificate-pem: شهادة (PEM)
-      title-input: "الإدخال"
-      tag-please-provide-an-input: "يرجى توفير بيانات الإدخال."
+      title-input: الإدخال
+      tag-please-provide-an-input: يرجى توفير بيانات الإدخال.
       status-file-loaded: "تم تحميل الملف: {file}"
-      status-content-loaded: "تم تحميل المحتوى"
-      status-file-unreadable: "تعذرت قراءة الملف {file}"
-      status-content-unreadable: "تعذرت قراءة المحتوى"
-      status-unreadable-hint: "تحقق من أن الملف بتنسيق PEM أو DER أو JKS أو PKCS#12، وأدخل عبارة المرور إذا كان الملف مشفرًا."
-      status-entries-found: "لم يتم العثور على أي شهادة | تم العثور على شهادة واحدة | عدد الشهادات التي تم العثور عليها: {count}"
+      status-content-loaded: تم تحميل المحتوى
+      status-file-unreadable: تعذرت قراءة الملف {file}
+      status-content-unreadable: تعذرت قراءة المحتوى
+      status-unreadable-hint: تحقق من أن الملف بتنسيق PEM أو DER أو JKS أو PKCS#12،
+        وأدخل عبارة المرور إذا كان الملف مشفرًا.
+      status-entries-found: "لم يتم العثور على أي شهادة | تم العثور على شهادة واحدة |
+        عدد الشهادات التي تم العثور عليها: {count}"
       label-chain: "سلسلة الشهادات (شهادة واحدة) | سلسلة الشهادات (عدد الشهادات: {count})"
-      label-untitled-certificate: "شهادة"
-      label-private-key: "مفتاح خاص"
+      label-untitled-certificate: شهادة
+      label-private-key: مفتاح خاص
       status-keys-found: "مفتاح خاص واحد | عدد المفاتيح الخاصة: {count}"
-      key-encrypted-hint: "هذا المفتاح مشفر. أدخل عبارة المرور الخاصة به لفك تشفيره ومطابقته مع شهادته."
+      key-encrypted-hint: هذا المفتاح مشفر. أدخل عبارة المرور الخاصة به لفك تشفيره
+        ومطابقته مع شهادته.
     text:
       unable-to-get-private-key: غير قادر على الحصول على المفتاح الخاص.
   sharepoint-decoder:
@@ -10310,6 +10313,127 @@ tools:
       label-input-key: مفتاح الإدخال
       placeholder-paste-ssh-key-here: ألصق مفتاح SSH هنا...
       title-output-key: مفتاح الإخراج
+  password-generator:
+    title: مولد كلمات المرور
+    description: قم بإنشاء كلمات مرور عشوائية آمنة محليًا مع مجموعات أحرف وطول
+      قابلين للتخصيص.
+    uppercase: الأحرف الكبيرة (ABC...)
+    lowercase: الأحرف الصغيرة (abc...)
+    numbers: الأرقام (123...)
+    symbols: الرموز (!,
+    length: طول كلمة المرور
+    count: عدد كلمات المرور المراد إنشاؤها
+    excludeSimilar: استبعاد الأحرف المتشابهة (Il1O0o)
+    customCharacters: شخصيات إضافية
+    customCharactersPlaceholder: أضف أحرفك الخاصة إلى أبجدية كلمة المرور
+    passwordPlaceholder: كلمة مرورك...
+    copy: ينسخ
+    refresh: إنشاء كلمات مرور جديدة
+    copied: تم نسخ كلمة المرور إلى الحافظة
+    linkToPassphraseGenerator: هل تفضل كلمات مرور يسهل تذكرها؟ جرب مولد عبارات المرور
+  matter-qr-code-decoder:
+    title: برنامج فك تشفير رمز الاستجابة السريعة (QR) من ماتر
+    description: "فك تشفير حمولة Matter onboarding (MT:... نص رمز الاستجابة السريعة)
+      إلى مكوناتها: رمز الاقتران اليدوي، ورمز المرور، والمميز، ومعرفات البائع
+      والمنتج، وقدرات الاكتشاف، والبيانات الاختيارية."
+    texts:
+      label-matter-qr-code-payload: حمولة رمز الاستجابة السريعة للمادة
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: هل لديك صورة رمز الاستجابة السريعة فقط؟ اقرأ نصها باستخدام
+      link-qr-code-decoder: فك شفرة رمز الاستجابة السريعة
+      title-device: الجهاز {0}
+      title-optional-data: بيانات اختيارية
+      label-manual-pairing-code: رمز الاقتران اليدوي
+      label-long-manual-pairing-code: رمز الاقتران اليدوي (مع معرف البائع/المنتج)
+      label-passcode: رمز المرور (رقم التعريف الشخصي)
+      label-discriminator: المُميِّز
+      label-short-discriminator: مُمَيِّز قصير
+      label-vendor-id: معرف البائع
+      label-product-id: معرف المنتج
+      label-commissioning-flow: تدفق التشغيل
+      label-discovery-capabilities: قدرات الاكتشاف
+      label-version: إصدار
+      label-raw-payload: البيانات الخام (سداسي عشري)
+      test-vendor: مورد الاختبار
+      none: لا أحد
+  look-alike-detector:
+    title: كاشف الشبيه
+    description: يكتشف الأحرف المتشابهة في نصوص Unicode أو عناوين URL، مما يساعد في
+      تحديد محاولات التصيد الاحتيالي المحتملة أو الأحرف المتشابهة بصريًا.
+    externalAccess: باطل
+    texts:
+      label-reference-optional: "مرجع (اختياري):"
+      title-result: نتيجة
+      title-url-analysis: تحليل عناوين المواقع الإلكترونية
+      label-hostname: اسم المضيف
+      label-unicode-hostname: اسم المضيف يونيكود
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: المجال الدولي
+      label-reference-hostname: اسم المضيف المرجعي
+      label-exact-hostname-match: تطابق تام لاسم المضيف
+      title-detected-issues: المشاكل المكتشفة
+      title-suspicious-characters: شخصيات مشبوهة
+      title-unicode-scripts: نصوص يونيكود
+      title-look-alike-comparison: مقارنة بين المنتجات المتشابهة
+      label-original: إبداعي
+      label-reference: مرجع
+      label-comparable-form: شكل مماثل
+      label-reference-form: نموذج مرجعي
+      label-result: نتيجة
+      tag-url-detector: كاشف عناوين URL
+      tag-unicode-detector: كاشف يونيكود
+      tag-detect-mixed-unicode-scripts: الكشف عن النصوص المختلطة بنظام يونيكود
+      tag-detect-invisible-and-formatting-characters: اكتشاف الأحرف غير المرئية وأحرف التنسيق
+      tag-detect-visually-confusable-characters: اكتشاف الشخصيات التي يمكن الخلط بينها بصريًا
+      tag-analyze: تحليل
+      tag-load-example: أمثلة التحميل
+      tag-reset: إعادة ضبط
+      tag-no-issues-detected-by-the-enabled-checks: لم يتم رصد أي مشاكل بواسطة عمليات الفحص المفعّلة
+      tag-no-recognized-letter-scripts: لا توجد نصوص حروف معترف بها
+      enter-a-legitimate-domain-or-url-to-compare-against: أدخل نطاقًا أو عنوان URL شرعيًا للمقارنة.
+      enter-the-expected-text-to-compare-against: أدخل النص المتوقع للمقارنة.
+      url-or-domain-to-analyze: "عنوان URL أو نطاق للتحليل:"
+      empty-url: عنوان URL فارغ
+      unsupported-or-invalid-url: عنوان URL غير مدعوم أو غير صالح
+      internationalized-domain: المجال الدولي
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        يحتوي هذا النطاق على رمز IDN مُشفّر باستخدام Punycode. النطاقات الدولية
+        ليست ضارة بطبيعتها، ولكن ينبغي فحص أحرفها.
+      different-hostname: اسم مضيف مختلف
+      the-entered-hostname-differs-from-the-reference-hostname: اسم المضيف المُدخل يختلف عن اسم المضيف المرجعي.
+      invalid-url: عنوان URL غير صالح
+      enter-a-valid-http-or-https-url-or-hostname: أدخل عنوان URL أو اسم مضيف صالحًا من نوع HTTP أو HTTPS.
+      multiple-unicode-scripts: نصوص يونيكود متعددة
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "تم الكشف عن النصوص البرمجية: {0}. قد تشير النصوص البرمجية المختلطة إلى
+        محاولة انتحال الهوية، على الرغم من أن النصوص متعددة اللغات المشروعة قد
+        تستخدمها أيضًا."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: تم اكتشاف {0} حرف (أحرف) غير مرئية أو أحرف تنسيق.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: تم اكتشاف {0} حرف (أحرف) يونيكود قد تسبب التباساً.
+      text-to-analyze: "نص للتحليل:"
+      text-to-analyze-placeholder: أدخل نصًا يحتوي على أحرف يونيكود
+      invisible-characters-detected: تم الكشف عن أحرف غير مرئية
+      confusable-unicode-characters: أحرف يونيكود قابلة للخلط
+      potential-impersonation-detected: تم رصد احتمال انتحال شخصية
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        تختلف القيمة المدخلة عن القيمة المرجعية ولكنها تنتج نفس الشكل الموحد
+        المشابه.
+      high-risk-indicators-detected: تم رصد مؤشرات عالية الخطورة
+      potentially-suspicious-content: محتوى قد يكون مشبوهاً
+      no-suspicious-indicators-detected: لم يتم رصد أي مؤشرات مشبوهة
+      one-or-more-significant-warning-indicators-were-detected: تم رصد مؤشر تحذيري واحد أو أكثر.
+      some-characteristics-require-additional-verification: بعض الخصائص تتطلب مزيدًا من التحقق.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        لم يتم العثور على أي مشاكل من خلال عمليات الفحص المُفعّلة. هذا لا يعني
+        بالضرورة أن المحتوى آمن.
+      position: موضع
+      character: شخصية
+      code-point: نقطة الترميز
+      script: نص
+      similar-to: على غرار
+      invisible: خفي
+      yes: نعم
+      no: لا
 spanCopyable:
   copy: نسخ إلى الحافظة
   copied: تم النسخ!

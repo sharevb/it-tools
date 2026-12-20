@@ -1,0 +1,52 @@
+tools:
+  x509-certificate-viewer:
+    title: Amharcóir deimhnithe X509
+    description: Déan iniúchadh ar theastais X.509 agus ar shlabhraí PEM go
+      háitiúil, lena n-áirítear eisitheoirí, dátaí bailíochta agus méarloirg
+      SHA-256.
+    paste: Greamaigh PEM nó Base64
+    file: Oscail comhad
+    upload: Scaoil slabhra PEM nó teastas PEM, Base64 nó DER aonair anseo, nó
+      cliceáil chun comhad a roghnú
+    invalid: Níorbh fhéidir na deimhnithe go léir a léamh. Greamaigh slabhra PEM nó
+      deimhniú Base64, nó uaslódáil comhad PEM, Base64 nó DER.
+    chain: Leanann na cártaí sonraí {count} an t-ord ionchuir. Ní úsáideann
+      meaitseálacha eisitheora ach ainmneacha. Níl sínithe ná muinín fíoraithe
+      fós.
+    diagram: Slabhra teastais
+    issuerLink: Meaitseálacha ainm an eisitheora
+    possibleIssuers: Eisitheoirí féideartha leis an ainm seo
+    matches: Tá ainm an eisitheora ag teacht le hábhar {numbers}
+    missing: Níl ábhar ag teacht leis an eisitheoir seo in aon deimhniú sa phacáiste
+      seo. Seans go bhfuil an t-eisitheoir i stór iontaoibhe do ghléis.
+    fields:
+      commonName: Ainm coitianta (CN)
+      subject: Ábhar
+      issuer: Eisitheoir
+      otherNames: Ainmneacha ábhair bhreise
+      validFrom: Bailí ó (UTC)
+      validUntil: Bailí go dtí (UTC)
+      serial: Uimhir sraitheach (heicsidheachúlach)
+      publicKey: Eochair phoiblí
+      fingerprint: Méarlorg SHA-256
+    hints:
+      commonName: Ainm san ábhar, fearann nó eagraíocht go minic. I gcás suíomhanna
+        gréasáin, féach ar na hainmneacha malartacha san ábhar le haghaidh
+        clúdach ainm óstach.
+      subject: An t-aitheantas ar eisíodh an deimhniú dó. Féadfaidh sé ainm coitianta,
+        eagraíocht agus tír a áireamh.
+      issuer: Ainm an údaráis a shínigh an deimhniú seo. Ní fhíoraíonn ainm
+        comhoiriúnach leis féin an síniú.
+      otherNames: Céannachtaí breise a léitear ón síneadh ainm malartach ábhair (SAN),
+        amhail ainmneacha DNS nó seoltaí ríomhphoist.
+      validFrom: An t-am is luaithe is féidir glacadh leis an deimhniú, in Am Uilíoch
+        Comhordaithe (UTC).
+      validUntil: An uair dheireanach is féidir glacadh leis an deimhniú, in Am
+        Uilíoch Comhordaithe (UTC).
+      serial: Uimhir a shanntar ag an eisitheoir chun an deimhniú seo a aithint, a
+        thaispeántar i heicsidheachúlach.
+      publicKey: An algartam eochrach poiblí agus a cuar nó méid na heochrach i
+        ngiotáin. Fanann an eochair phríobháideach chomhfhreagrach leis an
+        sealbhóir eochrach.
+      fingerprint: Hais SHA-256 den deimhniú iomlán. Déan comparáid idir é agus
+        méarloirg ó fhoinse iontaofa chun meaitseáil chruinn a sheiceáil.

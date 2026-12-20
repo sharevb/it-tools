@@ -1,8 +1,8 @@
 tools:
   uuid-converter:
     title: UUID converter
-    description: Converts a UUID with and without a hyphen to other common SQL notations and back.
-
+    description: Converts a UUID with and without a hyphen to other common SQL
+      notations and back.
     uuid: UUID
     uuidhexupper: HEX notation (upper)
     uuidhexlower: HEX notation (lower)

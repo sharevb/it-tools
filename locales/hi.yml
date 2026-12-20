@@ -5136,26 +5136,28 @@ tools:
     texts:
       label-file: फ़ाइल
       label-content: सामग्री
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "यहां PEM, DER, JKS या PKCS#12 फ़ाइल को ड्रैग और ड्रॉप करें"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: यहां PEM, DER, JKS या PKCS#12 फ़ाइल को ड्रैग और ड्रॉप करें
       label-paste-your-certificate-store: "अपना प्रमाणपत्र/स्टोर यहाँ चिपकाएँ:"
       placeholder-your-certificate-store: आपका प्रमाणपत्र/दुकान...
       label-passphrase-for-encrypted-certificate-store: "पासफ़्रेज़ (एनक्रिप्टेड प्रमाणपत्र/स्टोर के लिए):"
       placeholder-passphrase-for-encrypted-certificate-store: पासफ़्रेज़ (एनक्रिप्टेड प्रमाणपत्र/भंडारण के लिए)...
       label-key-pem: कुंजी (पीईएम)
       label-certificate-pem: प्रमाणपत्र (पीईएम)
-      title-input: "इनपुट"
-      tag-please-provide-an-input: "कृपया इनपुट प्रदान करें।"
+      title-input: इनपुट
+      tag-please-provide-an-input: कृपया इनपुट प्रदान करें।
       status-file-loaded: "फ़ाइल लोड हो गई: {file}"
-      status-content-loaded: "सामग्री लोड हो गई"
+      status-content-loaded: सामग्री लोड हो गई
       status-file-unreadable: "{file} को पढ़ा नहीं जा सका"
-      status-content-unreadable: "सामग्री को पढ़ा नहीं जा सका"
-      status-unreadable-hint: "जाँचें कि फ़ाइल PEM, DER, JKS या PKCS#12 प्रारूप में है। यदि फ़ाइल एन्क्रिप्टेड है, तो पासफ़्रेज़ दर्ज करें।"
-      status-entries-found: "कोई प्रमाणपत्र नहीं मिला | 1 प्रमाणपत्र मिला | {count} प्रमाणपत्र मिले"
-      label-chain: "प्रमाणपत्र शृंखला (1 प्रमाणपत्र) | प्रमाणपत्र शृंखला ({count} प्रमाणपत्र)"
-      label-untitled-certificate: "प्रमाणपत्र"
-      label-private-key: "निजी कुंजी"
-      status-keys-found: "1 निजी कुंजी | {count} निजी कुंजियाँ"
-      key-encrypted-hint: "यह कुंजी एन्क्रिप्टेड है। इसे डिक्रिप्ट करने और संबंधित प्रमाणपत्र से मिलाने के लिए इसका पासफ़्रेज़ दर्ज करें।"
+      status-content-unreadable: सामग्री को पढ़ा नहीं जा सका
+      status-unreadable-hint: जाँचें कि फ़ाइल PEM, DER, JKS या PKCS#12 प्रारूप में है।
+        यदि फ़ाइल एन्क्रिप्टेड है, तो पासफ़्रेज़ दर्ज करें।
+      status-entries-found: कोई प्रमाणपत्र नहीं मिला | 1 प्रमाणपत्र मिला | {count} प्रमाणपत्र मिले
+      label-chain: प्रमाणपत्र शृंखला (1 प्रमाणपत्र) | प्रमाणपत्र शृंखला ({count} प्रमाणपत्र)
+      label-untitled-certificate: प्रमाणपत्र
+      label-private-key: निजी कुंजी
+      status-keys-found: 1 निजी कुंजी | {count} निजी कुंजियाँ
+      key-encrypted-hint: यह कुंजी एन्क्रिप्टेड है। इसे डिक्रिप्ट करने और संबंधित
+        प्रमाणपत्र से मिलाने के लिए इसका पासफ़्रेज़ दर्ज करें।
     text:
       unable-to-get-private-key: निजी कुंजी प्राप्त करने में असमर्थ।
   sip-auth:
@@ -10564,6 +10566,131 @@ tools:
       label-input-key: इनपुट कुंजी
       placeholder-paste-ssh-key-here: यहां SSH कुंजी पेस्ट करें...
       title-output-key: आउटपुट कुंजी
+  password-generator:
+    title: पासवर्ड जनरेटर
+    description: अनुकूलित वर्ण सेट और लंबाई के साथ स्थानीय रूप से सुरक्षित यादृच्छिक
+      पासवर्ड उत्पन्न करें।
+    uppercase: अपरकेस (एबीसी...)
+    lowercase: लोअरकेस (abc...)
+    numbers: संख्याएँ (123...)
+    symbols: प्रतीक (!,
+    length: पासवर्ड की लंबाई
+    count: जनरेट किए जाने वाले पासवर्ड की संख्या
+    excludeSimilar: समान वर्णों को बाहर रखें (Il1O0o)
+    customCharacters: अतिरिक्त वर्ण
+    customCharactersPlaceholder: पासवर्ड वर्णमाला में अपने स्वयं के अक्षर जोड़ें
+    passwordPlaceholder: आपका पासवर्ड...
+    copy: प्रतिलिपि
+    refresh: नए पासवर्ड जनरेट करें
+    copied: पासवर्ड क्लिपबोर्ड पर कॉपी हो गया है
+    linkToPassphraseGenerator: क्या आप यादगार पासवर्ड पसंद करते हैं? पासफ़्रेज़
+      जनरेटर का उपयोग करके देखें।
+  matter-qr-code-decoder:
+    title: मैटर क्यूआर कोड डिकोडर
+    description: "मैटर ऑनबोर्डिंग पेलोड (MT:... क्यूआर कोड टेक्स्ट) को उसके घटकों
+      में डिकोड करें: मैनुअल पेयरिंग कोड, पासकोड, डिस्क्रिमिनेटर, विक्रेता और
+      उत्पाद आईडी, खोज क्षमताएं और वैकल्पिक डेटा।"
+    texts:
+      label-matter-qr-code-payload: मैटर क्यूआर कोड पेलोड
+      placeholder-matter-qr-code-payload: एमटी:...
+      hint-qr-code-decoder: क्या आपके पास केवल क्यूआर कोड की छवि है? इसके टेक्स्ट को
+        पढ़ने के लिए इस लिंक का उपयोग करें।
+      link-qr-code-decoder: क्यूआर कोड डिकोडर
+      title-device: डिवाइस {0}
+      title-optional-data: वैकल्पिक डेटा
+      label-manual-pairing-code: मैन्युअल पेयरिंग कोड
+      label-long-manual-pairing-code: मैन्युअल पेयरिंग कोड (विक्रेता/उत्पाद आईडी के साथ)
+      label-passcode: पासकोड (पिन सेट करें)
+      label-discriminator: discriminator
+      label-short-discriminator: लघु विभेदक
+      label-vendor-id: विक्रेता आईडी
+      label-product-id: उत्पाद आयडी
+      label-commissioning-flow: कमीशनिंग प्रवाह
+      label-discovery-capabilities: खोज क्षमताएँ
+      label-version: संस्करण
+      label-raw-payload: कच्चा पेलोड (हेक्स)
+      test-vendor: परीक्षण विक्रेता
+      none: कोई नहीं
+  look-alike-detector:
+    title: समान दिखने वाला डिटेक्टर
+    description: यह यूनिकोड टेक्स्ट या यूआरएल में मिलते-जुलते अक्षरों का पता लगाता
+      है, जिससे संभावित फ़िशिंग प्रयासों या दिखने में समान अक्षरों की पहचान करने
+      में मदद मिलती है।
+    externalAccess: व्यर्थ
+    texts:
+      label-reference-optional: "संदर्भ (वैकल्पिक):"
+      title-result: परिणाम
+      title-url-analysis: यूआरएल विश्लेषण
+      label-hostname: होस्ट का नाम
+      label-unicode-hostname: यूनिकोड होस्टनाम
+      label-ascii-punycode: एएससीआईआई / पुनीकोड
+      label-internationalized-domain: अंतर्राष्ट्रीयकृत डोमेन
+      label-reference-hostname: संदर्भ होस्टनाम
+      label-exact-hostname-match: होस्टनाम का सटीक मिलान
+      title-detected-issues: पहचानी गई समस्याएं
+      title-suspicious-characters: संदिग्ध पात्र
+      title-unicode-scripts: यूनिकोड लिपियाँ
+      title-look-alike-comparison: समान दिखने की तुलना
+      label-original: मूल
+      label-reference: संदर्भ
+      label-comparable-form: तुलनीय रूप
+      label-reference-form: संदर्भ प्रपत्र
+      label-result: परिणाम
+      tag-url-detector: यूआरएल डिटेक्टर
+      tag-unicode-detector: यूनिकोड डिटेक्टर
+      tag-detect-mixed-unicode-scripts: मिश्रित यूनिकोड लिपियों का पता लगाएं
+      tag-detect-invisible-and-formatting-characters: अदृश्य और फ़ॉर्मेटिंग वर्णों का पता लगाएं
+      tag-detect-visually-confusable-characters: दृष्टिगत रूप से भ्रमित करने वाले अक्षरों का पता लगाएं
+      tag-analyze: विश्लेषण करें
+      tag-load-example: उदाहरण लोड करें
+      tag-reset: रीसेट करें
+      tag-no-issues-detected-by-the-enabled-checks: चालू किए गए चेकों द्वारा कोई समस्या नहीं पाई गई
+      tag-no-recognized-letter-scripts: कोई मान्यता प्राप्त अक्षर लिपियाँ नहीं हैं
+      enter-a-legitimate-domain-or-url-to-compare-against: तुलना करने के लिए एक वैध डोमेन या यूआरएल दर्ज करें।
+      enter-the-expected-text-to-compare-against: तुलना करने के लिए अपेक्षित पाठ दर्ज करें।
+      url-or-domain-to-analyze: "विश्लेषण के लिए यूआरएल या डोमेन:"
+      empty-url: खाली यूआरएल
+      unsupported-or-invalid-url: असमर्थित या अमान्य यूआरएल
+      internationalized-domain: अंतर्राष्ट्रीयकृत डोमेन
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        इस डोमेन में पुनीकोड का उपयोग करके एन्कोड किया गया एक आईडीएन लेबल है।
+        अंतर्राष्ट्रीयकृत डोमेन स्वाभाविक रूप से दुर्भावनापूर्ण नहीं होते हैं,
+        लेकिन उनके वर्णों की जांच की जानी चाहिए।
+      different-hostname: अलग होस्टनाम
+      the-entered-hostname-differs-from-the-reference-hostname: दर्ज किया गया होस्टनाम संदर्भ होस्टनाम से भिन्न है।
+      invalid-url: असामान्य यूआरएल
+      enter-a-valid-http-or-https-url-or-hostname: एक मान्य HTTP या HTTPS URL या होस्टनाम दर्ज करें।
+      multiple-unicode-scripts: एकाधिक यूनिकोड लिपियाँ
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "पहचानी गई लिपियाँ: {0}. मिश्रित लिपियाँ नकली टेक्स्ट बनाने के प्रयास का
+        संकेत दे सकती हैं, हालाँकि वैध बहुभाषी टेक्स्ट भी इनका उपयोग कर सकता
+        है।"
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: "{0} अदृश्य या फ़ॉर्मेटिंग वर्णों का पता चला।"
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: "{0} संभावित रूप से भ्रामक यूनिकोड वर्णों का पता चला।"
+      text-to-analyze: "विश्लेषण के लिए पाठ:"
+      text-to-analyze-placeholder: यूनिकोड वर्णों वाला पाठ दर्ज करें
+      invisible-characters-detected: अदृश्य अक्षर पाए गए
+      confusable-unicode-characters: भ्रमित करने वाले यूनिकोड वर्ण
+      potential-impersonation-detected: प्रतिरूपण की संभावना का पता चला
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        दर्ज किया गया मान संदर्भ मान से भिन्न है, लेकिन इससे समान मानकीकृत दिखने
+        वाला प्रपत्र प्राप्त होता है।
+      high-risk-indicators-detected: उच्च जोखिम के संकेतक पाए गए
+      potentially-suspicious-content: संभावित रूप से संदिग्ध सामग्री
+      no-suspicious-indicators-detected: कोई संदिग्ध संकेत नहीं मिले
+      one-or-more-significant-warning-indicators-were-detected: एक या एक से अधिक महत्वपूर्ण चेतावनी संकेतक पाए गए।
+      some-characteristics-require-additional-verification: कुछ विशेषताओं के लिए अतिरिक्त सत्यापन की आवश्यकता होती है।
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        चालू किए गए परीक्षणों में कोई समस्या नहीं पाई गई। इसका यह अर्थ नहीं है
+        कि सामग्री सुरक्षित है।
+      position: पद
+      character: चरित्र
+      code-point: कोड बिंदु
+      script: लिखी हुई कहानी
+      similar-to: के समान
+      invisible: अदृश्य
+      yes: हाँ
+      no: नहीं
 collapsibleToolMenu:
   text:
     expanding: विस्तार हो रहा है...

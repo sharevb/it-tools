@@ -1,0 +1,55 @@
+tools:
+  x509-certificate-viewer:
+    title: X509-Zertifikatsanzeige
+    description: Prüfen Sie X.509-Zertifikate und PEM-Ketten lokal, einschließlich
+      Aussteller, Gültigkeitsdaten und SHA-256-Fingerabdrücke.
+    paste: PEM- oder Base64-Datei einfügen
+    file: Datei öffnen
+    upload: Ziehen Sie hier eine PEM-Zertifikatskette oder ein einzelnes PEM-,
+      Base64- oder DER-Zertifikat ab oder klicken Sie, um eine Datei
+      auszuwählen.
+    invalid: Es konnten nicht alle Zertifikate gelesen werden. Fügen Sie eine
+      PEM-Zertifikatskette oder ein Base64-Zertifikat ein oder laden Sie eine
+      PEM-, Base64- oder DER-Datei hoch.
+    chain: Die {count} Detailkarten werden in der Reihenfolge der Eingabe angezeigt.
+      Ausstellerabgleiche verwenden nur Namen. Unterschriften und
+      Vertrauenswürdigkeit wurden nicht überprüft.
+    diagram: Zertifikatskette
+    issuerLink: Der Name des Ausstellers stimmt überein
+    possibleIssuers: Mögliche Emittenten mit diesem Namen
+    matches: Der Name des Ausstellers stimmt mit dem Betreff von {numbers} überein.
+    missing: In diesem Zertifikatspaket ist kein Zertifikat mit einem Betreff
+      enthalten, der mit diesem Aussteller übereinstimmt. Der Aussteller
+      befindet sich möglicherweise im Vertrauensspeicher Ihres Geräts.
+    fields:
+      commonName: Gebräuchlicher Name (CN)
+      subject: Thema
+      issuer: Emittent
+      otherNames: Weitere Fachnamen
+      validFrom: Gültig ab (UTC)
+      validUntil: Gültig bis (UTC)
+      serial: Seriennummer (hexadezimal)
+      publicKey: Öffentlicher Schlüssel
+      fingerprint: SHA-256-Fingerabdruck
+    hints:
+      commonName: Ein Name im Betreff, oft eine Domain oder Organisation. Bei Websites
+        prüfen Sie die alternativen Betreffnamen auf Hostnamenabdeckung.
+      subject: Die Identität, auf die das Zertifikat ausgestellt wurde. Dies kann
+        einen gebräuchlichen Namen, eine Organisation und das Land umfassen.
+      issuer: Der Name der Behörde, die dieses Zertifikat unterzeichnet hat. Ein
+        übereinstimmender Name allein bestätigt die Echtheit der Signatur nicht.
+      otherNames: Zusätzliche Identitäten, die aus der Subject Alternative Name
+        (SAN)-Erweiterung gelesen werden, wie z. B. DNS-Namen oder
+        E-Mail-Adressen.
+      validFrom: Der frühestmögliche Zeitpunkt, zu dem das Zertifikat akzeptiert
+        werden kann, in koordinierter Weltzeit (UTC).
+      validUntil: Die letztmögliche Gültigkeitsdauer des Zertifikats ist in
+        koordinierter Weltzeit (UTC).
+      serial: Eine vom Aussteller vergebene Nummer zur Identifizierung dieses
+        Zertifikats, dargestellt in Hexadezimaldarstellung.
+      publicKey: Der Public-Key-Algorithmus und seine Schlüsselkurve bzw.
+        Schlüssellänge in Bit. Der zugehörige private Schlüssel verbleibt beim
+        Schlüsselinhaber.
+      fingerprint: Ein SHA-256-Hash des gesamten Zertifikats. Vergleichen Sie ihn mit
+        einem Fingerabdruck einer vertrauenswürdigen Quelle, um eine exakte
+        Übereinstimmung festzustellen.

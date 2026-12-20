@@ -1,0 +1,39 @@
+tools:
+  x509-certificate-viewer:
+    title: X509 인증서 뷰어
+    description: 발급기관, 유효기간 및 SHA-256 지문을 포함하여 X.509 인증서와 PEM 체인을 현지에서 검사하십시오.
+    paste: PEM 또는 Base64를 붙여넣으세요
+    file: 파일 열기
+    upload: PEM 체인 또는 단일 PEM, Base64 또는 DER 인증서를 여기에 드롭하거나 클릭하여 파일을 선택하세요.
+    invalid: 모든 인증서를 읽을 수 없습니다. PEM 체인 또는 Base64 인증서를 붙여넣거나 PEM, Base64 또는 DER 파일을
+      업로드하십시오.
+    chain:
+      '{count}개의 상세 카드 정보는 입력 순서대로 표시됩니다. 발급자는 사용자 이름과만 일치합니다. 서명 및 신뢰도는 확인되지
+      않았습니다.'
+    diagram: 인증서 체인
+    issuerLink: 발급자 이름이 일치합니다
+    possibleIssuers: 이 이름을 가진 잠재적 발행사
+    matches: 발행자 이름은 {numbers}의 주제와 일치합니다.
+    missing: 이 번들에는 이 발급자와 일치하는 주체가 없는 인증서가 있습니다. 발급자는 기기의 신뢰 저장소에 있을 수 있습니다.
+    fields:
+      commonName: 일반명 (CN)
+      subject: 주제
+      issuer: 발행자
+      otherNames: 추가 과목명
+      validFrom: (UTC) 기준 유효 기간
+      validUntil: (UTC) 기준 유효기간
+      serial: 일련번호(16진수)
+      publicKey: 공개 키
+      fingerprint: SHA-256 지문
+    hints:
+      commonName:
+        제목에 포함된 이름은 대개 도메인이나 조직명입니다. 웹사이트의 경우 호스트 이름 적용 범위를 확인하려면 제목 대체 이름을
+        확인하세요.
+      subject: 증명서가 발급된 대상자의 신원 정보입니다. 일반적인 명칭, 기관 및 국가를 포함할 수 있습니다.
+      issuer: 이 증명서에 서명한 담당자의 이름입니다. 이름이 일치한다고 해서 서명이 유효한 것은 아닙니다.
+      otherNames: 추가 식별 정보는 DNS 이름이나 이메일 주소와 같이 SAN(주체 대체 이름) 확장 프로그램에서 읽어옵니다.
+      validFrom: 증명서가 승인될 수 있는 가장 빠른 시간은 협정 세계시(UTC) 기준입니다.
+      validUntil: 인증서가 유효하게 사용될 수 있는 마지막 시간은 협정 세계시(UTC) 기준입니다.
+      serial: 발급기관에서 이 인증서를 식별하기 위해 부여한 번호로, 16진수로 표시됩니다.
+      publicKey: 공개 키 알고리즘과 해당 알고리즘의 곡선 또는 키 크기(비트 단위). 이에 상응하는 개인 키는 키 소유자가 보관합니다.
+      fingerprint: 전체 인증서의 SHA-256 해시값입니다. 신뢰할 수 있는 출처의 지문과 비교하여 정확히 일치하는지 확인하십시오.

@@ -5567,7 +5567,7 @@ tools:
       label-content: Inhoud
       title-input: Invoer
       tag-please-provide-an-input: Geef een invoer op.
-      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: "Sleep hier een PEM-, DER-, JKS- of PKCS#12-bestand naartoe"
+      title-drag-and-drop-a-pem-der-jks-or-pkcs-12-file-here: Sleep hier een PEM-, DER-, JKS- of PKCS#12-bestand naartoe
       label-paste-your-certificate-store: "Plak uw certificaat/winkel:"
       placeholder-your-certificate-store: Uw certificaat/winkel...
       label-passphrase-for-encrypted-certificate-store: "Wachtwoordzin (voor gecodeerd certificaat/opslag):"
@@ -5578,13 +5578,17 @@ tools:
       label-untitled-certificate: Certificaat
       status-file-loaded: "Bestand geladen: {file}"
       status-content-loaded: Inhoud geladen
-      status-file-unreadable: "Kan {file} niet lezen"
+      status-file-unreadable: Kan {file} niet lezen
       status-content-unreadable: Kan de inhoud niet lezen
-      status-unreadable-hint: Controleer of het een PEM-, DER-, JKS- of PKCS#12-bestand is en vul de wachtwoordzin in als het bestand versleuteld is.
-      status-entries-found: Geen certificaat gevonden | 1 certificaat gevonden | {count} certificaten gevonden
+      status-unreadable-hint: Controleer of het een PEM-, DER-, JKS- of
+        PKCS#12-bestand is en vul de wachtwoordzin in als het bestand
+        versleuteld is.
+      status-entries-found: Geen certificaat gevonden | 1 certificaat gevonden |
+        {count} certificaten gevonden
       label-private-key: Privésleutel
       status-keys-found: 1 privésleutel | {count} privésleutels
-      key-encrypted-hint: Deze sleutel is versleuteld. Vul de wachtwoordzin in om hem te ontsleutelen en aan zijn certificaat te koppelen.
+      key-encrypted-hint: Deze sleutel is versleuteld. Vul de wachtwoordzin in om hem
+        te ontsleutelen en aan zijn certificaat te koppelen.
     text:
       unable-to-get-private-key: Kan de privésleutel niet verkrijgen.
   sip-auth:
@@ -10494,6 +10498,131 @@ tools:
       label-input-key: Invoertoets
       placeholder-paste-ssh-key-here: Plak hier de SSH-sleutel...
       title-output-key: Uitvoersleutel
+  password-generator:
+    title: Wachtwoordgenerator
+    description: Genereer lokaal veilige, willekeurige wachtwoorden met aanpasbare
+      tekensets en lengte.
+    uppercase: Hoofdletters (ABC...)
+    lowercase: Kleine letters (abc...)
+    numbers: Nummers (123...)
+    symbols: Symbolen (!,
+    length: Wachtwoordlengte
+    count: Aantal wachtwoorden dat gegenereerd moet worden
+    excludeSimilar: Sluit vergelijkbare tekens uit (Il1O0o)
+    customCharacters: Extra tekens
+    customCharactersPlaceholder: Voeg je eigen tekens toe aan het wachtwoordalfabet.
+    passwordPlaceholder: Je wachtwoord...
+    copy: Kopiëren
+    refresh: Nieuwe wachtwoorden genereren
+    copied: Wachtwoord gekopieerd naar het klembord
+    linkToPassphraseGenerator: Liever makkelijk te onthouden wachtwoorden? Probeer
+      dan de wachtwoordzin-generator.
+  matter-qr-code-decoder:
+    title: Matter QR-code decoder
+    description: "Ontcijfer de onboarding-payload van Matter (MT:... QR-codetekst)
+      in de volgende componenten: handmatige koppelingscode, toegangscode,
+      discriminator, leveranciers- en product-ID's, ontdekkingsmogelijkheden en
+      optionele gegevens."
+    texts:
+      label-matter-qr-code-payload: QR-code payload van Matter
+      placeholder-matter-qr-code-payload: MT:...
+      hint-qr-code-decoder: Heb je alleen de QR-codeafbeelding? Lees de tekst ervan met de
+      link-qr-code-decoder: QR-code decoder
+      title-device: Apparaat {0}
+      title-optional-data: Optionele gegevens
+      label-manual-pairing-code: Handmatige koppelingscode
+      label-long-manual-pairing-code: Handmatige koppelingscode (met leverancier-/product-ID)
+      label-passcode: Toegangscode (PIN instellen)
+      label-discriminator: Onderscheider
+      label-short-discriminator: Korte discriminator
+      label-vendor-id: Leveranciers-ID
+      label-product-id: Product-ID
+      label-commissioning-flow: Inbedrijfstellingsproces
+      label-discovery-capabilities: Ontdekkingsmogelijkheden
+      label-version: Versie
+      label-raw-payload: Ruwe gegevens (hex)
+      test-vendor: testleverancier
+      none: Geen
+  look-alike-detector:
+    title: Gelijksoortige detector
+    description: Detecteert gelijkende tekens in Unicode-tekst of URL's, waardoor
+      potentiële phishingpogingen of visueel vergelijkbare tekens kunnen worden
+      geïdentificeerd.
+    externalAccess: "null"
+    texts:
+      label-reference-optional: "Referentie (optioneel):"
+      title-result: Resultaat
+      title-url-analysis: URL-analyse
+      label-hostname: Hostnaam
+      label-unicode-hostname: Unicode-hostnaam
+      label-ascii-punycode: ASCII / Punycode
+      label-internationalized-domain: Geïnternationaliseerd domein
+      label-reference-hostname: Referentie hostnaam
+      label-exact-hostname-match: Exacte overeenkomst met de hostnaam
+      title-detected-issues: Gedetecteerde problemen
+      title-suspicious-characters: Verdachte personen
+      title-unicode-scripts: Unicode-scripts
+      title-look-alike-comparison: Vergelijking van lookalikes
+      label-original: Origineel
+      label-reference: Referentie
+      label-comparable-form: Vergelijkbare vorm
+      label-reference-form: Referentieformulier
+      label-result: Resultaat
+      tag-url-detector: URL-detector
+      tag-unicode-detector: Unicode-detector
+      tag-detect-mixed-unicode-scripts: Detecteer gemengde Unicode-scripts
+      tag-detect-invisible-and-formatting-characters: Onzichtbare en opmaaktekens detecteren
+      tag-detect-visually-confusable-characters: Detecteer visueel verwarrende tekens
+      tag-analyze: Analyseren
+      tag-load-example: Laadvoorbeeld
+      tag-reset: Reset
+      tag-no-issues-detected-by-the-enabled-checks: Er zijn geen problemen gedetecteerd door de ingeschakelde controles.
+      tag-no-recognized-letter-scripts: Geen herkende lettertypen
+      enter-a-legitimate-domain-or-url-to-compare-against: Voer een geldig domein of URL in om mee te vergelijken.
+      enter-the-expected-text-to-compare-against: Voer de verwachte tekst in waarmee u wilt vergelijken.
+      url-or-domain-to-analyze: "URL of domein om te analyseren:"
+      empty-url: Lege URL
+      unsupported-or-invalid-url: Niet-ondersteunde of ongeldige URL
+      internationalized-domain: Geïnternationaliseerd domein
+      this-domain-contains-an-idn-label-encoded-using-punycode-internationalized-domains-are-not-inherently-malicious-but-their-characters-should-be-inspected:
+        Dit domein bevat een IDN-label dat is gecodeerd met Punycode.
+        Geïnternationaliseerde domeinen zijn niet per se kwaadaardig, maar de
+        tekens die ze bevatten moeten wel worden gecontroleerd.
+      different-hostname: Andere hostnaam
+      the-entered-hostname-differs-from-the-reference-hostname: De ingevoerde hostnaam verschilt van de referentiehostnaam.
+      invalid-url: Ongeldige URL
+      enter-a-valid-http-or-https-url-or-hostname: Voer een geldige HTTP- of HTTPS-URL of hostnaam in.
+      multiple-unicode-scripts: Meerdere Unicode-scripts
+      detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them:
+        "Gedetecteerde scripts: {0}. Gemengde scripts kunnen duiden op een
+        poging tot spoofing, hoewel legitieme meertalige tekst ze ook kan
+        bevatten."
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Er zijn {0} onzichtbare of opmaaktekens gedetecteerd.
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Er zijn mogelijk verwarrende Unicode-tekens gedetecteerd ({0}).
+      text-to-analyze: "Te analyseren tekst:"
+      text-to-analyze-placeholder: Voer tekst in die Unicode-tekens bevat.
+      invisible-characters-detected: Onzichtbare tekens gedetecteerd
+      confusable-unicode-characters: Verwarbare Unicode-tekens
+      potential-impersonation-detected: Mogelijke identiteitsfraude geconstateerd
+      the-entered-value-differs-from-the-reference-but-produces-the-same-normalized-look-alike-form:
+        De ingevoerde waarde verschilt van de referentiewaarde, maar levert
+        dezelfde genormaliseerde, gelijkvormige vorm op.
+      high-risk-indicators-detected: Indicatoren voor een hoog risico gedetecteerd
+      potentially-suspicious-content: Mogelijk verdachte inhoud
+      no-suspicious-indicators-detected: Geen verdachte indicatoren gedetecteerd
+      one-or-more-significant-warning-indicators-were-detected: Er werden een of meer belangrijke waarschuwingssignalen gedetecteerd.
+      some-characteristics-require-additional-verification: Sommige kenmerken vereisen aanvullende verificatie.
+      no-issues-were-found-by-the-enabled-checks-this-does-not-establish-that-the-content-is-safe:
+        De uitgevoerde controles hebben geen problemen gevonden. Dit betekent
+        echter niet dat de inhoud veilig is.
+      position: Positie
+      character: Karakter
+      code-point: Codepunt
+      script: Script
+      similar-to: Vergelijkbaar met
+      invisible: Onzichtbaar
+      yes: Ja
+      no: Nee
 about:
   alltools-title: Alle {toolsCount}-hulpmiddelen
   tools:

@@ -1,0 +1,12 @@
+tools:
+  uuid-converter:
+    title: UUID-omzetter
+    description: Converteert een UUID met en zonder koppelteken naar andere gangbare
+      SQL-notaties en vice versa.
+    uuid: UUID
+    uuidhexupper: HEX-notatie (hoofdletters)
+    uuidhexlower: HEX-notatie (kleine letters)
+    uuidversion: RFC-versie
+    input:
+      label: Jouw inbreng
+      placeholder: Uw UUID met/zonder koppelteken
