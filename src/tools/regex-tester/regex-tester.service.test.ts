@@ -6,19 +6,101 @@ const regexesData = [
     regex: '',
     text: '',
     flags: '',
-    result: [],
+    result: [
+      {
+        captures: [],
+        groups: [],
+        index: 0,
+        value: '',
+      },
+    ],
   },
   {
     regex: '.*',
     text: '',
     flags: '',
-    result: [],
+    result: [
+      {
+        captures: [],
+        groups: [],
+        index: 0,
+        value: '',
+      },
+    ],
   },
   {
     regex: '',
     text: 'aaa',
     flags: '',
+    result: [
+      {
+        captures: [],
+        groups: [],
+        index: 0,
+        value: '',
+      },
+    ],
+  },
+  {
+    regex: 'a',
+    text: 'bbb',
+    flags: '',
     result: [],
+  },
+  {
+    regex: 'a*',
+    text: 'baaa',
+    flags: 'g',
+    result: [
+      {
+        captures: [],
+        groups: [],
+        index: 0,
+        value: '',
+      },
+      {
+        captures: [],
+        groups: [],
+        index: 1,
+        value: 'aaa',
+      },
+      {
+        captures: [],
+        groups: [],
+        index: 4,
+        value: '',
+      },
+    ],
+  },
+  {
+    regex: 'a*',
+    text: 'bbb',
+    flags: 'g',
+    result: [
+      { captures: [], groups: [], index: 0, value: '' },
+      { captures: [], groups: [], index: 1, value: '' },
+      { captures: [], groups: [], index: 2, value: '' },
+      { captures: [], groups: [], index: 3, value: '' },
+    ],
+  },
+  {
+    regex: '(?=a)',
+    text: 'aba',
+    flags: 'g',
+    result: [
+      { captures: [], groups: [], index: 0, value: '' },
+      { captures: [], groups: [], index: 2, value: '' },
+    ],
+  },
+  {
+    regex: '',
+    text: '😀a',
+    flags: 'gu',
+    result: [
+      { captures: [], groups: [], index: 0, value: '' },
+      { captures: [], groups: [], index: 2, value: '' },
+      { captures: [], groups: [], index: 3, value: '' },
+    ],
   },
   {
     regex: 'a',

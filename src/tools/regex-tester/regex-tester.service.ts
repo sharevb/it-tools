@@ -14,19 +14,28 @@ interface GroupCapture {
   end: number;
 }
 
-export function matchRegex(regex: string, text: string, flags: string) {
-  // if (regex === '' || text === '') {
-  //   return [];
-  // }
+function advanceStringIndex(text: string, index: number, unicode: boolean) {
+  if (!unicode || index + 1 >= text.length) {
+    return index + 1;
+  }
 
-  let lastIndex = -1;
+  const firstCodeUnit = text.charCodeAt(index);
+  const secondCodeUnit = text.charCodeAt(index + 1);
+  return firstCodeUnit >= 0xd800 && firstCodeUnit <= 0xdbff && secondCodeUnit >= 0xdc00 && secondCodeUnit <= 0xdfff
+    ? index + 2
+    : index + 1;
+}
+
+export function matchRegex(
+  regex: string,
+  text: string,
+  flags: string,
+  keepEmptyMatches: boolean = true,
+): Array<{ index: number; value: string; captures: Array<GroupCapture>; groups: Array<GroupCapture> }> {
   const re = new RegExp(regex, flags);
   const results = [];
   let match = re.exec(text) as RegExpExecArrayWithIndices;
   while (match !== null) {
-    if (re.lastIndex === lastIndex || match[0] === '') {
-      break;
-    }
     const indices = match.indices;
     const captures: Array<GroupCapture> = [];
     Object.entries(match).forEach(([captureName, captureValue]) => {
@@ -56,8 +65,14 @@ export function matchRegex(regex: string, text: string, flags: string) {
       captures,
       groups,
     });
-    lastIndex = re.lastIndex;
+
+    if (!re.global) {
+      break;
+    }
+    if (match[0] === '') {
+      re.lastIndex = advanceStringIndex(text, re.lastIndex, flags.includes('u') || flags.includes('v'));
+    }
     match = re.exec(text) as RegExpExecArrayWithIndices;
   }
-  return results;
+  return results.filter((m) => keepEmptyMatches || m.value !== '');
 }

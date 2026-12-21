@@ -14,6 +14,11 @@ const multiline = useQueryParamOrStorage({ storageName: 'regex-tester:m', name: 
 const dotAll = useQueryParamOrStorage({ storageName: 'regex-tester:da', name: 'dotall', defaultValue: true });
 const unicode = useQueryParamOrStorage({ storageName: 'regex-tester:u', name: 'uni', defaultValue: true });
 const unicodeSets = useQueryParamOrStorage({ storageName: 'regex-tester:us', name: 'unisets', defaultValue: false });
+const keepEmptyMatches = useQueryParamOrStorage({
+  storageName: 'regex-tester:kem',
+  name: 'keep-empty-matches',
+  defaultValue: false,
+});
 const visualizerSVG = ref<ShadowRootExpose>();
 const { t } = useI18n();
 
@@ -51,7 +56,7 @@ const results = computed(() => {
   }
 
   try {
-    return matchRegex(regex.value, text.value, flags);
+    return matchRegex(regex.value, text.value, flags, keepEmptyMatches.value);
   } catch (_) {
     return [];
   }
@@ -142,6 +147,9 @@ tryOnBeforeUnmount(() => {
             >{{ t('tools.regex-tester.texts.tag-unicode-sets') }}<code>{{ t('tools.regex-tester.texts.tag-v') }}</code
             >{{ t('tools.regex-tester.texts.tag-') }}</span
           >
+        </n-checkbox>
+        <n-checkbox v-model:checked="keepEmptyMatches">
+          {{ t('tools.regex-tester.texts.tag-keep-empty-matches') }}
         </n-checkbox>
       </n-space>
 
