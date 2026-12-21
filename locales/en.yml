@@ -4063,6 +4063,7 @@ tools:
     input-placeholder: Paste your XML content here...
     output: Converted JSON
     error: Provided XML is not valid.
+    label-auto-repair: Auto repair?
   email-normalizer:
     title: Email normalizer
     description: >-
