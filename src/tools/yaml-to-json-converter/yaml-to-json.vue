@@ -20,7 +20,7 @@ function transformer(value: string) {
         obj = nestifyObject(obj);
       }
     }
-    return obj ? JSON.stringify(obj, null, 3) : '';
+    return obj !== undefined ? JSON.stringify(obj, null, 3) : '';
   }, '');
 }
 
