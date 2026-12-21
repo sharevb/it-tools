@@ -11,7 +11,7 @@ function formatXml(rawXml: string, options?: XMLFormatterOptions): string {
   return withDefaultOnError(() => xmlFormat(cleanRawXml(rawXml), options) ?? '', '');
 }
 
-function isValidXML(rawXml: string): boolean {
+function isValidXML(rawXml: string, options?: XMLFormatterOptions): boolean {
   const cleanedRawXml = cleanRawXml(rawXml);
 
   if (cleanedRawXml === '') {
@@ -19,7 +19,7 @@ function isValidXML(rawXml: string): boolean {
   }
 
   try {
-    xmlFormat(cleanedRawXml);
+    xmlFormat(cleanedRawXml, options);
     return true;
   } catch (e) {
     return false;

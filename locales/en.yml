@@ -883,6 +883,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Formatted XML from your XML
       tag-foo: foo
       tag-bar: bar
+      label-auto-repair: Auto repair?
   temperature-converter:
     title: Temperature converter
     description: >-

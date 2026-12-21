@@ -11,6 +11,7 @@ const props = withDefaults(
   defineProps<{
     transformer?: (v: string) => string;
     inputValidationRules?: UseValidationRule<string>[];
+    inputValidationWatch?: Ref<unknown>[];
     inputLabel?: string;
     inputPlaceholder?: string;
     inputDefault?: string;
@@ -26,6 +27,7 @@ const props = withDefaults(
   {
     transformer: _.identity,
     inputValidationRules: () => [],
+    inputValidationWatch: () => [],
     inputLabel: t('formatTransformer.input'),
     inputDefault: '',
     inputPlaceholder: t('formatTransformer.input-placeholder'),
@@ -185,6 +187,7 @@ const { download } = useDownloadFileFromBase64({
     multiline
     test-id="input"
     :validation-rules="inputValidationRules"
+    :validation-watch="inputValidationWatch"
     monospace
     mb-1
   >
