@@ -49,7 +49,7 @@ const inputCleaned = computed(() => {
   if (!cleaningRegexValidation.isValid) {
     return input.value.split('\n');
   }
-  return input.value.replace(new RegExp(cleaningRegex.value, 'g'), '').split('\n');
+  return input.value.replace(new RegExp(cleaningRegex.value, 'gu'), '').split('\n');
 });
 
 const formats = computed(() => [
