@@ -935,6 +935,7 @@ tools:
       input-label-your-yaml: Your YAML
       input-placeholder-paste-your-yaml-here: Paste your YAML here...
       output-label-toml-from-your-yaml: TOML from your YAML
+      message-provided-yaml-is-not-valid: Provided YAML is not valid.
   json-diff:
     title: JSON diff
     description: Compare two JSON objects and get the differences between them.

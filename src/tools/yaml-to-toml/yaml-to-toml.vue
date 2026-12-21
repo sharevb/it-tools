@@ -7,15 +7,27 @@ import type { UseValidationRule } from '@/composable/validation';
 
 const { t } = useI18n();
 
-const convertYamlToToml = (value: string) => [stringifyToml(parseYaml(value))].flat().join('\n').trim();
+const convertYamlToToml = (value: string) => {
+  const obj = parseYaml(value);
+  try {
+    return [stringifyToml(obj)].flat().join('\n').trim();
+  } catch (error) {
+    return '';
+  }
+};
 
 const transformer = (value: string) =>
-  value.trim() === '' ? '' : withDefaultOnError(() => convertYamlToToml(value), '');
+  value.trim() === ''
+    ? ''
+    : withDefaultOnError(() => {
+        const result = convertYamlToToml(value);
+        return result !== undefined ? result : '';
+      }, '');
 
 const rules: UseValidationRule<string>[] = [
   {
-    validator: (v: string) => v === '' || parseYaml(v),
-    message: t('tools.yaml-to-toml.texts.message-provided-json-is-not-valid'),
+    validator: (v: string) => v === '' || parseYaml(v) !== undefined,
+    message: t('tools.yaml-to-toml.texts.message-provided-yaml-is-not-valid'),
   },
 ];
 </script>
