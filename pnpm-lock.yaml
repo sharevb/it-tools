@@ -808,7 +808,7 @@ importers:
         version: 1.0.7
       javascript-obfuscator:
         specifier: ^5.12.1
-        version: 5.12.1
+        version: 5.12.2
       javastack.js:
         specifier: ^1.0.3
         version: 1.0.3
@@ -5833,10 +5833,6 @@ packages:
   brace-expansion@2.1.1:
     resolution: {integrity: sha512-WR1cURNjuvBLMZBMbqM0UoE+WAfdUcEV1ccD8PVBVOI+Z3ND4+SZbN8RsfT2bMuG1qwz5RFvPukSZm5fF2D5eA==}
 
-  brace-expansion@5.0.7:
-    resolution: {integrity: sha512-7oFy703dxfY3/NLxC1fh2SUCQ0H9rmAY+5EpDVfXjUTTs+HEwR2nYaqLv+GWcTsumwxPfiz6CzCNkwXwBUwqCA==}
-    engines: {node: 18 || 20 || >=22}
-
   brace-expansion@5.1.6:
     resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
@@ -8266,8 +8262,8 @@ packages:
   javascript-natural-sort@0.7.1:
     resolution: {integrity: sha512-nO6jcEfZWQXDhOiBtG2KvKyEptz7RVbpGP4vTD2hLBdmNQSsCiicO2Ioinv6UI4y9ukqnBpy+XZ9H6uLNgJTlw==}
 
-  javascript-obfuscator@5.12.1:
-    resolution: {integrity: sha512-6vYT7C5r9Gjy7HSDrxwzWH8zWUwoSWeTyPtslwoHUuI1cekmdXfcoV1Wei1d+7HNdjsDjYgZASOYUwUUmwsx5Q==}
+  javascript-obfuscator@5.12.2:
+    resolution: {integrity: sha512-jS/iiy25Ue7+q6H1wVmoGBZJWti5WDZEUbSgCrJ4RQGL4Kf6A8U7FmhXHTcSAiUggFr6vW+b7Hoxt7RfkTG6Ow==}
     engines: {node: '>=20.0.0'}
     hasBin: true
 
@@ -8560,9 +8556,6 @@ packages:
 
   libphonenumber-js@1.13.19:
     resolution: {integrity: sha512-8M4x3urCocM+QsOy5jX4GQkWFBMCBQEw9GUO8ydnWmeiZhRV9cRLFAnDR/dkwEnlJWNGfe8sBL2/xaAiOf4yNw==}
-
-  libphonenumber-js@1.13.8:
-    resolution: {integrity: sha512-80xal1m93rADejw2pMp2MSzFhHCPLEspjHxnH2UtqI+DgAmElsbmLMiqk9niwH9NWAfjsRtaJI+qBrOEmRx9nQ==}
 
   libqp@2.1.1:
     resolution: {integrity: sha512-0Wd+GPz1O134cP62YU2GTOPNA7Qgl09XwCqM5zpBv87ERCXdfDtyKXvV7c9U22yWJh44QZqBocFnXN11K96qow==}
@@ -15921,7 +15914,7 @@ snapshots:
       '@vue/shared': 3.5.39
       entities: 7.0.1
       estree-walker: 2.0.2
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
 
   '@vue/compiler-dom@3.5.39':
     dependencies:
@@ -16549,10 +16542,6 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
 
-  brace-expansion@5.0.7:
-    dependencies:
-      balanced-match: 4.0.4
-
   brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
@@ -16814,7 +16803,7 @@ snapshots:
   class-validator@0.14.3:
     dependencies:
       '@types/validator': 13.15.10
-      libphonenumber-js: 1.13.8
+      libphonenumber-js: 1.13.19
       validator: 13.15.35
 
   cli-cursor@3.1.0:
@@ -17137,7 +17126,7 @@ snapshots:
   css-tree@2.2.1:
     dependencies:
       mdn-data: 2.0.28
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
 
   css-tree@2.3.1:
     dependencies:
@@ -19216,7 +19205,7 @@ snapshots:
 
   javascript-natural-sort@0.7.1: {}
 
-  javascript-obfuscator@5.12.1:
+  javascript-obfuscator@5.12.2:
     dependencies:
       '@javascript-obfuscator/escodegen': 2.4.2
       '@javascript-obfuscator/estraverse': 5.4.0
@@ -19559,8 +19548,6 @@ snapshots:
       libqp: 2.1.1
 
   libphonenumber-js@1.13.19: {}
-
-  libphonenumber-js@1.13.8: {}
 
   libqp@2.1.1: {}
 
@@ -20045,7 +20032,7 @@ snapshots:
 
   minimatch@10.2.5:
     dependencies:
-      brace-expansion: 5.0.7
+      brace-expansion: 5.1.6
 
   minimatch@11.0.4:
     dependencies:
