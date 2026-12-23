@@ -10581,6 +10581,33 @@ tools:
       label-input-key: Input Key
       placeholder-paste-ssh-key-here: Paste SSH key here...
       title-output-key: Output Key
+  nano-address:
+    title: Nano (XNO) address and unit converter
+    description: >-
+      Validate a Nano (XNO) account address and decode it to its public key,
+      encode a public key as an address, and convert between raw and XNO.
+      Works offline; nothing is sent anywhere.
+    texts:
+      title-decode: Decode and validate an address
+      label-address: Nano address
+      label-valid: Valid
+      'yes': 'Yes'
+      label-public-key: Public key (hex)
+      label-checksum: Checksum (hex)
+      label-prefix: Prefix
+      label-normalized-address: Address (nano_ prefix)
+      title-encode: Public key to address
+      label-public-key-hex: Public key (64 hex characters)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: raw / XNO converter
+      label-raw: Amount in raw
+      label-xno: Amount in XNO
+      hint-units: 1 XNO = 10^30 raw, the smallest unit of the protocol. Conversions are exact.
+      error-invalid-format: Not a Nano address (expected nano_ or xrb_ followed by 60 characters of the Nano alphabet)
+      error-invalid-checksum: Invalid checksum - the address has a typo
+      error-invalid-public-key: A public key is 32 bytes, written as 64 hex characters
+      error-invalid-raw: raw must be a non-negative integer
+      error-invalid-xno: XNO amount must be a non-negative number with at most 30 decimals
   matter-qr-code-decoder:
     title: Matter QR code decoder
     description: >-
