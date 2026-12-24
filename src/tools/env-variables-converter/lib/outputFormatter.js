@@ -1,6 +1,7 @@
 import YAML from 'yaml';
 import { set } from 'es-toolkit/compat';
 import { Formats } from './formats';
+import splitPair from './splitPair';
 
 function outputFormatter(outputType, properties) {
   if (outputType === Formats.SIMPLE) {
@@ -20,8 +21,7 @@ function outputFormatter(outputType, properties) {
 
 // see https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-external-config-relaxed-binding-from-environment-variables
 function getName(property) {
-  return property
-    .split('=')[0]
+  return splitPair(property)[0]
     .toUpperCase()
     .replaceAll('-', '')
     .replaceAll('].', '_') // don't do double underscore after list element
@@ -31,7 +31,7 @@ function getName(property) {
 }
 
 function getValue(property) {
-  return property.split('=')[1].replace(/^["'](.+(?=["']$))["']$/, '$1');
+  return splitPair(property)[1].replace(/^["'](.+(?=["']$))["']$/, '$1');
 }
 
 function simpleFormatter(properties) {
@@ -68,7 +68,7 @@ function kubernetesFormatter(properties) {
 function propertiesFormatter(properties) {
   let result = '';
   properties.forEach((property) => {
-    result = result.concat(property.split('=')[0]).concat('=').concat(property.split('=')[1]).concat('\n');
+    result = result.concat(property).concat('\n');
   });
   return result;
 }
@@ -77,7 +77,7 @@ function yamlFormatter(properties) {
   const result = properties
     .filter(Boolean) // removes empty lines
     .reduce((acc, line) => {
-      const pair = line.split('=');
+      const pair = splitPair(line);
       if (pair[1]) {
         if (pair[1] === 'true') {
           pair[1] = true;

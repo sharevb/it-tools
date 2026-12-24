@@ -1,6 +1,7 @@
 import yaml from 'yaml';
 import * as _ from 'es-toolkit/compat';
 import { Formats } from './formats';
+import splitPair from './splitPair';
 
 function setAcc(acc: any, ...args: any[]) {
   const [path, value] = args;
@@ -21,14 +22,11 @@ function inputHandler(type: Formats, text: string) {
       .split('\n') // divides lines
       .filter(Boolean) // removes empty lines
       .reduce((acc: any, line: any) => {
-        if (line.includes('=')) {
-          // https://stackoverflow.com/a/4607799/1098564
-          setAcc(acc, ...line.split(/=(.+)/));
-        } else if (line.includes(': ')) {
-          setAcc(acc, ...line.split(/: (.+)/));
-        } else {
+        const pair = splitPair(line, /=|: /);
+        if (pair.length < 2) {
           throw new Error("Doesn't look like a valid .properties file");
         }
+        setAcc(acc, ...pair);
         return acc;
       }, {});
   } else if (type === Formats.SIMPLE) {
@@ -36,7 +34,7 @@ function inputHandler(type: Formats, text: string) {
       .split('\n') // divides lines
       .filter(Boolean) // removes empty lines
       .reduce((acc: any, line: any) => {
-        setAcc(acc, ...line.split('='));
+        setAcc(acc, ...splitPair(line));
         return acc;
       }, {});
   } else if (type === Formats.TERMINAL) {
@@ -44,7 +42,7 @@ function inputHandler(type: Formats, text: string) {
       .split(' ') // divides lines
       .filter(Boolean) // removes empty lines
       .reduce((acc: any, line: any) => {
-        setAcc(acc, ...line.split('='));
+        setAcc(acc, ...splitPair(line));
         return acc;
       }, {});
   } else if (type === Formats.KUBERNETES) {

@@ -53,4 +53,35 @@ abcDef=value3
       'foo-bar': { baz: ['value1', 'value2'], enabled: 'true' },
     });
   });
+
+  it('keeps the equal signs inside values', () => {
+    const expected = {
+      DB_URL: 'jdbc:mysql://db/app?useSSL=false&useUnicode=true',
+      SECRET: 'c2VjcmV0a2V5MQ==',
+    };
+
+    expect(
+      inputHandler(Formats.SIMPLE, 'DB_URL=jdbc:mysql://db/app?useSSL=false&useUnicode=true\nSECRET=c2VjcmV0a2V5MQ=='),
+    ).toStrictEqual(expected);
+    expect(
+      inputHandler(Formats.TERMINAL, 'DB_URL=jdbc:mysql://db/app?useSSL=false&useUnicode=true SECRET=c2VjcmV0a2V5MQ=='),
+    ).toStrictEqual(expected);
+    expect(
+      inputHandler(
+        Formats.PROPERTIES,
+        'DB_URL=jdbc:mysql://db/app?useSSL=false&useUnicode=true\nSECRET: c2VjcmV0a2V5MQ==',
+      ),
+    ).toStrictEqual(expected);
+  });
+
+  it('keeps empty values', () => {
+    expect(inputHandler(Formats.SIMPLE, 'PASSWORD=\nUSER=root')).toStrictEqual({ PASSWORD: '', USER: 'root' });
+    expect(inputHandler(Formats.PROPERTIES, 'db.password=\ndb.user=root')).toStrictEqual({
+      db: { password: '', user: 'root' },
+    });
+  });
+
+  it('rejects properties lines without a separator', () => {
+    expect(() => inputHandler(Formats.PROPERTIES, 'foo')).toThrow("Doesn't look like a valid .properties file");
+  });
 });
