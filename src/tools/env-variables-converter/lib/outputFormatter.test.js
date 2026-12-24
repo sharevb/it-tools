@@ -39,4 +39,31 @@ abcDef=value3`.split('\n');
 `,
     );
   });
+
+  it('keeps the equal signs inside values', () => {
+    const input = ['db.url=jdbc:mysql://db/app?useSSL=false&useUnicode=true', 'secret=c2VjcmV0a2V5MQ=='];
+
+    expect(outputFormatter(Formats.SIMPLE, input)).toStrictEqual(
+      'DB_URL=jdbc:mysql://db/app?useSSL=false&useUnicode=true\nSECRET=c2VjcmV0a2V5MQ==\n',
+    );
+    expect(outputFormatter(Formats.TERMINAL, input)).toStrictEqual(
+      'DB_URL=jdbc:mysql://db/app?useSSL=false&useUnicode=true SECRET=c2VjcmV0a2V5MQ== ',
+    );
+    expect(outputFormatter(Formats.KUBERNETES, input)).toStrictEqual(
+      `- name: DB_URL
+  value: 'jdbc:mysql://db/app?useSSL=false&useUnicode=true'
+- name: SECRET
+  value: 'c2VjcmV0a2V5MQ=='
+`,
+    );
+    expect(outputFormatter(Formats.PROPERTIES, input)).toStrictEqual(
+      'db.url=jdbc:mysql://db/app?useSSL=false&useUnicode=true\nsecret=c2VjcmV0a2V5MQ==\n',
+    );
+    expect(outputFormatter(Formats.YAML, input)).toStrictEqual(
+      `db:
+  url: jdbc:mysql://db/app?useSSL=false&useUnicode=true
+secret: c2VjcmV0a2V5MQ==
+`,
+    );
+  });
 });
