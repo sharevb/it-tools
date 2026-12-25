@@ -286,7 +286,8 @@ tools:
     title: JSON إلى CSV
     description: تحويل من تنسيق JSON إلى CSV مع الكشف التلقائي للرؤوس.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-raw-json: ملف JSON الخام الخاص بك
       input-placeholder-paste-your-raw-json-here: قم بلصق ملف JSON الخام الخاص بك هنا...
       output-label-csv-version-of-your-json: إصدار CSV من JSON الخاص بك
@@ -914,7 +915,8 @@ tools:
     title: محول JSON إلى YAML
     description: تحويل JSON إلى YAML ببساطة عبر الإنترنت باستخدام أداة التحويل هذه.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
       output-label-yaml-from-your-json: YAML من JSON الخاص بك
@@ -923,7 +925,8 @@ tools:
     description: تحويل JSON إلى كائن JavaScript ببساطة عبر الإنترنت باستخدام أداة
       التحويل هذه.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       label-indent-size: "حجم المسافة البادئة :"
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
@@ -1164,6 +1167,7 @@ tools:
     description: تجميل سلسلة نصية بتنسيق XML إلى هيئة سهلة القراءة من قبل البشر.
     texts:
       message-provided-xml-is-not-valid: تم توفير XML غير صالح.
+      label-auto-repair: إصلاح تلقائي؟
       label-collapse-content: "انهيار المحتوى:"
       label-indent-size: "حجم المسافة البادئة:"
       input-label-your-xml: XML الخاص بك
@@ -1242,7 +1246,8 @@ tools:
     title: YAML إلى TOML
     description: تحليل YAML وتحويله إلى TOML.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-yaml: ملف YAML الخاص بك
       input-placeholder-paste-your-yaml-here: قم بلصق YAML الخاص بك هنا...
       output-label-toml-from-your-yaml: TOML من YAML الخاص بك
@@ -1477,7 +1482,8 @@ tools:
     title: JSON إلى TOML
     description: تحليل JSON وتحويله إلى TOML.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
       output-label-toml-from-your-json: TOML من JSON الخاص بك
@@ -1485,7 +1491,8 @@ tools:
     title: JSON إلى TS
     description: تحويل من تنسيق JSON إلى نوع بيانات TS.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
       output-label-ts-from-your-json: TS من JSON الخاص بك
@@ -1519,7 +1526,8 @@ tools:
     title: أداة ترتيب JSON
     description: ترتيب JSON حسب القيم أو المفاتيح .
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       label-key-name: "اسم المفتاح:"
       label-key-value: القيمة الرئيسية
       label-key-name-descending: اسم المفتاح (تنازلي)
@@ -1532,7 +1540,8 @@ tools:
     title: مصغر JSON
     description: تصغير وضغط بيانات JSON من خلال إزالة المسافات البيضاء غير الضرورية.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-raw-json: ملف JSON الخام الخاص بك
       input-placeholder-paste-your-raw-json-here: قم بلصق ملف JSON الخام الخاص بك هنا...
       output-label-minified-version-of-your-json: نسخة مصغرة من JSON الخاص بك
@@ -1836,7 +1845,8 @@ tools:
     title: JSON إلى object
     description: تحليل JSON وتحويله إلى كائن.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
       output-label-object-from-your-json: كائن من JSON الخاص بك
@@ -3154,7 +3164,8 @@ tools:
     texts:
       label-jq: جك
       label-jsonpath: مسار JSON
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-input: مدخل
       label-jq-or-jsonpath: jq أو JSONPath
       placeholder-put-your-jq-or-jsonpath-here: ضع jq أو JSONPath هنا...
@@ -3231,7 +3242,8 @@ tools:
     title: محلل حجم JSON
     description: قياس الأوزان النسبية لعقد JSON
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-input: مدخل
       label-json: JSON
       placeholder-put-your-json-data-here: ضع بيانات JSON الخاصة بك هنا...
@@ -3244,7 +3256,8 @@ tools:
     title: JSON إلى C#
     description: تحويل بيانات JSON إلى تعريف نوع C#
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-c: JSON إلى C#
       placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
       label-json-to-c: JSON إلى C#
@@ -3264,7 +3277,8 @@ tools:
     title: JSON إلى Go
     description: تحويل JSON إلى هيكل Go
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-go: JSON إلى Go
       placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
       label-json-to-go: JSON إلى Go
@@ -3280,7 +3294,8 @@ tools:
     title: JSON إلى كيان Java
     description: تحويل JSON إلى كيانات Java
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-java-entity: كيان JSON إلى Java
       placeholder-custom-class-name: اسم الفصل المخصص
       label-classname: اسم الفصل
@@ -3291,7 +3306,8 @@ tools:
     title: Json إلى PHP-Array
     description: تحويل JSON إلى مصفوفة PHP
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
       output-label-php-array-version: إصدار PHP Array
@@ -3306,7 +3322,8 @@ tools:
       label-mongoose-schema: مخطط النمس
       label-google-bigquery-schema: مخطط Google BigQuery
       label-clickhouse-table-schema: مخطط جدول ClickHouse
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       placeholder-target-schema-format: تنسيق مخطط الهدف
       label-table-name: اسم الجدول
       placeholder-table-name: اسم الجدول
@@ -4457,6 +4474,7 @@ tools:
     description: اختبار تعبير XPath مقابل محتوى XML
     texts:
       message-provided-xml-is-not-valid: تم توفير XML غير صالح.
+      label-auto-repair: إصلاح تلقائي؟
       title-input: مدخل
       label-xpath-expression: تعبير XPath
       placeholder-put-your-xpath-expression-here: ضع تعبير XPath الخاص بك هنا...
@@ -4504,6 +4522,7 @@ tools:
     input-placeholder: قم بلصق محتوى XML الخاص بك هنا...
     output: تم تحويل JSON
     error: تم توفير XML غير صالح.
+    label-auto-repair: إصلاح تلقائي؟
   email-normalizer:
     title: مُعَيِّر البريد الإلكتروني
     description: حَوِّل عناوين البريد الإلكتروني إلى صيغة قياسية لتسهيل المقارنة.
@@ -4737,7 +4756,8 @@ tools:
       label-csv-tab: CSV (علامة التبويب)
       label-markdown: تخفيض السعر
       label-xml: إكس إم إل
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-fake-data-generator: مولد البيانات المزيفة
       label-json-template: "قالب JSON:"
       placeholder-enter-json-template: أدخل قالب JSON...
@@ -5020,7 +5040,8 @@ tools:
     title: استعلام Json
     description: تشغيل لغة استعلام JSON على محتوى JSON معين
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-input: مدخل
       label-json-query: استعلام JSON
       placeholder-put-your-json-query-string-here: ضع سلسلة استعلام JSON الخاصة بك هنا...
@@ -5032,7 +5053,8 @@ tools:
     title: تحويل Json إلى كود PHP
     description: إنشاء فئات PHP من JSON
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-php: JSON إلى PHP
       placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
       label-your-json-object: "كائن JSON الخاص بك:"
@@ -5047,7 +5069,8 @@ tools:
     title: Json إلى Protobuf
     description: إنشاء إعلان Protobuf من كائنات JSON
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       label-root-name: "اسم الجذر:"
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
@@ -5056,7 +5079,8 @@ tools:
     title: Json إلى Python
     description: تحويل JSON إلى فئات Python
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-python: JSON إلى بايثون
       placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
       label-json-object: "كائن JSON:"
@@ -5072,7 +5096,8 @@ tools:
     title: Json إلى SQL DDL
     description: إنشاء جدول من JSON إلى SQL
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       label-table-name: اسم الجدول
       placeholder-table-name: اسم الجدول
       input-label-your-json: ملف JSON الخاص بك
@@ -5082,7 +5107,8 @@ tools:
     title: Json إلى SQL INSERT
     description: تحويل مجموعة JSON إلى INSERT INTO
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-sql-insert: إدراج JSON إلى SQL
       label-table-name: "اسم الجدول:"
       placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
@@ -5092,7 +5118,8 @@ tools:
     title: تحويل Json إلى TypeScript
     description: تحويل JSON إلى كود Typescript
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       title-json-to-typescript: JSON إلى TypeScript
       placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
       label-json-to-typescript: JSON إلى TypeScript
@@ -5792,6 +5819,7 @@ tools:
     texts:
       message-provided-xslt-is-not-valid: بشرط أن XSLT غير صالح.
       message-provided-xml-is-not-valid: تم توفير XML غير صالح.
+      label-auto-repair: إصلاح تلقائي؟
       title-input: مدخل
       label-xlst: إكس إل إس تي
       placeholder-put-your-xslt-here: ضع XSLT الخاص بك هنا...
@@ -6084,6 +6112,7 @@ tools:
       tag-unicode-sets: مجموعات Unicode (
       tag-v: في
       tag-xa0: "&#xa0;"
+      tag-keep-empty-matches: الاحتفاظ بالمطابقات الفارغة
     groups: المجموعات
   email-parser:
     title: محلل البريد الإلكتروني
@@ -7680,7 +7709,8 @@ tools:
     description: تحويل تمثيل TOON إلى كائن JSON لاستخدام LLM
   json-to-toon:
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-placeholder-paste-your-raw-json-here: قم بلصق ملف JSON الخام الخاص بك هنا...
       input-label-your-raw-json: "ملف JSON الخام الخاص بك:"
       output-label-toon-version-of-your-json: "إصدار TOON من JSON الخاص بك:"
@@ -10356,6 +10386,30 @@ tools:
       label-raw-payload: البيانات الخام (سداسي عشري)
       test-vendor: مورد الاختبار
       none: لا أحد
+  nano-address:
+    title: محوّل عنوان Nano (XNO) ووحداته
+    description: التحقق من عنوان حساب Nano (XNO) وفكّه إلى مفتاحه العام، وترميز مفتاح عام كعنوان، والتحويل بين raw وXNO. يعمل دون اتصال؛ لا يُرسل أي شيء إلى أي مكان.
+    texts:
+      title-decode: فكّ عنوان والتحقق منه
+      label-address: عنوان Nano
+      label-valid: صالح
+      'yes': نعم
+      label-normalized-address: العنوان (ببادئة nano_)
+      label-prefix: البادئة
+      label-public-key: المفتاح العام (ست عشري)
+      label-checksum: المجموع الاختباري (ست عشري)
+      title-encode: من المفتاح العام إلى العنوان
+      label-public-key-hex: المفتاح العام (64 حرفًا ست عشريًا)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: محوّل raw / XNO
+      label-raw: المبلغ بـ raw
+      label-xno: المبلغ بـ XNO
+      hint-units: 1 XNO = 10^30 raw، وهي أصغر وحدة في البروتوكول. التحويلات دقيقة تمامًا.
+      error-invalid-format: ليس عنوان Nano (المتوقع nano_ أو xrb_ متبوعًا بـ 60 حرفًا من أبجدية Nano)
+      error-invalid-checksum: مجموع اختباري غير صالح - في العنوان خطأ كتابي
+      error-invalid-public-key: المفتاح العام 32 بايت، يُكتب بـ 64 حرفًا ست عشريًا
+      error-invalid-raw: يجب أن يكون raw عددًا صحيحًا غير سالب
+      error-invalid-xno: يجب أن يكون مبلغ XNO عددًا غير سالب بحد أقصى 30 منزلة عشرية
   look-alike-detector:
     title: كاشف الشبيه
     description: يكتشف الأحرف المتشابهة في نصوص Unicode أو عناوين URL، مما يساعد في
@@ -10432,8 +10486,8 @@ tools:
       script: نص
       similar-to: على غرار
       invisible: خفي
-      yes: نعم
-      no: لا
+      'yes': نعم
+      'no': لا
 spanCopyable:
   copy: نسخ إلى الحافظة
   copied: تم النسخ!
