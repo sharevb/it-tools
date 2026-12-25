@@ -1243,7 +1243,8 @@ tools:
     title: YAML إلى TOML
     description: تحليل YAML وتحويله إلى TOML.
     texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
+      message-provided-json-is-not-valid: ملف JSON المقدَّم غير صالح.
+      message-provided-yaml-is-not-valid: ملف YAML المقدَّم غير صالح.
       input-label-your-yaml: ملف YAML الخاص بك
       input-placeholder-paste-your-yaml-here: قم بلصق YAML الخاص بك هنا...
       output-label-toml-from-your-yaml: TOML من YAML الخاص بك
