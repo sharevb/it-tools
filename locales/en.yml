@@ -163,6 +163,38 @@ tools:
       label-png: PNG
       label-jpeg: JPEG
       label-webp: WebP
+  landscape-portrait:
+    title: Landscape ↔ Portrait
+    description: Convert a photo to the opposite orientation and fill the new space with blur, colors or stretched edges.
+    texts:
+      drag-drop: Drag and drop your photo here, or click to browse
+      change-image: Change photo
+      size: Size
+      size-swap: Swap sides
+      size-post: Post ({width} × {height})
+      size-wide: Story / wide ({width} × {height})
+      size-custom: Custom
+      width: Width (px)
+      height: Height (px)
+      already-square: This photo is already square — there's no opposite orientation to swap to
+      fill: Fill new space with
+      fill-blur: Blurred photo
+      fill-color: Solid colors
+      fill-stretch: Stretched edges
+      fill-crop: Nothing (crop to fill)
+      blur-radius: Blur radius
+      top-color: Top color
+      bottom-color: Bottom color
+      left-color: Left color
+      right-color: Right color
+      stretch-depth: Stretch depth
+      photo-position: Photo position
+      part-to-keep: Part to keep
+      format: Format
+      quality: Quality
+      download: Download
+      error-open: This file could not be opened. Try a JPEG, PNG or WebP image.
+      error-export: The photo could not be created. Try a smaller size.
   chronometer:
     title: Chronometer
     description: >-
