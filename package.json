@@ -469,7 +469,7 @@
     "less": "^4.6.7",
     "oxfmt": "^0.57.0",
     "oxlint": "^1.72.0",
-    "oxlint-tsgolint": "^7.0.2001",
+    "oxlint-tsgolint": "^7.1.2000",
     "rollup-plugin-visualizer": "^7.0.1",
     "semver": "^7.8.5",
     "typescript": "~6.0.3",
