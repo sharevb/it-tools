@@ -1,3 +1,7 @@
+Want to support this fork of IT Tools: [Buy me a coffee](https://www.buymeacoffee.com/sharevb)
+
+NB: https://sharevb-it-tools.vercel.app/ will be closed soon in favor to https://it-tools.outils-libre.org/ as Vercel free hosting is not sufficient.
+
 ## BREAKING CHANGE for Container Image
 
 Since the _base image_ is now `nginx-unpriviledged` the container will now listen to port **8080** and not 80. So you need to update your port mapping, i.e. from `8080:80` to `8080:8080`.
@@ -27,8 +31,6 @@ than on the JavaScript heap.
 
 Especially for UI improvements and translation. And for anything else.
 
-Want to support this fork of IT Tools: [Buy me a coffee](https://www.buymeacoffee.com/sharevb)
-
 ## HTTPS is recommended
 
 Some tools like PGP encryption rely on WebCrypto API that is only available in HTTPS/SSL. Also, if you want to use PWA, HTTPS is required.
@@ -43,7 +45,7 @@ Some docs about DNS Challenge:
 
 Related doc for CyberPanel: https://community.cyberpanel.net/t/reverse-proxy-traffic-to-docker-container-on-cyberpanel/30644
 
-### Check out these change here: <https://sharevb-it-tools.vercel.app/> or <https://sharevb.github.io/it-tools/>
+### Check out these change here: <https://it-tools.outils-libre.org/> or <https://sharevb.github.io/it-tools/>
 
 You can use my image in your docker-compose/quadlet file if you want an up-to-date version of it-tools (with my PR and some of others) until the main branch has been updated.
 
