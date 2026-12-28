@@ -90,6 +90,13 @@ INSERT INTO users (id, name, age) VALUES (2, 'Bob', 30);`);
 `);
   });
 
+  it.each(['csv', 'tsv', 'csv_semicolon', 'markdown'] as const)(
+    'should return empty string for empty data in %s',
+    (format) => {
+      expect(objectArrayToData([], format)).toBe('');
+    },
+  );
+
   it('should return empty string for unknown format', () => {
     const result = objectArrayToData(sampleData, 'unknown' as ExportFormat, { tableName });
     expect(result).toBe('');

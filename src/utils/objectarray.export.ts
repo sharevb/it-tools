@@ -27,6 +27,9 @@ export function objectArrayToData(
   } = {},
 ) {
   const dataPrepared = options.nestify ? data.map((obj) => nestifyObject(obj)) : data;
+  if (dataPrepared.length === 0 && ['csv', 'tsv', 'csv_semicolon', 'markdown'].includes(format)) {
+    return '';
+  }
   switch (format) {
     case 'json':
       return JSON.stringify(dataPrepared, null, 2);
