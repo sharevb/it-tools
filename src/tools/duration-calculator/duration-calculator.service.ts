@@ -81,7 +81,7 @@ function convertDurationMS(s: string): number | null {
     addPart(h, 'h');
     addPart(m, 'm');
     addPart(s, 's');
-    addPart(ms?.padEnd(3, '0'), 'ms');
+    addPart(ms?.slice(0, 3).padEnd(3, '0'), 'ms');
     return timeArr.join(' ');
   });
   if (!hoursHandled) {
@@ -120,8 +120,9 @@ function prepareDurationResult(durationMS: number): ConvertedDuration {
 
 function hhmmss(milliseconds: number, days: boolean) {
   const padNumber = (n: number) => n.toString().padStart(2, '0');
-  const ms = milliseconds % 1000;
-  const seconds = milliseconds / 1000;
+  const absMilliseconds = Math.round(Math.abs(milliseconds));
+  const ms = absMilliseconds % 1000;
+  const seconds = absMilliseconds / 1000;
   let h = Math.floor(seconds / 3600);
   const m = Math.floor((seconds % 3600) / 60);
   const s = Math.floor((seconds % 3600) % 60);
@@ -131,6 +132,7 @@ function hhmmss(milliseconds: number, days: boolean) {
     h = h % 24;
   }
   const formatted_d = d > 0 ? `${d}d ` : '';
-  const formatted_ms = ms > 0 ? `.${ms}` : '';
-  return `${formatted_d}${padNumber(h)}:${padNumber(m)}:${padNumber(s)}${formatted_ms}`;
+  const formatted_ms = ms > 0 ? `.${ms.toString().padStart(3, '0')}` : '';
+  const formatted_sign = milliseconds < 0 && absMilliseconds > 0 ? '-' : '';
+  return `${formatted_sign}${formatted_d}${padNumber(h)}:${padNumber(m)}:${padNumber(s)}${formatted_ms}`;
 }

@@ -91,8 +91,8 @@ describe('duration-calculator', () => {
           minutes: -62.05,
           prettified: '-1h 2m 3s',
           prettifiedColonNotation: '-1:02:03',
-          prettifiedDaysColon: '-2:-3:-3',
-          prettifiedHoursColon: '-2:-3:-3',
+          prettifiedDaysColon: '-01:02:03',
+          prettifiedHoursColon: '-01:02:03',
           prettifiedVerbose: '-1 hour 2 minutes 3 seconds',
           seconds: -3723,
           weeks: -0.006155753968253968,
@@ -208,6 +208,20 @@ describe('duration-calculator', () => {
           years: 0.0022835806697108067,
         },
       });
+    });
+    it('should pad milliseconds to 3 digits', () => {
+      expect(computeDuration('00:00:01.005').total.prettifiedHoursColon).to.eq('00:00:01.005');
+      expect(computeDuration('1d 50ms').total.prettifiedDaysColon).to.eq('1d 00:00:00.050');
+      expect(computeDuration('1.005s').total.prettifiedHoursColon).to.eq('00:00:01.005');
+    });
+    it('should read timespans with more than 3 fraction digits', () => {
+      expect(computeDuration('00:00:01.1234567').total.milliseconds).to.eq(1123);
+      expect(computeDuration('00:00:01.12').total.milliseconds).to.eq(1120);
+    });
+    it('should put a single sign in front of negative totals', () => {
+      expect(computeDuration('1h\n-1h 30m').total.prettifiedHoursColon).to.eq('-00:30:00');
+      expect(computeDuration('-1.02:03:04.005').total.prettifiedDaysColon).to.eq('-1d 02:03:04.005');
+      expect(computeDuration('-1.02:03:04.005').total.prettifiedHoursColon).to.eq('-26:03:04.005');
     });
     it('should report invalid lines', () => {
       expect(computeDuration('azerr')).to.deep.eq({
