@@ -38,6 +38,30 @@ const customCharacters = useQueryParamOrStorage({
   storageName: 'password-generator:custom',
   defaultValue: '',
 });
+const minLetters = useQueryParamOrStorage({
+  name: 'min-letters',
+  storageName: 'password-generator:min-letters',
+  defaultValue: 0,
+});
+const minNumbers = useQueryParamOrStorage({
+  name: 'min-numbers',
+  storageName: 'password-generator:min-numbers',
+  defaultValue: 0,
+});
+const minSymbols = useQueryParamOrStorage({
+  name: 'min-symbols',
+  storageName: 'password-generator:min-symbols',
+  defaultValue: 0,
+});
+
+const hasLetters = computed(() => withUppercase.value || withLowercase.value);
+// A minimum cannot be satisfied when its character type is disabled, so it is ignored in that case
+const effectiveMinLetters = computed(() => (hasLetters.value ? minLetters.value : 0));
+const effectiveMinNumbers = computed(() => (withNumbers.value ? minNumbers.value : 0));
+const effectiveMinSymbols = computed(() => (withSymbols.value ? minSymbols.value : 0));
+const minimumsExceedLength = computed(
+  () => effectiveMinLetters.value + effectiveMinNumbers.value + effectiveMinSymbols.value > length.value,
+);
 
 const [passwords, refreshPasswords] = computedRefreshable(() =>
   Array.from({ length: count.value < 1 ? 1 : count.value }, () =>
@@ -49,6 +73,9 @@ const [passwords, refreshPasswords] = computedRefreshable(() =>
       withSymbols: withSymbols.value,
       excludeSimilar: excludeSimilar.value,
       customCharacters: customCharacters.value,
+      minLetters: effectiveMinLetters.value,
+      minNumbers: effectiveMinNumbers.value,
+      minSymbols: effectiveMinSymbols.value,
     }),
   ).join('\n'),
 );
@@ -82,9 +109,43 @@ const { copy } = useCopy({ source: passwords, text: t('tools.password-generator.
         </n-space>
       </n-form>
 
-      <n-form-item :label="t('tools.password-generator.excludeSimilar')" label-placement="left">
-        <n-switch v-model:value="excludeSimilar" />
-      </n-form-item>
+      <n-form label-placement="left">
+        <n-space justify="center" align="center" :size="24">
+          <n-form-item :label="t('tools.password-generator.excludeSimilar')">
+            <n-switch v-model:value="excludeSimilar" />
+          </n-form-item>
+          <n-form-item :label="t('tools.password-generator.minLetters')">
+            <n-input-number-i18n
+              v-model:value="minLetters"
+              :min="0"
+              :max="length"
+              :disabled="!hasLetters"
+              size="small"
+              class="w-24"
+            />
+          </n-form-item>
+          <n-form-item :label="t('tools.password-generator.minNumbers')">
+            <n-input-number-i18n
+              v-model:value="minNumbers"
+              :min="0"
+              :max="length"
+              :disabled="!withNumbers"
+              size="small"
+              class="w-24"
+            />
+          </n-form-item>
+          <n-form-item :label="t('tools.password-generator.minSymbols')">
+            <n-input-number-i18n
+              v-model:value="minSymbols"
+              :min="0"
+              :max="length"
+              :disabled="!withSymbols"
+              size="small"
+              class="w-24"
+            />
+          </n-form-item>
+        </n-space>
+      </n-form>
 
       <n-form-item :label="t('tools.password-generator.customCharacters')" label-placement="top">
         <c-input-text
@@ -97,6 +158,12 @@ const { copy } = useCopy({ source: passwords, text: t('tools.password-generator.
         <n-slider v-model:value="length" :step="1" :min="4" :max="128" mr-2 />
         <n-input-number-i18n v-model:value="length" :min="4" :max="128" size="small" />
       </n-form-item>
+
+      <div v-if="minimumsExceedLength" mb-3>
+        <n-text type="warning">
+          {{ t('tools.password-generator.minimumsExceedLength') }}
+        </n-text>
+      </div>
 
       <n-form-item :label="t('tools.password-generator.count')" label-placement="left">
         <n-slider v-model:value="count" :step="1" :min="1" :max="50" mr-2 />

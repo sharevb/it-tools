@@ -15,6 +15,9 @@ export function createPassword({
   withSymbols = true,
   excludeSimilar = true,
   customCharacters = '',
+  minLetters = 0,
+  minNumbers = 0,
+  minSymbols = 0,
 }: {
   length?: number;
   withUppercase?: boolean;
@@ -23,29 +26,57 @@ export function createPassword({
   withSymbols?: boolean;
   excludeSimilar?: boolean;
   customCharacters?: string;
+  minLetters?: number;
+  minNumbers?: number;
+  minSymbols?: number;
 }) {
   const excludedCharacters = excludeSimilar ? new Set('Il1O0o') : new Set<string>();
-  const characterSets = [
-    withUppercase ? CHARACTER_SETS.uppercase : '',
-    withLowercase ? CHARACTER_SETS.lowercase : '',
-    withNumbers ? CHARACTER_SETS.numbers : '',
-    withSymbols ? CHARACTER_SETS.symbols : '',
-    customCharacters,
-  ]
-    .map((characters) =>
-      Array.from(new Set(Array.from(characters)))
-        .filter((character) => !excludedCharacters.has(character))
-        .join(''),
-    )
-    .filter(Boolean);
+  const sanitize = (characters: string) =>
+    Array.from(new Set(Array.from(characters)))
+      .filter((character) => !excludedCharacters.has(character))
+      .join('');
+
+  const uppercase = withUppercase ? sanitize(CHARACTER_SETS.uppercase) : '';
+  const lowercase = withLowercase ? sanitize(CHARACTER_SETS.lowercase) : '';
+  const numbers = withNumbers ? sanitize(CHARACTER_SETS.numbers) : '';
+  const symbols = withSymbols ? sanitize(CHARACTER_SETS.symbols) : '';
+  const custom = sanitize(customCharacters);
+
+  const characterSets = [uppercase, lowercase, numbers, symbols, custom].filter(Boolean);
 
   const passwordLength = Math.max(0, Math.floor(length));
-  if (!characterSets.length || passwordLength < characterSets.length) {
+  if (!characterSets.length) {
     return '';
   }
 
   const alphabet = Array.from(new Set(characterSets.join('')));
   const characters = characterSets.map((characters) => randFromArray(Array.from(characters)) as string);
+
+  // Extra characters needed to satisfy the requested minimums, on top of the one character per selected set
+  const minimums: [pool: string, minimum: number][] = [
+    [sanitize(uppercase + lowercase), minLetters],
+    [numbers, minNumbers],
+    [symbols, minSymbols],
+  ];
+
+  for (const [pool, minimum] of minimums) {
+    const poolCharacters = new Set(Array.from(pool));
+    const needed =
+      Math.max(0, Math.floor(Number.isFinite(minimum) ? minimum : 0)) -
+      characters.filter((character) => poolCharacters.has(character)).length;
+
+    if (needed > 0) {
+      if (!pool) {
+        return '';
+      }
+      characters.push(...Array.from({ length: needed }, () => randFromArray(Array.from(pool)) as string));
+    }
+  }
+
+  if (passwordLength < characters.length) {
+    return '';
+  }
+
   characters.push(
     ...Array.from({ length: passwordLength - characters.length }, () => alphabet[randIndex(alphabet.length)]),
   );
