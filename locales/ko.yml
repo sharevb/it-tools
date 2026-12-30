@@ -5150,6 +5150,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: 이 날짜는 이 형식에 유효하지 않습니다.
       placeholder-put-your-date-string-here: 여기에 날짜를 입력하세요...
+      format-jalali: 잘랄리력
       placeholder-invalid-date: 잘못된 날짜입니다.
       button-add-timezone: 시간대 추가
       placeholder-select-timezone: 시간대를 선택하세요...

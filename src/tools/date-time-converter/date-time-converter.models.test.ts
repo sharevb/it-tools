@@ -22,6 +22,10 @@ import {
   lDAPTimestampToDate,
   toJSDate,
   win32FileTimeToUnix,
+  dateToJalali,
+  isJalaliDateString,
+  isPartialJalaliDateString,
+  jalaliToDate,
 } from './date-time-converter.models';
 
 describe('date-time-converter models', () => {
@@ -330,5 +334,88 @@ describe('dateToLDAPTimestamp', () => {
   test('should correctly pad single-digit values', () => {
     const date = new Date(Date.UTC(2024, 4, 9, 4, 5, 6)); // May 9, 2024, 04:05:06 UTC
     expect(dateToLDAPTimestamp(date)).toBe('20240509040506Z');
+  });
+
+  describe('jalali dates', () => {
+    const dates = [
+      { jalali: '1405/10/09', gregorian: [2026, 12, 30] },
+      { jalali: '1403/12/30', gregorian: [2025, 3, 20] }, // Last day of a leap year
+      { jalali: '1404/01/01', gregorian: [2025, 3, 21] },
+      { jalali: '1357/11/22', gregorian: [1979, 2, 11] },
+      { jalali: '1300/01/01', gregorian: [1921, 3, 21] },
+    ];
+
+    for (const {
+      jalali,
+      gregorian: [year, month, day],
+    } of dates) {
+      test(`${jalali} is ${year}-${month}-${day}`, () => {
+        expect(dateToJalali(new Date(year, month - 1, day, 14, 30, 5))).toBe(`${jalali} 14:30:05`);
+        expect(jalaliToDate(jalali)).toEqual(new Date(year, month - 1, day));
+        expect(jalaliToDate(`${jalali} 14:30:05`)).toEqual(new Date(year, month - 1, day, 14, 30, 5));
+      });
+    }
+
+    test('the conversion agrees with the one of the platform, for each day of 30 years', () => {
+      const formatter = new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn', {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+      });
+
+      for (const date = new Date(2005, 0, 1, 12); date.getFullYear() < 2035; date.setDate(date.getDate() + 1)) {
+        const parts = Object.fromEntries(formatter.formatToParts(date).map(({ type, value }) => [type, value]));
+        const jalali = dateToJalali(date);
+
+        expect(jalali).toBe(`${parts.year}/${parts.month}/${parts.day} 12:00:00`);
+        expect(jalaliToDate(jalali)).toEqual(date);
+      }
+    });
+
+    test('the time, the digits and the separator can have several forms', () => {
+      expect(jalaliToDate('1405/10/9 8:05')).toEqual(new Date(2026, 11, 30, 8, 5));
+      expect(jalaliToDate('1405-10-09')).toEqual(new Date(2026, 11, 30));
+      expect(jalaliToDate(' ۱۴۰۵/۱۰/۰۹ ۱۴:۳۰ ')).toEqual(new Date(2026, 11, 30, 14, 30));
+      expect(jalaliToDate('١٤٠٥/١٠/٠٩')).toEqual(new Date(2026, 11, 30));
+    });
+
+    test('the impossible dates are invalid', () => {
+      for (const date of [
+        '1404/12/30',
+        '1405/07/31',
+        '1405/13/01',
+        '1405/00/01',
+        '1405/10/09 24:00',
+        '1405/10-09',
+        '2024/01/15',
+        '1405',
+        'foo',
+        '',
+      ]) {
+        expect(jalaliToDate(date).getTime(), date).toBeNaN();
+      }
+    });
+
+    test('only the unambiguous dates are recognized', () => {
+      expect(isJalaliDateString('1405/10/09')).toBe(true);
+      expect(isJalaliDateString('۱۴۰۵/۱۰/۰۹')).toBe(true);
+      expect(isJalaliDateString('1405/10/09 14:30')).toBe(true);
+
+      expect(isJalaliDateString('1405-10-09')).toBe(false);
+      expect(isJalaliDateString('2024/01/15')).toBe(false);
+      expect(isJalaliDateString('')).toBe(false);
+      expect(isJalaliDateString()).toBe(false);
+    });
+
+    test('a date being typed could be a jalali date', () => {
+      const date = '1405-10-09 14:30:05';
+      for (let length = 1; length <= date.length; length++) {
+        expect(isPartialJalaliDateString(date.slice(0, length)), date.slice(0, length)).toBe(true);
+      }
+
+      for (const other of ['2', '2024-01-15', '14055', '1681333824', '1405-10-09T14:30:05Z', 'Wed']) {
+        expect(isPartialJalaliDateString(other), other).toBe(false);
+      }
+    });
   });
 });
