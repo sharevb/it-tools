@@ -299,11 +299,16 @@ async function copyDataUrl(image: PastedImage) {
 
       <n-divider />
 
-      <c-buttons-select v-model:value="format" :options="formatOptions" label="Format:" label-width="70px" />
+      <c-buttons-select
+        v-model:value="format"
+        :options="formatOptions"
+        :label="$t('tools.paste-image.texts.label-format')"
+        label-width="70px"
+      />
 
       <n-form-item
         v-if="isLossyFormat"
-        label="Quality:"
+        :label="$t('tools.paste-image.texts.label-quality')"
         :show-feedback="false"
         label-width="70px"
         label-placement="left"

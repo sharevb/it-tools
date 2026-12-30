@@ -52,7 +52,7 @@ const { copy } = useCopy({
     />
 
     <div v-if="natoText">
-      <div mb-2>Your text in NATO phonetic alphabet ({{ lang }})</div>
+      <div mb-2>{{ $t('tools.text-to-nato-alphabet.texts.tag-result', { lang }) }}</div>
       <c-card>
         {{ natoText }}
       </c-card>

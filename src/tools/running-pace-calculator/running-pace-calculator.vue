@@ -83,7 +83,7 @@ function calculateStuff() {
 <template>
   <div>
     <NForm label-placement="left" label-width="70px">
-      <NFormItem label="Presets:">
+      <NFormItem :label="$t('tools.running-pace-calculator.texts.label-presets')">
         <n-space>
           <NButton size="small" @click="length = '100m'">100m</NButton>
           <NButton size="small" @click="length = '200m'">200m</NButton>

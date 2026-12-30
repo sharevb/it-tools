@@ -5,19 +5,23 @@ import { useITStorage, useQueryParam } from '@/composable/queryParams';
 
 const { t } = useI18n();
 
-const ip = useQueryParam({ tool: 'ip-geo-loc', name: 'ip', defaultValue: '8.8.8.8' });
+const ip = useQueryParam({
+  tool: 'ip-geo-loc',
+  name: 'ip',
+  defaultValue: '8.8.8.8',
+});
 const errorMessage = ref('');
 
 const fields: Array<{ field: string; name: string }> = [
   { field: 'ip', name: 'IP' },
-  { field: 'hostname', name: 'Host Name' },
-  { field: 'country', name: 'Country Code' },
-  { field: 'region', name: 'Region/state Code' },
-  { field: 'city', name: 'City' },
-  { field: 'postal', name: 'Postal Code' },
-  { field: 'loc', name: 'Latitude/Longitude' },
-  { field: 'timezone', name: 'Timezone' },
-  { field: 'org', name: 'Organization Name' },
+  { field: 'hostname', name: t('tools.ip-geo-location.texts.field-host-name') },
+  { field: 'country', name: t('tools.ip-geo-location.texts.field-country-code') },
+  { field: 'region', name: t('tools.ip-geo-location.texts.field-region-state-code') },
+  { field: 'city', name: t('tools.ip-geo-location.texts.field-city') },
+  { field: 'postal', name: t('tools.ip-geo-location.texts.field-postal-code') },
+  { field: 'loc', name: t('tools.ip-geo-location.texts.field-latitude-longitude') },
+  { field: 'timezone', name: t('tools.ip-geo-location.texts.field-timezone') },
+  { field: 'org', name: t('tools.ip-geo-location.texts.field-organization-name') },
 ];
 
 const geoInfos = ref<CKeyValueListItems>([]);

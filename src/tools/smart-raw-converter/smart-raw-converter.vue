@@ -42,7 +42,8 @@ const smartDecodedValue = computed(() => {
     />
 
     <c-card v-if="smartDecodedValue" :title="t('tools.smart-raw-converter.texts.title-decoded')">
-      <strong>{{ smartDecodedValue.errors }}</strong> in {{ smartDecodedValue.operations }} operations
+      <strong>{{ smartDecodedValue.errors }}</strong>
+      {{ $t('tools.smart-raw-converter.texts.tag-in-operations', { count: smartDecodedValue.operations }) }}
     </c-card>
   </div>
 </template>

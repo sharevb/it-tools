@@ -97,8 +97,13 @@ const currencyToCountriesOutput = computed(() => code(currencyToCountriesInput.v
 
       <ul>
         <li v-for="(currency, ix) in countryToCurrenciesOutput" :key="ix">
-          {{ currency.currency }} [{{ currency.code }}/{{ currency.number }} - {{ currency.digits }}digits] (also in:
-          {{ currency.countries?.join(', ') }})
+          {{ currency.currency }} [{{ currency.code }}/{{ currency.number }} -
+          {{
+            $t('tools.currency-converter.texts.tag-digits-also-in', {
+              digits: currency.digits,
+              countries: currency.countries?.join(', '),
+            })
+          }}
         </li>
       </ul>
     </c-card>
@@ -118,7 +123,7 @@ const currencyToCountriesOutput = computed(() => code(currencyToCountriesInput.v
         {{ currencyToCountriesOutput.currency }} [{{ currencyToCountriesOutput.code }}/{{
           currencyToCountriesOutput.number
         }}
-        - {{ currencyToCountriesOutput.digits }}digits]
+        - {{ $t('tools.currency-converter.texts.tag-digits', { digits: currencyToCountriesOutput.digits }) }}
       </n-p>
 
       <ul v-if="currencyToCountriesOutput">

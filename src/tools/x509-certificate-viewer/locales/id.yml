@@ -14,7 +14,7 @@ tools:
     diagram: Rantai sertifikat
     issuerLink: Nama penerbit cocok
     possibleIssuers: Kemungkinan penerbit dengan nama ini
-    matches: Nama penerbit sesuai dengan subjek {angka}
+    matches: Nama penerbit sesuai dengan subjek {numbers}
     missing: Tidak ada sertifikat dalam bundel ini yang memiliki subjek yang cocok
       dengan penerbit ini. Penerbit mungkin ada di penyimpanan tepercaya
       perangkat Anda.

@@ -156,7 +156,9 @@ function getColorHex(color: string) {
           v-model:value="bandsInput"
           :placeholder="t('tools.resistor-calculator.texts.placeholder-e-g-red-violet-brown-gold')"
         />
-        <n-p mb-2> Valid colors: {{ validColors.join(', ') }} </n-p>
+        <n-p mb-2>
+          {{ $t('tools.resistor-calculator.texts.tag-valid-colors', { colors: validColors.join(', ') }) }}
+        </n-p>
         <n-space justify="center" mb-2>
           <n-button @click="convertBandsToNotation">
             {{ t('tools.resistor-calculator.texts.tag-convert') }}

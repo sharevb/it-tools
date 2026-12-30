@@ -9,45 +9,81 @@ const results = ref<{ dnsbl: string; description: string; listed: boolean; respo
 const showListedOnly = ref(false);
 
 const dnsbls = [
-  { dnsbl: 'zen.spamhaus.org', description: 'Combines Spamhaus SBL, XBL, and PBL for spam and exploits' },
-  { dnsbl: 'bl.spamcop.net', description: 'SpamCop’s dynamic spam reporting list' },
-  { dnsbl: 'b.barracudacentral.org', description: 'Barracuda’s reputation-based spam blacklist' },
-  { dnsbl: 'dnsbl.sorbs.net', description: 'SORBS aggregate list for spam and relays' },
-  { dnsbl: 'psbl.surriel.com', description: 'Passive spam block list based on reports' },
-  { dnsbl: 'dnsbl.dronebl.org', description: 'Botnet and malware source blacklist' },
-  { dnsbl: 'ubl.unsubscore.com', description: 'User-based spam and unsubscribe abuse list' },
-  { dnsbl: 'cbl.abuseat.org', description: 'Open proxies and spam bots (used by Spamhaus)' },
-  { dnsbl: 'dnsbl-1.uceprotect.net', description: 'UCEPROTECT Level 1: direct spam sources' },
-  { dnsbl: 'dnsbl-2.uceprotect.net', description: 'UCEPROTECT Level 2: spammy networks' },
-  { dnsbl: 'dnsbl-3.uceprotect.net', description: 'UCEPROTECT Level 3: entire ISP blocks' },
-  { dnsbl: 'rbl.spamlab.com', description: 'Spamlab’s real-time spam blacklist' },
-  { dnsbl: 'dnsbl.inps.de', description: 'German-based spam DNSBL' },
-  { dnsbl: 'ix.dnsbl.manitu.net', description: 'Manitu’s spam and abuse blacklist' },
-  { dnsbl: 'hostkarma.junkemailfilter.com', description: 'Multi-level DNSBL with whitelist and blacklist entries' },
-  { dnsbl: 'rbl.realtimeblacklist.com', description: 'Real-time blacklist for spam and abuse' },
-  { dnsbl: 'spamrbl.imp.ch', description: 'Swiss-based spam DNSBL' },
-  { dnsbl: 'dnsbl.justspam.org', description: 'JustSpam’s spam and phishing list' },
-  { dnsbl: 'db.wpbl.info', description: 'Weighted Private Blacklist for spam sources' },
-  { dnsbl: 'dnsbl.kempt.net', description: 'Kempt’s spam DNSBL' },
-  { dnsbl: 'rbl.efnetrbl.org', description: 'EFNet’s IRC abuse and spam blacklist' },
-  { dnsbl: 'tor.dnsbl.sectoor.de', description: 'TOR exit node blacklist' },
-  { dnsbl: 'short.rbl.jp', description: 'Japanese short URL spam blacklist' },
-  { dnsbl: 'rbl.megarbl.net', description: 'MegaRBL for spam and malware sources' },
-  { dnsbl: 'rbl.spamrats.com', description: 'RATS spam and dynamic IP blacklists' },
-  { dnsbl: 'rbl.blocklist.de', description: 'Blocklist.de’s abuse-based blacklist' },
-  { dnsbl: 'dnsbl.cyberlogic.net', description: 'Cyberlogic’s spam DNSBL' },
-  { dnsbl: 'spam.dnsbl.sorbs.net', description: 'SORBS spam-specific list' },
-  { dnsbl: 'smtp.dnsbl.sorbs.net', description: 'SORBS SMTP open relay list' },
-  { dnsbl: 'web.dnsbl.sorbs.net', description: 'SORBS web server spam list' },
-  { dnsbl: 'zombie.dnsbl.sorbs.net', description: 'SORBS zombie host list' },
-  { dnsbl: 'http.dnsbl.sorbs.net', description: 'SORBS HTTP spam list' },
-  { dnsbl: 'misc.dnsbl.sorbs.net', description: 'SORBS miscellaneous spam sources' },
-  { dnsbl: 'dnsbl.spfbl.net', description: 'SPFBL’s spam and phishing blacklist' },
-  { dnsbl: 'dnsbl.suomispam.net', description: 'Finnish spam DNSBL' },
-  { dnsbl: 'dnsbl.nordspam.com', description: 'Nordspam’s spam blacklist' },
-  { dnsbl: 'dnsbl.fabel.dk', description: 'Fabelsources spam DNSBL' },
-  { dnsbl: 'dnsbl.abuse.ro', description: 'Romanian abuse DNSBL' },
-  { dnsbl: 'dnsbl.antispam.or.id', description: 'Indonesian anti-spam blacklist' },
+  {
+    dnsbl: 'zen.spamhaus.org',
+    description: t('tools.dnsbl-checker.texts.list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and'),
+  },
+  { dnsbl: 'bl.spamcop.net', description: t('tools.dnsbl-checker.texts.list-spamcops-dynamic-spam-reporting-list') },
+  {
+    dnsbl: 'b.barracudacentral.org',
+    description: t('tools.dnsbl-checker.texts.list-barracudas-reputation-based-spam-blacklist'),
+  },
+  {
+    dnsbl: 'dnsbl.sorbs.net',
+    description: t('tools.dnsbl-checker.texts.list-sorbs-aggregate-list-for-spam-and-relays'),
+  },
+  {
+    dnsbl: 'psbl.surriel.com',
+    description: t('tools.dnsbl-checker.texts.list-passive-spam-block-list-based-on-reports'),
+  },
+  { dnsbl: 'dnsbl.dronebl.org', description: t('tools.dnsbl-checker.texts.list-botnet-and-malware-source-blacklist') },
+  {
+    dnsbl: 'ubl.unsubscore.com',
+    description: t('tools.dnsbl-checker.texts.list-user-based-spam-and-unsubscribe-abuse-list'),
+  },
+  {
+    dnsbl: 'cbl.abuseat.org',
+    description: t('tools.dnsbl-checker.texts.list-open-proxies-and-spam-bots-used-by-spamhaus'),
+  },
+  {
+    dnsbl: 'dnsbl-1.uceprotect.net',
+    description: t('tools.dnsbl-checker.texts.list-uceprotect-level-1-direct-spam-sources'),
+  },
+  {
+    dnsbl: 'dnsbl-2.uceprotect.net',
+    description: t('tools.dnsbl-checker.texts.list-uceprotect-level-2-spammy-networks'),
+  },
+  {
+    dnsbl: 'dnsbl-3.uceprotect.net',
+    description: t('tools.dnsbl-checker.texts.list-uceprotect-level-3-entire-isp-blocks'),
+  },
+  { dnsbl: 'rbl.spamlab.com', description: t('tools.dnsbl-checker.texts.list-spamlabs-real-time-spam-blacklist') },
+  { dnsbl: 'dnsbl.inps.de', description: t('tools.dnsbl-checker.texts.list-german-based-spam-dnsbl') },
+  { dnsbl: 'ix.dnsbl.manitu.net', description: t('tools.dnsbl-checker.texts.list-manitus-spam-and-abuse-blacklist') },
+  {
+    dnsbl: 'hostkarma.junkemailfilter.com',
+    description: t('tools.dnsbl-checker.texts.list-multi-level-dnsbl-with-whitelist-and-blacklist'),
+  },
+  {
+    dnsbl: 'rbl.realtimeblacklist.com',
+    description: t('tools.dnsbl-checker.texts.list-real-time-blacklist-for-spam-and-abuse'),
+  },
+  { dnsbl: 'spamrbl.imp.ch', description: t('tools.dnsbl-checker.texts.list-swiss-based-spam-dnsbl') },
+  { dnsbl: 'dnsbl.justspam.org', description: t('tools.dnsbl-checker.texts.list-justspams-spam-and-phishing-list') },
+  {
+    dnsbl: 'db.wpbl.info',
+    description: t('tools.dnsbl-checker.texts.list-weighted-private-blacklist-for-spam-sources'),
+  },
+  { dnsbl: 'dnsbl.kempt.net', description: t('tools.dnsbl-checker.texts.list-kempts-spam-dnsbl') },
+  { dnsbl: 'rbl.efnetrbl.org', description: t('tools.dnsbl-checker.texts.list-efnets-irc-abuse-and-spam-blacklist') },
+  { dnsbl: 'tor.dnsbl.sectoor.de', description: t('tools.dnsbl-checker.texts.list-tor-exit-node-blacklist') },
+  { dnsbl: 'short.rbl.jp', description: t('tools.dnsbl-checker.texts.list-japanese-short-url-spam-blacklist') },
+  { dnsbl: 'rbl.megarbl.net', description: t('tools.dnsbl-checker.texts.list-megarbl-for-spam-and-malware-sources') },
+  { dnsbl: 'rbl.spamrats.com', description: t('tools.dnsbl-checker.texts.list-rats-spam-and-dynamic-ip-blacklists') },
+  { dnsbl: 'rbl.blocklist.de', description: t('tools.dnsbl-checker.texts.list-blocklist-des-abuse-based-blacklist') },
+  { dnsbl: 'dnsbl.cyberlogic.net', description: t('tools.dnsbl-checker.texts.list-cyberlogics-spam-dnsbl') },
+  { dnsbl: 'spam.dnsbl.sorbs.net', description: t('tools.dnsbl-checker.texts.list-sorbs-spam-specific-list') },
+  { dnsbl: 'smtp.dnsbl.sorbs.net', description: t('tools.dnsbl-checker.texts.list-sorbs-smtp-open-relay-list') },
+  { dnsbl: 'web.dnsbl.sorbs.net', description: t('tools.dnsbl-checker.texts.list-sorbs-web-server-spam-list') },
+  { dnsbl: 'zombie.dnsbl.sorbs.net', description: t('tools.dnsbl-checker.texts.list-sorbs-zombie-host-list') },
+  { dnsbl: 'http.dnsbl.sorbs.net', description: t('tools.dnsbl-checker.texts.list-sorbs-http-spam-list') },
+  { dnsbl: 'misc.dnsbl.sorbs.net', description: t('tools.dnsbl-checker.texts.list-sorbs-miscellaneous-spam-sources') },
+  { dnsbl: 'dnsbl.spfbl.net', description: t('tools.dnsbl-checker.texts.list-spfbls-spam-and-phishing-blacklist') },
+  { dnsbl: 'dnsbl.suomispam.net', description: t('tools.dnsbl-checker.texts.list-finnish-spam-dnsbl') },
+  { dnsbl: 'dnsbl.nordspam.com', description: t('tools.dnsbl-checker.texts.list-nordspams-spam-blacklist') },
+  { dnsbl: 'dnsbl.fabel.dk', description: t('tools.dnsbl-checker.texts.list-fabelsources-spam-dnsbl') },
+  { dnsbl: 'dnsbl.abuse.ro', description: t('tools.dnsbl-checker.texts.list-romanian-abuse-dnsbl') },
+  { dnsbl: 'dnsbl.antispam.or.id', description: t('tools.dnsbl-checker.texts.list-indonesian-anti-spam-blacklist') },
 ];
 
 const columns = [
@@ -101,7 +137,12 @@ async function checkAllDnsbls() {
     const resolved = await resolveDomainToIp(ip);
     if (!resolved) {
       results.value = [
-        { dnsbl: 'Error', description: '', listed: false, response: 'Invalid domain or no A record found' },
+        {
+          dnsbl: t('tools.dnsbl-checker.texts.tag-error'),
+          description: '',
+          listed: false,
+          response: t('tools.dnsbl-checker.texts.message-invalid-domain'),
+        },
       ];
       loading.value = false;
       return;

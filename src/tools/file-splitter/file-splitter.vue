@@ -153,7 +153,7 @@ function downloadAllChunks() {
       </div>
       <div v-if="preview">
         <template v-for="(chunk, index) in chunks" :key="index">
-          <n-divider>Chunk {{ index + 1 }}</n-divider>
+          <n-divider>{{ $t('tools.file-splitter.texts.tag-chunk', { number: index + 1 }) }}</n-divider>
           <textarea-copyable :value="chunk" :language="extension" style="max-height: 10em" multiline word-wrap mb-1 />
           <div flex justify-center>
             <NButton size="small" @click="downloadChunk(index)">

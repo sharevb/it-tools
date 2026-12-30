@@ -47,7 +47,9 @@ const outputConverted = computed(() => {
         <n-tab-pane name="preview" :tab="t('tools.markdown-format-converter.texts.label-preview')">
           <div class="markdown-preview-pane">
             <c-markdown v-if="inputMarkdown" :markdown="inputMarkdown" />
-            <n-text v-else depth="3">Nothing to preview</n-text>
+            <n-text v-else depth="3">{{
+              $t('tools.markdown-format-converter.texts.message-nothing-to-preview')
+            }}</n-text>
           </div>
         </n-tab-pane>
       </n-tabs>
@@ -80,7 +82,9 @@ const outputConverted = computed(() => {
         <n-tab-pane name="preview" :tab="t('tools.markdown-format-converter.texts.label-preview')">
           <div class="markdown-preview-pane">
             <c-markdown v-if="outputConverted" :markdown="outputConverted" />
-            <n-text v-else depth="3">Nothing to preview</n-text>
+            <n-text v-else depth="3">{{
+              $t('tools.markdown-format-converter.texts.message-nothing-to-preview')
+            }}</n-text>
           </div>
         </n-tab-pane>
       </n-tabs>

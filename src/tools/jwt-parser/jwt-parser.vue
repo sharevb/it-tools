@@ -46,11 +46,11 @@ const encodings = [
 const signatureVerification = computedAsync(async () => {
   const secretOrPublicKeyValue = secretOrPublicKey.value?.trim();
   if (!secretOrPublicKeyValue) {
-    return { error: 'No secret or key provided' };
+    return { error: t('tools.jwt-parser.texts.message-no-key') };
   }
   const jwt = rawJwt.value?.trim();
   if (!jwt) {
-    return { error: 'No JWT token provided' };
+    return { error: t('tools.jwt-parser.texts.message-no-token') };
   }
   try {
     const alg = getJwtAlgorithm({ jwt }) || 'unk';

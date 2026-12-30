@@ -134,7 +134,7 @@ const isEnded = computed(() => status.value === 'ended');
       </c-button>
     </div>
 
-    <n-p align="center"> Alarm at: {{ alarmAtDate }} </n-p>
+    <n-p align="center"> {{ $t('tools.time-alarm.texts.tag-alarm-at', { date: alarmAtDate }) }} </n-p>
 
     <c-card v-if="history" :title="t('tools.time-alarm.texts.title-history')">
       <div flex justify-center gap-1>

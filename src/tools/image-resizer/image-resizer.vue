@@ -437,7 +437,12 @@ function downloadImage(format: string) {
       <!-- Original image dimensions -->
       <div v-if="originalImageWidth && originalImageHeight" display="flex" direction="row" style="align-items: center">
         <p style="margin: 0; margin-right: 10px">
-          Original Image Dimensions: {{ originalImageWidth }}x{{ originalImageHeight }}px
+          {{
+            $t('tools.image-resizer.texts.tag-original-dimensions', {
+              width: originalImageWidth,
+              height: originalImageHeight,
+            })
+          }}
         </p>
         <n-button
           v-if="canReset"
@@ -488,8 +493,13 @@ function downloadImage(format: string) {
           </div>
           <div v-else-if="isCanvasTooLarge" class="validation-warning">
             <p style="color: red; font-size: 12px; margin: 5px 0 0 0">
-              ⚠️ Canvas size exceeds browser limits (max: {{ MAX_CANVAS_DIMENSION.toLocaleString() }}px per side, max
-              area: {{ Math.floor(MAX_CANVAS_AREA / 1000000) }}M pixels)
+              ⚠️
+              {{
+                $t('tools.image-resizer.texts.message-canvas-too-large', {
+                  side: MAX_CANVAS_DIMENSION.toLocaleString(),
+                  area: Math.floor(MAX_CANVAS_AREA / 1000000),
+                })
+              }}
             </p>
           </div>
         </div>
@@ -564,13 +574,17 @@ function downloadImage(format: string) {
             :alt="`Resized Preview (${imageWidth}px x ${imageHeight}px)`"
             :style="{ width: `${imageWidth}px`, height: `${imageHeight}px` }"
           />
-          <p>Preview: {{ imageWidth }}x{{ imageHeight }}px</p>
+          <p>
+            {{ $t('tools.image-resizer.texts.tag-preview-dimensions', { width: imageWidth, height: imageHeight }) }}
+          </p>
         </div>
 
         <!-- Show message when preview is too large -->
         <div v-if="isPreviewTooLarge" class="preview-too-large">
           <p style="color: #666; font-style: italic; margin: 20px 0">
-            ⚠️ Preview not shown - dimensions too large ({{ imageWidth }}x{{ imageHeight }}px) <br />{{
+            ⚠️
+            {{ $t('tools.image-resizer.texts.message-preview-too-large', { width: imageWidth, height: imageHeight }) }}
+            <br />{{
               t(
                 'tools.image-resizer.texts.tag-preview-is-disabled-when-width-or-height-exceeds-7-680-pixels-for-performance-reasons',
               )

@@ -148,6 +148,38 @@ tools:
       label-png: PNG
       label-jpeg: JPEG
       label-webp: WebP
+  landscape-portrait:
+    title: 橫向 ↔ 直向
+    description: 將相片轉換為相反的方向，並以模糊、色彩或延伸的邊緣填滿新增的空間。
+    texts:
+      drag-drop: 將相片拖放到此處，或點選以瀏覽
+      change-image: 更換相片
+      size: 尺寸
+      size-swap: 寬高互換
+      size-post: 貼文（{width} × {height}）
+      size-wide: 限時動態 / 寬螢幕（{width} × {height}）
+      size-custom: 自訂
+      width: 寬度（px）
+      height: 高度（px）
+      already-square: 這張相片已經是正方形，沒有可以切換的相反方向
+      fill: 新增空間的填滿方式
+      fill-blur: 模糊相片
+      fill-color: 純色
+      fill-stretch: 延伸邊緣
+      fill-crop: 不填滿（裁切以符合版面）
+      blur-radius: 模糊半徑
+      top-color: 頂端色彩
+      bottom-color: 底部色彩
+      left-color: 左側色彩
+      right-color: 右側色彩
+      stretch-depth: 延伸深度
+      photo-position: 相片位置
+      part-to-keep: 要保留的部分
+      format: 格式
+      quality: 品質
+      download: 下載
+      error-open: 無法開啟此檔案。請改用 JPEG、PNG 或 WebP 圖片。
+      error-export: 無法產生相片。請改用較小的尺寸。
   chronometer:
     title: 秒錶
     description: 監測某事物的持續時間。基本上是一個具備簡單計時功能的秒錶。
@@ -169,7 +201,7 @@ tools:
       copy: 複製
       refresh: 重新整理
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 排除的字元（例如視覺上相似的 { oO01lI } 或標點符號）
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 排除的字元（例如視覺上相似的 oO01lI 或標點符號）
       placeholder-put-characters-to-deny-from-token: 輸入要排除在令牌之外的字元
       label-number-of-token-to-generate: 要生成的令牌數量
       label-allow-ambiguous-characters: 允許使用視覺上模稜兩可的字元
@@ -234,6 +266,7 @@ tools:
     title: 攝影機錄製器
     description: 使用網路攝影機或相機拍攝照片或錄製影片。
     texts:
+      message-permission-blocked: 您的瀏覽器封鎖了權限請求，或不支援此請求。您需要在瀏覽器設定中手動授予權限（通常是網址列中的鎖頭圖示）。
       label-video: 影片：
       placeholder-select-camera: 選擇攝影機
       label-audio: 音訊：
@@ -252,6 +285,9 @@ tools:
     title: 鍵碼資訊
     description: 查詢任意按下按鍵的 JavaScript 鍵碼、程式碼、位置和修飾鍵。
     texts:
+      placeholder-key-name: 按鍵名稱...
+      label-keyboard-layout: 鍵盤配置：
+      placeholder-keyboard-layout: 選擇鍵盤配置
       label-key: 按鍵：
       label-keycode: 鍵碼：
       label-code: 程式碼：
@@ -286,6 +322,30 @@ tools:
     title: Crontab 生成器
     description: 驗證並生成 crontab，並獲取 cron 計劃的易讀描述。
     texts:
+      meaning-any-value: 任意值
+      meaning-range-of-values: 值的範圍
+      meaning-list-of-values: 值的清單
+      meaning-step-values: 間隔值
+      meaning-once-every-year-at-midnight-of-1-january: 每年一次，在 1 月 1 日午夜
+      meaning-same-as: 與 {name} 相同
+      meaning-once-a-month-at-midnight-on-the-first-day: 每月一次，在第一天午夜
+      meaning-once-a-week-at-midnight-on-sunday-morning: 每週一次，在星期日凌晨零點
+      meaning-once-a-day-at-midnight: 每天一次，在午夜
+      meaning-once-an-hour-at-the-beginning-of-the-hour: 每小時一次，在整點
+      meaning-run-at-startup: 啟動時執行
+      meaning-one-or-another-in-the-day-of-month-field-you-7: 二擇一。您可以在「日」欄位中輸入 7，如果不在意七號是星期幾，可以在「星期」欄位中輸入 ?
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: 「日」或「星期」欄位中的 L 萬用字元表示該月或該週的最後一天。
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: 「日」欄位中的 W 萬用字元表示工作日。在「日」欄位中，3W 表示最接近該月 3 日的工作日。
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "「星期」欄位中的 # 萬用字元表示某個星期幾在該月中的第 n 次出現。3#5 表示該月的第五個星期三"
+      equivalent-every-minute: 每分鐘
+      equivalent-minutes-1-through-10: 第 1 到第 10 分鐘
+      equivalent-at-minutes-1-and-10: 第 1 與第 10 分鐘
+      equivalent-every-10-minutes: 每 10 分鐘
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 每小時的第 9 分鐘，每月 7、9 與 11 日，僅限 5 月，僅限 2021 年
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 每小時的第 9 分鐘，每月最後一天，僅限 5 月，僅限 2019 與 2020 年
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: 上午 04:19，最接近每月 3 日的工作日，僅限 9 月，僅限 2019 與 2020 年
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 每小時的第 9 分鐘，上午 08:00 到晚上 08:59 之間，每月第五個星期三，僅限 12 月，僅限 2019 與 2020 年
+      text-next-execution-times: 接下來 5 次執行時間：
       message-this-cron-is-invalid: 此 cron 無效
       placeholder-: "* * * * *"
       label-unix-standard: Unix 標準
@@ -342,6 +402,7 @@ tools:
     title: 基準測試構建器
     description: 使用這個非常簡單的線上基準測試構建器，輕鬆比較任務的執行時間。
     texts:
+      tooltip-delete-value: 刪除此值
       label-suite-name: 套件名稱
       placeholder-suite-name: 套件名稱...
       label-suite-values: 套件值
@@ -406,6 +467,7 @@ tools:
     title: ETA 計算器
     description: ETA（預計到達時間）計算器，用於確定任務的大致結束時間，例如檔案下載的結束時間和持續時間。
     texts:
+      text-example: 舉個具體的例子：如果您 3 分鐘洗 5 個盤子，而您有 500 個盤子要洗，那麼全部洗完需要 5 個小時。
       label-milliseconds: 毫秒
       label-seconds: 秒
       label-minutes: 分鐘
@@ -421,6 +483,7 @@ tools:
     title: 羅馬數字轉換器
     description: 將羅馬數字轉換為數字，以及將數字轉換為羅馬數字。
     texts:
+      message-out-of-range: 我們只能轉換 {min} 到 {max} 之間的數字
       message-the-input-you-entered-is-not-a-valid-roman-number: 您輸入的內容不是有效的羅馬數字
       text-roman-number-copied-to-the-clipboard: 羅馬數字已複製到剪貼簿
       text-arabic-number-copied-to-the-clipboard: 阿拉伯數字已複製到剪貼簿
@@ -715,6 +778,7 @@ tools:
     title: MIME 型別
     description: 轉換 MIME 型別與副檔名（雙向查詢）。
     texts:
+      tag-file-extension: 副檔名：
       placeholder-select-your-mimetype-here-ex-application-pdf: 選擇 MIME 型別（示例：application/pdf）...
       tag-mime-type-to-extension: MIME 型別轉副檔名
       tag-know-which-file-extensions-are-associated-to-a-mime-type: 檢視與 MIME 型別關聯的副檔名
@@ -773,6 +837,7 @@ tools:
       output-label-formatted-xml-from-your-xml: 格式化後的 XML
       tag-foo: foo
       tag-bar: bar
+      label-auto-repair: 自動修復？
   temperature-converter:
     title: 溫度轉換器
     description: 支援開爾文（Kelvin）、攝氏度（Celsius）、華氏度（Fahrenheit）、蘭金度（Rankine）、德利爾度（Delisle）、牛頓度（Newton）、列氏度（Réaumur）和羅默度（Rømer）的溫度轉換。
@@ -821,10 +886,13 @@ tools:
       input-label-your-yaml: 您的 YAML
       input-placeholder-paste-your-yaml-here: 在此貼上 YAML...
       output-label-toml-from-your-yaml: 由您的 YAML 轉換的 TOML
+      message-provided-yaml-is-not-valid: 提供的 YAML 無效。
   json-diff:
     title: JSON 差異對比
     description: 比較兩個 JSON 物件並獲取它們之間的差異。
     texts:
+      label-only-differences: 僅顯示差異
+      message-same: 提供的兩份 JSON 相同
       message-invalid-json-format: 無效的 JSON 格式
       label-your-first-json: 第一個 JSON：
       placeholder-paste-your-first-json-here: 在此貼上第一個 JSON...
@@ -867,6 +935,7 @@ tools:
     title: IPv6 ULA 生成器
     description: 根據 RFC4193 標準生成本地非路由的 IPv6 位址（ULA，Unique Local Address）。
     texts:
+      text-method: 此工具使用 IETF 建議的第一種方法：將目前的時間戳記與 MAC 位址組合後進行 sha1 雜湊，並取較低的 40 個位元來產生您的隨機 ULA。
       label-ipv6-ula: IPv6 ULA：
       label-first-routable-block: 第一個可路由塊：
       label-last-routable-block: 最後一個可路由塊：
@@ -908,6 +977,7 @@ tools:
     title: 裝置資訊
     description: 獲取當前裝置的資訊（螢幕尺寸、畫素比、使用者代理等）。
     texts:
+      label-time-zone: 時區
       label-screen-size: 螢幕尺寸
       label-orientation: 方向
       label-orientation-angle: 方向角度
@@ -1081,6 +1151,7 @@ tools:
     title: 文字轉北約音標字母
     description: 將文字轉換為北約音標字母，用於口頭傳輸。
     texts:
+      tag-result: 您的文字的北約音標字母（{lang}）
       text-nato-alphabet-string-copied: 北約音標字串已複製。
       label-use-digits-pronunciation: 使用數字發音
       label-use-punctuations-pronunciation: 使用標點發音
@@ -1117,6 +1188,7 @@ tools:
     title: IPv4 範圍擴充套件器
     description: 給定起始和結束 IPv4 位址，此工具可計算有效的 IPv4 子網及其 CIDR 表示法。
     texts:
+      text-end-lower-than-start: 結束 IPv4 位址小於起始 IPv4 位址。這是無效的，無法計算結果。在大多數情況下，解決方法是將起始位址與結束位址對調。
       label-start-address: 起始位址
       label-end-address: 結束位址
       label-addresses-in-range: 範圍內的位址
@@ -1167,6 +1239,10 @@ tools:
     title: 圖片尺寸調整器
     description: 更改圖片的寬度和高度，並以所需格式預覽和下載。
     texts:
+      tag-original-dimensions: 原始圖片尺寸：{width}x{height}px
+      message-canvas-too-large: 畫布尺寸超出瀏覽器限制（每邊最大 {side}px，最大面積 {area} 百萬像素）
+      tag-preview-dimensions: 預覽：{width}x{height}px
+      message-preview-too-large: 未顯示預覽 - 尺寸過大（{width}x{height}px）
       label-custom: 自定義
       label-original: 原始
       label-21-9-ultrawide: 21:9（超寬屏）
@@ -1295,6 +1371,7 @@ tools:
     title: API 測試器
     description: HTTP API 測試器。
     texts:
+      tag-status-code: 狀態碼 = {code}
       title-api-calling: API 呼叫
       label-base-api-url: 基礎 API URL
       placeholder-base-api-url: 基礎 API URL
@@ -1524,6 +1601,7 @@ tools:
     title: 倒數計時
     description: 倒數計時並在經過指定時長後提醒。
     texts:
+      tag-alarm-at: 鬧鐘時間：{date}
       title-countdown-time: 倒數計時時長
       title-timer-finished: 計時結束
       title-history: 歷史記錄
@@ -1617,6 +1695,8 @@ tools:
     title: 貨幣轉換器
     description: 使用 https://github.com/fawazahmed0/exchange-api 轉換貨幣值。
     texts:
+      tag-digits-also-in: "{digits} 位小數]（也用於：{countries}）"
+      tag-digits: "{digits} 位小數]"
       title-currency-converter: 貨幣轉換器
       label-from: 從
       label-amount: 金額：
@@ -2026,6 +2106,7 @@ tools:
     title: 檔案雜湊計算器
     description: 計算檔案的雜湊值。
     texts:
+      message-error-hashing: 計算檔案「{file}」的雜湊值時發生錯誤。
       label-binary-base-2: 二進位制（base 2）
       label-hexadecimal-base-16: 十六進位制（base 16）
       label-base64-base-64: Base64（base 64）
@@ -2173,6 +2254,7 @@ tools:
     title: HAR 清理器
     description: HAR 檔案清理器。
     texts:
+      tag-all: 所有 {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: 拖放 HAR 檔案至此或點選選擇檔案
       title-error: 錯誤
       tag-sanitize-and-download: 清理並下載
@@ -2293,6 +2375,12 @@ tools:
     title: 圖片 EXIF/後設資料/GPS/JPEG 品質讀取器
     description: 從圖片檔案中讀取 EXIF、IPTC、XMP、GPS 及其他後設資料、JPEG 品質和其他資訊
     texts:
+      title-file-tags: 檔案標籤
+      title-png-file-tags: PNG 檔案標籤
+      title-png-text-tags: PNG 文字標籤
+      title-thumbnail-tags: 縮圖標籤
+      title-tags: "{format} 標籤"
+      message-error-parsing: 剖析圖片檔案時發生錯誤：{error}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 將圖片檔案拖放到此處，或點選選擇檔案
       title-jpeg-quality: JPEG 品質
       label-jpeg-quality: JPEG 品質（%）
@@ -2366,6 +2454,14 @@ tools:
     title: IP 地理位置
     description: 檢索 IPv4/6 位址或網域的位置資訊
     texts:
+      field-host-name: 主機名稱
+      field-country-code: 國家代碼
+      field-region-state-code: 地區/州代碼
+      field-city: 城市
+      field-postal-code: 郵遞區號
+      field-latitude-longitude: 緯度/經度
+      field-timezone: 時區
+      field-organization-name: 組織名稱
       placeholder-enter-an-ipv4-6: 輸入 IPv4/6 位址
       placeholder-optional-ipinfo-io-token: 可選的 ipinfo.io 令牌
       title-errors-occured: 發生錯誤
@@ -2389,6 +2485,7 @@ tools:
     title: IPv4/6 範圍轉 CIDR 計算器
     description: 根據 IP 範圍（IPv4/6）計算 CIDR
     texts:
+      text-end-lower-than-start: 結束 IPv4/6 位址小於起始 IPv4/6 位址。這是無效的，無法計算結果。在大多數情況下，解決方法是將起始位址與結束位址對調。
       message-invalid-ipv4-6-address: 無效的 IPv4/6 位址
       label-start-address: 起始位址
       placeholder-start-ipv4-6-address: 起始 IPv4/6 位址...
@@ -2899,6 +2996,8 @@ tools:
     title: MongoDB ObjectId 轉換器
     description: 在 MongoDB ObjectId 和內部時間戳之間轉換
     texts:
+      title-objectid-to-date: ObjectId 轉日期（{timezone}）
+      title-date-to-objectid: 日期轉 ObjectId（{timezone}）
       placeholder-put-your-objectid-here: 在此輸入 ObjectId...
       label-objectid-to-encode: 要編碼的 ObjectId
       label-date-and-time: 日期和時間
@@ -2923,6 +3022,7 @@ tools:
     title: 我的 IP 位址
     description: 使用 https://www.ipify.org/ 獲取您的客戶端 IP 位址（IPv4/6）
     texts:
+      message-not-detected: 未偵測到（{error}）
       title-your-ipv4-6-address-details: 您的 IPv4/6 位址詳情
       label-ipv4: IPv4：
       placeholder-your-ipv4: 您的 IPv4
@@ -2970,6 +3070,7 @@ tools:
     title: Option43 生成器
     description: 生成 Option43 WiFi DHCP 設定
     texts:
+      text-raw-values: 原始值：
       label-native: 原生
       label-cisco-ios-device: Cisco IOS 裝置
       label-juniper-ex-device: Juniper EX 裝置
@@ -3164,6 +3265,7 @@ tools:
     title: PIN 碼生成器
     description: 生成唯一的 PIN 碼（純數字）
     texts:
+      label-number-of-digits: 位數（{count}）
       text-pin-code-copied-to-clipboard: PIN 碼已複製到剪貼簿！
       label-allow-repeated-digits: 允許重複數字
       label-number-of-pin-codes-to-generate: 要生成的 PIN 碼數量
@@ -3290,6 +3392,7 @@ tools:
     title: 移除 EXIF
     description: 移除 JPEG 檔案中的 EXIF 資訊
     texts:
+      message-error-processing: 處理 {file} 時發生錯誤
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 將圖片檔案拖放到此處，或點選選擇檔案
   rmb-numbers:
     title: 人民幣大寫轉換器
@@ -3414,6 +3517,7 @@ tools:
     title: SMART 原始值轉換器
     description: 將 SMART 原始值轉換為人類可讀格式
     texts:
+      tag-in-operations: 共 {count} 次運算
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: SMART 原始值必須為十進位制或“0x”十六進位制格式。
       label-smart-raw-value: SMART 原始值
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 輸入您的 SMART 原始值（十進位制或“0x”十六進位制）
@@ -3458,6 +3562,24 @@ tools:
     title: 軟體許可相容性檢查器
     description: 軟體許可相容性檢查與資訊工具
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: 本軟體及其衍生作品可用於商業用途。
+      rule-this-software-may-be-modified: 可以修改本軟體。
+      rule-this-software-may-be-distributed: 可以散布本軟體。
+      rule-this-software-may-be-used-and-modified-in: 可以私下使用與修改本軟體。
+      rule-this-license-provides-an-express-grant-of-from: 本授權條款明確授予來自貢獻者的專利權。
+      rule-a-copy-of-the-license-and-copyright-notice-be: 軟體必須附上授權條款與著作權聲明的副本。
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: 以原始碼形式提供的軟體必須附上授權條款與著作權聲明的副本，但二進位檔則不需要。
+      rule-changes-made-to-the-code-must-be-documented: 對程式碼所做的變更必須留下記錄。
+      rule-source-code-must-be-made-available-when-the-is: 散布軟體時必須提供原始碼。
+      rule-users-who-interact-with-the-software-via-are-a: 透過網路與軟體互動的使用者有權取得原始碼的副本。
+      rule-modifications-must-be-released-under-the-same: 散布軟體時，修改內容必須以相同的授權條款釋出。在某些情況下，可以使用類似或相關的授權條款。
+      rule-modifications-of-existing-files-must-be-under: 散布軟體時，對現有檔案的修改必須以相同的授權條款釋出。在某些情況下，可以使用類似或相關的授權條款。
+      rule-modifications-must-be-released-under-the-same-2: 散布軟體時，修改內容必須以相同的授權條款釋出。在某些情況下，可以使用類似或相關的授權條款，或者此條件可能不適用於將軟體當作函式庫使用的作品。
+      rule-this-license-explicitly-states-that-it-does-a: 本授權條款明確聲明不授予商標權，不過沒有此類聲明的授權條款很可能也不授予任何默示的商標權。
+      rule-this-license-includes-a-limitation-of: 本授權條款包含責任限制。
+      rule-this-license-explicitly-states-that-it-does-in: 本授權條款明確聲明不授予貢獻者專利的任何權利。
+      rule-the-license-explicitly-states-that-it-does-not: 本授權條款明確聲明不提供任何擔保。
+      tag-applicable-licences: 適用的授權條款：{count}
       title-software-licences-compatibility: 軟體許可相容性
       label-first-license-spdx: 第一個許可（SPDX）：
       placeholder-put-your-first-licence-spdx-licence: 輸入第一個許可的 SPDX 標識...
@@ -3826,6 +3948,7 @@ tools:
     input-placeholder: 在此貼上 XML 內容...
     output: 轉換後的 JSON
     error: 提供的 XML 無效。
+    label-auto-repair: 自動修復？
   email-normalizer:
     title: 電子郵件正規化工具
     description: |
@@ -3950,6 +4073,7 @@ tools:
     title: 引用生成器
     description: 生成 MLA 或 APA 格式的論文/書籍引用
     texts:
+      message-fill-fields: 請填寫標題、出版社、年份與作者
       label-apa: APA
       label-mla: MLA
       title-citation-generator: 引用生成器
@@ -3983,6 +4107,8 @@ tools:
     title: Cron/工作日鬧鐘
     description: 基於時間和工作日表示式的鬧鐘
     texts:
+      tag-next-alarm-at: 下次鬧鐘時間：{date}
+      tag-at-days: 時間：{at}；星期：{days}
       title-alarm: 鬧鐘
       label-alarm-at: 鬧鐘時間：
       label-monday: 週一
@@ -4029,6 +4155,25 @@ tools:
     title: CURL 命令生成器
     description: 生成 CURL 命令列
     texts:
+      option-request-compressed-response: 要求壓縮的回應
+      option-enable-ssh-compression: 啟用 SSH 壓縮
+      option-fail-silently-on-http-errors: 遇到 HTTP 錯誤時不顯示訊息直接失敗
+      option-fail-on-first-transfer-error-do-not-continue: 首次傳輸發生錯誤時即失敗，不再繼續
+      option-show-document-info-only: 僅顯示文件資訊
+      option-include-protocol-response-headers-in-output: 在輸出中包含通訊協定的回應標頭
+      option-allow-insecure-server-connections-when-using: 使用 SSL 時允許不安全的伺服器連線
+      option-resolve-names-to-ipv4-addresses: 將名稱解析為 IPv4 位址
+      option-resolve-names-to-ipv6-addresses: 將名稱解析為 IPv6 位址
+      option-list-only-mode: 僅列出模式
+      option-follow-redirects: 跟隨重新導向
+      option-follow-redirects-and-send-auth-to-other-hosts: 跟隨重新導向並將驗證資訊傳送至其他主機
+      option-disable-tcp-keepalive-on-connection: 停用連線的 TCP keepalive
+      option-show-error-even-when-silent-mode-is-used: 即使使用靜默模式也顯示錯誤
+      option-suppress-output: 隱藏輸出
+      option-try-ssl-tls-connection: 嘗試 SSL/TLS 連線
+      option-use-sslv2: 使用 SSLv2
+      option-use-sslv3: 使用 SSLv3
+      option-increase-output-verbosity: 提高輸出的詳細程度
       message-invalid-json-string: 無效的 JSON 字串
       label-url: URL：
       placeholder-enter-url: 輸入 URL
@@ -4513,6 +4658,7 @@ tools:
     title: PGP 金鑰生成器
     description: 生成新的隨機 PGP 私鑰和公鑰（可設定或不設定密碼短語）。
     texts:
+      message-invalid-bits: 位元數應符合 256 <= bits <= 16384 且為 8 的倍數
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 金鑰長度應在 256 到 16384 位之間且為 8 的倍數
       label-format: 格式：
       placeholder-select-a-key-format: 選擇金鑰格式
@@ -4556,7 +4702,7 @@ tools:
       label-domain-name-or-email-to-encode: 要編碼的網域或電子郵件位址
   quote-converter:
     title: 引號轉換器
-    description: 將帶引號的字串在單引號和雙引號之間轉換
+    description: '在不同類型的引號之間轉換字串'
     texts:
       title-single-quotes-to-double-quotes: 單引號轉雙引號
       input-label-single-quoted-string: 單引號字串
@@ -4570,6 +4716,18 @@ tools:
     title: Rsync 命令生成器
     description: 生成 Rsync 命令列
     texts:
+      option-simulates-the-sync-without-making-changes: 模擬同步，不進行任何變更
+      option-preserves-permissions-timestamps-symbolic-and: 保留權限、時間戳記、符號連結與中繼資料
+      option-compresses-files-during-transfer-to-save: 在傳輸過程中壓縮檔案以節省頻寬
+      option-displays-detailed-progress-information: 顯示詳細的進度資訊
+      option-keeps-partially-transferred-files-in-case-of: 中斷時保留只傳輸了一部分的檔案
+      option-outputs-more-information-about-the-transfer: 輸出更多關於傳輸過程的資訊
+      option-formats-output-in-a-more-readable-way: 以更容易閱讀的方式格式化輸出
+      option-copies-directories-recursively: 遞迴複製目錄
+      option-follows-symbolic-links-and-copies-the-target: 跟隨符號連結並複製目標檔案
+      option-deletes-source-files-after-transfer: 傳輸後刪除來源檔案
+      option-removes-files-in-destination-that-no-longer-in: 移除目的地中來源端已不存在的檔案
+      option-copies-files-only-if-the-source-is-newer-than: 僅在來源檔案比目的地新時才複製
       label-dry-run: 試執行
       label-archive-mode: 歸檔模式
       label-compress: 壓縮
@@ -4621,6 +4779,9 @@ tools:
     title: tcpdump 命令生成器
     description: 生成 tcpdump 命令列
     texts:
+      option-basic-packet-information: 基本的封包資訊。
+      option-more-packet-details: 更多封包詳細資訊。
+      option-full-packet-decoding: 完整的封包解碼。
       label-normal: 普通
       label-minimal-verbosity-v: 最低詳細度（-v）
       label-increased-verbosity-vv: 中等詳細度（-vv）
@@ -4692,6 +4853,7 @@ tools:
     title: 時間鬧鐘
     description: 在特定日期和時間觸發鬧鐘
     texts:
+      tag-alarm-at: 鬧鐘時間：{date}
       title-alarm: 鬧鐘
       label-alarm-at: 鬧鐘時間：
       title-timer-finished: 計時結束
@@ -4732,6 +4894,17 @@ tools:
     description: Vim 文字編輯器命令
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS 地區設定日期字串
+      format-unix-timestamp: Unix 時間戳記
+      format-timestamp: 時間戳記
+      format-utc-format: UTC 格式
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel 日期/時間
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: LDAP YMD 時間戳記
+      format-julian-date-yyyy-ddd: 儒略日期（YYYY/DDD）
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/LDAP 18 位數時間戳記
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: 此日期在此格式下無效
       placeholder-put-your-date-string-here: 在此輸入日期字串...
       placeholder-invalid-date: 無效日期...
@@ -4749,6 +4922,8 @@ tools:
       outerHTML”。此工具直接從複製的 HTML 中提取“innerText”，從而簡化了這一過程。"
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: 產生新的隨機秘密金鑰
+      tag-next-in: "{seconds} 秒後更新"
       message-secret-should-be-a-base32-string: 金鑰應為 Base32 字串
       message-please-set-a-secret: 請設定金鑰
       label-secret: 金鑰
@@ -5272,6 +5447,7 @@ tools:
     title: chmod 計算器
     description: 透過此線上 chmod 計算器計算您的 chmod 權限和命令。
     texts:
+      link-cheatsheet: 請參閱 chmod 指令速查表。
       message-invalid-octal-permission-string: 無效的八進位制權限字串
       message-invalid-symbolic-permission-string: 無效的符號權限字串
       placeholder-put-your-octal-permissions-here: 在此輸入八進位制權限...
@@ -5372,6 +5548,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: 麥克風訪問被拒絕（錯誤資訊也在控制檯中）：
   qr-code-generator:
     texts:
+      button-download-as: 下載（{format}）
       label-text: 文字：
       placeholder-your-link-or-text: 您的連結或文字...
       label-foreground-color: 前景顏色：
@@ -5608,6 +5785,7 @@ tools:
       tag-unicode-sets: Unicode Sets（
       tag-v: v
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: 保留空白的符合項目
     groups: 分組
   email-parser:
     title: 電子郵件解析器
@@ -5659,6 +5837,8 @@ tools:
     title: JWT 解析器
     description: 解析並解碼您的 JSON Web Token（JWT），並顯示其內容。
     texts:
+      message-no-key: 未提供共享金鑰或公鑰
+      message-no-token: 未提供 JWT 權杖
       message-invalid-jwt: 無效的 JWT
       label-jwt-to-decode: 要解碼的 JWT
       placeholder-put-your-token-here: 在此輸入您的令牌...
@@ -5759,6 +5939,7 @@ tools:
     title: Htpasswd/htaccess 生成器
     description: htpassword/htaccess 使用者/密碼生成器
     texts:
+      message-empty: 使用者名稱與密碼不得為空
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5（apr1）
@@ -5828,6 +6009,7 @@ tools:
       regenerate-uids: 重新生成 UID
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: "{base} 進位的結果將顯示在此處..."
       label-input-number: 輸入數字
       placeholder-put-your-number-here-ex-42: 在此輸入數字（例如：42）
       label-input-base: 輸入進位制
@@ -6003,6 +6185,8 @@ tools:
     description: |
       將十六進位制緩衝區編碼/解碼為數字（位數、位元組序、符號、浮點數或字元）及結構體
     texts:
+      tag-types-syntax: 型別語法：
+      tag-types-legend: 其中 "u" 表示 "unsigned"（無號）；"be" 表示 "Big Endian"（大端序）；{size} 為位元數；{arraySize} 為陣列的固定大小
       message-struct-definition-is-not-a-valid-json: 結構體定義不是有效的 JSON
       label-decimal: 十進位制
       label-binary: 二進位制
@@ -6264,6 +6448,7 @@ tools:
     title: HTTP 狀態碼
     description: 所有 HTTP 狀態碼及其名稱和含義的列表
     texts:
+      title-search-results: 搜尋結果
       placeholder-search-http-status: 搜尋 HTTP 狀態...
       title-view-mdn-documentation: 檢視 MDN 文件
     constants:
@@ -6448,6 +6633,7 @@ tools:
     title: Docker Compose 轉 Quadlets
     description: 將 Docker Compose 檔案內容轉換為 Podman Quadlets
     texts:
+      title-quadlet-file: Quadlet 檔案：{file}
       label-no: 否
       label-always: 總是
       label-on-failure: 失敗時
@@ -6593,6 +6779,47 @@ tools:
     title: DNSBL 檢查器
     description: 檢查給定的 IP 是否在任何已知的 DNS 黑名單伺服器中（垃圾郵件攔截）
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: 整合 Spamhaus SBL、XBL 與 PBL，涵蓋垃圾郵件與漏洞攻擊
+      list-spamcops-dynamic-spam-reporting-list: SpamCop 的動態垃圾郵件檢舉清單
+      list-barracudas-reputation-based-spam-blacklist: Barracuda 以信譽為基礎的垃圾郵件黑名單
+      list-sorbs-aggregate-list-for-spam-and-relays: SORBS 的垃圾郵件與轉送主機綜合清單
+      list-passive-spam-block-list-based-on-reports: 以檢舉為基礎的被動式垃圾郵件封鎖清單
+      list-botnet-and-malware-source-blacklist: 殭屍網路與惡意軟體來源黑名單
+      list-user-based-spam-and-unsubscribe-abuse-list: 以使用者為基礎的垃圾郵件與取消訂閱濫用清單
+      list-open-proxies-and-spam-bots-used-by-spamhaus: 開放代理伺服器與垃圾郵件機器人（由 Spamhaus 使用）
+      list-uceprotect-level-1-direct-spam-sources: UCEPROTECT 第 1 級：直接的垃圾郵件來源
+      list-uceprotect-level-2-spammy-networks: UCEPROTECT 第 2 級：垃圾郵件較多的網路
+      list-uceprotect-level-3-entire-isp-blocks: UCEPROTECT 第 3 級：整個 ISP 位址區塊
+      list-spamlabs-real-time-spam-blacklist: Spamlab 的即時垃圾郵件黑名單
+      list-german-based-spam-dnsbl: 位於德國的垃圾郵件 DNSBL
+      list-manitus-spam-and-abuse-blacklist: Manitu 的垃圾郵件與濫用黑名單
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: 包含白名單與黑名單項目的多層級 DNSBL
+      list-real-time-blacklist-for-spam-and-abuse: 垃圾郵件與濫用的即時黑名單
+      list-swiss-based-spam-dnsbl: 位於瑞士的垃圾郵件 DNSBL
+      list-justspams-spam-and-phishing-list: JustSpam 的垃圾郵件與網路釣魚清單
+      list-weighted-private-blacklist-for-spam-sources: 針對垃圾郵件來源的 Weighted Private Blacklist
+      list-kempts-spam-dnsbl: Kempt 的垃圾郵件 DNSBL
+      list-efnets-irc-abuse-and-spam-blacklist: EFNet 的 IRC 濫用與垃圾郵件黑名單
+      list-tor-exit-node-blacklist: TOR 出口節點黑名單
+      list-japanese-short-url-spam-blacklist: 日本的短網址垃圾訊息黑名單
+      list-megarbl-for-spam-and-malware-sources: 針對垃圾郵件與惡意軟體來源的 MegaRBL
+      list-rats-spam-and-dynamic-ip-blacklists: RATS 的垃圾郵件與浮動 IP 黑名單
+      list-blocklist-des-abuse-based-blacklist: Blocklist.de 以濫用行為為基礎的黑名單
+      list-cyberlogics-spam-dnsbl: Cyberlogic 的垃圾郵件 DNSBL
+      list-sorbs-spam-specific-list: SORBS 的垃圾郵件專用清單
+      list-sorbs-smtp-open-relay-list: SORBS 的 SMTP 開放轉送清單
+      list-sorbs-web-server-spam-list: SORBS 的網頁伺服器垃圾郵件清單
+      list-sorbs-zombie-host-list: SORBS 的殭屍主機清單
+      list-sorbs-http-spam-list: SORBS 的 HTTP 垃圾訊息清單
+      list-sorbs-miscellaneous-spam-sources: SORBS 的其他垃圾郵件來源
+      list-spfbls-spam-and-phishing-blacklist: SPFBL 的垃圾郵件與網路釣魚黑名單
+      list-finnish-spam-dnsbl: 芬蘭的垃圾郵件 DNSBL
+      list-nordspams-spam-blacklist: Nordspam 的垃圾郵件黑名單
+      list-fabelsources-spam-dnsbl: Fabelsources 的垃圾郵件 DNSBL
+      list-romanian-abuse-dnsbl: 羅馬尼亞的濫用 DNSBL
+      list-indonesian-anti-spam-blacklist: 印尼的反垃圾郵件黑名單
+      tag-error: 錯誤
+      message-invalid-domain: 網域無效或找不到 A 記錄
       title-dnsbl-multi-checker: DNSBL 多重檢查器
       placeholder-enter-ip-or-domain: 輸入 IP 或網域
       label-show-listed-only: 僅顯示已列入黑名單的
@@ -6976,6 +7203,7 @@ tools:
     title: 為 AI 打包檔案
     description: 將程式碼原始檔目錄打包為單一的 AI 可解析格式（類似 repomix）
     texts:
+      button-generate: 產生 {format}
       title-repomix-like-ai-pack-generator: 類 Repomix 的 AI 打包生成器
       label-directory-structure: 目錄結構：
       label-include-files-regexp: 包含檔案（正規表示式）：
@@ -6999,6 +7227,7 @@ tools:
     title: 電阻計算器
     description: 根據色環顏色計算電阻值，或由電阻值得出色環顏色
     texts:
+      tag-valid-colors: 有效的顏色：{colors}
       label-4-band: 4 色環
       label-5-band: 5 色環
       label-6-band: 6 色環
@@ -7083,6 +7312,8 @@ tools:
     title: SQL 引數生成器
     description: 根據給定的引數化 SQL 查詢和引數準備 SQL 語句
     texts:
+      message-missing-named: 具名參數「{name}」缺少值
+      message-missing-positional: 索引 {index} 的位置參數缺少值
       title-sql-generator: SQL 生成器
       label-parameterized-sql-statement: 引數化 SQL 語句：
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7105,6 +7336,8 @@ tools:
     title: 文字翻譯器
     description: 將文字從一種語言翻譯成另一種語言（使用 opus-mt）
     texts:
+      message-loading-model: 正在載入翻譯模型...
+      message-translating: 正在翻譯...
       label-afrikaans: 非洲
       label-amharic: 南非荷蘭語
       label-arabic: 阿拉伯
@@ -7566,6 +7799,8 @@ tools:
     title: CSS 單位轉換器
     description: 在常用 CSS 單位（em、rem、px、vw、vh、%）之間轉換數值
     texts:
+      tag-for-base-font-size: （基準字型大小為 {size}px）
+      tag-for-viewport: （檢視區為 {width}x{height}）
       label-pixels-px: 畫素（px）
       label-ems-em: Em（em）
       label-rems-rem: Rem（rem）
@@ -7592,6 +7827,9 @@ tools:
     title: EMV TLV 解碼器
     description: 解碼 EMV TLV（標籤-長度-值）資料，並解析具有擴充套件含義的各個標籤（例如 TVR（標籤 95）、終端效能（標籤 9F33）等）
     texts:
+      form-factor-plastic-card: 塑膠卡
+      form-factor-mobile-device: 行動裝置
+      form-factor-tokenized-device: 權杖化裝置
       tag-: —
       tag-tag: 標籤
       tag-length: 長度
@@ -7632,6 +7870,7 @@ tools:
     title: 檔案分割器
     description: 將 JSON、XML 或文字檔案按節點組或行組拆分。
     texts:
+      tag-chunk: 分塊 {number}
       placeholder-strategy-value: 策略值……
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: 將 TXT、JSON 或 XML 檔案拖放到此處，或者單擊選擇檔案。
       tag-split-by-lines: 按行分割
@@ -7779,7 +8018,7 @@ tools:
       tag-send: 傳送
   shamirs-secret-sharing:
     title: Shamir 秘密共享
-    description: 使用 Shamir 演算法拆分和重組秘密
+    description: '使用 Shamir 演算法拆分和重組秘密'
     texts:
       label-text: 文字
       label-hexadecimal: 十六進位制
@@ -8099,6 +8338,8 @@ tools:
     description: 根據 Docker 映象倉庫、架構和映象名稱下載 Docker 映象
     externalAccess: 此工具從映象倉庫下載 Docker 映象（需要您提供使用者名稱、密碼或令牌）。
     texts:
+      title-download-started: 已開始下載
+      text-downloading: 正在下載 {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -8629,6 +8870,9 @@ tools:
       tag-male: 男性
       tag-female: 女性
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: 卡路里（營養，kcal）
+      unit-calories-cal: 卡路里（cal）
     title: 食物能量轉換器
     description: 食物能量單位（焦耳、卡路里）轉換
     externalAccess: "null"
@@ -8833,7 +9077,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: 必須設定以下其中之一：messages | function
+        must-set-one-of-messages-or-function: 必須設定以下其中之一：messages {'|'} function
         function-must-set-messages: function 必須設定 messages
   dead-pixel-tester:
     title: 壞點測試器
@@ -8850,6 +9094,7 @@ tools:
     description: 從 HTML 內容或 URL 生成 PDF，可選擇格式並自動隱藏 Cookie 橫幅。
     externalAccess: 該工具將 URL 和 HTML 內容傳送到已設定的 *自託管* Puppeteer Web 服務。
     texts:
+      tag-processed: 已處理 {done} / {total}
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9084,6 +9329,7 @@ tools:
     description: 使用 Cloudflare DNS/RDAP.org 線上查詢任何網域的 DNS 記錄和 RDAP。
     externalAccess: "null"
     texts:
+      message-query-failed: DNS 查詢失敗
       message-please-enter-a-valid-domain-name: 請輸入有效的網域
       text-dns-records-copied-to-the-clipboard: DNS 記錄已複製到剪貼簿
       label-domain-name: 網域
@@ -9377,6 +9623,7 @@ tools:
     description: 一個簡單的命令生成器，用於生成 Nmap 掃描命令。
     externalAccess: "null"
     texts:
+      message-no-target: 錯誤：缺少目標
       label-default-scan: 預設掃描
       label-quick-scan: 快速掃描
       label-intense-scan: 深度掃描
@@ -9423,6 +9670,7 @@ tools:
     description: 一個簡單的 picomatch 庫測試器，該庫用於 glob 模式匹配。
     externalAccess: "null"
     texts:
+      tag-no-extglob: 停用 Extglob（例如 {example}）
       label-pattern: 模式：
       placeholder-enter-a-glob-pattern-like-js: 輸入類似 *.js 的 glob 模式
       label-options: 選項：
@@ -9444,6 +9692,7 @@ tools:
     description: 計算您的跑步配速，估算熱門賽事的完賽時間，計算分段用時，並找到您的訓練區間。
     externalAccess: "null"
     texts:
+      label-presets: 預設組合：
       label-length: 距離：
       placeholder-e-g-10km-or-100m: 例如：10km 或 100m
       label-time: 時間：
@@ -9580,6 +9829,7 @@ tools:
     title: 格式轉換器
     description: 在標準 Markdown、Obsidian、Logseq、Slack、Jira 和其他格式之間進行轉換。
     texts:
+      message-nothing-to-preview: 沒有可預覽的內容
       label-source-format: 源格式
       label-target-format: 目標格式
       placeholder-input-markdown: 請在此處貼上或輸入您的標準 Markdown、Obsidian Markdown 或 Logseq Markdown 程式碼……
@@ -9874,6 +10124,8 @@ tools:
       preset-16-bits: 16 位元（0 到 65535）
   paste-image:
     texts:
+      label-format: 格式：
+      label-quality: 品質：
       copy-image: 複製影像
       copy-as-base64: 複製為 base64
       getoutputextension-image: .{0}
@@ -9941,8 +10193,8 @@ tools:
       the-clipboard-api-is-unavailable: 剪貼簿 API 不可用。
       copy-failed: 複製失敗
       copied: 已複製 ✓
-      stats-value-outputlines-lines-stats-value-outputchars-chars-stats-value-savedpercent: 0 行 · 1 個字元 · -2%
-      stats-value-inputlines-lines-stats-value-inputchars-chars: 0 行 · 1 個字符
+      stats-value-outputlines-lines-stats-value-outputchars-chars-stats-value-savedpercent: '{0} 行 · {1} 個字元 · -{2}%'
+      stats-value-inputlines-lines-stats-value-inputchars-chars: '{0} 行 · {1} 個字元'
     title: 空白清理器
     description: 清除終端機和 Claude 程式碼輸出：移除行號、ANSI 程式碼、方塊圖形、項目符號標記、差異標記和額外空白。
     externalAccess: 無效的
@@ -10028,17 +10280,46 @@ tools:
     uppercase: 大寫字母（ABC...）
     lowercase: 小寫字母（abc...）
     numbers: 數字（123...）
-    symbols: 符號（!，
+    symbols: "符號（!、#、$...）"
     length: 密碼長度
     count: 要產生的密碼數量
     excludeSimilar: 排除相似字元（Il1O0o）
-    customCharacters: 附加角色
+    minLetters: "最少字母數"
+    minNumbers: "最少數字數"
+    minSymbols: "最少符號數"
+    minimumsExceedLength: "最小數量的總和超過密碼長度"
+    noPasswordGenerated: "目前的設定無法產生密碼。請至少啟用一種字元類型，或調低最小數量。"
+    customCharacters: "附加字元"
     customCharactersPlaceholder: 在密碼字母表中新增自訂字符
     passwordPlaceholder: 您的密碼…
     copy: 複製
     refresh: 產生新密碼
     copied: 密碼已複製到剪貼簿
     linkToPassphraseGenerator: 想要設定容易記住的密碼？試試密碼短語產生器吧。
+  nano-address:
+    title: Nano (XNO) 位址與單位轉換器
+    description: 驗證 Nano (XNO) 帳戶位址並將其解碼為公鑰、將公鑰編碼為位址，以及在 raw 與 XNO 之間換算。可離線使用，不會將任何資料傳送到任何地方。
+    texts:
+      title-decode: 解碼並驗證位址
+      label-address: Nano 位址
+      label-valid: 有效
+      yes: 是
+      label-public-key: 公鑰（十六進位）
+      label-checksum: 總和檢查碼（十六進位）
+      label-prefix: 前綴
+      label-normalized-address: 位址（nano_ 前綴）
+      title-encode: 公鑰轉位址
+      label-public-key-hex: 公鑰（64 個十六進位字元）
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: raw / XNO 轉換器
+      label-raw: 數量（raw）
+      label-xno: 數量（XNO）
+      hint-units: 1 XNO = 10^30 raw，raw 是此協定的最小單位。換算結果完全精確。
+      error-invalid-format: 不是 Nano 位址（應為 nano_ 或 xrb_ 後接 60 個 Nano 字母表中的字元）
+      error-invalid-checksum: 總和檢查碼無效 - 位址中有輸入錯誤
+      error-invalid-public-key: 公鑰為 32 位元組，以 64 個十六進位字元表示
+      error-invalid-raw: raw 必須是非負整數
+      error-invalid-xno: XNO 數量必須是非負數，且小數位數最多 30 位
   matter-qr-code-decoder:
     title: Matter二維碼解碼器
     description: 將 Matter 入職有效載荷（MT:... 二維碼文字）解碼為以下元件：手動配對碼、密碼、鑑別器、供應商和產品 ID、發現功能和可選資料。
@@ -10169,3 +10450,16 @@ analogSignalConverter:
     formula-value: 價值
     formula-signal: 訊號
     column-percent: 範圍
+ui:
+  invalid-mac-address: 無效的 MAC 位址
+  invalid-partial-mac-address: 無效的部分 MAC 位址
+  browser-timezone: 瀏覽器時區
+  original-text: 原始文字
+  modified-text: 修改後的文字
+  input-text: 輸入文字
+  data-table: 資料表
+  drop-files: 將檔案拖放到此處，或點選以選擇檔案
+  search: 搜尋...
+  no-results: 找不到結果
+  browse-files: 瀏覽檔案
+  paste-image: 從剪貼簿貼上圖片

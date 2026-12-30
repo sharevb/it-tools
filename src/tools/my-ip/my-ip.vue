@@ -42,7 +42,7 @@ const [clientIPDetails, refreshClientIP] = computedRefreshableAsync(async () => 
       ).json()
     ).ip?.toString();
   } catch (e: any) {
-    ipv4.error = `Not detected (${e.toString()})`;
+    ipv4.error = t('tools.my-ip.texts.message-not-detected', { error: e.toString() });
   }
   try {
     ipv6.ip = (
@@ -53,7 +53,7 @@ const [clientIPDetails, refreshClientIP] = computedRefreshableAsync(async () => 
       ).json()
     ).ip?.toString();
   } catch (e: any) {
-    ipv6.error = `Not detected (${e.toString()})`;
+    ipv6.error = t('tools.my-ip.texts.message-not-detected', { error: e.toString() });
   }
 
   await loadIpLookup();

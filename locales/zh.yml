@@ -148,6 +148,38 @@ tools:
       label-png: PNG
       label-jpeg: JPEG
       label-webp: WebP
+  landscape-portrait:
+    title: 横向 ↔ 纵向
+    description: 将照片转换为相反的方向，并用模糊、颜色或拉伸的边缘填充新增的空间。
+    texts:
+      drag-drop: 将照片拖放到此处，或点击选择
+      change-image: 更换照片
+      size: 尺寸
+      size-swap: 交换宽高
+      size-post: 帖子（{width} × {height}）
+      size-wide: 快拍 / 宽屏（{width} × {height}）
+      size-custom: 自定义
+      width: 宽度（px）
+      height: 高度（px）
+      already-square: 这张照片已经是正方形，没有可以切换的相反方向
+      fill: 新增空间的填充方式
+      fill-blur: 模糊照片
+      fill-color: 纯色
+      fill-stretch: 拉伸边缘
+      fill-crop: 不填充（裁剪以铺满）
+      blur-radius: 模糊半径
+      top-color: 顶部颜色
+      bottom-color: 底部颜色
+      left-color: 左侧颜色
+      right-color: 右侧颜色
+      stretch-depth: 拉伸深度
+      photo-position: 照片位置
+      part-to-keep: 保留的部分
+      format: 格式
+      quality: 质量
+      download: 下载
+      error-open: 无法打开此文件。请尝试 JPEG、PNG 或 WebP 图片。
+      error-export: 无法生成照片。请尝试较小的尺寸。
   chronometer:
     title: 秒表
     description: 监测某事物的持续时间。基本上是一个具备简单计时功能的秒表。
@@ -191,7 +223,7 @@ tools:
       copy: 复制
       refresh: 刷新
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 排除的字符（例如视觉上相似的 { oO01lI } 或标点符号）
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 排除的字符（例如视觉上相似的 oO01lI 或标点符号）
       placeholder-put-characters-to-deny-from-token: 输入要排除在令牌之外的字符
       label-number-of-token-to-generate: 要生成的令牌数量
       label-allow-ambiguous-characters: 允许使用视觉上模棱两可的字符
@@ -256,6 +288,7 @@ tools:
     title: 摄像头录制器
     description: 使用网络摄像头或相机拍摄照片或录制视频。
     texts:
+      message-permission-blocked: 您的浏览器阻止了权限请求或不支持该请求。您需要在浏览器设置中手动授予权限（通常是地址栏中的锁形图标）。
       label-video: 视频：
       placeholder-select-camera: 选择摄像头
       label-audio: 音频：
@@ -274,6 +307,9 @@ tools:
     title: 键码信息
     description: 查找任意按下按键的 JavaScript 键码、代码、位置和修饰键。
     texts:
+      placeholder-key-name: 按键名称...
+      label-keyboard-layout: 键盘布局：
+      placeholder-keyboard-layout: 选择键盘布局
       label-key: 按键：
       label-keycode: 键码：
       label-code: 代码：
@@ -308,6 +344,30 @@ tools:
     title: Crontab 生成器
     description: 验证并生成 crontab，并获取 cron 计划的易读描述。
     texts:
+      meaning-any-value: 任意值
+      meaning-range-of-values: 值的范围
+      meaning-list-of-values: 值的列表
+      meaning-step-values: 步进值
+      meaning-once-every-year-at-midnight-of-1-january: 每年一次，在 1 月 1 日午夜
+      meaning-same-as: 与 {name} 相同
+      meaning-once-a-month-at-midnight-on-the-first-day: 每月一次，在第一天午夜
+      meaning-once-a-week-at-midnight-on-sunday-morning: 每周一次，在星期日凌晨零点
+      meaning-once-a-day-at-midnight: 每天一次，在午夜
+      meaning-once-an-hour-at-the-beginning-of-the-hour: 每小时一次，在整点
+      meaning-run-at-startup: 启动时运行
+      meaning-one-or-another-in-the-day-of-month-field-you-7: 二者之一。您可以在“日”字段中输入 7，如果不关心七号是星期几，可以在“星期”字段中输入 ?
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: “日”或“星期”字段中的 L 通配符表示该月或该周的最后一天。
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: “日”字段中的 W 通配符表示工作日。在“日”字段中，3W 表示最接近该月 3 日的工作日。
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "“星期”字段中的 # 通配符表示某个星期几在该月中的第 n 次出现。3#5 表示该月的第五个星期三"
+      equivalent-every-minute: 每分钟
+      equivalent-minutes-1-through-10: 第 1 至 10 分钟
+      equivalent-at-minutes-1-and-10: 第 1 和第 10 分钟
+      equivalent-every-10-minutes: 每 10 分钟
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 每小时的第 9 分钟，每月 7、9 和 11 日，仅限 5 月，仅限 2021 年
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 每小时的第 9 分钟，每月最后一天，仅限 5 月，仅限 2019 和 2020 年
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: 上午 04:19，最接近每月 3 日的工作日，仅限 9 月，仅限 2019 和 2020 年
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 每小时的第 9 分钟，上午 08:00 至晚上 08:59 之间，每月第五个星期三，仅限 12 月，仅限 2019 和 2020 年
+      text-next-execution-times: 接下来 5 次执行时间：
       message-this-cron-is-invalid: 此 cron 无效
       placeholder-: "* * * * *"
       label-unix-standard: Unix 标准
@@ -364,6 +424,7 @@ tools:
     title: 基准测试构建器
     description: 使用这个非常简单的在线基准测试构建器，轻松比较任务的执行时间。
     texts:
+      tooltip-delete-value: 删除此值
       label-suite-name: 套件名称
       placeholder-suite-name: 套件名称...
       label-suite-values: 套件值
@@ -428,6 +489,7 @@ tools:
     title: ETA 计算器
     description: ETA（预计到达时间）计算器，用于确定任务的大致结束时间，例如文件下载的结束时间和持续时间。
     texts:
+      text-example: 举个具体的例子：如果您 3 分钟洗 5 个盘子，而您有 500 个盘子要洗，那么全部洗完需要 5 个小时。
       label-milliseconds: 毫秒
       label-seconds: 秒
       label-minutes: 分钟
@@ -443,6 +505,7 @@ tools:
     title: 罗马数字转换器
     description: 将罗马数字转换为数字，以及将数字转换为罗马数字。
     texts:
+      message-out-of-range: 我们只能转换 {min} 到 {max} 之间的数字
       message-the-input-you-entered-is-not-a-valid-roman-number: 您输入的内容不是有效的罗马数字
       text-roman-number-copied-to-the-clipboard: 罗马数字已复制到剪贴板
       text-arabic-number-copied-to-the-clipboard: 阿拉伯数字已复制到剪贴板
@@ -738,6 +801,7 @@ tools:
     title: MIME 类型
     description: 转换 MIME 类型与文件扩展名（双向查询）。
     texts:
+      tag-file-extension: 文件扩展名：
       placeholder-select-your-mimetype-here-ex-application-pdf: 选择 MIME 类型（示例：application/pdf）...
       tag-mime-type-to-extension: MIME 类型转扩展名
       tag-know-which-file-extensions-are-associated-to-a-mime-type: 查看与 MIME 类型关联的文件扩展名
@@ -796,6 +860,7 @@ tools:
       output-label-formatted-xml-from-your-xml: 格式化后的 XML
       tag-foo: foo
       tag-bar: bar
+      label-auto-repair: 自动修复？
   temperature-converter:
     title: 温度转换器
     description: 支持开尔文（Kelvin）、摄氏度（Celsius）、华氏度（Fahrenheit）、兰金度（Rankine）、德利尔度（Delisle）、牛顿度（Newton）、列氏度（Réaumur）和罗默度（Rømer）的温度转换。
@@ -844,10 +909,13 @@ tools:
       input-label-your-yaml: 您的 YAML
       input-placeholder-paste-your-yaml-here: 在此粘贴 YAML...
       output-label-toml-from-your-yaml: 由您的 YAML 转换的 TOML
+      message-provided-yaml-is-not-valid: 提供的 YAML 无效。
   json-diff:
     title: JSON 差异对比
     description: 比较两个 JSON 对象并获取它们之间的差异。
     texts:
+      label-only-differences: 仅显示差异
+      message-same: 提供的两个 JSON 相同
       message-invalid-json-format: 无效的 JSON 格式
       label-your-first-json: 第一个 JSON：
       placeholder-paste-your-first-json-here: 在此粘贴第一个 JSON...
@@ -890,6 +958,7 @@ tools:
     title: IPv6 ULA 生成器
     description: 根据 RFC4193 标准生成本地非路由的 IPv6 地址（ULA，Unique Local Address）。
     texts:
+      text-method: 此工具使用 IETF 建议的第一种方法：将当前时间戳与 MAC 地址组合后进行 sha1 哈希，并取低 40 位来生成您的随机 ULA。
       label-ipv6-ula: IPv6 ULA：
       label-first-routable-block: 第一个可路由块：
       label-last-routable-block: 最后一个可路由块：
@@ -931,6 +1000,7 @@ tools:
     title: 设备信息
     description: 获取当前设备的信息（屏幕尺寸、像素比、用户代理等）。
     texts:
+      label-time-zone: 时区
       label-screen-size: 屏幕尺寸
       label-orientation: 方向
       label-orientation-angle: 方向角度
@@ -1104,6 +1174,7 @@ tools:
     title: 文本转北约音标字母
     description: 将文本转换为北约音标字母，用于口头传输。
     texts:
+      tag-result: 您的文本的北约音标字母（{lang}）
       text-nato-alphabet-string-copied: 北约音标字符串已复制。
       label-use-digits-pronunciation: 使用数字发音
       label-use-punctuations-pronunciation: 使用标点发音
@@ -1140,6 +1211,7 @@ tools:
     title: IPv4 范围扩展器
     description: 给定起始和结束 IPv4 地址，此工具可计算有效的 IPv4 子网及其 CIDR 表示法。
     texts:
+      text-end-lower-than-start: 结束 IPv4 地址小于起始 IPv4 地址。这是无效的，无法计算结果。在大多数情况下，解决方法是交换起始地址和结束地址。
       label-start-address: 起始地址
       label-end-address: 结束地址
       label-addresses-in-range: 范围内的地址
@@ -1190,6 +1262,10 @@ tools:
     title: 图片尺寸调整器
     description: 更改图片的宽度和高度，并以所需格式预览和下载。
     texts:
+      tag-original-dimensions: 原始图片尺寸：{width}x{height}px
+      message-canvas-too-large: 画布尺寸超出浏览器限制（每边最大 {side}px，最大面积 {area} 百万像素）
+      tag-preview-dimensions: 预览：{width}x{height}px
+      message-preview-too-large: 未显示预览 - 尺寸过大（{width}x{height}px）
       label-custom: 自定义
       label-original: 原始
       label-21-9-ultrawide: 21:9（超宽屏）
@@ -1318,6 +1394,7 @@ tools:
     title: API 测试器
     description: HTTP API 测试器。
     texts:
+      tag-status-code: 状态码 = {code}
       title-api-calling: API 调用
       label-base-api-url: 基础 API URL
       placeholder-base-api-url: 基础 API URL
@@ -1547,6 +1624,7 @@ tools:
     title: 倒计时
     description: 倒计时并在经过指定时长后提醒。
     texts:
+      tag-alarm-at: 闹钟时间：{date}
       title-countdown-time: 倒计时时长
       title-timer-finished: 计时结束
       title-history: 历史记录
@@ -1640,6 +1718,8 @@ tools:
     title: 货币转换器
     description: 使用 https://github.com/fawazahmed0/exchange-api 转换货币值。
     texts:
+      tag-digits-also-in: "{digits} 位小数]（也用于：{countries}）"
+      tag-digits: "{digits} 位小数]"
       title-currency-converter: 货币转换器
       label-from: 从
       label-amount: 金额：
@@ -2050,6 +2130,7 @@ tools:
     title: 文件哈希计算器
     description: 计算文件的哈希值。
     texts:
+      message-error-hashing: 计算文件“{file}”的哈希值时出错。
       label-binary-base-2: 二进制（base 2）
       label-hexadecimal-base-16: 十六进制（base 16）
       label-base64-base-64: Base64（base 64）
@@ -2197,6 +2278,7 @@ tools:
     title: HAR 清理器
     description: HAR 文件清理器。
     texts:
+      tag-all: 所有 {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: 拖放 HAR 文件至此或点击选择文件
       title-error: 错误
       tag-sanitize-and-download: 清理并下载
@@ -2318,6 +2400,12 @@ tools:
     title: 图片 EXIF/元数据/GPS/JPEG 质量读取器
     description: 从图片文件中读取 EXIF、IPTC、XMP、GPS 及其他元数据、JPEG 质量和其他信息
     texts:
+      title-file-tags: 文件标签
+      title-png-file-tags: PNG 文件标签
+      title-png-text-tags: PNG 文本标签
+      title-thumbnail-tags: 缩略图标签
+      title-tags: "{format} 标签"
+      message-error-parsing: 解析图片文件时出错：{error}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 将图片文件拖放到此处，或点击选择文件
       title-jpeg-quality: JPEG 质量
       label-jpeg-quality: JPEG 质量（%）
@@ -2391,6 +2479,14 @@ tools:
     title: IP 地理位置
     description: 检索 IPv4/6 地址或域名的位置信息
     texts:
+      field-host-name: 主机名
+      field-country-code: 国家代码
+      field-region-state-code: 地区/州代码
+      field-city: 城市
+      field-postal-code: 邮政编码
+      field-latitude-longitude: 纬度/经度
+      field-timezone: 时区
+      field-organization-name: 组织名称
       placeholder-enter-an-ipv4-6: 输入 IPv4/6 地址
       placeholder-optional-ipinfo-io-token: 可选的 ipinfo.io 令牌
       title-errors-occured: 发生错误
@@ -2414,6 +2510,7 @@ tools:
     title: IPv4/6 范围转 CIDR 计算器
     description: 根据 IP 范围（IPv4/6）计算 CIDR
     texts:
+      text-end-lower-than-start: 结束 IPv4/6 地址小于起始 IPv4/6 地址。这是无效的，无法计算结果。在大多数情况下，解决方法是交换起始地址和结束地址。
       message-invalid-ipv4-6-address: 无效的 IPv4/6 地址
       label-start-address: 起始地址
       placeholder-start-ipv4-6-address: 起始 IPv4/6 地址...
@@ -2926,6 +3023,8 @@ tools:
     title: MongoDB ObjectId 转换器
     description: 在 MongoDB ObjectId 和内部时间戳之间转换
     texts:
+      title-objectid-to-date: ObjectId 转日期（{timezone}）
+      title-date-to-objectid: 日期转 ObjectId（{timezone}）
       placeholder-put-your-objectid-here: 在此输入 ObjectId...
       label-objectid-to-encode: 要编码的 ObjectId
       label-date-and-time: 日期和时间
@@ -2950,6 +3049,7 @@ tools:
     title: 我的 IP 地址
     description: 使用 https://www.ipify.org/ 获取您的客户端 IP 地址（IPv4/6）
     texts:
+      message-not-detected: 未检测到（{error}）
       title-your-ipv4-6-address-details: 您的 IPv4/6 地址详情
       label-ipv4: IPv4：
       placeholder-your-ipv4: 您的 IPv4
@@ -2997,6 +3097,7 @@ tools:
     title: Option43 生成器
     description: 生成 Option43 WiFi DHCP 配置
     texts:
+      text-raw-values: 原始值：
       label-native: 原生
       label-cisco-ios-device: Cisco IOS 设备
       label-juniper-ex-device: Juniper EX 设备
@@ -3191,6 +3292,7 @@ tools:
     title: PIN 码生成器
     description: 生成唯一的 PIN 码（纯数字）
     texts:
+      label-number-of-digits: 位数（{count}）
       text-pin-code-copied-to-clipboard: PIN 码已复制到剪贴板！
       label-allow-repeated-digits: 允许重复数字
       label-number-of-pin-codes-to-generate: 要生成的 PIN 码数量
@@ -3317,6 +3419,7 @@ tools:
     title: 移除 EXIF
     description: 移除 JPEG 文件中的 EXIF 信息
     texts:
+      message-error-processing: 处理 {file} 时出错
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 将图片文件拖放到此处，或点击选择文件
   rmb-numbers:
     title: 人民币大写转换器
@@ -3441,6 +3544,7 @@ tools:
     title: SMART 原始值转换器
     description: 将 SMART 原始值转换为人类可读格式
     texts:
+      tag-in-operations: 共 {count} 次操作
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: SMART 原始值必须为十进制或“0x”十六进制格式。
       label-smart-raw-value: SMART 原始值
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 输入您的 SMART 原始值（十进制或“0x”十六进制）
@@ -3485,6 +3589,24 @@ tools:
     title: 软件许可兼容性检查器
     description: 软件许可兼容性检查与信息工具
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: 本软件及其衍生作品可用于商业目的。
+      rule-this-software-may-be-modified: 可以修改本软件。
+      rule-this-software-may-be-distributed: 可以分发本软件。
+      rule-this-software-may-be-used-and-modified-in: 可以私下使用和修改本软件。
+      rule-this-license-provides-an-express-grant-of-from: 本许可明确授予来自贡献者的专利权。
+      rule-a-copy-of-the-license-and-copyright-notice-be: 软件必须附带许可和版权声明的副本。
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: 以源代码形式提供的软件必须附带许可和版权声明的副本，但二进制文件不作此要求。
+      rule-changes-made-to-the-code-must-be-documented: 对代码所做的更改必须记录在案。
+      rule-source-code-must-be-made-available-when-the-is: 分发软件时必须提供源代码。
+      rule-users-who-interact-with-the-software-via-are-a: 通过网络与软件交互的用户有权获得源代码副本。
+      rule-modifications-must-be-released-under-the-same: 分发软件时，修改内容必须以相同的许可发布。在某些情况下，可以使用类似或相关的许可。
+      rule-modifications-of-existing-files-must-be-under: 分发软件时，对现有文件的修改必须以相同的许可发布。在某些情况下，可以使用类似或相关的许可。
+      rule-modifications-must-be-released-under-the-same-2: 分发软件时，修改内容必须以相同的许可发布。在某些情况下，可以使用类似或相关的许可，或者此条件可能不适用于将软件作为库使用的作品。
+      rule-this-license-explicitly-states-that-it-does-a: 本许可明确声明不授予商标权，尽管没有此类声明的许可很可能也不授予任何默示的商标权。
+      rule-this-license-includes-a-limitation-of: 本许可包含责任限制条款。
+      rule-this-license-explicitly-states-that-it-does-in: 本许可明确声明不授予贡献者专利中的任何权利。
+      rule-the-license-explicitly-states-that-it-does-not: 本许可明确声明不提供任何担保。
+      tag-applicable-licences: 适用的许可：{count}
       title-software-licences-compatibility: 软件许可兼容性
       label-first-license-spdx: 第一个许可（SPDX）：
       placeholder-put-your-first-licence-spdx-licence: 输入第一个许可的 SPDX 标识...
@@ -3853,6 +3975,7 @@ tools:
     input-placeholder: 在此粘贴 XML 内容...
     output: 转换后的 JSON
     error: 提供的 XML 无效。
+    label-auto-repair: 自动修复？
   email-normalizer:
     title: 电子邮件规范化工具
     description: |
@@ -3977,6 +4100,7 @@ tools:
     title: 引用生成器
     description: 生成 MLA 或 APA 格式的论文/书籍引用
     texts:
+      message-fill-fields: 请填写标题、出版社、年份和作者
       label-apa: APA
       label-mla: MLA
       title-citation-generator: 引用生成器
@@ -4010,6 +4134,8 @@ tools:
     title: Cron/按星期闹钟
     description: 基于时间和星期表达式的闹钟
     texts:
+      tag-next-alarm-at: 下次闹钟时间：{date}
+      tag-at-days: 时间：{at}；星期：{days}
       title-alarm: 闹钟
       label-alarm-at: 闹钟时间：
       label-monday: 周一
@@ -4056,6 +4182,25 @@ tools:
     title: CURL 命令生成器
     description: 生成 CURL 命令行
     texts:
+      option-request-compressed-response: 请求压缩的响应
+      option-enable-ssh-compression: 启用 SSH 压缩
+      option-fail-silently-on-http-errors: 遇到 HTTP 错误时静默失败
+      option-fail-on-first-transfer-error-do-not-continue: 首次传输出错时即失败，不再继续
+      option-show-document-info-only: 仅显示文档信息
+      option-include-protocol-response-headers-in-output: 在输出中包含协议响应头
+      option-allow-insecure-server-connections-when-using: 使用 SSL 时允许不安全的服务器连接
+      option-resolve-names-to-ipv4-addresses: 将名称解析为 IPv4 地址
+      option-resolve-names-to-ipv6-addresses: 将名称解析为 IPv6 地址
+      option-list-only-mode: 仅列表模式
+      option-follow-redirects: 跟随重定向
+      option-follow-redirects-and-send-auth-to-other-hosts: 跟随重定向并向其他主机发送身份验证信息
+      option-disable-tcp-keepalive-on-connection: 禁用连接的 TCP keepalive
+      option-show-error-even-when-silent-mode-is-used: 即使使用静默模式也显示错误
+      option-suppress-output: 禁止输出
+      option-try-ssl-tls-connection: 尝试 SSL/TLS 连接
+      option-use-sslv2: 使用 SSLv2
+      option-use-sslv3: 使用 SSLv3
+      option-increase-output-verbosity: 增加输出的详细程度
       message-invalid-json-string: 无效的 JSON 字符串
       label-url: URL：
       placeholder-enter-url: 输入 URL
@@ -4540,6 +4685,7 @@ tools:
     title: PGP 密钥生成器
     description: 生成新的随机 PGP 私钥和公钥（可设置或不设置密码短语）。
     texts:
+      message-invalid-bits: 位数应满足 256 <= bits <= 16384 且为 8 的倍数
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 密钥长度应在 256 到 16384 位之间且为 8 的倍数
       label-format: 格式：
       placeholder-select-a-key-format: 选择密钥格式
@@ -4583,7 +4729,7 @@ tools:
       label-domain-name-or-email-to-encode: 要编码的域名或邮箱地址
   quote-converter:
     title: 引号转换器
-    description: 将带引号的字符串在单引号和双引号之间转换
+    description: '在不同类型的引号之间转换字符串'
     texts:
       title-single-quotes-to-double-quotes: 单引号转双引号
       input-label-single-quoted-string: 单引号字符串
@@ -4597,6 +4743,18 @@ tools:
     title: Rsync 命令生成器
     description: 生成 Rsync 命令行
     texts:
+      option-simulates-the-sync-without-making-changes: 模拟同步，不做任何更改
+      option-preserves-permissions-timestamps-symbolic-and: 保留权限、时间戳、符号链接和元数据
+      option-compresses-files-during-transfer-to-save: 在传输过程中压缩文件以节省带宽
+      option-displays-detailed-progress-information: 显示详细的进度信息
+      option-keeps-partially-transferred-files-in-case-of: 在中断时保留部分传输的文件
+      option-outputs-more-information-about-the-transfer: 输出有关传输过程的更多信息
+      option-formats-output-in-a-more-readable-way: 以更易读的方式格式化输出
+      option-copies-directories-recursively: 递归复制目录
+      option-follows-symbolic-links-and-copies-the-target: 跟随符号链接并复制目标文件
+      option-deletes-source-files-after-transfer: 传输后删除源文件
+      option-removes-files-in-destination-that-no-longer-in: 删除目标中源端已不存在的文件
+      option-copies-files-only-if-the-source-is-newer-than: 仅当源文件比目标文件新时才复制
       label-dry-run: 试运行
       label-archive-mode: 归档模式
       label-compress: 压缩
@@ -4648,6 +4806,9 @@ tools:
     title: tcpdump 命令生成器
     description: 生成 tcpdump 命令行
     texts:
+      option-basic-packet-information: 基本的数据包信息。
+      option-more-packet-details: 更多数据包详细信息。
+      option-full-packet-decoding: 完整的数据包解码。
       label-normal: 普通
       label-minimal-verbosity-v: 最低详细度（-v）
       label-increased-verbosity-vv: 中等详细度（-vv）
@@ -4719,6 +4880,7 @@ tools:
     title: 时间闹钟
     description: 在特定日期和时间触发闹钟
     texts:
+      tag-alarm-at: 闹钟时间：{date}
       title-alarm: 闹钟
       label-alarm-at: 闹钟时间：
       title-timer-finished: 计时结束
@@ -4759,6 +4921,17 @@ tools:
     description: Vim 文本编辑器命令
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS 本地化日期字符串
+      format-unix-timestamp: Unix 时间戳
+      format-timestamp: 时间戳
+      format-utc-format: UTC 格式
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel 日期/时间
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: LDAP YMD 时间戳
+      format-julian-date-yyyy-ddd: 儒略日期（YYYY/DDD）
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/LDAP 18 位时间戳
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: 此日期在此格式下无效
       placeholder-put-your-date-string-here: 在此输入日期字符串...
       placeholder-invalid-date: 无效日期...
@@ -4776,6 +4949,8 @@ tools:
       outerHTML”。此工具直接从复制的 HTML 中提取“innerText”，从而简化了这一过程。"
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: 生成新的随机密钥
+      tag-next-in: "{seconds} 秒后更新"
       message-secret-should-be-a-base32-string: 密钥应为 Base32 字符串
       message-please-set-a-secret: 请设置密钥
       label-secret: 密钥
@@ -5299,6 +5474,7 @@ tools:
     title: chmod 计算器
     description: 通过此在线 chmod 计算器计算您的 chmod 权限和命令。
     texts:
+      link-cheatsheet: 请参阅 chmod 命令速查表。
       message-invalid-octal-permission-string: 无效的八进制权限字符串
       message-invalid-symbolic-permission-string: 无效的符号权限字符串
       placeholder-put-your-octal-permissions-here: 在此输入八进制权限...
@@ -5399,6 +5575,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: 麦克风访问被拒绝（错误信息也在控制台中）：
   qr-code-generator:
     texts:
+      button-download-as: 下载（{format}）
       label-text: 文本：
       placeholder-your-link-or-text: 您的链接或文本...
       label-foreground-color: 前景颜色：
@@ -5635,6 +5812,7 @@ tools:
       tag-unicode-sets: Unicode Sets（
       tag-v: v
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: 保留空匹配
     groups: 分组
   email-parser:
     title: 电子邮件解析器
@@ -5686,6 +5864,8 @@ tools:
     title: JWT 解析器
     description: 解析并解码您的 JSON Web Token（JWT），并显示其内容。
     texts:
+      message-no-key: 未提供共享密钥或公钥
+      message-no-token: 未提供 JWT 令牌
       message-invalid-jwt: 无效的 JWT
       label-jwt-to-decode: 要解码的 JWT
       placeholder-put-your-token-here: 在此输入您的令牌...
@@ -5786,6 +5966,7 @@ tools:
     title: Htpasswd/htaccess 生成器
     description: htpassword/htaccess 用户/密码生成器
     texts:
+      message-empty: 用户名和密码不能为空
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5（apr1）
@@ -5855,6 +6036,7 @@ tools:
       regenerate-uids: 重新生成 UID
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: "{base} 进制的结果将显示在此处..."
       label-input-number: 输入数字
       placeholder-put-your-number-here-ex-42: 在此输入数字（例如：42）
       label-input-base: 输入进制
@@ -6030,6 +6212,8 @@ tools:
     description: |
       将十六进制缓冲区编码/解码为数字（位数、字节序、符号、浮点数或字符）及结构体
     texts:
+      tag-types-syntax: 类型语法：
+      tag-types-legend: 其中 "u" 表示 "unsigned"（无符号）；"be" 表示 "Big Endian"（大端序）；{size} 为位数；{arraySize} 为数组的固定大小
       message-struct-definition-is-not-a-valid-json: 结构体定义不是有效的 JSON
       label-decimal: 十进制
       label-binary: 二进制
@@ -6291,6 +6475,7 @@ tools:
     title: HTTP 状态码
     description: 所有 HTTP 状态码及其名称和含义的列表
     texts:
+      title-search-results: 搜索结果
       placeholder-search-http-status: 搜索 HTTP 状态...
       title-view-mdn-documentation: 查看 MDN 文档
     constants:
@@ -6475,6 +6660,7 @@ tools:
     title: Docker Compose 转 Quadlets
     description: 将 Docker Compose 文件内容转换为 Podman Quadlets
     texts:
+      title-quadlet-file: Quadlet 文件：{file}
       label-no: 否
       label-always: 总是
       label-on-failure: 失败时
@@ -6620,6 +6806,47 @@ tools:
     title: DNSBL 检查器
     description: 检查给定的 IP 是否在任何已知的 DNS 黑名单服务器中（垃圾邮件拦截）
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: 整合 Spamhaus SBL、XBL 和 PBL，涵盖垃圾邮件和漏洞利用
+      list-spamcops-dynamic-spam-reporting-list: SpamCop 的动态垃圾邮件举报列表
+      list-barracudas-reputation-based-spam-blacklist: Barracuda 基于信誉的垃圾邮件黑名单
+      list-sorbs-aggregate-list-for-spam-and-relays: SORBS 的垃圾邮件和中继综合列表
+      list-passive-spam-block-list-based-on-reports: 基于举报的被动垃圾邮件阻止列表
+      list-botnet-and-malware-source-blacklist: 僵尸网络和恶意软件来源黑名单
+      list-user-based-spam-and-unsubscribe-abuse-list: 基于用户的垃圾邮件和退订滥用列表
+      list-open-proxies-and-spam-bots-used-by-spamhaus: 开放代理和垃圾邮件机器人（由 Spamhaus 使用）
+      list-uceprotect-level-1-direct-spam-sources: UCEPROTECT 1 级：直接的垃圾邮件来源
+      list-uceprotect-level-2-spammy-networks: UCEPROTECT 2 级：垃圾邮件较多的网络
+      list-uceprotect-level-3-entire-isp-blocks: UCEPROTECT 3 级：整个 ISP 地址块
+      list-spamlabs-real-time-spam-blacklist: Spamlab 的实时垃圾邮件黑名单
+      list-german-based-spam-dnsbl: 位于德国的垃圾邮件 DNSBL
+      list-manitus-spam-and-abuse-blacklist: Manitu 的垃圾邮件和滥用黑名单
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: 包含白名单和黑名单条目的多级 DNSBL
+      list-real-time-blacklist-for-spam-and-abuse: 垃圾邮件和滥用的实时黑名单
+      list-swiss-based-spam-dnsbl: 位于瑞士的垃圾邮件 DNSBL
+      list-justspams-spam-and-phishing-list: JustSpam 的垃圾邮件和网络钓鱼列表
+      list-weighted-private-blacklist-for-spam-sources: 针对垃圾邮件来源的 Weighted Private Blacklist
+      list-kempts-spam-dnsbl: Kempt 的垃圾邮件 DNSBL
+      list-efnets-irc-abuse-and-spam-blacklist: EFNet 的 IRC 滥用和垃圾邮件黑名单
+      list-tor-exit-node-blacklist: TOR 出口节点黑名单
+      list-japanese-short-url-spam-blacklist: 日本的短链接垃圾信息黑名单
+      list-megarbl-for-spam-and-malware-sources: 针对垃圾邮件和恶意软件来源的 MegaRBL
+      list-rats-spam-and-dynamic-ip-blacklists: RATS 的垃圾邮件和动态 IP 黑名单
+      list-blocklist-des-abuse-based-blacklist: Blocklist.de 基于滥用行为的黑名单
+      list-cyberlogics-spam-dnsbl: Cyberlogic 的垃圾邮件 DNSBL
+      list-sorbs-spam-specific-list: SORBS 的垃圾邮件专用列表
+      list-sorbs-smtp-open-relay-list: SORBS 的 SMTP 开放中继列表
+      list-sorbs-web-server-spam-list: SORBS 的 Web 服务器垃圾邮件列表
+      list-sorbs-zombie-host-list: SORBS 的僵尸主机列表
+      list-sorbs-http-spam-list: SORBS 的 HTTP 垃圾信息列表
+      list-sorbs-miscellaneous-spam-sources: SORBS 的其他垃圾邮件来源
+      list-spfbls-spam-and-phishing-blacklist: SPFBL 的垃圾邮件和网络钓鱼黑名单
+      list-finnish-spam-dnsbl: 芬兰的垃圾邮件 DNSBL
+      list-nordspams-spam-blacklist: Nordspam 的垃圾邮件黑名单
+      list-fabelsources-spam-dnsbl: Fabelsources 的垃圾邮件 DNSBL
+      list-romanian-abuse-dnsbl: 罗马尼亚的滥用 DNSBL
+      list-indonesian-anti-spam-blacklist: 印度尼西亚的反垃圾邮件黑名单
+      tag-error: 错误
+      message-invalid-domain: 无效的域名或未找到 A 记录
       title-dnsbl-multi-checker: DNSBL 多重检查器
       placeholder-enter-ip-or-domain: 输入 IP 或域名
       label-show-listed-only: 仅显示已列入黑名单的
@@ -7003,6 +7230,7 @@ tools:
     title: 为 AI 打包文件
     description: 将代码源文件目录打包为单一的 AI 可解析格式（类似 repomix）
     texts:
+      button-generate: 生成 {format}
       title-repomix-like-ai-pack-generator: 类 Repomix 的 AI 打包生成器
       label-directory-structure: 目录结构：
       label-include-files-regexp: 包含文件（正则表达式）：
@@ -7026,6 +7254,7 @@ tools:
     title: 电阻计算器
     description: 根据色环颜色计算电阻值，或由电阻值得出色环颜色
     texts:
+      tag-valid-colors: 有效颜色：{colors}
       label-4-band: 4 色环
       label-5-band: 5 色环
       label-6-band: 6 色环
@@ -7110,6 +7339,8 @@ tools:
     title: SQL 参数生成器
     description: 根据给定的参数化 SQL 查询和参数准备 SQL 语句
     texts:
+      message-missing-named: 命名参数“{name}”缺少值
+      message-missing-positional: 索引 {index} 处的位置参数缺少值
       title-sql-generator: SQL 生成器
       label-parameterized-sql-statement: 参数化 SQL 语句：
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7132,6 +7363,8 @@ tools:
     title: 文本翻译器
     description: 将文本从一种语言翻译成另一种语言（使用 opus-mt）
     texts:
+      message-loading-model: 正在加载翻译模型...
+      message-translating: 正在翻译...
       label-afrikaans: 南非荷兰语
       label-amharic: 阿姆哈拉语
       label-arabic: 阿拉伯语
@@ -7594,6 +7827,8 @@ tools:
     title: CSS 单位转换器
     description: 在常用 CSS 单位（em、rem、px、vw、vh、%）之间转换数值
     texts:
+      tag-for-base-font-size: （基准字体大小为 {size}px）
+      tag-for-viewport: （视口为 {width}x{height}）
       label-pixels-px: 像素（px）
       label-ems-em: Em（em）
       label-rems-rem: Rem（rem）
@@ -7620,6 +7855,9 @@ tools:
     title: EMV TLV 解码器
     description: 解码 EMV TLV（标签-长度-值）数据，并解析具有扩展含义的各个标签（例如 TVR（标签 95）、终端能力（标签 9F33）等）
     texts:
+      form-factor-plastic-card: 塑料卡
+      form-factor-mobile-device: 移动设备
+      form-factor-tokenized-device: 令牌化设备
       tag-: —
       tag-tag: 标签
       tag-length: 长度
@@ -7660,6 +7898,7 @@ tools:
     title: 文件分割器
     description: 将 JSON、XML 或文本文件按节点组或行组拆分。
     texts:
+      tag-chunk: 分块 {number}
       placeholder-strategy-value: 策略值……
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: 将 TXT、JSON 或 XML 文件拖放到此处，或者单击选择文件。
       tag-split-by-lines: 按行分割
@@ -7808,7 +8047,7 @@ tools:
       tag-send: 发送
   shamirs-secret-sharing:
     title: Shamir 秘密共享
-    description: 使用 Shamir 算法拆分和重组秘密
+    description: '使用 Shamir 算法拆分和重组秘密'
     texts:
       label-text: 文本
       label-hexadecimal: 十六进制
@@ -8129,6 +8368,8 @@ tools:
     description: 根据 Docker 镜像仓库、架构和镜像名称下载 Docker 镜像
     externalAccess: 此工具从镜像仓库下载 Docker 镜像（可使用您提供的用户名、密码或令牌）。
     texts:
+      title-download-started: 已开始下载
+      text-downloading: 正在下载 {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -8659,6 +8900,9 @@ tools:
       tag-male: 男性
       tag-female: 女性
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: 卡路里（营养，kcal）
+      unit-calories-cal: 卡路里（cal）
     title: 食物能量转换器
     description: 食物能量单位（焦耳、卡路里）转换
     externalAccess: "null"
@@ -8863,7 +9107,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: 必须设置以下其中之一：messages | function
+        must-set-one-of-messages-or-function: 必须设置以下其中之一：messages {'|'} function
         function-must-set-messages: function 必须设置 messages
   dead-pixel-tester:
     title: 坏点测试器
@@ -8880,6 +9124,7 @@ tools:
     description: 从 HTML 内容或 URL 生成 PDF，可选择格式并自动隐藏 Cookie 横幅。
     externalAccess: 该工具将 URL 和 HTML 内容发送到已配置的 *自托管* Puppeteer Web 服务。
     texts:
+      tag-processed: 已处理 {done} / {total}
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9114,6 +9359,7 @@ tools:
     description: 使用 Cloudflare DNS/RDAP.org 在线查询任何域名的 DNS 记录和 RDAP。
     externalAccess: "null"
     texts:
+      message-query-failed: DNS 查询失败
       message-please-enter-a-valid-domain-name: 请输入有效的域名
       text-dns-records-copied-to-the-clipboard: DNS 记录已复制到剪贴板
       label-domain-name: 域名
@@ -9407,6 +9653,7 @@ tools:
     description: 一个简单的命令生成器，用于生成 Nmap 扫描命令。
     externalAccess: "null"
     texts:
+      message-no-target: 错误：缺少目标
       label-default-scan: 默认扫描
       label-quick-scan: 快速扫描
       label-intense-scan: 深度扫描
@@ -9453,6 +9700,7 @@ tools:
     description: 一个简单的 picomatch 库测试器，该库用于 glob 模式匹配。
     externalAccess: "null"
     texts:
+      tag-no-extglob: 禁用 Extglob（如 {example}）
       label-pattern: 模式：
       placeholder-enter-a-glob-pattern-like-js: 输入类似 *.js 的 glob 模式
       label-options: 选项：
@@ -9474,6 +9722,7 @@ tools:
     description: 计算您的跑步配速，估算热门赛事的完赛时间，计算分段用时，并找到您的训练区间。
     externalAccess: "null"
     texts:
+      label-presets: 预设：
       label-length: 距离：
       placeholder-e-g-10km-or-100m: 例如：10km 或 100m
       label-time: 时间：
@@ -9610,6 +9859,7 @@ tools:
     title: 格式转换器
     description: 在标准 Markdown、Obsidian、Logseq、Slack、Jira 和其他格式之间进行转换。
     texts:
+      message-nothing-to-preview: 没有可预览的内容
       label-source-format: 源格式
       label-target-format: 目标格式
       placeholder-input-markdown: 请在此处粘贴或输入您的标准 Markdown、Obsidian Markdown 或 Logseq Markdown 代码……
@@ -9904,6 +10154,8 @@ tools:
       preset-16-bits: 16 位（0 到 65535）
   paste-image:
     texts:
+      label-format: 格式：
+      label-quality: 质量：
       copy-image: 复制图像
       copy-as-base64: 复制为 base64
       getoutputextension-image: .{0}
@@ -10052,6 +10304,30 @@ tools:
       label-input-key: 输入键
       placeholder-paste-ssh-key-here: 请在此处粘贴SSH密钥……
       title-output-key: 输出键
+  nano-address:
+    title: Nano (XNO) 地址与单位转换器
+    description: 验证 Nano (XNO) 账户地址并将其解码为公钥，将公钥编码为地址，并在 raw 和 XNO 之间换算。可离线使用，不会向任何地方发送数据。
+    texts:
+      title-decode: 解码并验证地址
+      label-address: Nano 地址
+      label-valid: 有效
+      yes: 是
+      label-public-key: 公钥（十六进制）
+      label-checksum: 校验和（十六进制）
+      label-prefix: 前缀
+      label-normalized-address: 地址（nano_ 前缀）
+      title-encode: 公钥转地址
+      label-public-key-hex: 公钥（64 个十六进制字符）
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: raw / XNO 转换器
+      label-raw: 数量（raw）
+      label-xno: 数量（XNO）
+      hint-units: 1 XNO = 10^30 raw，raw 是该协议的最小单位。换算结果精确无误。
+      error-invalid-format: 不是 Nano 地址（应为 nano_ 或 xrb_ 后跟 60 个 Nano 字母表中的字符）
+      error-invalid-checksum: 校验和无效 - 地址中存在输入错误
+      error-invalid-public-key: 公钥为 32 字节，以 64 个十六进制字符表示
+      error-invalid-raw: raw 必须为非负整数
+      error-invalid-xno: XNO 数量必须为非负数，且最多 30 位小数
   matter-qr-code-decoder:
     title: Matter二维码解码器
     description: 将 Matter 入职有效载荷（MT:... 二维码文本）解码为以下组件：手动配对码、密码、鉴别器、供应商和产品 ID、发现功能和可选数据。
@@ -10182,3 +10458,16 @@ analogSignalConverter:
     formula-value: 值
     formula-signal: 信号
     column-percent: 范围
+ui:
+  invalid-mac-address: 无效的 MAC 地址
+  invalid-partial-mac-address: 无效的部分 MAC 地址
+  browser-timezone: 浏览器时区
+  original-text: 原始文本
+  modified-text: 修改后的文本
+  input-text: 输入文本
+  data-table: 数据表
+  drop-files: 将文件拖放到此处，或点击选择文件
+  search: 搜索...
+  no-results: 未找到结果
+  browse-files: 浏览文件
+  paste-image: 从剪贴板粘贴图片

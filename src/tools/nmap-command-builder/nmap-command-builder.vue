@@ -174,7 +174,7 @@ const computedCommand = computed(() => {
   if (target.value.trim()) {
     cmd.push(target.value.trim());
   } else {
-    return '# ERROR: Target is missing';
+    return `# ${t('tools.nmap-command-builder.texts.message-no-target')}`;
   }
 
   return cmd.join(' ');

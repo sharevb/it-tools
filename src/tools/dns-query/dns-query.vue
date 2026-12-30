@@ -59,7 +59,7 @@ async function doQuery() {
   try {
     answers.value = await queryAllDns(trimmed, defaultRecordTypes);
   } catch (err: unknown) {
-    errorMessage.value = err instanceof Error ? err.message : 'DNS query failed';
+    errorMessage.value = err instanceof Error ? err.message : t('tools.dns-query.texts.message-query-failed');
   } finally {
     isLoading.value = false;
   }

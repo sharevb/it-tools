@@ -176,7 +176,7 @@ function emptyKeyPair() {
       :title="t('tools.api-tester.texts.title-error-while-calling-api')"
     >
       <p>
-        <strong>Status code = {{ apiCallResult.code }}</strong>
+        <strong>{{ $t('tools.api-tester.texts.tag-status-code', { code: apiCallResult.code }) }}</strong>
       </p>
       <TextareaCopyable :value="apiCallResult.error" copy-placement="none" />
     </c-alert>

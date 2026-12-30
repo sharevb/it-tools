@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { translate as t } from '@/plugins/i18n.plugin';
 import { useAppTheme } from '../theme/themes';
 import { useTheme } from './c-input-text.theme';
 import { generateRandomId } from '@/utils/random';
@@ -37,7 +38,7 @@ const props = withDefaults(
   {
     value: '',
     id: generateRandomId,
-    placeholder: 'Input text',
+    placeholder: () => t('ui.input-text'),
     label: undefined,
     readonly: false,
     disabled: false,
@@ -395,6 +396,7 @@ defineExpose({
         Thus this structure will make sure that text and emojis are rendered correctly without interfering with each other.
         */
         font-family:
+          var(--arabic-font, system-ui),
           system-ui,
           /* System default */ -apple-system,
           /* Apple system font */ 'Segoe UI',
@@ -436,6 +438,7 @@ defineExpose({
       Thus this structure will make sure that text and emojis are rendered correctly without interfering with each other.
       */
       font-family:
+        var(--arabic-font, system-ui),
         system-ui,
         /* System default */ -apple-system,
         /* Apple system font */ 'Segoe UI',

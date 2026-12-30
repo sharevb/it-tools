@@ -166,6 +166,38 @@ tools:
         hour: uur
         minute: minuut
         second: seconde
+  landscape-portrait:
+    title: Liggend ↔ Staand
+    description: Zet een foto om naar de tegenovergestelde richting en vul de nieuwe ruimte met vervaging, kleuren of uitgerekte randen.
+    texts:
+      drag-drop: Sleep uw foto hierheen of klik om te bladeren
+      change-image: Andere foto kiezen
+      size: Grootte
+      size-swap: Zijden omwisselen
+      size-post: Bericht ({width} × {height})
+      size-wide: Story / breedbeeld ({width} × {height})
+      size-custom: Aangepast
+      width: Breedte (px)
+      height: Hoogte (px)
+      already-square: Deze foto is al vierkant, er is dus geen tegenovergestelde richting
+      fill: Nieuwe ruimte vullen met
+      fill-blur: Vervaagde foto
+      fill-color: Effen kleuren
+      fill-stretch: Uitgerekte randen
+      fill-crop: Niets (bijsnijden tot vullend)
+      blur-radius: Vervagingsstraal
+      top-color: Kleur boven
+      bottom-color: Kleur onder
+      left-color: Kleur links
+      right-color: Kleur rechts
+      stretch-depth: Diepte van de uitrekking
+      photo-position: Positie van de foto
+      part-to-keep: Te behouden deel
+      format: Bestandsformaat
+      quality: Kwaliteit
+      download: Downloaden
+      error-open: Dit bestand kan niet worden geopend. Probeer een JPEG-, PNG- of WebP-afbeelding.
+      error-export: De foto kan niet worden gemaakt. Probeer een kleinere grootte.
   chronometer:
     title: Chronometer
     description: Monitor de duur van iets. In wezen een chronometer met eenvoudige
@@ -189,7 +221,7 @@ tools:
       copy: Kopiëren
       refresh: Vernieuwen
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Geweigerde tekens (d.w.z. visueel vergelijkbare { oO01lI } of leestekens)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Geweigerde tekens (d.w.z. visueel vergelijkbare oO01lI of leestekens)
       placeholder-put-characters-to-deny-from-token: Geef tekens op die van een token moeten worden geweigerd
       label-number-of-token-to-generate: Aantal te genereren tokens
       label-allow-ambiguous-characters: Maakt visueel ambigue tekens mogelijk.
@@ -247,6 +279,7 @@ tools:
     title: Camera recorder
     description: Maak een foto of neem een video op via je webcam of camera.
     texts:
+      message-permission-blocked: Uw browser heeft het verzoek om toestemming geblokkeerd of ondersteunt het niet. U moet de toestemming handmatig verlenen in de instellingen van uw browser (meestal via het slotpictogram in de adresbalk).
       label-video: "Video:"
       placeholder-select-camera: Selecteer camera
       label-audio: "Geluid:"
@@ -266,6 +299,9 @@ tools:
     description: Vind de JavaScript keycode, code, locatie en modifiers van elke
       ingedrukte toets.
     texts:
+      placeholder-key-name: Naam van de toets...
+      label-keyboard-layout: "Toetsenbordindeling:"
+      placeholder-keyboard-layout: Toetsenbordindeling selecteren
       label-key: "Sleutel :"
       label-keycode: "Sleutelcode:"
       label-code: "Code:"
@@ -320,6 +356,30 @@ tools:
     description: Valideer en genereer crontab en verkrijg de mensvriendelijke
       beschrijving van de cron-planning.
     texts:
+      meaning-any-value: Elke waarde
+      meaning-range-of-values: Bereik van waarden
+      meaning-list-of-values: Lijst met waarden
+      meaning-step-values: Stapwaarden
+      meaning-once-every-year-at-midnight-of-1-january: Eén keer per jaar om middernacht op 1 januari
+      meaning-same-as: Hetzelfde als {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Eén keer per maand om middernacht op de eerste dag
+      meaning-once-a-week-at-midnight-on-sunday-morning: Eén keer per week om middernacht op zondagochtend
+      meaning-once-a-day-at-midnight: Eén keer per dag om middernacht
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Eén keer per uur aan het begin van het uur
+      meaning-run-at-startup: Uitvoeren bij het opstarten
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Het een of het ander. In het veld Dag van de maand kunt u 7 invullen, en als het niet uitmaakt op welke dag van de week de zevende valt, kunt u ? invullen in het veld Dag van de week
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Het jokerteken L in de velden Dag van de maand of Dag van de week geeft de laatste dag van de maand of week aan.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Het jokerteken W in het veld Dag van de maand geeft een werkdag aan. In het veld Dag van de maand geeft 3W de werkdag aan die het dichtst bij de derde dag van de maand ligt.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Het jokerteken # in het veld Dag van de week geeft de zoveelste keer aan dat een weekdag in de maand voorkomt. 3#5 geeft de vijfde woensdag van de maand aan"
+      equivalent-every-minute: Elke minuut
+      equivalent-minutes-1-through-10: Minuut 1 tot en met 10
+      equivalent-at-minutes-1-and-10: Op minuut 1 en 10
+      equivalent-every-10-minutes: Elke 10 minuten
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 9 minuten na elk heel uur, op dag 7, 9 en 11 van de maand, alleen in mei, alleen in 2021
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 9 minuten na elk heel uur, op de laatste dag van de maand, alleen in mei, alleen in 2019 en 2020
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Om 04:19, op de werkdag die het dichtst bij dag 3 van de maand ligt, alleen in september, alleen in 2019 en 2020
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 9 minuten na het hele uur, tussen 08:00 en 20:59, op de vijfde woensdag van de maand, alleen in december, alleen in 2019 en 2020
+      text-next-execution-times: "Volgende 5 uitvoeringstijden:"
       message-this-cron-is-invalid: Deze cron is ongeldig
       placeholder-: "* * * * *"
       label-unix-standard: Unix-standaard
@@ -337,6 +397,7 @@ tools:
     title: HTTP-statuscodes
     description: De lijst van alle HTTP-statuscodes, hun naam en betekenis.
     texts:
+      title-search-results: Zoekresultaten
       placeholder-search-http-status: Zoek http-status...
       title-view-mdn-documentation: Bekijk MDN-documentatie
     constants:
@@ -617,6 +678,7 @@ tools:
     description: Vergelijk eenvoudig de uitvoeringstijd van taken met deze zeer
       eenvoudige online benchmark-builder.
     texts:
+      tooltip-delete-value: Deze waarde verwijderen
       label-suite-name: Suite naam
       placeholder-suite-name: Suite naam...
       label-suite-values: Suite-waarden
@@ -688,6 +750,7 @@ tools:
       eindtijd van een taak te bepalen, bijvoorbeeld de eindtijd en duur van een
       bestandsoverdracht.
     texts:
+      text-example: "Een concreet voorbeeld: als u 5 borden in 3 minuten afwast en u 500 borden moet afwassen, kost het u 5 uur om ze allemaal af te wassen."
       label-milliseconds: milliseconden
       label-seconds: seconden
       label-minutes: notulen
@@ -703,6 +766,7 @@ tools:
     title: Romeins cijfer omzetten
     description: Zet Romeinse cijfers om naar getallen en getallen naar Romeinse cijfers.
     texts:
+      message-out-of-range: Alleen getallen tussen {min} en {max} kunnen worden omgezet
       message-the-input-you-entered-is-not-a-valid-roman-number: De invoer die u hebt ingevoerd is geen geldig Romeins getal
       text-roman-number-copied-to-the-clipboard: Romeins cijfer gekopieerd naar het klembord
       text-arabic-number-copied-to-the-clipboard: Arabisch cijfer gekopieerd naar het klembord
@@ -1044,6 +1108,7 @@ tools:
     title: MIME-types
     description: Zet MIME-types om naar bestandsextensies en vice versa.
     texts:
+      tag-file-extension: "bestandsextensie:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Selecteer hier uw mimetype... (bv: application/pdf)"
       tag-mime-type-to-extension: Mime-type naar extensie
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Weet welke bestandsextensies aan een mime-type zijn gekoppeld
@@ -1106,6 +1171,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Geformatteerde XML van uw XML
       tag-foo: foo
       tag-bar: bar
+      label-auto-repair: Automatisch repareren?
   temperature-converter:
     title: Temperatuurconverter
     description: Converteer temperatuur tussen Kelvin, Celsius, Fahrenheit, Rankine,
@@ -1114,6 +1180,7 @@ tools:
     title: Chmod calculator
     description: Bereken je chmod-permissies en commando's met deze online chmod-calculator.
     texts:
+      link-cheatsheet: Bekijk het spiekbriefje voor de opdracht chmod.
       message-invalid-octal-permission-string: Ongeldige octale toestemmingsreeks
       message-invalid-symbolic-permission-string: Ongeldige symbolische toestemmingsreeks
       placeholder-put-your-octal-permissions-here: Vul hier uw octale rechten in...
@@ -1183,6 +1250,7 @@ tools:
       input-label-your-yaml: Uw YAML
       input-placeholder-paste-your-yaml-here: Plak hier uw YAML...
       output-label-toml-from-your-yaml: TOML uit uw YAML
+      message-provided-yaml-is-not-valid: De opgegeven YAML is niet geldig.
   mac-address-generator:
     title: MAC-adres generator
     description: Voer de hoeveelheid en het prefix in. MAC-adressen worden
@@ -1205,6 +1273,8 @@ tools:
     title: JSON-diff
     description: Vergelijk twee JSON-objecten en krijg de verschillen ertussen.
     texts:
+      label-only-differences: Alleen verschillen tonen
+      message-same: De opgegeven JSON's zijn gelijk
       message-invalid-json-format: Ongeldige JSON-indeling
       label-your-first-json: Je eerste JSON
       placeholder-paste-your-first-json-here: Plak hier uw eerste JSON...
@@ -1214,6 +1284,8 @@ tools:
     title: JWT-parser
     description: Parse en decodeer je JSON Web Token (jwt) en toon de inhoud.
     texts:
+      message-no-key: Geen geheim of sleutel opgegeven
+      message-no-token: Geen JWT-token opgegeven
       message-invalid-jwt: Ongeldige JWT
       label-jwt-to-decode: JWT om te decoderen
       placeholder-put-your-token-here: Plaats hier uw token...
@@ -1391,6 +1463,7 @@ tools:
     description: Genereer je eigen lokale, niet-routeerbare IP-adressen voor je
       netwerk volgens RFC4193.
     texts:
+      text-method: "Deze tool gebruikt de eerste methode die de IETF voorstelt: van de huidige tijdstempel plus het MAC-adres wordt een SHA-1-hash gemaakt, en met de onderste 40 bits wordt uw willekeurige ULA gegenereerd."
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "Eerste routeerbare blok:"
       label-last-routable-block: "Laatste routeerbare blok:"
@@ -1410,6 +1483,7 @@ tools:
     description: Verkrijg informatie over je huidige apparaat (schermgrootte,
       pixelratio, user agent, ...)
     texts:
+      label-time-zone: Tijdzone
       label-screen-size: Schermgrootte
       label-orientation: Oriëntatie
       label-orientation-angle: Oriëntatiehoek
@@ -1559,6 +1633,7 @@ tools:
     description: Geef een begin- en eind-IP-adres, deze tool berekent een geldig
       IPv4-subnet en zijn CIDR-notatie.
     texts:
+      text-end-lower-than-start: Het eind-IPv4-adres is lager dan het begin-IPv4-adres. Dit is niet geldig en er kon geen resultaat worden berekend. In de meeste gevallen is de oplossing om het begin- en eindadres om te wisselen.
       label-start-address: Startadres
       label-end-address: Eindadres
       label-addresses-in-range: Adressen binnen bereik
@@ -1738,6 +1813,7 @@ tools:
     description: Zet tekst om in het fonetische alfabet van de NAVO voor mondelinge
       overdracht.
     texts:
+      tag-result: Uw tekst in het fonetische alfabet van de NAVO ({lang})
       text-nato-alphabet-string-copied: NAVO-alfabetreeks gekopieerd.
       label-use-digits-pronunciation: Gebruik de uitspraak van cijfers
       label-use-punctuations-pronunciation: Gebruik leestekens uitspraak
@@ -1775,6 +1851,10 @@ tools:
     description: Wijzig de breedte en hoogte van de afbeelding, bekijk een voorbeeld
       en download de afbeelding in het gewenste formaat.
     texts:
+      tag-original-dimensions: "Oorspronkelijke afmetingen van de afbeelding: {width}x{height}px"
+      message-canvas-too-large: "De canvasgrootte overschrijdt de limieten van de browser (max.: {side}px per zijde, max. oppervlakte: {area} mln. pixels)"
+      tag-preview-dimensions: "Voorbeeld: {width}x{height}px"
+      message-preview-too-large: Voorbeeld niet getoond - afmetingen te groot ({width}x{height}px)
       label-custom: Aangepast
       label-original: Origineel
       label-21-9-ultrawide: 21:9 (Ultrabreed)
@@ -1882,6 +1962,7 @@ tools:
     title: API-tests
     description: HTTP API-tester
     texts:
+      tag-status-code: Statuscode = {code}
       title-api-calling: API-aanroepen
       label-base-api-url: Basis API-URL
       placeholder-base-api-url: Basis API-URL
@@ -2115,6 +2196,7 @@ tools:
     title: Aftellen
     description: Aftellen en alarm bij verstreken duur
     texts:
+      tag-alarm-at: "Alarm om: {date}"
       title-countdown-time: Afteltijd
       title-timer-finished: Timer afgelopen
       title-history: Geschiedenis
@@ -2212,6 +2294,8 @@ tools:
     description: Converteer valutawaarden met behulp van
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} decimalen] (ook in: {countries})"
+      tag-digits: "{digits} decimalen]"
       title-currency-converter: Valutacalculator
       label-from: Van
       label-amount: "Hoeveelheid:"
@@ -2629,6 +2713,7 @@ tools:
     title: Bestand Hasher
     description: Bereken de hash van bestanden
     texts:
+      message-error-hashing: Er is een fout opgetreden bij het hashen van het bestand '{file}'.
       label-binary-base-2: Binair (basis 2)
       label-hexadecimal-base-16: Hexadecimaal (grondtal 16)
       label-base64-base-64: Base64 (basis 64)
@@ -2777,6 +2862,7 @@ tools:
     title: HAS-ontsmettingsmiddel
     description: HAR-bestandenreiniger
     texts:
+      tag-all: Alle {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Sleep een HAR-bestand hierheen of klik om een bestand te selecteren
       title-error: Fout
       tag-sanitize-and-download: Desinfecteren en downloaden
@@ -2907,6 +2993,12 @@ tools:
     description: Lees EXIF, IPTC, XMP, GPS en andere metadata, JPEG-kwaliteit en
       andere informatie uit afbeeldingsbestanden
     texts:
+      title-file-tags: Bestandstags
+      title-png-file-tags: PNG-bestandstags
+      title-png-text-tags: PNG-teksttags
+      title-thumbnail-tags: Tags van de miniatuur
+      title-tags: "{format}-tags"
+      message-error-parsing: "Fout bij het verwerken van het afbeeldingsbestand: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         Sleep een afbeeldingsbestand hierheen of klik om een bestand te
         selecteren
@@ -2984,6 +3076,14 @@ tools:
     title: IP-geografische locatie
     description: Informatie ophalen over een IPv4/6-adres of domeinlocatie
     texts:
+      field-host-name: Hostnaam
+      field-country-code: Landcode
+      field-region-state-code: Code van regio/staat
+      field-city: Stad
+      field-postal-code: Postcode
+      field-latitude-longitude: Breedtegraad/lengtegraad
+      field-timezone: Tijdzone
+      field-organization-name: Organisatienaam
       placeholder-enter-an-ipv4-6: Voer een IPv4/6 in
       placeholder-optional-ipinfo-io-token: Optioneel ipinfo.io-token
       title-errors-occured: Er zijn fouten opgetreden
@@ -3009,6 +3109,7 @@ tools:
     title: IPv4/6-bereik naar CIDR(s)-calculator
     description: CIDR(s) berekenen vanuit een IP-bereik (IPv4/6)
     texts:
+      text-end-lower-than-start: Het eind-IPv4/6-adres is lager dan het begin-IPv4/6-adres. Dit is niet geldig en er kon geen resultaat worden berekend. In de meeste gevallen is de oplossing om het begin- en eindadres om te wisselen.
       message-invalid-ipv4-6-address: Ongeldig IPv4/6-adres
       label-start-address: Startadres
       placeholder-start-ipv4-6-address: Start IPv4/6-adres...
@@ -3539,6 +3640,8 @@ tools:
     title: MongoDB ObjectId-converter
     description: Converteren tussen MongoDB ObjectId en interne tijdstempel
     texts:
+      title-objectid-to-date: ObjectId naar datum ({timezone})
+      title-date-to-objectid: Datum naar ObjectId ({timezone})
       placeholder-put-your-objectid-here: Vul hier uw ObjectId in...
       label-objectid-to-encode: ObjectId om te coderen
       label-date-and-time: Datum en tijd
@@ -3563,6 +3666,7 @@ tools:
     title: Mijn IP-adres
     description: Haal uw client-IP-adres (IPv4/6) op via https://www.ipify.org/
     texts:
+      message-not-detected: Niet gedetecteerd ({error})
       title-your-ipv4-6-address-details: Uw IPv4/6-adresgegevens
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Uw IPv4
@@ -3613,6 +3717,7 @@ tools:
     title: Optie43 generator
     description: Genereer Option43 Wifi DHCP-configuratie
     texts:
+      text-raw-values: "Ruwe waarden:"
       label-native: Oorspronkelijk
       label-cisco-ios-device: Cisco IOS-apparaat
       label-juniper-ex-device: Juniper EX-apparaat
@@ -3819,6 +3924,7 @@ tools:
     title: Pincodegenerator
     description: Unieke pincodes (cijfers) genereren
     texts:
+      label-number-of-digits: Aantal cijfers ({count})
       text-pin-code-copied-to-clipboard: Pincode gekopieerd naar klembord!
       label-allow-repeated-digits: Herhaalde cijfers toestaan
       label-number-of-pin-codes-to-generate: Aantal te genereren pincodes
@@ -3951,6 +4057,7 @@ tools:
     title: EXIF verwijderen
     description: Exif uit JPEG-bestanden verwijderen
     texts:
+      message-error-processing: Er is een fout opgetreden bij het verwerken van {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         Sleep een afbeeldingsbestand hierheen of klik om een bestand te
         selecteren
@@ -4082,6 +4189,7 @@ tools:
     title: SMART Raw Converter
     description: Converteer SMART Raw-waarden naar voor mensen leesbare waarden
     texts:
+      tag-in-operations: in {count} bewerkingen
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Smart Raw Value moet decimaal of "0x" hexadecimaal zijn.
       label-smart-raw-value: Slimme ruwe waarde
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Vul uw Smart Raw-waarde in (decimaal of '0x' hexa)
@@ -4127,6 +4235,24 @@ tools:
     title: Compatibiliteit van softwarelicenties
     description: Softwarelicentiecompatibiliteitscontrole en informatie
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Deze software en afgeleide werken mogen voor commerciële doeleinden worden gebruikt.
+      rule-this-software-may-be-modified: Deze software mag worden gewijzigd.
+      rule-this-software-may-be-distributed: Deze software mag worden verspreid.
+      rule-this-software-may-be-used-and-modified-in: Deze software mag privé worden gebruikt en gewijzigd.
+      rule-this-license-provides-an-express-grant-of-from: Deze licentie bevat een uitdrukkelijke verlening van octrooirechten door bijdragers.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Een kopie van de licentie en de auteursrechtvermelding moet bij de software worden gevoegd.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Een kopie van de licentie en de auteursrechtvermelding moet bij de software in broncodevorm worden gevoegd, maar is niet vereist voor binaire bestanden.
+      rule-changes-made-to-the-code-must-be-documented: Wijzigingen in de code moeten worden gedocumenteerd.
+      rule-source-code-must-be-made-available-when-the-is: De broncode moet beschikbaar worden gesteld wanneer de software wordt verspreid.
+      rule-users-who-interact-with-the-software-via-are-a: Gebruikers die via een netwerk met de software werken, hebben het recht een kopie van de broncode te ontvangen.
+      rule-modifications-must-be-released-under-the-same: Wijzigingen moeten bij verspreiding van de software onder dezelfde licentie worden uitgebracht. In sommige gevallen mag een vergelijkbare of verwante licentie worden gebruikt.
+      rule-modifications-of-existing-files-must-be-under: Wijzigingen in bestaande bestanden moeten bij verspreiding van de software onder dezelfde licentie worden uitgebracht. In sommige gevallen mag een vergelijkbare of verwante licentie worden gebruikt.
+      rule-modifications-must-be-released-under-the-same-2: Wijzigingen moeten bij verspreiding van de software onder dezelfde licentie worden uitgebracht. In sommige gevallen mag een vergelijkbare of verwante licentie worden gebruikt, of geldt deze voorwaarde mogelijk niet voor werken die de software als bibliotheek gebruiken.
+      rule-this-license-explicitly-states-that-it-does-a: Deze licentie vermeldt uitdrukkelijk dat zij GEEN merkrechten verleent, ook al verlenen licenties zonder zo'n vermelding waarschijnlijk geen impliciete merkrechten.
+      rule-this-license-includes-a-limitation-of: Deze licentie bevat een beperking van aansprakelijkheid.
+      rule-this-license-explicitly-states-that-it-does-in: Deze licentie vermeldt uitdrukkelijk dat zij GEEN rechten verleent op de octrooien van bijdragers.
+      rule-the-license-explicitly-states-that-it-does-not: De licentie vermeldt uitdrukkelijk dat zij GEEN garantie biedt.
+      tag-applicable-licences: "Toepasselijke licenties: {count}"
       title-software-licences-compatibility: Compatibiliteit van softwarelicenties
       label-first-license-spdx: "Eerste licentie (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Plaats uw eerste SPDX-licentie...
@@ -4499,6 +4625,7 @@ tools:
     input-placeholder: Plak hier uw XML-inhoud...
     output: Geconverteerde JSON
     error: De opgegeven XML is niet geldig.
+    label-auto-repair: Automatisch repareren?
   email-normalizer:
     title: E-mailnormalisator
     description: Normaliseer e-mailadressen naar een standaardformaat voor
@@ -4628,6 +4755,7 @@ tools:
     title: Citatiegenerator
     description: Genereer citaten van artikelen/boeken in MLA- of APA-formaat
     texts:
+      message-fill-fields: Vul titel, uitgever, jaar en auteurs in
       label-apa: WAT
       label-mla: MLA
       title-citation-generator: Citatiegenerator
@@ -4664,6 +4792,8 @@ tools:
     title: Cron/Weekdag Alarm
     description: Alarm gebaseerd op tijd en weekdag-expressie
     texts:
+      tag-next-alarm-at: "Volgend alarm om: {date}"
+      tag-at-days: "Tijd: {at}; Dagen: {days}"
       title-alarm: Alarm
       label-alarm-at: "Alarm om:"
       label-monday: Maandag
@@ -4711,6 +4841,25 @@ tools:
     title: Curl Command Generator
     description: Genereer CURL-opdrachtregels
     texts:
+      option-request-compressed-response: Gecomprimeerd antwoord aanvragen
+      option-enable-ssh-compression: SSH-compressie inschakelen
+      option-fail-silently-on-http-errors: Stil mislukken bij HTTP-fouten
+      option-fail-on-first-transfer-error-do-not-continue: Stoppen bij de eerste overdrachtsfout, niet doorgaan
+      option-show-document-info-only: Alleen documentinformatie tonen
+      option-include-protocol-response-headers-in-output: Antwoordheaders van het protocol in de uitvoer opnemen
+      option-allow-insecure-server-connections-when-using: Onveilige serververbindingen toestaan bij gebruik van SSL
+      option-resolve-names-to-ipv4-addresses: Namen omzetten naar IPv4-adressen
+      option-resolve-names-to-ipv6-addresses: Namen omzetten naar IPv6-adressen
+      option-list-only-mode: Modus alleen lijst
+      option-follow-redirects: Omleidingen volgen
+      option-follow-redirects-and-send-auth-to-other-hosts: Omleidingen volgen en authenticatie naar andere hosts sturen
+      option-disable-tcp-keepalive-on-connection: TCP-keepalive op de verbinding uitschakelen
+      option-show-error-even-when-silent-mode-is-used: Fouten ook in stille modus tonen
+      option-suppress-output: Uitvoer onderdrukken
+      option-try-ssl-tls-connection: SSL/TLS-verbinding proberen
+      option-use-sslv2: SSLv2 gebruiken
+      option-use-sslv3: SSLv3 gebruiken
+      option-increase-output-verbosity: Uitvoer uitgebreider maken
       message-invalid-json-string: Ongeldige JSON-tekenreeks
       label-url: "URL:"
       placeholder-enter-url: Voer URL in
@@ -5215,6 +5364,7 @@ tools:
     description: Genereer nieuwe willekeurige PGP-privé- en openbare sleutels (met
       of zonder wachtwoordzin).
     texts:
+      message-invalid-bits: Het aantal bits moet voldoen aan 256 <= bits <= 16384 en een veelvoud van 8 zijn
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bits moeten 256 <= bits <= 16384 zijn en een veelvoud van 8
       label-format: "Formaat:"
       placeholder-select-a-key-format: Selecteer een sleutelformaat
@@ -5261,7 +5411,7 @@ tools:
       label-domain-name-or-email-to-encode: Domeinnaam of e-mailadres om te coderen
   quote-converter:
     title: Offerte Converter
-    description: Converteer aanhalingstekens van/naar \
+    description: 'Zet strings om van het ene soort aanhalingstekens naar het andere'
     texts:
       title-single-quotes-to-double-quotes: Van enkele aanhalingstekens naar dubbele aanhalingstekens
       input-label-single-quoted-string: Enkele aanhalingstekens
@@ -5275,6 +5425,18 @@ tools:
     title: Rsync-generator
     description: Rsync-opdrachtgenerator
     texts:
+      option-simulates-the-sync-without-making-changes: Simuleert de synchronisatie zonder wijzigingen aan te brengen
+      option-preserves-permissions-timestamps-symbolic-and: Behoudt rechten, tijdstempels, symbolische koppelingen en metadata
+      option-compresses-files-during-transfer-to-save: Comprimeert bestanden tijdens de overdracht om bandbreedte te besparen
+      option-displays-detailed-progress-information: Toont gedetailleerde voortgangsinformatie
+      option-keeps-partially-transferred-files-in-case-of: Bewaart gedeeltelijk overgedragen bestanden bij een onderbreking
+      option-outputs-more-information-about-the-transfer: Toont meer informatie over het overdrachtsproces
+      option-formats-output-in-a-more-readable-way: Maakt de uitvoer beter leesbaar
+      option-copies-directories-recursively: Kopieert mappen recursief
+      option-follows-symbolic-links-and-copies-the-target: Volgt symbolische koppelingen en kopieert de doelbestanden
+      option-deletes-source-files-after-transfer: Verwijdert bronbestanden na de overdracht
+      option-removes-files-in-destination-that-no-longer-in: Verwijdert bestanden op de bestemming die niet meer in de bron bestaan
+      option-copies-files-only-if-the-source-is-newer-than: Kopieert bestanden alleen als de bron nieuwer is dan de bestemming
       label-dry-run: Droogloop
       label-archive-mode: Archiefmodus
       label-compress: Comprimeren
@@ -5326,6 +5488,9 @@ tools:
     title: TCPDump-generator
     description: Genereer tcpdump-opdrachtregel
     texts:
+      option-basic-packet-information: Basisinformatie over pakketten.
+      option-more-packet-details: Meer details over pakketten.
+      option-full-packet-decoding: Volledige decodering van pakketten.
       label-normal: Normaal
       label-minimal-verbosity-v: Minimale woordrijkheid (-v)
       label-increased-verbosity-vv: Verhoogde woordrijkheid (-vv)
@@ -5412,6 +5577,7 @@ tools:
     title: Tijdalarm
     description: Alarm op een specifieke datum en tijd
     texts:
+      tag-alarm-at: "Alarm om: {date}"
       title-alarm: Alarm
       label-alarm-at: "Alarm om:"
       title-timer-finished: Timer afgelopen
@@ -5453,6 +5619,17 @@ tools:
     description: Vim-teksteditoropdrachten
   date-time-converter:
     texts:
+      format-js-locale-date-string: Lokale JS-datumtekenreeks
+      format-unix-timestamp: Unix-tijdstempel
+      format-timestamp: Tijdstempel
+      format-utc-format: UTC-formaat
+      format-mongo-objectid: Mongo-ObjectID
+      format-excel-date-time: Excel-datum/tijd
+      format-js-date: JS-datum
+      format-ldap-ymd-timestamp: LDAP-YMD-tijdstempel
+      format-julian-date-yyyy-ddd: Juliaanse datum (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/LDAP-tijdstempel van 18 cijfers
+      format-net-ticks: .Net-ticks
       message-this-date-is-invalid-for-this-format: Deze datum is ongeldig voor dit formaat
       placeholder-put-your-date-string-here: Voer hier uw datumreeks in...
       placeholder-invalid-date: Ongeldige datum...
@@ -5474,6 +5651,8 @@ tools:
       de gekopieerde HTML te extraheren.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Een nieuw willekeurig geheim genereren
+      tag-next-in: Volgende over {seconds} s
       message-secret-should-be-a-base32-string: Het geheim moet een base32-string zijn
       message-please-set-a-secret: Stel een geheim in
       label-secret: Geheim
@@ -5974,6 +6153,7 @@ tools:
           microfoon geweigerd (de fout bevindt zich ook in de console):"
   qr-code-generator:
     texts:
+      button-download-as: Downloaden ({format})
       label-text: "Tekst:"
       placeholder-your-link-or-text: Uw link of tekst...
       label-foreground-color: "Voorgrondkleur:"
@@ -6201,6 +6381,7 @@ tools:
       tag-unicode-sets: Unicode-sets (
       tag-v: in
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Lege overeenkomsten behouden
     groups: Groepen
   email-parser:
     title: E-mailparser
@@ -6240,6 +6421,7 @@ tools:
     title: Htpasswd/htaccess-generator
     description: htpassword/htaccess gebruiker/wachtwoordgenerator
     texts:
+      message-empty: gebruikersnaam en wachtwoord mogen niet leeg zijn
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (apr1)
@@ -6280,6 +6462,7 @@ tools:
       regenerate-uids: UID's regenereren
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Grondtal {base} komt hier...
       label-input-number: Invoernummer
       placeholder-put-your-number-here-ex-42: "Vul hier uw nummer in (bv: 42)"
       label-input-base: Invoerbasis
@@ -6460,6 +6643,8 @@ tools:
     description: Codeer en decodeer Hex-buffers naar getallen (bits, endianess,
       teken of drijvende komma of tekens) en structuren
     texts:
+      tag-types-syntax: "Syntaxis van de typen:"
+      tag-types-legend: waarbij "u" staat voor "unsigned" (zonder teken); "be" staat voor "Big Endian"; {size} is het aantal bits; {arraySize} is de vaste grootte voor arrays
       message-struct-definition-is-not-a-valid-json: Struct-definitie is geen geldige JSON
       label-decimal: Decimale
       label-binary: Binair
@@ -6709,6 +6894,7 @@ tools:
     title: Docker Compose naar Quadlets
     description: Docker Compose-bestandinhoud converteren naar Podman Quadlets
     texts:
+      title-quadlet-file: "Quadlet-bestand: {file}"
       label-no: Nee
       label-always: altijd
       label-on-failure: bij falen
@@ -6858,6 +7044,47 @@ tools:
     description: Controleren of een bepaald IP-adres zich op een van de bekende
       DNS-blacklistservers (spamblokkering) bevindt
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Combineert SBL, XBL en PBL van Spamhaus tegen spam en exploits
+      list-spamcops-dynamic-spam-reporting-list: Dynamische spammeldingslijst van SpamCop
+      list-barracudas-reputation-based-spam-blacklist: Spamblacklist van Barracuda op basis van reputatie
+      list-sorbs-aggregate-list-for-spam-and-relays: Verzamellijst van SORBS voor spam en relays
+      list-passive-spam-block-list-based-on-reports: Passieve spamblokkeerlijst op basis van meldingen
+      list-botnet-and-malware-source-blacklist: Blacklist van bronnen van botnets en malware
+      list-user-based-spam-and-unsubscribe-abuse-list: Lijst met spam en misbruik van afmeldingen op basis van gebruikers
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Open proxy's en spambots (gebruikt door Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT niveau 1: directe spambronnen"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT niveau 2: netwerken met veel spam"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT niveau 3: volledige ISP-blokken"
+      list-spamlabs-real-time-spam-blacklist: Realtime spamblacklist van Spamlab
+      list-german-based-spam-dnsbl: Spam-DNSBL uit Duitsland
+      list-manitus-spam-and-abuse-blacklist: Blacklist van Manitu voor spam en misbruik
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: DNSBL met meerdere niveaus en whitelist- en blacklistvermeldingen
+      list-real-time-blacklist-for-spam-and-abuse: Realtime blacklist voor spam en misbruik
+      list-swiss-based-spam-dnsbl: Spam-DNSBL uit Zwitserland
+      list-justspams-spam-and-phishing-list: Spam- en phishinglijst van JustSpam
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist voor spambronnen
+      list-kempts-spam-dnsbl: Spam-DNSBL van Kempt
+      list-efnets-irc-abuse-and-spam-blacklist: Blacklist van EFNet voor misbruik en spam op IRC
+      list-tor-exit-node-blacklist: Blacklist van TOR-exitnodes
+      list-japanese-short-url-spam-blacklist: Japanse blacklist voor spam met korte URL's
+      list-megarbl-for-spam-and-malware-sources: MegaRBL voor bronnen van spam en malware
+      list-rats-spam-and-dynamic-ip-blacklists: RATS-blacklists voor spam en dynamische IP's
+      list-blocklist-des-abuse-based-blacklist: Blacklist van Blocklist.de op basis van misbruik
+      list-cyberlogics-spam-dnsbl: Spam-DNSBL van Cyberlogic
+      list-sorbs-spam-specific-list: Specifieke spamlijst van SORBS
+      list-sorbs-smtp-open-relay-list: Lijst van SORBS met open SMTP-relays
+      list-sorbs-web-server-spam-list: Lijst van SORBS met spam via webservers
+      list-sorbs-zombie-host-list: Lijst van SORBS met zombiehosts
+      list-sorbs-http-spam-list: Lijst van SORBS met HTTP-spam
+      list-sorbs-miscellaneous-spam-sources: Diverse spambronnen van SORBS
+      list-spfbls-spam-and-phishing-blacklist: Spam- en phishingblacklist van SPFBL
+      list-finnish-spam-dnsbl: Finse spam-DNSBL
+      list-nordspams-spam-blacklist: Spamblacklist van Nordspam
+      list-fabelsources-spam-dnsbl: Spam-DNSBL van Fabelsources
+      list-romanian-abuse-dnsbl: Roemeense DNSBL tegen misbruik
+      list-indonesian-anti-spam-blacklist: Indonesische antispamblacklist
+      tag-error: Fout
+      message-invalid-domain: Ongeldig domein of geen A-record gevonden
       title-dnsbl-multi-checker: DNSBL Multi-Checker
       placeholder-enter-ip-or-domain: Voer IP of domein in
       label-show-listed-only: Alleen vermelde weergeven
@@ -7285,6 +7512,7 @@ tools:
     description: Een directory met codebronbestanden verpakken in een enkele
       AI-parseerbare vorm (zoals repomix)
     texts:
+      button-generate: "{format} genereren"
       title-repomix-like-ai-pack-generator: Repomix zoals AI Pack Generator
       label-directory-structure: "Mapstructuur:"
       label-include-files-regexp: "Bestanden opnemen (RegExp):"
@@ -7310,6 +7538,7 @@ tools:
     title: Weerstandscalculator
     description: Bereken weerstandswaarden van/naar bandkleuren
     texts:
+      tag-valid-colors: "Geldige kleuren: {colors}"
       label-4-band: 4-band
       label-5-band: 5-band
       label-6-band: 6-band
@@ -7395,6 +7624,8 @@ tools:
     description: SQL-instructie voorbereiden op basis van een gegeven
       geparametriseerde SQL-query en parameters
     texts:
+      message-missing-named: Ontbrekende waarde voor benoemde parameter "{name}"
+      message-missing-positional: Ontbrekende waarde voor positionele parameter op index {index}
       title-sql-generator: SQL-generator
       label-parameterized-sql-statement: "Geparameteriseerde SQL-instructie:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7420,6 +7651,8 @@ tools:
     title: Tekstvertaler
     description: Tekst vertalen van de ene taal naar de andere (met behulp van opus-mt)
     texts:
+      message-loading-model: Vertaalmodel laden...
+      message-translating: Bezig met vertalen...
       label-afrikaans: Afrikaanse
       label-amharic: Amhaars
       label-arabic: Arabisch
@@ -7893,6 +8126,8 @@ tools:
     title: CSS-eenhedenconverter
     description: Waarden converteren van gangbare CSS-eenheden (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (voor een basislettergrootte van {size}px)
+      tag-for-viewport: (voor een viewport van {width}x{height})
       label-pixels-px: Pixels (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rems (rem)
@@ -7921,6 +8156,9 @@ tools:
       afzonderlijke tags met uitgebreide betekenis (zoals TVR (Tag 95),
       Terminale mogelijkheden (Tag 9F33), enz.)
     texts:
+      form-factor-plastic-card: Plastic kaart
+      form-factor-mobile-device: Mobiel apparaat
+      form-factor-tokenized-device: Getokeniseerd apparaat
       tag-: —
       tag-tag: Label
       tag-length: Lengte
@@ -7961,6 +8199,7 @@ tools:
     title: Bestandssplitter
     description: Splits JSON, XML of tekstbestand per groep knooppunten of per groep lijnen
     texts:
+      tag-chunk: Stuk {number}
       placeholder-strategy-value: Strategiewaarde...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Sleep hier een TXT-, JSON- of XML-bestand naartoe of klik om een bestand
@@ -8114,8 +8353,7 @@ tools:
       tag-send: Versturen
   shamirs-secret-sharing:
     title: Shamirs geheime delen
-    description: Toestaan om een geheim te delen en opnieuw samen te stellen met
-      behulp van Shamir\
+    description: 'Toestaan om een geheim te delen en opnieuw samen te stellen met behulp van Shamir'
     texts:
       label-text: Tekst
       label-hexadecimal: Hexadecimaal
@@ -8475,6 +8713,8 @@ tools:
     externalAccess: Deze tool downloadt Docker-images van een registry (met de
       gebruikersnaam, het wachtwoord of het token dat u opgeeft).
     texts:
+      title-download-started: Download gestart
+      text-downloading: "{file} wordt gedownload"
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9025,6 +9265,9 @@ tools:
       tag-male: Mannelijk
       tag-female: Vrouwelijk
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Calorieën (voedingswaarde, kcal)
+      unit-calories-cal: Calorieën (cal)
     title: Voedsel-energieomzetter
     description: Omrekenen tussen voedingsmiddelen (joule, calorieën)
     externalAccess: "null"
@@ -9236,7 +9479,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Een van de berichten | functie moet worden ingesteld
+        must-set-one-of-messages-or-function: Een van de berichten {'|'} functie moet worden ingesteld
         function-must-set-messages: De functie moet berichten instellen
   dead-pixel-tester:
     title: Dode pixeltester
@@ -9255,6 +9498,7 @@ tools:
     externalAccess: Deze tool verzendt URL's en HTML-inhoud naar de geconfigureerde
       *zelfgehoste* Puppeteer-webservice.
     texts:
+      tag-processed: "{done} / {total} verwerkt"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9496,6 +9740,7 @@ tools:
       Cloudflare DNS/RDAP.org.
     externalAccess: "null"
     texts:
+      message-query-failed: DNS-query mislukt
       message-please-enter-a-valid-domain-name: Voer een geldige domeinnaam in.
       text-dns-records-copied-to-the-clipboard: DNS-records gekopieerd naar het klembord.
       label-domain-name: Domeinnaam
@@ -9793,6 +10038,7 @@ tools:
       Nmap-scanopdrachten.
     externalAccess: "null"
     texts:
+      message-no-target: "FOUT: doel ontbreekt"
       label-default-scan: Standaard scan
       label-quick-scan: Snel scannen
       label-intense-scan: Intensieve scan
@@ -9840,6 +10086,7 @@ tools:
       gebruikt voor het matchen van glob-patronen.
     externalAccess: "null"
     texts:
+      tag-no-extglob: Geen Extglob (zoals {example})
       label-pattern: "Patroon:"
       placeholder-enter-a-glob-pattern-like-js: Voer een glob-patroon in, bijvoorbeeld *.js
       label-options: "Opties:"
@@ -9865,6 +10112,7 @@ tools:
       wedstrijden, analyseer tussentijden en vind je trainingszones.
     externalAccess: "null"
     texts:
+      label-presets: "Voorinstellingen:"
       label-length: "Lengte:"
       placeholder-e-g-10km-or-100m: bijvoorbeeld 10 km of 100 m
       label-time: "Tijd:"
@@ -10016,6 +10264,7 @@ tools:
     description: Converteer tussen standaard Markdown, Obsidian, Logseq, Slack, Jira
       en andere formaten.
     texts:
+      message-nothing-to-preview: Geen voorbeeld om te tonen
       label-source-format: Bronformaat
       label-target-format: Doelformaat
       placeholder-input-markdown: Plak of typ hier uw standaard Markdown-, Obsidian- of Logseq-code...
@@ -10337,6 +10586,8 @@ tools:
       preset-16-bits: 16 bits (0 tot 65535)
   paste-image:
     texts:
+      label-format: "Formaat:"
+      label-quality: "Kwaliteit:"
       copy-image: Afbeelding kopiëren
       copy-as-base64: Kopiëren als base64
       getoutputextension-image: .{0}
@@ -10504,10 +10755,15 @@ tools:
     uppercase: Hoofdletters (ABC...)
     lowercase: Kleine letters (abc...)
     numbers: Nummers (123...)
-    symbols: Symbolen (!,
+    symbols: "Symbolen (!, #, $...)"
     length: Wachtwoordlengte
     count: Aantal wachtwoorden dat gegenereerd moet worden
     excludeSimilar: Sluit vergelijkbare tekens uit (Il1O0o)
+    minLetters: "Minimum aantal letters"
+    minNumbers: "Minimum aantal cijfers"
+    minSymbols: "Minimum aantal symbolen"
+    minimumsExceedLength: "De minima zijn samen groter dan de wachtwoordlengte"
+    noPasswordGenerated: "Met de huidige instellingen kon geen wachtwoord worden gegenereerd. Schakel minstens één tekentype in of verlaag de minima."
     customCharacters: Extra tekens
     customCharactersPlaceholder: Voeg je eigen tekens toe aan het wachtwoordalfabet.
     passwordPlaceholder: Je wachtwoord...
@@ -10516,6 +10772,30 @@ tools:
     copied: Wachtwoord gekopieerd naar het klembord
     linkToPassphraseGenerator: Liever makkelijk te onthouden wachtwoorden? Probeer
       dan de wachtwoordzin-generator.
+  nano-address:
+    title: Adres- en eenhedenconverter voor Nano (XNO)
+    description: Valideer een Nano-rekeningadres (XNO) en decodeer het naar de openbare sleutel, codeer een openbare sleutel als adres en reken om tussen raw en XNO. Werkt offline; er wordt niets verzonden.
+    texts:
+      title-decode: Een adres decoderen en valideren
+      label-address: Nano-adres
+      label-valid: Geldig
+      yes: Ja
+      label-public-key: Openbare sleutel (hex)
+      label-checksum: Controlesom (hex)
+      label-prefix: Voorvoegsel
+      label-normalized-address: Adres (voorvoegsel nano_)
+      title-encode: Openbare sleutel naar adres
+      label-public-key-hex: Openbare sleutel (64 hexadecimale tekens)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Omrekenaar raw / XNO
+      label-raw: Bedrag in raw
+      label-xno: Bedrag in XNO
+      hint-units: 1 XNO = 10^30 raw, de kleinste eenheid van het protocol. De omrekeningen zijn exact.
+      error-invalid-format: "Geen Nano-adres (verwacht: nano_ of xrb_ gevolgd door 60 tekens van het Nano-alfabet)"
+      error-invalid-checksum: Ongeldige controlesom - het adres bevat een typefout
+      error-invalid-public-key: Een openbare sleutel is 32 bytes, geschreven als 64 hexadecimale tekens
+      error-invalid-raw: De waarde in raw moet een niet-negatief geheel getal zijn
+      error-invalid-xno: Het XNO-bedrag moet een niet-negatief getal zijn met maximaal 30 decimalen
   matter-qr-code-decoder:
     title: Matter QR-code decoder
     description: "Ontcijfer de onboarding-payload van Matter (MT:... QR-codetekst)
@@ -10741,3 +11021,16 @@ analogSignalConverter:
     formula-value: waarde
     formula-signal: signaal
     column-percent: Bereik
+ui:
+  invalid-mac-address: Ongeldig MAC-adres
+  invalid-partial-mac-address: Ongeldig gedeeltelijk MAC-adres
+  browser-timezone: Tijdzone van de browser
+  original-text: oorspronkelijke tekst
+  modified-text: gewijzigde tekst
+  input-text: Invoertekst
+  data-table: Gegevenstabel
+  drop-files: Sleep bestanden hierheen of klik om bestanden te selecteren
+  search: Zoeken...
+  no-results: Geen resultaten gevonden
+  browse-files: Bladeren door bestanden
+  paste-image: Een afbeelding van het klembord plakken

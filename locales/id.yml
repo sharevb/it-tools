@@ -168,6 +168,38 @@ tools:
       label-png: PNG
       label-jpeg: JPEG
       label-webp: WebP
+  landscape-portrait:
+    title: Lanskap ↔ Potret
+    description: Ubah foto ke orientasi sebaliknya dan isi ruang baru dengan efek buram, warna, atau tepi yang direntangkan.
+    texts:
+      drag-drop: Seret dan lepas foto Anda di sini, atau klik untuk memilih
+      change-image: Ganti foto
+      size: Ukuran
+      size-swap: Tukar lebar dan tinggi
+      size-post: Postingan ({width} × {height})
+      size-wide: Story / lebar ({width} × {height})
+      size-custom: Kustom
+      width: Lebar (px)
+      height: Tinggi (px)
+      already-square: Foto ini sudah berbentuk persegi — tidak ada orientasi sebaliknya
+      fill: Isi ruang baru dengan
+      fill-blur: Foto buram
+      fill-color: Warna solid
+      fill-stretch: Tepi yang direntangkan
+      fill-crop: Tanpa isian (pangkas agar penuh)
+      blur-radius: Radius keburaman
+      top-color: Warna atas
+      bottom-color: Warna bawah
+      left-color: Warna kiri
+      right-color: Warna kanan
+      stretch-depth: Kedalaman rentangan
+      photo-position: Posisi foto
+      part-to-keep: Bagian yang dipertahankan
+      format: Format
+      quality: Kualitas
+      download: Unduh
+      error-open: File ini tidak dapat dibuka. Coba gambar JPEG, PNG, atau WebP.
+      error-export: Foto tidak dapat dibuat. Coba ukuran yang lebih kecil.
   chronometer:
     title: Pencatat waktu
     description: Memantau durasi suatu hal. Pada dasarnya sebuah kronometer dengan
@@ -192,8 +224,8 @@ tools:
       refresh: Menyegarkan
     texts:
       label-denied-characters-ie-visually-similar-oo01li-or-punctuations:
-        Karakter yang Ditolak (misalnya, karakter yang secara visual mirip {
-        oO01lI } atau tanda baca)
+        Karakter yang Ditolak (misalnya, karakter yang secara visual mirip
+        oO01lI atau tanda baca)
       placeholder-put-characters-to-deny-from-token: Masukkan karakter untuk menolak dari token
       label-number-of-token-to-generate: Jumlah token yang akan dihasilkan
       label-allow-ambiguous-characters: Memungkinkan Karakter yang Ambigu Secara Visual
@@ -278,6 +310,7 @@ tools:
     title: Perekam kamera
     description: Ambil foto atau rekam video menggunakan webcam atau kamera Anda.
     texts:
+      message-permission-blocked: Browser Anda telah memblokir permintaan izin atau tidak mendukungnya. Anda perlu memberikan izin secara manual di pengaturan browser Anda (biasanya melalui ikon gembok di bilah alamat).
       label-video: "Video:"
       placeholder-select-camera: Pilih kamera
       label-audio: "Audio:"
@@ -297,6 +330,9 @@ tools:
     description: Temukan kode kunci javascript, kode, lokasi, dan pengubah dari
       tombol yang ditekan.
     texts:
+      placeholder-key-name: Nama tombol...
+      label-keyboard-layout: "Tata letak keyboard:"
+      placeholder-keyboard-layout: Pilih tata letak keyboard
       label-key: "Keterangan:"
       label-keycode: "Kode kunci:"
       label-code: "Kode:"
@@ -334,6 +370,30 @@ tools:
     description: Validasi dan hasilkan crontab serta dapatkan deskripsi jadwal cron
       yang mudah dibaca manusia.
     texts:
+      meaning-any-value: Nilai apa pun
+      meaning-range-of-values: Rentang nilai
+      meaning-list-of-values: Daftar nilai
+      meaning-step-values: Nilai langkah
+      meaning-once-every-year-at-midnight-of-1-january: Sekali setiap tahun pada tengah malam tanggal 1 Januari
+      meaning-same-as: Sama dengan {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Sekali sebulan pada tengah malam di hari pertama
+      meaning-once-a-week-at-midnight-on-sunday-morning: Sekali seminggu pada tengah malam di Minggu pagi
+      meaning-once-a-day-at-midnight: Sekali sehari pada tengah malam
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Sekali setiap jam di awal jam
+      meaning-run-at-startup: Jalankan saat startup
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Salah satu. Di kolom Hari dalam bulan Anda dapat memasukkan 7, dan jika hari dalam minggu untuk tanggal tujuh itu tidak penting, Anda dapat memasukkan ? di kolom Hari dalam minggu
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Wildcard L di kolom Hari dalam bulan atau Hari dalam minggu menentukan hari terakhir dalam bulan atau minggu.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Wildcard W di kolom Hari dalam bulan menentukan hari kerja. Di kolom Hari dalam bulan, 3W menentukan hari kerja yang paling dekat dengan tanggal 3 bulan tersebut.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Wildcard # di kolom Hari dalam minggu menentukan kemunculan ke-n hari tersebut dalam bulan. 3#5 menentukan hari Rabu kelima dalam bulan"
+      equivalent-every-minute: Setiap menit
+      equivalent-minutes-1-through-10: Menit ke-1 sampai ke-10
+      equivalent-at-minutes-1-and-10: Pada menit ke-1 dan ke-10
+      equivalent-every-10-minutes: Setiap 10 menit
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: Pada menit ke-9 setiap jam, pada tanggal 7, 9, dan 11, hanya di bulan Mei, hanya di tahun 2021
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: Pada menit ke-9 setiap jam, pada hari terakhir bulan, hanya di bulan Mei, hanya di tahun 2019 dan 2020
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Pada pukul 04:19 pagi, pada hari kerja terdekat dengan tanggal 3, hanya di bulan September, hanya di tahun 2019 dan 2020
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: Pada menit ke-9 setiap jam, antara pukul 08:00 pagi dan 08:59 malam, pada hari Rabu kelima dalam bulan, hanya di bulan Desember, hanya di tahun 2019 dan 2020
+      text-next-execution-times: "5 waktu eksekusi berikutnya:"
       message-this-cron-is-invalid: Cron ini tidak valid
       placeholder-: "*** * * *"
       label-unix-standard: Standar Unix
@@ -392,6 +452,7 @@ tools:
     description: Bandingkan waktu eksekusi tugas dengan mudah menggunakan pembuat
       benchmark online yang sangat sederhana ini.
     texts:
+      tooltip-delete-value: Hapus nilai ini
       label-suite-name: Nama suite
       placeholder-suite-name: Nama suite...
       label-suite-values: Nilai rangkaian
@@ -462,6 +523,7 @@ tools:
       perkiraan waktu selesainya suatu tugas, misalnya, waktu selesai dan durasi
       pengunduhan file.
     texts:
+      text-example: Sebagai contoh konkret, jika Anda mencuci 5 piring dalam 3 menit dan ada 500 piring yang harus dicuci, Anda akan membutuhkan waktu 5 jam untuk mencuci semuanya.
       label-milliseconds: milidetik
       label-seconds: detik
       label-minutes: menit
@@ -478,6 +540,7 @@ tools:
     description: Konversikan angka Romawi ke angka biasa dan konversikan angka biasa
       ke angka Romawi.
     texts:
+      message-out-of-range: Kami hanya dapat mengonversi angka antara {min} dan {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: Angka yang Anda masukkan bukanlah angka Romawi yang valid.
       text-roman-number-copied-to-the-clipboard: Angka Romawi disalin ke papan klip
       text-arabic-number-copied-to-the-clipboard: Angka Arab disalin ke papan klip
@@ -797,6 +860,7 @@ tools:
     title: Jenis MIME
     description: Mengonversi tipe MIME ke ekstensi file dan sebaliknya.
     texts:
+      tag-file-extension: "ekstensi file:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Pilih tipe MIME Anda di sini... (contoh: application/pdf)"
       tag-mime-type-to-extension: Tipe MIME ke ekstensi
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Ketahui ekstensi file mana yang terkait dengan tipe MIME.
@@ -858,6 +922,7 @@ tools:
       output-label-formatted-xml-from-your-xml: XML yang diformat dari XML Anda
       tag-foo: foo
       tag-bar: batang
+      label-auto-repair: Perbaikan otomatis?
   temperature-converter:
     title: Konverter suhu
     description: Konversi satuan suhu Kelvin, Celsius, Fahrenheit, Rankine, Delisle,
@@ -909,10 +974,13 @@ tools:
       input-label-your-yaml: YAML Anda
       input-placeholder-paste-your-yaml-here: Tempelkan kode YAML Anda di sini...
       output-label-toml-from-your-yaml: TOML dari YAML Anda
+      message-provided-yaml-is-not-valid: YAML yang diberikan tidak valid.
   json-diff:
     title: Perbedaan JSON
     description: Bandingkan dua objek JSON dan dapatkan perbedaan di antara keduanya.
     texts:
+      label-only-differences: Hanya tampilkan perbedaan
+      message-same: Kedua JSON yang diberikan sama
       message-invalid-json-format: Format JSON tidak valid
       label-your-first-json: JSON pertama Anda
       placeholder-paste-your-first-json-here: Tempelkan JSON pertama Anda di sini...
@@ -959,6 +1027,7 @@ tools:
     description: Hasilkan alamat IP lokal Anda sendiri yang tidak dapat dirutekan
       untuk jaringan Anda sesuai dengan RFC4193.
     texts:
+      text-method: Alat ini menggunakan metode pertama yang disarankan oleh IETF, yaitu stempel waktu saat ini ditambah alamat MAC, di-hash dengan sha1, lalu 40 bit terbawahnya digunakan untuk membuat ULA acak Anda.
       label-ipv6-ula: "ULA IPv6:"
       label-first-routable-block: "Blok pertama yang dapat dirutekan:"
       label-last-routable-block: "Blok terakhir yang dapat dirutekan:"
@@ -1002,6 +1071,7 @@ tools:
     description: Dapatkan informasi tentang perangkat Anda saat ini (ukuran layar,
       rasio piksel, agen pengguna, ...)
     texts:
+      label-time-zone: Zona waktu
       label-screen-size: Ukuran layar
       label-orientation: Orientasi
       label-orientation-angle: Sudut orientasi
@@ -1190,6 +1260,7 @@ tools:
     title: Teks ke alfabet NATO
     description: Mengubah teks menjadi alfabet fonetik NATO untuk transmisi lisan.
     texts:
+      tag-result: Teks Anda dalam alfabet fonetik NATO ({lang})
       text-nato-alphabet-string-copied: Rangkaian huruf alfabet NATO disalin.
       label-use-digits-pronunciation: Gunakan pengucapan angka
       label-use-punctuations-pronunciation: Gunakan tanda baca dalam pengucapan.
@@ -1227,6 +1298,7 @@ tools:
     description: Dengan diberikan alamat IPv4 awal dan akhir, alat ini menghitung
       subnet IPv4 yang valid beserta notasi CIDR-nya.
     texts:
+      text-end-lower-than-start: Alamat IPv4 akhir lebih rendah daripada alamat IPv4 awal. Ini tidak valid dan tidak ada hasil yang dapat dihitung. Dalam kebanyakan kasus, solusinya adalah menukar alamat awal dan akhir.
       label-start-address: Alamat awal
       label-end-address: Alamat akhir
       label-addresses-in-range: Alamat dalam jangkauan
@@ -1280,6 +1352,10 @@ tools:
     description: Ubah lebar dan tinggi gambar, pratinjau, dan unduh dalam format
       yang diinginkan.
     texts:
+      tag-original-dimensions: "Dimensi gambar asli: {width}x{height}px"
+      message-canvas-too-large: "Ukuran kanvas melebihi batas browser (maks: {side}px per sisi, luas maks: {area} juta piksel)"
+      tag-preview-dimensions: "Pratinjau: {width}x{height}px"
+      message-preview-too-large: Pratinjau tidak ditampilkan - dimensi terlalu besar ({width}x{height}px)
       label-custom: Kebiasaan
       label-original: Asli
       label-21-9-ultrawide: 21:9 (Ultrawide)
@@ -1367,7 +1443,7 @@ tools:
       label-loan-term: Jangka Waktu Pinjaman
       label-interest-rate: Suku bunga
       label-displayed-currency: Mata Uang yang Ditampilkan
-      label-end-of-year: Akhir Tahun {tahun}
+      label-end-of-year: Akhir Tahun {year}
       label-year: Tahun
       label-month: Bulan
       label-interest: Minat
@@ -1411,6 +1487,7 @@ tools:
     title: Tes API
     description: Penguji API HTTP
     texts:
+      tag-status-code: Kode status = {code}
       title-api-calling: Pemanggilan API
       label-base-api-url: URL API Dasar
       placeholder-base-api-url: URL API Dasar
@@ -1647,6 +1724,7 @@ tools:
     title: Hitung Mundur
     description: Hitungan mundur dan alarm pada durasi yang telah berlalu
     texts:
+      tag-alarm-at: "Alarm pada: {date}"
       title-countdown-time: Waktu hitung mundur
       title-timer-finished: Penghitung waktu selesai
       title-history: Sejarah
@@ -1742,6 +1820,8 @@ tools:
     description: Konversikan nilai mata uang menggunakan
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} digit desimal] (juga di: {countries})"
+      tag-digits: "{digits} digit desimal]"
       title-currency-converter: Konverter Mata Uang
       label-from: Dari
       label-amount: "Jumlah:"
@@ -2160,6 +2240,7 @@ tools:
     title: Penghash File
     description: Hitung hash file
     texts:
+      message-error-hashing: Terjadi kesalahan saat menghitung hash file '{file}'.
       label-binary-base-2: Biner (basis 2)
       label-hexadecimal-base-16: Heksadesimal (basis 16)
       label-base64-base-64: Basis64 (basis 64)
@@ -2307,6 +2388,7 @@ tools:
     title: Pembersih Tangan HAS
     description: Pembersih File HAR
     texts:
+      tag-all: Semua {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Seret dan lepas file HAR di sini, atau klik untuk memilih file.
       title-error: Kesalahan
       tag-sanitize-and-download: Bersihkan dan unduh
@@ -2397,6 +2479,7 @@ tools:
     description: Konversi antara format Markdown standar, Obsidian, Logseq, Slack,
       Jira, dan format lainnya.
     texts:
+      message-nothing-to-preview: Tidak ada yang dapat dipratinjau
       label-source-format: Format Sumber
       label-target-format: Format Target
       placeholder-input-markdown: Salin atau ketik Markdown standar, Obsidian, atau Logseq Anda di sini...
@@ -2449,6 +2532,12 @@ tools:
     description: Membaca metadata EXIF, IPTC, XMP, GPS dan metadata lainnya,
       Kualitas JPEG, dan informasi lainnya dari file gambar.
     texts:
+      title-file-tags: Tag file
+      title-png-file-tags: Tag file PNG
+      title-png-text-tags: Tag teks PNG
+      title-thumbnail-tags: Tag gambar mini
+      title-tags: Tag {format}
+      message-error-parsing: "Kesalahan saat mengurai file gambar: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Seret dan lepas file gambar di sini, atau klik untuk memilih file.
       title-jpeg-quality: Kualitas JPEG
       label-jpeg-quality: Kualitas JPEG (%)
@@ -2522,6 +2611,14 @@ tools:
     title: Lokasi Geografis IP
     description: Mengambil informasi tentang alamat IPv4/6 atau lokasi domain.
     texts:
+      field-host-name: Nama Host
+      field-country-code: Kode Negara
+      field-region-state-code: Kode Wilayah/Negara Bagian
+      field-city: Kota
+      field-postal-code: Kode Pos
+      field-latitude-longitude: Lintang/Bujur
+      field-timezone: Zona Waktu
+      field-organization-name: Nama Organisasi
       placeholder-enter-an-ipv4-6: Masukkan IPv4/6
       placeholder-optional-ipinfo-io-token: Token ipinfo.io opsional
       title-errors-occured: Terjadi kesalahan
@@ -2547,6 +2644,7 @@ tools:
     title: Kalkulator Rentang IPv4/6 ke CIDR
     description: Hitung CIDR dari Rentang IP (IPv4/6)
     texts:
+      text-end-lower-than-start: Alamat IPv4/6 akhir lebih rendah daripada alamat IPv4/6 awal. Ini tidak valid dan tidak ada hasil yang dapat dihitung. Dalam kebanyakan kasus, solusinya adalah menukar alamat awal dan akhir.
       message-invalid-ipv4-6-address: Alamat ipv4/6 tidak valid
       label-start-address: Alamat awal
       placeholder-start-ipv4-6-address: Mulai alamat IPv4/6...
@@ -3075,6 +3173,8 @@ tools:
     title: Konverter ObjectId MongoDB
     description: Konversi antara ObjectId MongoDB dan stempel waktu internal.
     texts:
+      title-objectid-to-date: ObjectId ke Tanggal ({timezone})
+      title-date-to-objectid: Tanggal ke ObjectId ({timezone})
       placeholder-put-your-objectid-here: Masukkan ObjectId Anda di sini...
       label-objectid-to-encode: ObjectId untuk dienkode
       label-date-and-time: Tanggal dan waktu
@@ -3099,6 +3199,7 @@ tools:
     title: Alamat IP Saya
     description: Dapatkan alamat IP klien Anda (IPv4/6) menggunakan https://www.ipify.org/
     texts:
+      message-not-detected: Tidak terdeteksi ({error})
       title-your-ipv4-6-address-details: Detail alamat IPv4/6 Anda
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Alamat IPv4 Anda
@@ -3149,6 +3250,7 @@ tools:
     title: Generator Opsi 43
     description: Hasilkan konfigurasi DHCP Wifi Opsi 43
     texts:
+      text-raw-values: "Nilai mentah:"
       label-native: Warga asli
       label-cisco-ios-device: Perangkat Cisco IOS
       label-juniper-ex-device: Perangkat Juniper EX
@@ -3352,6 +3454,7 @@ tools:
     title: Generator Kode PIN
     description: Hasilkan kode PIN (digit) unik
     texts:
+      label-number-of-digits: Jumlah digit ({count})
       text-pin-code-copied-to-clipboard: Kode PIN telah disalin ke clipboard!
       label-allow-repeated-digits: Izinkan angka berulang
       label-number-of-pin-codes-to-generate: Jumlah kode PIN yang akan dihasilkan
@@ -3484,6 +3587,7 @@ tools:
     title: Hapus EXIF
     description: Menghapus Exif dari File JPEG
     texts:
+      message-error-processing: Terjadi kesalahan saat memproses {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Seret dan lepas file gambar di sini, atau klik untuk memilih file.
   rmb-numbers:
     title: Konverter Huruf Kapital RMB
@@ -3610,6 +3714,7 @@ tools:
     title: Konverter Raw SMART
     description: Konversikan nilai mentah SMART ke format yang mudah dibaca manusia.
     texts:
+      tag-in-operations: dalam {count} operasi
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Nilai Mentah Cerdas harus berupa desimal atau heksadesimal "0x".
       label-smart-raw-value: Nilai Mentah Cerdas
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Masukkan Nilai Mentah Cerdas Anda (desimal atau heksadesimal '0x')
@@ -3655,6 +3760,24 @@ tools:
     title: Kompatibilitas lisensi perangkat lunak
     description: Pemeriksa kompatibilitas lisensi perangkat lunak dan informasinya
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Perangkat lunak ini dan turunannya boleh digunakan untuk tujuan komersial.
+      rule-this-software-may-be-modified: Perangkat lunak ini boleh dimodifikasi.
+      rule-this-software-may-be-distributed: Perangkat lunak ini boleh didistribusikan.
+      rule-this-software-may-be-used-and-modified-in: Perangkat lunak ini boleh digunakan dan dimodifikasi secara pribadi.
+      rule-this-license-provides-an-express-grant-of-from: Lisensi ini secara tegas memberikan hak paten dari para kontributor.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Salinan lisensi dan pemberitahuan hak cipta harus disertakan bersama perangkat lunak.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Salinan lisensi dan pemberitahuan hak cipta harus disertakan bersama perangkat lunak dalam bentuk sumber, tetapi tidak diwajibkan untuk biner.
+      rule-changes-made-to-the-code-must-be-documented: Perubahan yang dilakukan pada kode harus didokumentasikan.
+      rule-source-code-must-be-made-available-when-the-is: Kode sumber harus disediakan saat perangkat lunak didistribusikan.
+      rule-users-who-interact-with-the-software-via-are-a: Pengguna yang berinteraksi dengan perangkat lunak melalui jaringan diberi hak untuk menerima salinan kode sumber.
+      rule-modifications-must-be-released-under-the-same: Modifikasi harus dirilis di bawah lisensi yang sama saat mendistribusikan perangkat lunak. Dalam beberapa kasus, lisensi yang serupa atau terkait dapat digunakan.
+      rule-modifications-of-existing-files-must-be-under: Modifikasi terhadap file yang sudah ada harus dirilis di bawah lisensi yang sama saat mendistribusikan perangkat lunak. Dalam beberapa kasus, lisensi yang serupa atau terkait dapat digunakan.
+      rule-modifications-must-be-released-under-the-same-2: Modifikasi harus dirilis di bawah lisensi yang sama saat mendistribusikan perangkat lunak. Dalam beberapa kasus, lisensi yang serupa atau terkait dapat digunakan, atau ketentuan ini mungkin tidak berlaku untuk karya yang menggunakan perangkat lunak sebagai pustaka.
+      rule-this-license-explicitly-states-that-it-does-a: Lisensi ini secara tegas menyatakan bahwa lisensi ini TIDAK memberikan hak merek dagang, meskipun lisensi tanpa pernyataan semacam itu mungkin juga tidak memberikan hak merek dagang secara tersirat.
+      rule-this-license-includes-a-limitation-of: Lisensi ini mencakup pembatasan tanggung jawab.
+      rule-this-license-explicitly-states-that-it-does-in: Lisensi ini secara tegas menyatakan bahwa lisensi ini TIDAK memberikan hak apa pun atas paten para kontributor.
+      rule-the-license-explicitly-states-that-it-does-not: Lisensi ini secara tegas menyatakan bahwa lisensi ini TIDAK memberikan jaminan apa pun.
+      tag-applicable-licences: "Lisensi yang berlaku: {count}"
       title-software-licences-compatibility: Kompatibilitas lisensi perangkat lunak
       label-first-license-spdx: "Lisensi Pertama (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Masukkan lisensi pertama Anda, lisensi SPDX...
@@ -4027,6 +4150,7 @@ tools:
     input-placeholder: Tempelkan konten XML Anda di sini...
     output: JSON yang dikonversi
     error: XML yang diberikan tidak valid.
+    label-auto-repair: Perbaikan otomatis?
   email-normalizer:
     title: Pennormalisasi email
     description: Normalisasikan alamat email ke format standar agar lebih mudah
@@ -4152,6 +4276,7 @@ tools:
     title: Generator Kutipan
     description: Buat kutipan makalah/buku dalam format MLA atau APA.
     texts:
+      message-fill-fields: Harap isi Judul, Penerbit, Tahun, dan Penulis
       label-apa: APA
       label-mla: Anggota parlemen
       title-citation-generator: Generator Kutipan
@@ -4186,6 +4311,8 @@ tools:
     title: Cron/Alarm Hari Kerja
     description: Alarm berdasarkan ekspresi waktu dan hari kerja
     texts:
+      tag-next-alarm-at: "Alarm berikutnya pada: {date}"
+      tag-at-days: "Pukul: {at} ; Hari: {days}"
       title-alarm: Alarm
       label-alarm-at: "Alarm berbunyi pada:"
       label-monday: Senin
@@ -4232,6 +4359,25 @@ tools:
     title: Generator Perintah Curl
     description: Menghasilkan baris perintah CURL
     texts:
+      option-request-compressed-response: Minta respons terkompresi
+      option-enable-ssh-compression: Aktifkan kompresi SSH
+      option-fail-silently-on-http-errors: Gagal tanpa pesan pada kesalahan HTTP
+      option-fail-on-first-transfer-error-do-not-continue: Gagal pada kesalahan transfer pertama, jangan lanjutkan
+      option-show-document-info-only: Tampilkan info dokumen saja
+      option-include-protocol-response-headers-in-output: Sertakan header respons protokol dalam keluaran
+      option-allow-insecure-server-connections-when-using: Izinkan koneksi server yang tidak aman saat menggunakan SSL
+      option-resolve-names-to-ipv4-addresses: Terjemahkan nama ke alamat IPv4
+      option-resolve-names-to-ipv6-addresses: Terjemahkan nama ke alamat IPv6
+      option-list-only-mode: Mode daftar saja
+      option-follow-redirects: Ikuti pengalihan
+      option-follow-redirects-and-send-auth-to-other-hosts: Ikuti pengalihan dan kirim autentikasi ke host lain
+      option-disable-tcp-keepalive-on-connection: Nonaktifkan TCP keepalive pada koneksi
+      option-show-error-even-when-silent-mode-is-used: Tampilkan kesalahan meskipun mode senyap digunakan
+      option-suppress-output: Sembunyikan keluaran
+      option-try-ssl-tls-connection: Coba koneksi SSL/TLS
+      option-use-sslv2: Gunakan SSLv2
+      option-use-sslv3: Gunakan SSLv3
+      option-increase-output-verbosity: Tampilkan keluaran yang lebih terperinci
       message-invalid-json-string: String JSON tidak valid
       label-url: "URL:"
       placeholder-enter-url: Masukkan URL
@@ -4729,6 +4875,7 @@ tools:
     description: Hasilkan kunci privat dan publik PGP acak baru (dengan atau tanpa
       frasa sandi).
     texts:
+      message-invalid-bits: Jumlah bit harus 256 <= bits <= 16384 dan merupakan kelipatan 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Jumlah bit harus 256 <= bit <= 16384 dan merupakan kelipatan 8.
       label-format: "Format:"
       placeholder-select-a-key-format: Pilih format kunci
@@ -4775,7 +4922,7 @@ tools:
       label-domain-name-or-email-to-encode: Nama domain atau email yang akan dienkode
   quote-converter:
     title: Konverter Kutipan
-    description: Konversi string yang dikutip dari/ke \
+    description: 'Mengonversi string dari satu jenis tanda kutip ke jenis lainnya'
     texts:
       title-single-quotes-to-double-quotes: Tanda kutip tunggal menjadi tanda kutip ganda
       input-label-single-quoted-string: string yang dikutip tunggal
@@ -4789,6 +4936,18 @@ tools:
     title: Generator Rsync
     description: Generator perintah Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: Menyimulasikan sinkronisasi tanpa melakukan perubahan
+      option-preserves-permissions-timestamps-symbolic-and: Mempertahankan izin, stempel waktu, tautan simbolis, dan metadata
+      option-compresses-files-during-transfer-to-save: Mengompresi file selama transfer untuk menghemat bandwidth
+      option-displays-detailed-progress-information: Menampilkan informasi progres secara terperinci
+      option-keeps-partially-transferred-files-in-case-of: Menyimpan file yang baru tertransfer sebagian jika terjadi gangguan
+      option-outputs-more-information-about-the-transfer: Menampilkan lebih banyak informasi tentang proses transfer
+      option-formats-output-in-a-more-readable-way: Memformat keluaran agar lebih mudah dibaca
+      option-copies-directories-recursively: Menyalin direktori secara rekursif
+      option-follows-symbolic-links-and-copies-the-target: Mengikuti tautan simbolis dan menyalin file tujuannya
+      option-deletes-source-files-after-transfer: Menghapus file sumber setelah transfer
+      option-removes-files-in-destination-that-no-longer-in: Menghapus file di tujuan yang sudah tidak ada di sumber
+      option-copies-files-only-if-the-source-is-newer-than: Menyalin file hanya jika sumber lebih baru daripada tujuan
       label-dry-run: Simulasi
       label-archive-mode: Mode arsip
       label-compress: Kompres
@@ -4840,6 +4999,9 @@ tools:
     title: Generator TCPDump
     description: Menghasilkan baris perintah tcpdump
     texts:
+      option-basic-packet-information: Informasi paket dasar.
+      option-more-packet-details: Detail paket yang lebih lengkap.
+      option-full-packet-decoding: Dekode paket secara penuh.
       label-normal: Normal
       label-minimal-verbosity-v: Minimalkan kerumitan (-v)
       label-increased-verbosity-vv: Peningkatan verbositas (-vv)
@@ -4925,6 +5087,7 @@ tools:
     title: Alarm Waktu
     description: Alarm pada tanggal dan waktu tertentu
     texts:
+      tag-alarm-at: "Alarm pada: {date}"
       title-alarm: Alarm
       label-alarm-at: "Alarm berbunyi pada:"
       title-timer-finished: Penghitung waktu selesai
@@ -4966,6 +5129,17 @@ tools:
     description: Perintah editor teks Vim
   date-time-converter:
     texts:
+      format-js-locale-date-string: String tanggal lokal JS
+      format-unix-timestamp: Stempel waktu Unix
+      format-timestamp: Stempel waktu
+      format-utc-format: Format UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Tanggal/waktu Excel
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: Stempel Waktu LDAP YMD
+      format-julian-date-yyyy-ddd: Tanggal Julian (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Stempel Waktu 18 digit Win32 FileTime/LDAP
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: Tanggal ini tidak valid untuk format ini.
       placeholder-put-your-date-string-here: Masukkan string tanggal Anda di sini...
       placeholder-invalid-date: Tanggal tidak valid...
@@ -4987,6 +5161,8 @@ tools:
       langsung dari HTML yang disalin.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Buat kunci rahasia acak baru
+      tag-next-in: Berikutnya dalam {seconds} dtk
       message-secret-should-be-a-base32-string: Secret harus berupa string base32.
       message-please-set-a-secret: Silakan atur rahasia
       label-secret: Rahasia
@@ -5621,6 +5797,7 @@ tools:
     title: Kalkulator Chmod
     description: Hitung izin dan perintah chmod Anda dengan kalkulator chmod online ini.
     texts:
+      link-cheatsheet: Lihat lembar contekan perintah chmod.
       message-invalid-octal-permission-string: String izin oktal tidak valid
       message-invalid-symbolic-permission-string: String izin simbolik tidak valid
       placeholder-put-your-octal-permissions-here: Masukkan izin oktal Anda di sini...
@@ -5728,6 +5905,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: "Akses mikrofon ditolak (kesalahan juga muncul di konsol):"
   qr-code-generator:
     texts:
+      button-download-as: Unduh ({format})
       label-text: "Teks:"
       placeholder-your-link-or-text: Tautan atau teks Anda...
       label-foreground-color: "Warna latar depan:"
@@ -5968,6 +6146,7 @@ tools:
       tag-unicode-sets: Himpunan Unicode (
       tag-v: di dalam
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Pertahankan Kecocokan Kosong
     groups: Kelompok
   email-parser:
     title: Pengurai Email
@@ -6020,6 +6199,8 @@ tools:
     title: Pengurai JWT
     description: Uraikan dan dekode JSON Web Token (jwt) Anda, lalu tampilkan isinya.
     texts:
+      message-no-key: Tidak ada kunci rahasia atau kunci publik yang diberikan
+      message-no-token: Tidak ada token JWT yang diberikan
       message-invalid-jwt: JWT tidak valid
       label-jwt-to-decode: JWT untuk mendekode
       placeholder-put-your-token-here: Masukkan token Anda di sini...
@@ -6126,6 +6307,7 @@ tools:
     title: Generator Htpasswd/htaccess
     description: Generator kata sandi/pengguna htpassword/htaccess
     texts:
+      message-empty: nama pengguna dan kata sandi tidak boleh kosong
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (apr1)
@@ -6196,6 +6378,7 @@ tools:
       regenerate-uids: Buat ulang UID
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Basis {base} akan muncul di sini...
       label-input-number: Masukkan angka
       placeholder-put-your-number-here-ex-42: "Masukkan nomor Anda di sini (contoh: 42)"
       label-input-base: Basis masukan
@@ -6236,7 +6419,7 @@ tools:
         mengubah bagian, Shift+Enter untuk menambahkan bidang.
       bit-title: Bit {0}
       bit-in-fields: di {0}
-      bit-selected-times: dipilih 0 kali
+      bit-selected-times: dipilih {0} kali
       how-to: Klik sedikit untuk menambah atau menghapusnya. Seret atau tekan
         Shift+klik untuk memilih kolom.
       legend-selected: terpilih
@@ -6376,6 +6559,8 @@ tools:
     description: Mengenkode dan mendekode buffer heksadesimal ke angka (bit,
       endianness, tanda atau titik mengambang atau karakter) dan struktur.
     texts:
+      tag-types-syntax: "Sintaks tipe:"
+      tag-types-legend: dengan "u" berarti "unsigned" (tak bertanda) ; "be" berarti "Big Endian" ; {size} adalah jumlah bit ; {arraySize} adalah ukuran tetap untuk array
       message-struct-definition-is-not-a-valid-json: Definisi struktur bukanlah JSON yang valid.
       label-decimal: Desimal
       label-binary: Biner
@@ -6505,7 +6690,7 @@ tools:
       tag-search-results: Hasil Pencarian
     text:
       loading-more-groups: Memuat lebih banyak grup...
-      displayedsearchresults-length-found: (0 ditemukan)
+      displayedsearchresults-length-found: ({0} ditemukan)
   tool:
     layout:
       text:
@@ -6645,6 +6830,7 @@ tools:
     title: Kode status HTTP
     description: Daftar semua kode status HTTP, nama, dan artinya.
     texts:
+      title-search-results: Hasil pencarian
       placeholder-search-http-status: Cari status http...
       title-view-mdn-documentation: Lihat dokumentasi MDN
     constants:
@@ -6875,6 +7061,7 @@ tools:
     title: Docker Compose ke Quadlet
     description: Konversi konten file Docker Compose ke Podman Quadlets.
     texts:
+      title-quadlet-file: "File Quadlet: {file}"
       label-no: TIDAK
       label-always: selalu
       label-on-failure: saat gagal
@@ -7024,6 +7211,47 @@ tools:
     description: Periksa apakah IP tertentu termasuk dalam daftar hitam DNS
       (pemblokiran spam) yang dikenal.
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Menggabungkan Spamhaus SBL, XBL, dan PBL untuk spam dan eksploit
+      list-spamcops-dynamic-spam-reporting-list: Daftar pelaporan spam dinamis dari SpamCop
+      list-barracudas-reputation-based-spam-blacklist: Daftar hitam spam berbasis reputasi dari Barracuda
+      list-sorbs-aggregate-list-for-spam-and-relays: Daftar gabungan SORBS untuk spam dan relay
+      list-passive-spam-block-list-based-on-reports: Daftar blokir spam pasif berdasarkan laporan
+      list-botnet-and-malware-source-blacklist: Daftar hitam sumber botnet dan malware
+      list-user-based-spam-and-unsubscribe-abuse-list: Daftar spam dan penyalahgunaan berhenti berlangganan berbasis pengguna
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Proxy terbuka dan bot spam (digunakan oleh Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: sumber spam langsung"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: jaringan yang banyak mengirim spam"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: seluruh blok ISP"
+      list-spamlabs-real-time-spam-blacklist: Daftar hitam spam real-time dari Spamlab
+      list-german-based-spam-dnsbl: DNSBL spam yang berbasis di Jerman
+      list-manitus-spam-and-abuse-blacklist: Daftar hitam spam dan penyalahgunaan dari Manitu
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: DNSBL bertingkat dengan entri daftar putih dan daftar hitam
+      list-real-time-blacklist-for-spam-and-abuse: Daftar hitam real-time untuk spam dan penyalahgunaan
+      list-swiss-based-spam-dnsbl: DNSBL spam yang berbasis di Swiss
+      list-justspams-spam-and-phishing-list: Daftar spam dan phishing dari JustSpam
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist untuk sumber spam
+      list-kempts-spam-dnsbl: DNSBL spam dari Kempt
+      list-efnets-irc-abuse-and-spam-blacklist: Daftar hitam penyalahgunaan IRC dan spam dari EFNet
+      list-tor-exit-node-blacklist: Daftar hitam node keluar TOR
+      list-japanese-short-url-spam-blacklist: Daftar hitam spam URL pendek dari Jepang
+      list-megarbl-for-spam-and-malware-sources: MegaRBL untuk sumber spam dan malware
+      list-rats-spam-and-dynamic-ip-blacklists: Daftar hitam spam dan IP dinamis dari RATS
+      list-blocklist-des-abuse-based-blacklist: Daftar hitam berbasis penyalahgunaan dari Blocklist.de
+      list-cyberlogics-spam-dnsbl: DNSBL spam dari Cyberlogic
+      list-sorbs-spam-specific-list: Daftar SORBS khusus spam
+      list-sorbs-smtp-open-relay-list: Daftar relay SMTP terbuka dari SORBS
+      list-sorbs-web-server-spam-list: Daftar spam server web dari SORBS
+      list-sorbs-zombie-host-list: Daftar host zombi dari SORBS
+      list-sorbs-http-spam-list: Daftar spam HTTP dari SORBS
+      list-sorbs-miscellaneous-spam-sources: Sumber spam lain-lain dari SORBS
+      list-spfbls-spam-and-phishing-blacklist: Daftar hitam spam dan phishing dari SPFBL
+      list-finnish-spam-dnsbl: DNSBL spam dari Finlandia
+      list-nordspams-spam-blacklist: Daftar hitam spam dari Nordspam
+      list-fabelsources-spam-dnsbl: DNSBL spam dari Fabelsources
+      list-romanian-abuse-dnsbl: DNSBL penyalahgunaan dari Rumania
+      list-indonesian-anti-spam-blacklist: Daftar hitam anti-spam dari Indonesia
+      tag-error: Kesalahan
+      message-invalid-domain: Domain tidak valid atau catatan A tidak ditemukan
       title-dnsbl-multi-checker: Pemeriksa Multi-DNSBL
       placeholder-enter-ip-or-domain: Masukkan IP atau domain
       label-show-listed-only: Tampilkan Hanya yang Terdaftar
@@ -7453,6 +7681,7 @@ tools:
     description: Mengemas direktori file kode sumber ke dalam satu bentuk yang dapat
       diuraikan oleh AI (seperti repomix)
     texts:
+      button-generate: Buat {format}
       title-repomix-like-ai-pack-generator: Repomix seperti AI Pack Generator
       label-directory-structure: "Struktur Direktori:"
       label-include-files-regexp: "Sertakan File (RegExp):"
@@ -7478,6 +7707,7 @@ tools:
     title: Kalkulator Resistor
     description: Hitung nilai Resistor dari/ke warna pita.
     texts:
+      tag-valid-colors: "Warna yang valid: {colors}"
       label-4-band: 4 pita
       label-5-band: 5 pita
       label-6-band: 6 pita
@@ -7563,6 +7793,8 @@ tools:
     description: Siapkan pernyataan SQL dari kueri SQL berparameter dan parameter
       yang diberikan.
     texts:
+      message-missing-named: Nilai tidak ada untuk parameter bernama "{name}"
+      message-missing-positional: Nilai tidak ada untuk parameter posisi pada indeks {index}
       title-sql-generator: Generator SQL
       label-parameterized-sql-statement: "Pernyataan SQL berparameter:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7588,6 +7820,8 @@ tools:
     title: Penerjemah Teks
     description: Terjemahkan teks dari satu bahasa ke bahasa lain (menggunakan opus-mt)
     texts:
+      message-loading-model: Memuat model terjemahan...
+      message-translating: Menerjemahkan...
       label-afrikaans: Afrika
       label-amharic: Bahasa Amharik
       label-arabic: Arab
@@ -8065,6 +8299,8 @@ tools:
     title: Konverter Satuan CSS
     description: Konversikan nilai dari satuan CSS umum (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (untuk ukuran font dasar {size}px)
+      tag-for-viewport: (untuk viewport {width}x{height})
       label-pixels-px: Piksel (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rem (rem)
@@ -8093,6 +8329,9 @@ tools:
       yang memiliki makna lebih luas (seperti TVR (Tag 95), Terminal
       Capabilities (Tag 9F33), dll.)
     texts:
+      form-factor-plastic-card: Kartu plastik
+      form-factor-mobile-device: Perangkat seluler
+      form-factor-tokenized-device: Perangkat tertokenisasi
       tag-: —
       tag-tag: Menandai
       tag-length: Panjang
@@ -8134,6 +8373,7 @@ tools:
     description: Pisahkan file JSON, XML, atau teks berdasarkan kelompok node atau
       berdasarkan kelompok baris.
     texts:
+      tag-chunk: Potongan {number}
       placeholder-strategy-value: Nilai strategi...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Seret dan lepas file TXT, JSON, atau XML di sini, atau klik untuk
@@ -8287,7 +8527,7 @@ tools:
       tag-send: Mengirim
   shamirs-secret-sharing:
     title: Shamir Berbagi Rahasia
-    description: Izinkan untuk berbagi dan menyusun ulang rahasia menggunakan Shamir.
+    description: 'Izinkan untuk berbagi dan menyusun ulang rahasia menggunakan Shamir.'
     texts:
       label-text: Teks
       label-hexadecimal: Heksadesimal
@@ -8615,6 +8855,8 @@ tools:
     externalAccess: Alat ini mengunduh Docker Image dari registry (dengan nama
       pengguna, kata sandi, atau token yang Anda berikan).
     texts:
+      title-download-started: Unduhan dimulai
+      text-downloading: Mengunduh {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9135,6 +9377,9 @@ tools:
       tag-male: Pria
       tag-female: Perempuan
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Kalori (Gizi, kcal)
+      unit-calories-cal: Kalori (cal)
     title: Konverter Energi Pangan
     description: Konversi antar makanan (joule, kalori)
     externalAccess: batal
@@ -9345,7 +9590,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Harus mengatur salah satu pesan | fungsi
+        must-set-one-of-messages-or-function: Harus mengatur salah satu pesan {'|'} fungsi
         function-must-set-messages: Fungsi harus mengatur pesan
   dead-pixel-tester:
     title: Penguji Piksel Mati
@@ -9364,6 +9609,7 @@ tools:
     externalAccess: Alat ini mengirimkan URL dan konten HTML ke layanan web
       Puppeteer yang dihosting sendiri dan telah dikonfigurasi.
     texts:
+      tag-processed: "{done} / {total} diproses"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9574,6 +9820,7 @@ tools:
       online menggunakan Cloudflare DNS/RDAP.org.
     externalAccess: batal
     texts:
+      message-query-failed: Kueri DNS gagal
       message-please-enter-a-valid-domain-name: Silakan masukkan nama domain yang valid.
       text-dns-records-copied-to-the-clipboard: Catatan DNS disalin ke papan klip.
       label-domain-name: Nama domain
@@ -9872,6 +10119,7 @@ tools:
       pemindaian Nmap.
     externalAccess: batal
     texts:
+      message-no-target: "KESALAHAN: Target tidak ada"
       label-default-scan: Pemindaian Default
       label-quick-scan: Pemindaian Cepat
       label-intense-scan: Pemindaian Intensif
@@ -9919,6 +10167,7 @@ tools:
       untuk pencocokan pola glob.
     externalAccess: batal
     texts:
+      tag-no-extglob: Tanpa Extglob (seperti {example})
       label-pattern: "Pola:"
       placeholder-enter-a-glob-pattern-like-js: Masukkan pola glob seperti *.js
       label-options: "Opsi:"
@@ -9944,6 +10193,7 @@ tools:
       lari populer, uraikan setiap bagian lari, dan temukan zona latihan Anda.
     externalAccess: batal
     texts:
+      label-presets: "Prasetel:"
       label-length: "Panjang:"
       placeholder-e-g-10km-or-100m: misalnya 10km atau 100m
       label-time: "Waktu:"
@@ -10370,6 +10620,8 @@ tools:
     externalAccess: batal
   paste-image:
     texts:
+      label-format: "Format:"
+      label-quality: "Kualitas:"
       copy-image: Salin gambar
       copy-as-base64: Salin sebagai base64
       getoutputextension-image: "{0}"
@@ -10380,7 +10632,7 @@ tools:
       image-width-image-height-px: "{0} × {1} px"
       clear-all: Hapus semua
       images-length-images-length-1-image-images-pasted-in-this-session: "{0} {1} ditempelkan di sesi ini"
-      quality: 0%
+      quality: '{0}%'
       paste-from-clipboard: Salin dari papan klip
       the-image-stays-in-your-browser-nothing-is-uploaded: Gambar tersebut tetap berada di browser Anda. Tidak ada yang diunggah.
       anywhere-on-this-page-to-paste-an-image: Anda dapat menempelkan gambar di mana saja di halaman ini.
@@ -10536,10 +10788,15 @@ tools:
     uppercase: Huruf besar (ABC...)
     lowercase: Huruf kecil (abc...)
     numbers: Angka (123...)
-    symbols: Simbol (!,
+    symbols: "Simbol (!, #, $...)"
     length: Panjang kata sandi
     count: Jumlah kata sandi yang akan dibuat
     excludeSimilar: Kecualikan karakter serupa (Il1O0o)
+    minLetters: "Jumlah minimum huruf"
+    minNumbers: "Jumlah minimum angka"
+    minSymbols: "Jumlah minimum simbol"
+    minimumsExceedLength: "Total jumlah minimum melebihi panjang kata sandi"
+    noPasswordGenerated: "Kata sandi tidak dapat dibuat dengan pengaturan saat ini. Aktifkan setidaknya satu jenis karakter atau kurangi jumlah minimum."
     customCharacters: Karakter tambahan
     customCharactersPlaceholder: Tambahkan karakter Anda sendiri ke alfabet kata sandi.
     passwordPlaceholder: Kata sandi Anda...
@@ -10547,6 +10804,30 @@ tools:
     refresh: Buat kata sandi baru
     copied: Kata sandi disalin ke papan klip
     linkToPassphraseGenerator: Lebih suka kata sandi yang mudah diingat? Coba generator frasa sandi.
+  nano-address:
+    title: Konverter alamat dan satuan Nano (XNO)
+    description: Validasi alamat akun Nano (XNO) dan dekode menjadi kunci publiknya, enkode kunci publik menjadi alamat, serta konversikan antara raw dan XNO. Berfungsi secara luring; tidak ada data yang dikirim ke mana pun.
+    texts:
+      title-decode: Dekode dan validasi alamat
+      label-address: Alamat Nano
+      label-valid: Valid
+      yes: Ya
+      label-public-key: Kunci publik (hex)
+      label-checksum: Checksum (hex)
+      label-prefix: Awalan
+      label-normalized-address: Alamat (awalan nano_)
+      title-encode: Kunci publik ke alamat
+      label-public-key-hex: Kunci publik (64 karakter hex)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Konverter raw / XNO
+      label-raw: Jumlah dalam raw
+      label-xno: Jumlah dalam XNO
+      hint-units: 1 XNO = 10^30 raw, satuan terkecil dalam protokol ini. Konversinya eksak.
+      error-invalid-format: Bukan alamat Nano (seharusnya nano_ atau xrb_ diikuti 60 karakter dari alfabet Nano)
+      error-invalid-checksum: Checksum tidak valid - ada salah ketik pada alamat
+      error-invalid-public-key: Kunci publik terdiri dari 32 byte, ditulis sebagai 64 karakter hex
+      error-invalid-raw: raw harus berupa bilangan bulat non-negatif
+      error-invalid-xno: Jumlah XNO harus berupa bilangan non-negatif dengan maksimal 30 angka desimal
   matter-qr-code-decoder:
     title: Dekoder kode QR Matter
     description: "Uraikan muatan pendaftaran Matter (MT:... teks kode QR) menjadi
@@ -10699,3 +10980,16 @@ collapsibleToolMenu:
     collapsing: Ambruk...
     collapse-all-tools: Ciutkan Semua Alat
     expand-all-tools: Perluas Semua Alat
+ui:
+  invalid-mac-address: Alamat MAC tidak valid
+  invalid-partial-mac-address: Alamat MAC parsial tidak valid
+  browser-timezone: Zona waktu browser
+  original-text: teks asli
+  modified-text: teks yang diubah
+  input-text: Teks masukan
+  data-table: Tabel data
+  drop-files: Seret dan lepas file di sini, atau klik untuk memilih file
+  search: Cari...
+  no-results: Tidak ada hasil yang ditemukan
+  browse-files: Telusuri file
+  paste-image: Tempelkan gambar dari papan klip

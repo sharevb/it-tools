@@ -92,8 +92,8 @@ async function downloadImage() {
     link.click();
 
     notification.success({
-      title: 'Download started',
-      description: `Downloading ${filename}`,
+      title: t('tools.docker-image-downloader.texts.title-download-started'),
+      description: t('tools.docker-image-downloader.texts.text-downloading', { file: filename }),
     });
   } catch (err: any) {
     error.value = err.message || 'Unknown error';

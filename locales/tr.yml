@@ -139,6 +139,11 @@ tools:
     length: Şifre uzunluğu
     count: Oluşturulacak şifre sayısı
     excludeSimilar: Benzer karakterleri hariç tut (Il1O0o)
+    minLetters: "En az harf sayısı"
+    minNumbers: "En az rakam sayısı"
+    minSymbols: "En az sembol sayısı"
+    minimumsExceedLength: "En az sayıların toplamı şifre uzunluğunu aşıyor"
+    noPasswordGenerated: "Geçerli ayarlarla şifre oluşturulamadı. En az bir karakter türünü etkinleştirin veya en az sayıları düşürün."
     customCharacters: Ek karakterler
     customCharactersPlaceholder: Şifre alfabesine kendi karakterlerinizi ekleyin
     passwordPlaceholder: Şifreniz...
@@ -188,6 +193,38 @@ tools:
         hour: saat
         minute: dakika
         second: ikinci
+  landscape-portrait:
+    title: Yatay ↔ Dikey
+    description: Bir fotoğrafı ters yönelime dönüştürün ve yeni alanı bulanıklık, renkler veya uzatılmış kenarlarla doldurun.
+    texts:
+      drag-drop: Fotoğrafınızı buraya sürükleyip bırakın veya seçmek için tıklayın
+      change-image: Fotoğrafı değiştir
+      size: Boyut
+      size-swap: Kenarları değiştir
+      size-post: Gönderi ({width} × {height})
+      size-wide: Hikâye / geniş ({width} × {height})
+      size-custom: Özel
+      width: Genişlik (px)
+      height: Yükseklik (px)
+      already-square: Bu fotoğraf zaten kare; geçilebilecek ters bir yönelim yok
+      fill: Yeni alanı doldur
+      fill-blur: Bulanık fotoğraf
+      fill-color: Düz renkler
+      fill-stretch: Uzatılmış kenarlar
+      fill-crop: Hiçbir şey (doldurmak için kırp)
+      blur-radius: Bulanıklık yarıçapı
+      top-color: Üst renk
+      bottom-color: Alt renk
+      left-color: Sol renk
+      right-color: Sağ renk
+      stretch-depth: Uzatma derinliği
+      photo-position: Fotoğrafın konumu
+      part-to-keep: Korunacak kısım
+      format: Biçim
+      quality: Kalite
+      download: İndir
+      error-open: Bu dosya açılamadı. JPEG, PNG veya WebP biçiminde bir resim deneyin.
+      error-export: Fotoğraf oluşturulamadı. Daha küçük bir boyut deneyin.
   chronometer:
     title: Kronometre
     description: Birşeyin ne kadar sürdüğünü öğren. Klasik Kronometre.
@@ -210,7 +247,7 @@ tools:
       refresh: Yenile
     texts:
       label-denied-characters-ie-visually-similar-oo01li-or-punctuations:
-        Hariç tutulan karakterler (ör. görsel olarak benzer { oO01lI } veya
+        Hariç tutulan karakterler (ör. görsel olarak benzer oO01lI veya
         noktalama işaretleri)
       placeholder-put-characters-to-deny-from-token: Jetondan reddedilecek karakterleri koy
       label-number-of-token-to-generate: Üretilecek token sayısı
@@ -267,6 +304,7 @@ tools:
     title: Kamera kaydedici
     description: Kamerandan fotoğraf yada video kaydı al.
     texts:
+      message-permission-blocked: Tarayıcınız izin isteğini engelledi veya bunu desteklemiyor. İzni tarayıcı ayarlarınızdan elle vermeniz gerekir (genellikle adres çubuğundaki kilit simgesi).
       label-video: "Video:"
       placeholder-select-camera: Kamerayı seçin
       label-audio: "Ses:"
@@ -286,6 +324,9 @@ tools:
     description: Javascript keycode'unu, locasyonunu, kodu, ve modifier'ları basılan
       tuşdan bul.
     texts:
+      placeholder-key-name: Tuş adı...
+      label-keyboard-layout: "Klavye düzeni:"
+      placeholder-keyboard-layout: Klavye düzenini seçin
       label-key: "Anahtar :"
       label-keycode: "Anahtar kodu :"
       label-code: "Kod :"
@@ -362,6 +403,30 @@ tools:
     description: Crontab oluşturun, doğrulayın ve cron schedule'larının göze hitap
       eden bir açıklamasını alın.
     texts:
+      meaning-any-value: Herhangi bir değer
+      meaning-range-of-values: Değer aralığı
+      meaning-list-of-values: Değer listesi
+      meaning-step-values: Adım değerleri
+      meaning-once-every-year-at-midnight-of-1-january: Yılda bir kez, 1 Ocak gece yarısı
+      meaning-same-as: "{name} ile aynı"
+      meaning-once-a-month-at-midnight-on-the-first-day: Ayda bir kez, ayın ilk günü gece yarısı
+      meaning-once-a-week-at-midnight-on-sunday-morning: Haftada bir kez, cumartesiyi pazara bağlayan gece yarısı
+      meaning-once-a-day-at-midnight: Günde bir kez, gece yarısı
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Saatte bir kez, saat başında
+      meaning-run-at-startup: Başlangıçta çalıştır
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Biri veya diğeri. Ayın günü alanına 7 yazabilirsiniz; ayın yedisinin haftanın hangi günü olduğu önemli değilse haftanın günü alanına ? yazabilirsiniz
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Ayın günü veya haftanın günü alanındaki L joker karakteri, ayın veya haftanın son gününü belirtir.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Ayın günü alanındaki W joker karakteri bir iş gününü belirtir. Ayın günü alanında 3W, ayın 3. gününe en yakın iş gününü belirtir.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Haftanın günü alanındaki # joker karakteri, bir haftanın gününün ay içindeki n'inci tekrarını belirtir. 3#5, ayın beşinci çarşambasını belirtir"
+      equivalent-every-minute: Her dakika
+      equivalent-minutes-1-through-10: 1 ile 10 arasındaki dakikalar
+      equivalent-at-minutes-1-and-10: 1. ve 10. dakikalarda
+      equivalent-every-10-minutes: 10 dakikada bir
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: Her saati 9 dakika geçe, ayın 7., 9. ve 11. günlerinde, yalnızca mayısta, yalnızca 2021'de
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: Her saati 9 dakika geçe, ayın son gününde, yalnızca mayısta, yalnızca 2019 ve 2020'de
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Saat 04.19'da, ayın 3. gününe en yakın iş gününde, yalnızca eylülde, yalnızca 2019 ve 2020'de
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: Her saati 9 dakika geçe, 08.00 ile 20.59 arasında, ayın beşinci çarşambasında, yalnızca aralıkta, yalnızca 2019 ve 2020'de
+      text-next-execution-times: "Sonraki 5 çalıştırma zamanı:"
       message-this-cron-is-invalid: Bu cron geçersiz
       placeholder-: "* * * * *"
       label-unix-standard: Unix standardı
@@ -379,6 +444,7 @@ tools:
     title: HTTP durum kodları
     description: HTTP durum kodları, isimleri ve anlamlarını içeren bir liste.
     texts:
+      title-search-results: Arama sonuçları
       placeholder-search-http-status: http durumunu ara...
       title-view-mdn-documentation: MDN belgelerini görüntüleyin
     constants:
@@ -629,6 +695,7 @@ tools:
     description: İşlemlerin çalıştırma süresini çevrimiçi benchmark oluşturucu
       kullanarak kolayca karşılaştırın.
     texts:
+      tooltip-delete-value: Bu değeri sil
       label-suite-name: Süit adı
       placeholder-suite-name: Suit adı...
       label-suite-values: Suit değerleri
@@ -686,6 +753,7 @@ tools:
       kullanarak bir işin ne kadar sürede biteceğini hesapla örneğin, bir dosya
       indirmesinin ne kadar süreceği.
     texts:
+      text-example: "Somut bir örnek: 3 dakikada 5 tabak yıkıyorsanız ve yıkanacak 500 tabağınız varsa hepsini yıkamanız 5 saat sürer."
       label-milliseconds: milisaniyeler
       label-seconds: saniyeler
       label-minutes: dakikalar
@@ -701,6 +769,7 @@ tools:
     title: Roma rakamı dönüştürücü
     description: Roma rakamlarını numaraya yada numarayı roma rakamlarına dönüştür.
     texts:
+      message-out-of-range: Yalnızca {min} ile {max} arasındaki sayıları dönüştürebiliriz
       message-the-input-you-entered-is-not-a-valid-roman-number: Girdiğiniz giriş geçerli bir Roma rakamı değil
       text-roman-number-copied-to-the-clipboard: Panoya kopyalanan Roma rakamı
       text-arabic-number-copied-to-the-clipboard: Arapça rakam panoya kopyalandı
@@ -1029,6 +1098,7 @@ tools:
     title: MIME türleri
     description: MIME türlerini dosya uzantılarına ve tersini dönüştürün.
     texts:
+      tag-file-extension: "dosya uzantısı:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Burada mime türünüzü seçin... (örn: application/pdf)"
       tag-mime-type-to-extension: Mime türü uzantıya
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Hangi dosya uzantılarının bir MIME türüyle ilişkili olduğunu öğrenin
@@ -1090,6 +1160,7 @@ tools:
       output-label-formatted-xml-from-your-xml: XML'inizden biçimlendirilmiş XML
       tag-foo: foo
       tag-bar: çubuk
+      label-auto-repair: Otomatik onarılsın mı?
   temperature-converter:
     title: Sıcaklık dönüştürücü
     description: Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur ve
@@ -1140,10 +1211,13 @@ tools:
       input-label-your-yaml: YAML'niz
       input-placeholder-paste-your-yaml-here: YAML'ınızı buraya yapıştırın...
       output-label-toml-from-your-yaml: YAML'ınızdan TOML
+      message-provided-yaml-is-not-valid: Sağlanan YAML geçerli değil.
   json-diff:
     title: JSON farkı
     description: İki JSON nesnesini karşılaştırın ve aralarındaki farkları bulun.
     texts:
+      label-only-differences: Yalnızca farkları göster
+      message-same: Sağlanan JSON'lar aynı
       message-invalid-json-format: Geçersiz JSON biçimi
       label-your-first-json: İlk JSON'unuz
       placeholder-paste-your-first-json-here: İlk JSON'unuzu buraya yapıştırın...
@@ -1190,6 +1264,7 @@ tools:
     description: RFC4193'e göre ağınız için kendi yerel, yönlendirilemeyen IP
       adreslerinizi oluşturun.
     texts:
+      text-method: "Bu araç, IETF tarafından önerilen ilk yöntemi kullanır: geçerli zaman damgası ile MAC adresi SHA1 ile karma hâline getirilir ve en düşük 40 bit, rastgele ULA'nızı oluşturmak için kullanılır."
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "İlk yönlendirilebilir blok:"
       label-last-routable-block: "Son yönlendirilebilir blok:"
@@ -1233,6 +1308,7 @@ tools:
     description: Mevcut cihazınız hakkında bilgi edinin (ekran boyutu, piksel oranı,
       kullanıcı aracısı, ...)
     texts:
+      label-time-zone: Saat dilimi
       label-screen-size: Ekran boyutu
       label-orientation: Oryantasyon
       label-orientation-angle: Yönlendirme açısı
@@ -1421,6 +1497,7 @@ tools:
     title: NATO alfabesine metin
     description: Metni sözlü iletişim için NATO fonetik alfabesine dönüştürün.
     texts:
+      tag-result: NATO fonetik alfabesiyle metniniz ({lang})
       text-nato-alphabet-string-copied: NATO alfabe dizisi kopyalandı.
       label-use-digits-pronunciation: Rakam telaffuzunu kullanın
       label-use-punctuations-pronunciation: Noktalama işaretlerini telaffuz edin
@@ -1458,6 +1535,7 @@ tools:
     description: Başlangıç ve bitiş IPv4 adresi verildiğinde, bu araç geçerli bir
       IPv4 alt ağını ve bunun CIDR gösterimini hesaplar.
     texts:
+      text-end-lower-than-start: Bitiş IPv4 adresi, başlangıç IPv4 adresinden daha küçük. Bu geçerli değil ve sonuç hesaplanamadı. Çoğu durumda çözüm, başlangıç ve bitiş adreslerinin yerini değiştirmektir.
       label-start-address: Başlangıç adresi
       label-end-address: Son adres
       label-addresses-in-range: Aralıktaki adresler
@@ -1511,6 +1589,10 @@ tools:
     description: Resmin genişliğini ve yüksekliğini değiştirin, önizleyin ve
       istediğiniz formatta indirin.
     texts:
+      tag-original-dimensions: "Resmin özgün boyutları: {width}x{height}px"
+      message-canvas-too-large: "Tuval boyutu tarayıcı sınırlarını aşıyor (en fazla: kenar başına {side}px, en büyük alan: {area} milyon piksel)"
+      tag-preview-dimensions: "Önizleme: {width}x{height}px"
+      message-preview-too-large: Önizleme gösterilmiyor - boyutlar çok büyük ({width}x{height}px)
       label-custom: Özel
       label-original: Orijinal
       label-21-9-ultrawide: 21:9 (Ultra Geniş)
@@ -1619,6 +1701,7 @@ tools:
     title: API Testleri
     description: HTTP API Test Cihazı
     texts:
+      tag-status-code: Durum kodu = {code}
       title-api-calling: API Çağrısı
       label-base-api-url: Temel API URL'si
       placeholder-base-api-url: Temel API URL'si
@@ -1854,6 +1937,7 @@ tools:
     title: Geri sayım
     description: Geri sayım ve geçen süre sonunda alarm
     texts:
+      tag-alarm-at: "Alarm zamanı: {date}"
       title-countdown-time: Geri sayım zamanı
       title-timer-finished: Zamanlayıcı bitti
       title-history: Tarih
@@ -1949,6 +2033,8 @@ tools:
     description: https://github.com/fawazahmed0/exchange-api kullanarak para birimi
       değerlerini dönüştürün
     texts:
+      tag-digits-also-in: "{digits} ondalık basamak] (şuralarda da kullanılır: {countries})"
+      tag-digits: "{digits} ondalık basamak]"
       title-currency-converter: Döviz Dönüştürücü
       label-from: İtibaren
       label-amount: "Miktar:"
@@ -2367,6 +2453,7 @@ tools:
     title: Dosya Karıştırıcı
     description: Dosyaların Hash'ini Hesapla
     texts:
+      message-error-hashing: "'{file}' dosyasının karması hesaplanırken bir hata oluştu."
       label-binary-base-2: İkili (taban 2)
       label-hexadecimal-base-16: Onaltılık (taban 16)
       label-base64-base-64: Base64 (taban 64)
@@ -2517,6 +2604,7 @@ tools:
     title: HAS Dezenfektan
     description: HAR Dosyaları Temizleyici
     texts:
+      tag-all: "Tümü: {title}"
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file:
         Buraya bir HAR dosyası sürükleyip bırakın veya bir dosya seçmek için
         tıklayın
@@ -2653,6 +2741,12 @@ tools:
     description: Resim dosyalarından EXIF, IPTC, XMP, GPS ve diğer meta verileri,
       JPEG Kalitesi ve diğer bilgileri okuyun
     texts:
+      title-file-tags: Dosya etiketleri
+      title-png-file-tags: PNG dosya etiketleri
+      title-png-text-tags: PNG metin etiketleri
+      title-thumbnail-tags: Küçük resim etiketleri
+      title-tags: "{format} etiketleri"
+      message-error-parsing: "Resim dosyası ayrıştırılırken hata oluştu: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         Bir Görüntü dosyasını buraya sürükleyip bırakın veya bir dosya seçmek
         için tıklayın
@@ -2730,6 +2824,14 @@ tools:
     title: IP Coğrafi Konum
     description: Bir IPv4/6 adresi veya etki alanı konumu hakkında bilgi alın
     texts:
+      field-host-name: Ana bilgisayar adı
+      field-country-code: Ülke kodu
+      field-region-state-code: Bölge/eyalet kodu
+      field-city: Şehir
+      field-postal-code: Posta kodu
+      field-latitude-longitude: Enlem/Boylam
+      field-timezone: Saat dilimi
+      field-organization-name: Kuruluş adı
       placeholder-enter-an-ipv4-6: IPv4/6 girin
       placeholder-optional-ipinfo-io-token: İsteğe bağlı ipinfo.io belirteci
       title-errors-occured: Hatalar oluştu
@@ -2755,6 +2857,7 @@ tools:
     title: IPv4/6 Aralığı CIDR(ler) Hesaplayıcısı
     description: Bir IP Aralığından (IPv4/6) CIDR(ler) Hesaplayın
     texts:
+      text-end-lower-than-start: Bitiş IPv4/6 adresi, başlangıç IPv4/6 adresinden daha küçük. Bu geçerli değil ve sonuç hesaplanamadı. Çoğu durumda çözüm, başlangıç ve bitiş adreslerinin yerini değiştirmektir.
       message-invalid-ipv4-6-address: Geçersiz ipv4/6 adresi
       label-start-address: Başlangıç adresi
       placeholder-start-ipv4-6-address: IPv4/6 adresini başlat...
@@ -3282,6 +3385,8 @@ tools:
     title: MongoDB ObjectId Dönüştürücü
     description: MongoDB ObjectId ile dahili zaman damgası arasında dönüştürme
     texts:
+      title-objectid-to-date: ObjectId'den tarihe ({timezone})
+      title-date-to-objectid: Tarihten ObjectId'ye ({timezone})
       placeholder-put-your-objectid-here: ObjectId'nizi buraya yazın...
       label-objectid-to-encode: Kodlanacak ObjectId
       label-date-and-time: Tarih ve saat
@@ -3307,6 +3412,7 @@ tools:
     description: İstemci IP Adresinizi (IPv4/6) https://www.ipify.org/ adresini
       kullanarak alın
     texts:
+      message-not-detected: Algılanamadı ({error})
       title-your-ipv4-6-address-details: IPv4/6 adresinizin ayrıntıları
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: IPv4'ünüz
@@ -3358,6 +3464,7 @@ tools:
     title: Option43 jeneratörü
     description: Option43 Wifi DHCP yapılandırmasını oluşturun
     texts:
+      text-raw-values: "Ham değerler:"
       label-native: Yerli
       label-cisco-ios-device: Cisco IOS cihazı
       label-juniper-ex-device: Juniper EX cihazı
@@ -3573,6 +3680,7 @@ tools:
     title: Pin Kodu Üreticisi
     description: Benzersiz PIN (rakam) kodları oluşturun
     texts:
+      label-number-of-digits: Basamak sayısı ({count})
       text-pin-code-copied-to-clipboard: Pin kodu panoya kopyalandı!
       label-allow-repeated-digits: Tekrarlanan rakamlara izin ver
       label-number-of-pin-codes-to-generate: Oluşturulacak PIN kodu sayısı
@@ -3705,6 +3813,7 @@ tools:
     title: EXIF'i kaldır
     description: JPEG Dosyalarından Exif'i Kaldırın
     texts:
+      message-error-processing: "{file} işlenirken bir hata oluştu"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         Bir Görüntü dosyasını buraya sürükleyip bırakın veya bir dosya seçmek
         için tıklayın
@@ -3832,6 +3941,7 @@ tools:
     title: SMART Raw Dönüştürücü
     description: SMART Raw değerlerini insan tarafından okunabilir değerlere dönüştürün
     texts:
+      tag-in-operations: / {count} işlem
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Akıllı Ham Değer ondalık veya "0x" onaltılık olmalıdır.
       label-smart-raw-value: Akıllı Ham Değer
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Akıllı Ham Değerinizi (ondalık veya '0x' hekza) girin
@@ -3878,6 +3988,24 @@ tools:
     title: Yazılım lisans uyumluluğu
     description: Yazılım Lisansı uyumluluk denetleyicisi ve bilgileri
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Bu yazılım ve türevleri ticari amaçlarla kullanılabilir.
+      rule-this-software-may-be-modified: Bu yazılım değiştirilebilir.
+      rule-this-software-may-be-distributed: Bu yazılım dağıtılabilir.
+      rule-this-software-may-be-used-and-modified-in: Bu yazılım özel olarak kullanılabilir ve değiştirilebilir.
+      rule-this-license-provides-an-express-grant-of-from: Bu lisans, katkıda bulunanların patent haklarını açıkça verir.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Lisansın ve telif hakkı bildiriminin bir kopyası yazılımla birlikte sunulmalıdır.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Lisansın ve telif hakkı bildiriminin bir kopyası, kaynak biçimindeki yazılımla birlikte sunulmalıdır ancak ikili dosyalar için gerekli değildir.
+      rule-changes-made-to-the-code-must-be-documented: Kodda yapılan değişiklikler belgelenmelidir.
+      rule-source-code-must-be-made-available-when-the-is: Yazılım dağıtıldığında kaynak kodu erişime açılmalıdır.
+      rule-users-who-interact-with-the-software-via-are-a: Yazılımla ağ üzerinden etkileşime giren kullanıcılara kaynak kodunun bir kopyasını alma hakkı verilir.
+      rule-modifications-must-be-released-under-the-same: Yazılım dağıtılırken değişiklikler aynı lisansla yayımlanmalıdır. Bazı durumlarda benzer veya ilişkili bir lisans kullanılabilir.
+      rule-modifications-of-existing-files-must-be-under: Yazılım dağıtılırken mevcut dosyalardaki değişiklikler aynı lisansla yayımlanmalıdır. Bazı durumlarda benzer veya ilişkili bir lisans kullanılabilir.
+      rule-modifications-must-be-released-under-the-same-2: Yazılım dağıtılırken değişiklikler aynı lisansla yayımlanmalıdır. Bazı durumlarda benzer veya ilişkili bir lisans kullanılabilir ya da bu koşul, yazılımı kütüphane olarak kullanan çalışmalar için geçerli olmayabilir.
+      rule-this-license-explicitly-states-that-it-does-a: Bu lisans, ticari marka haklarını VERMEDİĞİNİ açıkça belirtir; böyle bir ifade içermeyen lisanslar da muhtemelen zımni ticari marka hakları vermez.
+      rule-this-license-includes-a-limitation-of: Bu lisans, sorumluluğun sınırlandırılmasını içerir.
+      rule-this-license-explicitly-states-that-it-does-in: Bu lisans, katkıda bulunanların patentleri üzerinde herhangi bir hak VERMEDİĞİNİ açıkça belirtir.
+      rule-the-license-explicitly-states-that-it-does-not: Lisans, herhangi bir garanti VERMEDİĞİNİ açıkça belirtir.
+      tag-applicable-licences: "Uygun lisanslar: {count}"
       title-software-licences-compatibility: Yazılım lisanslarının uyumluluğu
       label-first-license-spdx: "İlk Lisans (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: İlk lisansınızı SPDX lisansınıza koyun...
@@ -4254,6 +4382,7 @@ tools:
     input-placeholder: XML içeriğinizi buraya yapıştırın...
     output: Dönüştürülmüş JSON
     error: Sağlanan XML geçerli değil.
+    label-auto-repair: Otomatik onarılsın mı?
   email-normalizer:
     title: E-posta normalleştirici
     description: Daha kolay karşılaştırma için e-posta adreslerini standart bir
@@ -4381,6 +4510,7 @@ tools:
     title: Alıntı Oluşturucu
     description: Makalelerin/kitapların MLA veya APA formatında alıntılarını oluşturun
     texts:
+      message-fill-fields: Lütfen başlık, yayımcı, yıl ve yazarları doldurun
       label-apa: NE
       label-mla: MLA
       title-citation-generator: Alıntı Oluşturucu
@@ -4417,6 +4547,8 @@ tools:
     title: Cron/Hafta İçi Alarmı
     description: Zaman ve hafta içi ifadesine dayalı alarm
     texts:
+      tag-next-alarm-at: "Sonraki alarm: {date}"
+      tag-at-days: "Saat: {at} ; Günler: {days}"
       title-alarm: Alarm
       label-alarm-at: "Alarm:"
       label-monday: Pazartesi
@@ -4466,6 +4598,25 @@ tools:
     title: Curl Komut Üreticisi
     description: CURL komut satırları oluşturun
     texts:
+      option-request-compressed-response: Sıkıştırılmış yanıt iste
+      option-enable-ssh-compression: SSH sıkıştırmasını etkinleştir
+      option-fail-silently-on-http-errors: HTTP hatalarında sessizce başarısız ol
+      option-fail-on-first-transfer-error-do-not-continue: İlk aktarım hatasında dur, devam etme
+      option-show-document-info-only: Yalnızca belge bilgilerini göster
+      option-include-protocol-response-headers-in-output: Protokol yanıt başlıklarını çıktıya ekle
+      option-allow-insecure-server-connections-when-using: SSL kullanırken güvenli olmayan sunucu bağlantılarına izin ver
+      option-resolve-names-to-ipv4-addresses: Adları IPv4 adreslerine çözümle
+      option-resolve-names-to-ipv6-addresses: Adları IPv6 adreslerine çözümle
+      option-list-only-mode: Yalnızca liste modu
+      option-follow-redirects: Yönlendirmeleri izle
+      option-follow-redirects-and-send-auth-to-other-hosts: Yönlendirmeleri izle ve kimlik bilgilerini diğer sunuculara gönder
+      option-disable-tcp-keepalive-on-connection: Bağlantıda TCP keepalive'ı devre dışı bırak
+      option-show-error-even-when-silent-mode-is-used: Sessiz mod kullanılsa bile hatayı göster
+      option-suppress-output: Çıktıyı gizle
+      option-try-ssl-tls-connection: SSL/TLS bağlantısını dene
+      option-use-sslv2: SSLv2 kullan
+      option-use-sslv3: SSLv3 kullan
+      option-increase-output-verbosity: Çıktının ayrıntı düzeyini artır
       message-invalid-json-string: Geçersiz JSON dizesi
       label-url: "Url:"
       placeholder-enter-url: URL'yi girin
@@ -4970,6 +5121,7 @@ tools:
     title: PGP anahtar üreticisi
     description: Yeni rastgele PGP özel ve genel anahtarları (şifreli veya şifresiz) üretin.
     texts:
+      message-invalid-bits: Bit sayısı 256 <= bit <= 16384 olmalı ve 8'in katı olmalıdır
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bitler 256 <= bitler <= 16384 olmalı ve 8'in katı olmalıdır
       label-format: "Biçim:"
       placeholder-select-a-key-format: Bir anahtar biçimi seçin
@@ -5016,7 +5168,7 @@ tools:
       label-domain-name-or-email-to-encode: Kodlanacak alan adı veya e-posta
   quote-converter:
     title: Teklif Dönüştürücü
-    description: Alıntılanan dizgiyi \'den/\'e dönüştür
+    description: 'Metinleri bir tırnak türünden diğerine dönüştürün'
     texts:
       title-single-quotes-to-double-quotes: Tek tırnak işaretlerini çift tırnak işaretlerine dönüştürme
       input-label-single-quoted-string: Tek tırnaklı dize
@@ -5030,6 +5182,18 @@ tools:
     title: Rsync Üreticisi
     description: Rsync komut üreteci
     texts:
+      option-simulates-the-sync-without-making-changes: Değişiklik yapmadan eşitlemeyi simüle eder
+      option-preserves-permissions-timestamps-symbolic-and: İzinleri, zaman damgalarını, sembolik bağlantıları ve meta verileri korur
+      option-compresses-files-during-transfer-to-save: Bant genişliğinden tasarruf etmek için dosyaları aktarım sırasında sıkıştırır
+      option-displays-detailed-progress-information: Ayrıntılı ilerleme bilgilerini gösterir
+      option-keeps-partially-transferred-files-in-case-of: Kesinti durumunda kısmen aktarılan dosyaları saklar
+      option-outputs-more-information-about-the-transfer: Aktarım süreci hakkında daha fazla bilgi verir
+      option-formats-output-in-a-more-readable-way: Çıktıyı daha okunabilir biçimde düzenler
+      option-copies-directories-recursively: Dizinleri özyinelemeli olarak kopyalar
+      option-follows-symbolic-links-and-copies-the-target: Sembolik bağlantıları izler ve hedef dosyaları kopyalar
+      option-deletes-source-files-after-transfer: Aktarımdan sonra kaynak dosyaları siler
+      option-removes-files-in-destination-that-no-longer-in: Kaynakta artık bulunmayan dosyaları hedeften kaldırır
+      option-copies-files-only-if-the-source-is-newer-than: Dosyaları yalnızca kaynak hedeften daha yeniyse kopyalar
       label-dry-run: Kuru Çalışma
       label-archive-mode: Arşiv modu
       label-compress: Kompres
@@ -5081,6 +5245,9 @@ tools:
     title: TCPDump Oluşturucu
     description: tcpdump komut satırını oluştur
     texts:
+      option-basic-packet-information: Temel paket bilgileri.
+      option-more-packet-details: Daha fazla paket ayrıntısı.
+      option-full-packet-decoding: Tam paket kod çözümü.
       label-normal: Normal
       label-minimal-verbosity-v: Minimum ayrıntı (-v)
       label-increased-verbosity-vv: Arttırılmış ayrıntı (-vv)
@@ -5159,6 +5326,7 @@ tools:
     title: Zaman Alarmı
     description: Belirli bir tarih ve saatte alarm
     texts:
+      tag-alarm-at: "Alarm zamanı: {date}"
       title-alarm: Alarm
       label-alarm-at: "Alarm:"
       title-timer-finished: Zamanlayıcı bitti
@@ -5200,6 +5368,17 @@ tools:
     description: Vim metin düzenleyici komutları
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS yerel tarih dizesi
+      format-unix-timestamp: Unix zaman damgası
+      format-timestamp: Zaman damgası
+      format-utc-format: UTC biçimi
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel tarihi/saati
+      format-js-date: JS tarihi
+      format-ldap-ymd-timestamp: LDAP YMD zaman damgası
+      format-julian-date-yyyy-ddd: Jülyen tarihi (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime / 18 basamaklı LDAP zaman damgası
+      format-net-ticks: .Net tikleri
       message-this-date-is-invalid-for-this-format: Bu tarih bu format için geçersizdir
       placeholder-put-your-date-string-here: Tarih dizinizi buraya yazın...
       placeholder-invalid-date: Geçersiz tarih...
@@ -5220,6 +5399,8 @@ tools:
       doğrudan \"iç metni\" çıkararak bu işlemi basitleştirecektir."
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Yeni rastgele gizli değer oluştur
+      tag-next-in: "Sonraki: {seconds} sn"
       message-secret-should-be-a-base32-string: Gizli değer base32 dizesi olmalıdır
       message-please-set-a-secret: Lütfen bir sır belirleyin
       label-secret: Gizli
@@ -5757,6 +5938,7 @@ tools:
     description: Bu çevrimiçi chmod hesaplayıcısıyla chmod izinlerinizi ve
       komutlarınızı hesaplayın.
     texts:
+      link-cheatsheet: chmod komutunun kısa başvuru sayfasına bakın.
       message-invalid-octal-permission-string: Geçersiz sekizli izin dizesi
       message-invalid-symbolic-permission-string: Geçersiz sembolik izin dizesi
       placeholder-put-your-octal-permissions-here: Sekizli izinlerinizi buraya yazın...
@@ -5800,6 +5982,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: "Mikrofon erişimi engellendi (hata konsolda da mevcut):"
   qr-code-generator:
     texts:
+      button-download-as: İndir ({format})
       label-text: "Metin:"
       placeholder-your-link-or-text: Bağlantınız veya metniniz...
       label-foreground-color: "Ön plan rengi:"
@@ -6041,6 +6224,7 @@ tools:
       tag-unicode-sets: Unicode Kümeleri (
       tag-v: içinde
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Boş eşleşmeleri koru
     groups: Gruplar
   email-parser:
     title: E-posta Ayrıştırıcısı
@@ -6096,6 +6280,8 @@ tools:
     description: JSON Web Token'ınızı (jwt) ayrıştırın, kodunu çözün ve içeriğini
       görüntüleyin.
     texts:
+      message-no-key: Gizli değer veya anahtar sağlanmadı
+      message-no-token: JWT token'ı sağlanmadı
       message-invalid-jwt: Geçersiz JWT
       label-jwt-to-decode: JWT'yi kod çözmek için
       placeholder-put-your-token-here: Jetonunuzu buraya koyun...
@@ -6198,6 +6384,7 @@ tools:
     title: Htpasswd/htaccess üreteci
     description: htpassword/htaccess kullanıcı/şifre üreteci
     texts:
+      message-empty: kullanıcı adı ve şifre boş olmamalıdır
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (nisan1)
@@ -6270,6 +6457,7 @@ tools:
       regenerate-uids: UID'leri yeniden oluştur
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: "{base} tabanındaki değer burada olacak..."
       label-input-number: Giriş numarası
       placeholder-put-your-number-here-ex-42: "Numaranızı buraya yazın (örn: 42)"
       label-input-base: Giriş tabanı
@@ -6450,6 +6638,8 @@ tools:
     description: Hex tamponlarını sayıya (bit, bayt, işaret veya kayan nokta veya
       karakter) ve yapılara kodlayın ve kodunu çözün
     texts:
+      tag-types-syntax: "Tür söz dizimi:"
+      tag-types-legend: burada "u", "unsigned" (işaretsiz) anlamına gelir ; "be", "Big Endian" anlamına gelir ; {size} bit sayısıdır ; {arraySize} diziler için sabit boyuttur
       message-struct-definition-is-not-a-valid-json: Yapı tanımı geçerli bir JSON değil
       label-decimal: Ondalık
       label-binary: İkili
@@ -6699,6 +6889,7 @@ tools:
     title: Docker Compose'dan Quadlet'lere
     description: Docker compose dosya içeriğini Podman Quadlet'lerine dönüştürün
     texts:
+      title-quadlet-file: "Quadlet dosyası: {file}"
       label-no: HAYIR
       label-always: Her zaman
       label-on-failure: arıza durumunda
@@ -6852,6 +7043,47 @@ tools:
     description: Belirli bir IP'nin bilinen DNS Kara Liste sunucularından herhangi
       birinde (spam engelleme) olup olmadığını kontrol edin
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Spam ve açık istismarları için Spamhaus SBL, XBL ve PBL'yi birleştirir
+      list-spamcops-dynamic-spam-reporting-list: SpamCop'un dinamik spam bildirim listesi
+      list-barracudas-reputation-based-spam-blacklist: Barracuda'nın itibara dayalı spam kara listesi
+      list-sorbs-aggregate-list-for-spam-and-relays: Spam ve aktarıcılar için SORBS birleşik listesi
+      list-passive-spam-block-list-based-on-reports: Bildirimlere dayalı pasif spam engelleme listesi
+      list-botnet-and-malware-source-blacklist: Botnet ve kötü amaçlı yazılım kaynakları kara listesi
+      list-user-based-spam-and-unsubscribe-abuse-list: Kullanıcılara dayalı spam ve abonelikten çıkma suistimali listesi
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Açık proxy'ler ve spam botları (Spamhaus tarafından kullanılır)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: doğrudan spam kaynakları"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: spam gönderen ağlar"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: internet sağlayıcılarının tüm blokları"
+      list-spamlabs-real-time-spam-blacklist: Spamlab'in gerçek zamanlı spam kara listesi
+      list-german-based-spam-dnsbl: Almanya merkezli spam DNSBL'si
+      list-manitus-spam-and-abuse-blacklist: Manitu'nun spam ve kötüye kullanım kara listesi
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: Beyaz liste ve kara liste girdileri olan çok düzeyli DNSBL
+      list-real-time-blacklist-for-spam-and-abuse: Spam ve kötüye kullanım için gerçek zamanlı kara liste
+      list-swiss-based-spam-dnsbl: İsviçre merkezli spam DNSBL'si
+      list-justspams-spam-and-phishing-list: JustSpam'in spam ve kimlik avı listesi
+      list-weighted-private-blacklist-for-spam-sources: Spam kaynakları için Weighted Private Blacklist (ağırlıklı özel kara liste)
+      list-kempts-spam-dnsbl: Kempt'in spam DNSBL'si
+      list-efnets-irc-abuse-and-spam-blacklist: EFNet'in IRC kötüye kullanımı ve spam kara listesi
+      list-tor-exit-node-blacklist: TOR çıkış düğümü kara listesi
+      list-japanese-short-url-spam-blacklist: Spam'de kullanılan kısa URL'ler için Japon kara listesi
+      list-megarbl-for-spam-and-malware-sources: Spam ve kötü amaçlı yazılım kaynakları için MegaRBL
+      list-rats-spam-and-dynamic-ip-blacklists: RATS spam ve dinamik IP kara listeleri
+      list-blocklist-des-abuse-based-blacklist: Blocklist.de'nin kötüye kullanıma dayalı kara listesi
+      list-cyberlogics-spam-dnsbl: Cyberlogic'in spam DNSBL'si
+      list-sorbs-spam-specific-list: SORBS'un yalnızca spam'e özel listesi
+      list-sorbs-smtp-open-relay-list: SORBS açık SMTP aktarıcıları listesi
+      list-sorbs-web-server-spam-list: SORBS'un spam gönderen web sunucuları listesi
+      list-sorbs-zombie-host-list: SORBS zombi sunucu listesi
+      list-sorbs-http-spam-list: SORBS HTTP spam listesi
+      list-sorbs-miscellaneous-spam-sources: SORBS'un çeşitli spam kaynakları
+      list-spfbls-spam-and-phishing-blacklist: SPFBL'nin spam ve kimlik avı kara listesi
+      list-finnish-spam-dnsbl: Finlandiya spam DNSBL'si
+      list-nordspams-spam-blacklist: Nordspam'in spam kara listesi
+      list-fabelsources-spam-dnsbl: Fabelsources spam DNSBL'si
+      list-romanian-abuse-dnsbl: Romanya kötüye kullanım DNSBL'si
+      list-indonesian-anti-spam-blacklist: Endonezya spam karşıtı kara listesi
+      tag-error: Hata
+      message-invalid-domain: Geçersiz alan adı veya A kaydı bulunamadı
       title-dnsbl-multi-checker: DNSBL Çoklu Kontrol Aracı
       placeholder-enter-ip-or-domain: IP veya etki alanı girin
       label-show-listed-only: Yalnızca Listelenenleri Göster
@@ -7279,6 +7511,7 @@ tools:
     description: Kod kaynak dosyalarının bir dizinini tek bir AI ayrıştırılabilir
       forma (repomix gibi) paketleyin
     texts:
+      button-generate: "{format} oluştur"
       title-repomix-like-ai-pack-generator: Repomix benzeri AI Paket Üreticisi
       label-directory-structure: "Dizin Yapısı:"
       label-include-files-regexp: "Dosyaları Dahil Et (RegExp):"
@@ -7304,6 +7537,7 @@ tools:
     title: Direnç Hesaplayıcısı
     description: Bant renklerinden/renklerine Direnç değerlerini hesaplayın
     texts:
+      tag-valid-colors: "Geçerli renkler: {colors}"
       label-4-band: 4 bantlı
       label-5-band: 5 bantlı
       label-6-band: 6 bantlı
@@ -7388,6 +7622,8 @@ tools:
     title: SQL Parametreleri Oluşturucu
     description: Verilen parametreli SQL sorgusu ve parametrelerinden SQL ifadesi hazırlayın
     texts:
+      message-missing-named: Adlandırılmış "{name}" parametresi için değer eksik
+      message-missing-positional: "{index} dizinindeki konumsal parametre için değer eksik"
       title-sql-generator: SQL Oluşturucu
       label-parameterized-sql-statement: "Parametreli SQL ifadesi:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7413,6 +7649,8 @@ tools:
     title: Metin Çevirmeni
     description: Metni bir dilden diğerine çevirin (opus-mt kullanarak)
     texts:
+      message-loading-model: Çeviri modeli yükleniyor...
+      message-translating: Çevriliyor...
       label-afrikaans: Afrika
       label-amharic: Amharca
       label-arabic: Arapça
@@ -7886,6 +8124,8 @@ tools:
     title: CSS Birim Dönüştürücü
     description: Yaygın CSS birimlerinden (em, rem, px, vw, vh, %) değerleri dönüştürün
     texts:
+      tag-for-base-font-size: ({size}px temel yazı tipi boyutu için)
+      tag-for-viewport: ({width}x{height} görünüm alanı için)
       label-pixels-px: Pikseller (px)
       label-ems-em: Ems (em)
       label-rems-rem: Remler (rem)
@@ -7914,6 +8154,9 @@ tools:
       taşıyan bireysel etiketlerini (örneğin TVR (Etiket 95), Terminal
       Yetenekleri (Etiket 9F33) vb.) çözer.
     texts:
+      form-factor-plastic-card: Plastik kart
+      form-factor-mobile-device: Mobil cihaz
+      form-factor-tokenized-device: Token'laştırılmış cihaz
       tag-: —
       tag-tag: Etiket
       tag-length: Uzunluk
@@ -7954,6 +8197,7 @@ tools:
     description: JSON, XML veya metin dosyasını düğüm gruplarına veya satır
       gruplarına göre bölün
     texts:
+      tag-chunk: Parça {number}
       placeholder-strategy-value: Strateji değeri...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Buraya bir TXT, JSON veya XML dosyası sürükleyip bırakın veya bir dosya
@@ -8111,8 +8355,7 @@ tools:
       tag-send: Göndermek
   shamirs-secret-sharing:
     title: Shamir'in Gizli Paylaşımı
-    description: Shamir\ kullanarak bir sırrın paylaşılmasına ve yeniden
-      oluşturulmasına izin verin
+    description: 'Shamir\ kullanarak bir sırrın paylaşılmasına ve yeniden oluşturulmasına izin verin'
     texts:
       label-text: Metin
       label-hexadecimal: Onaltılık
@@ -8469,6 +8712,8 @@ tools:
     externalAccess: Bu araç, kayıt defterinden Docker imajlarını indirir (ve sizin
       sağladığınız kullanıcı adı, parola veya belirteç ile).
     texts:
+      title-download-started: İndirme başladı
+      text-downloading: "{file} indiriliyor"
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9022,6 +9267,9 @@ tools:
       tag-male: Erkek
       tag-female: Dişi
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Kalori (besin, kcal)
+      unit-calories-cal: Kalori (cal)
     title: Gıda Enerji Dönüştürücü
     description: Besinler arasında (joule, kalori) dönüşüm yapın.
     externalAccess: hükümsüz
@@ -9252,6 +9500,7 @@ tools:
     externalAccess: Bu araç, yapılandırılmış *kendi sunucunuzda barındırılan*
       Puppeteer web servisine URL'ler ve HTML içeriği gönderir.
     texts:
+      tag-processed: "{done} / {total} işlendi"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9494,6 +9743,7 @@ tools:
       kayıtlarını ve RDAP'ı çevrimiçi olarak sorgulayabilirsiniz.
     externalAccess: hükümsüz
     texts:
+      message-query-failed: DNS sorgusu başarısız oldu
       message-please-enter-a-valid-domain-name: Lütfen geçerli bir alan adı girin.
       text-dns-records-copied-to-the-clipboard: DNS kayıtları panoya kopyalandı
       label-domain-name: Alan adı
@@ -9793,6 +10043,7 @@ tools:
     description: Nmap tarama komutları oluşturmak için basit bir komut oluşturucu.
     externalAccess: hükümsüz
     texts:
+      message-no-target: "HATA: Hedef eksik"
       label-default-scan: Varsayılan Tarama
       label-quick-scan: Hızlı Tarama
       label-intense-scan: Yoğun Tarama
@@ -9840,6 +10091,7 @@ tools:
       basit bir test aracı.
     externalAccess: hükümsüz
     texts:
+      tag-no-extglob: Extglob yok ({example} gibi)
       label-pattern: "Model:"
       placeholder-enter-a-glob-pattern-like-js: "*.js gibi bir glob deseni girin."
       label-options: "Seçenekler:"
@@ -9866,6 +10118,7 @@ tools:
       tahmin edin, ara süreleri inceleyin ve antrenman bölgelerinizi bulun.
     externalAccess: hükümsüz
     texts:
+      label-presets: "Hazır ayarlar:"
       label-length: "Uzunluk:"
       placeholder-e-g-10km-or-100m: Örneğin 10 km veya 100 m
       label-time: "Zaman:"
@@ -10018,6 +10271,7 @@ tools:
     description: Markdown, Obsidian, Logseq, Slack, Jira ve diğer standart formatlar
       arasında dönüştürme yapın.
     texts:
+      message-nothing-to-preview: Önizlenecek bir şey yok
       label-source-format: Kaynak Formatı
       label-target-format: Hedef Biçim
       placeholder-input-markdown: Buraya standart, Obsidian veya Logseq Markdown
@@ -10342,6 +10596,8 @@ tools:
       preset-16-bits: 16 bit (0 ila 65535)
   paste-image:
     texts:
+      label-format: "Biçim:"
+      label-quality: "Kalite:"
       copy-image: Resmi kopyala
       copy-as-base64: Base64 olarak kopyala
       getoutputextension-image: .{0}
@@ -10502,6 +10758,30 @@ tools:
       label-input-key: Giriş Anahtarı
       placeholder-paste-ssh-key-here: SSH anahtarını buraya yapıştırın...
       title-output-key: Çıkış Anahtarı
+  nano-address:
+    title: Nano (XNO) adres ve birim dönüştürücü
+    description: Bir Nano (XNO) hesap adresini doğrulayıp genel anahtarına çözün, bir genel anahtarı adres olarak kodlayın ve raw ile XNO arasında dönüştürme yapın. Çevrimdışı çalışır; hiçbir yere hiçbir şey gönderilmez.
+    texts:
+      title-decode: Adres çözme ve doğrulama
+      label-address: Nano adresi
+      label-valid: Geçerli
+      yes: Evet
+      label-public-key: Genel anahtar (hex)
+      label-checksum: Sağlama toplamı (hex)
+      label-prefix: Önek
+      label-normalized-address: Adres (nano_ öneki)
+      title-encode: Genel anahtardan adrese
+      label-public-key-hex: Genel anahtar (64 onaltılık karakter)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: raw / XNO dönüştürücü
+      label-raw: raw cinsinden tutar
+      label-xno: XNO cinsinden tutar
+      hint-units: 1 XNO = 10^30 raw; raw, protokolün en küçük birimidir. Dönüştürmeler kesindir.
+      error-invalid-format: Nano adresi değil (nano_ veya xrb_ ve ardından Nano alfabesinden 60 karakter bekleniyordu)
+      error-invalid-checksum: Geçersiz sağlama toplamı - adreste yazım hatası var
+      error-invalid-public-key: Genel anahtar 32 bayttır ve 64 onaltılık karakterle yazılır
+      error-invalid-raw: raw, negatif olmayan bir tam sayı olmalıdır
+      error-invalid-xno: XNO tutarı, en fazla 30 ondalık basamaklı, negatif olmayan bir sayı olmalıdır
   matter-qr-code-decoder:
     title: Matter QR kod çözücü
     description: "Bir Matter kurulum yükünü (MT:... QR kod metni) bileşenlerine
@@ -10725,3 +11005,16 @@ analogSignalConverter:
     formula-value: değer
     formula-signal: sinyal
     column-percent: Menzil
+ui:
+  invalid-mac-address: Geçersiz MAC adresi
+  invalid-partial-mac-address: Geçersiz kısmi MAC adresi
+  browser-timezone: Tarayıcının saat dilimi
+  original-text: özgün metin
+  modified-text: değiştirilmiş metin
+  input-text: Girdi metni
+  data-table: Veri tablosu
+  drop-files: Dosyaları buraya sürükleyip bırakın veya dosya seçmek için tıklayın
+  search: Ara...
+  no-results: Sonuç bulunamadı
+  browse-files: Dosyalara göz at
+  paste-image: Panodan resim yapıştır

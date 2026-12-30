@@ -1,6 +1,6 @@
-import { get } from '@vueuse/core';
+import { get, set } from '@vueuse/core';
 import { merge } from 'es-toolkit/compat';
-import type { Plugin } from 'vue';
+import type { Plugin, Ref } from 'vue';
 import { watch } from 'vue';
 import { createI18n } from 'vue-i18n';
 import enBaseMessages from '../../locales/en.yml';
@@ -69,6 +69,30 @@ export async function loadLocaleMessages(locale: string) {
   const messageParts = await Promise.all(loaders.map((loader) => loader()));
   i18n.global.setLocaleMessage(locale, merge({}, ...messageParts));
   loadedLocales.add(locale);
+}
+
+/**
+ * Sets the language of the user, and waits for its messages. Many texts are read only once, by the modules of the tools
+ * or when a tool opens, and would stay in English if the messages came later.
+ */
+async function loadInitialLocale() {
+  try {
+    // The settings are only needed on the first visit: the language is stored after that
+    const locale =
+      localStorage.getItem('locale') ||
+      (await import('@/tools-settings')).toolsSettings.default_locale ||
+      DEFAULT_LOCALE;
+    await loadLocaleMessages(locale);
+    set(i18n.global.locale as Ref<string>, locale);
+  } catch (error) {
+    // The app still works in English
+    console.error('Cannot load the language:', error);
+  }
+}
+
+// Not in unit tests and workers. This module waits, so everything that imports it can translate from the start.
+if (typeof document !== 'undefined') {
+  await loadInitialLocale();
 }
 
 export const i18nPlugin: Plugin = {

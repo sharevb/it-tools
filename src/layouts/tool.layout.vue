@@ -17,44 +17,6 @@ import type { Tool } from '@/tools/tools.types';
 
 const route = useRoute();
 
-const head = computed<HeadObject>(() => ({
-  title: `${route.meta.name} - IT Tools`,
-  meta: [
-    {
-      itemprop: 'name',
-      content: `${route.meta.name} - IT Tools`,
-    },
-    {
-      property: 'og:title',
-      content: `${route.meta.name} - IT Tools`,
-    },
-    {
-      property: 'twitter:title',
-      content: `${route.meta.name} - IT Tools`,
-    },
-    {
-      name: 'description',
-      content: route.meta?.description as string,
-    },
-    {
-      itemprop: 'description',
-      content: route.meta?.description as string,
-    },
-    {
-      property: 'og:description',
-      content: route.meta?.description as string,
-    },
-    {
-      property: 'twitter:description',
-      content: route.meta?.description as string,
-    },
-    {
-      name: 'keywords',
-      content: ((route.meta.keywords ?? []) as string[]).join(','),
-    },
-  ],
-}));
-useHead(head);
 const { t } = useI18n();
 
 const i18nKey = computed<string>(() => route.path.trim().replace('/', ''));
@@ -76,6 +38,46 @@ const toolFooter = computed<string>(() => {
     footer
   ).trim();
 });
+
+const head = computed<HeadObject>(() => ({
+  title: `${toolTitle.value} - IT Tools`,
+  meta: [
+    {
+      itemprop: 'name',
+      content: `${toolTitle.value} - IT Tools`,
+    },
+    {
+      property: 'og:title',
+      content: `${toolTitle.value} - IT Tools`,
+    },
+    {
+      property: 'twitter:title',
+      content: `${toolTitle.value} - IT Tools`,
+    },
+    {
+      name: 'description',
+      content: toolDescription.value,
+    },
+    {
+      itemprop: 'description',
+      content: toolDescription.value,
+    },
+    {
+      property: 'og:description',
+      content: toolDescription.value,
+    },
+    {
+      property: 'twitter:description',
+      content: toolDescription.value,
+    },
+    {
+      name: 'keywords',
+      content: ((route.meta.keywords ?? []) as string[]).join(','),
+    },
+  ],
+}));
+useHead(head);
+
 const themeVars = useThemeVars();
 
 const linkTheme = useTheme();

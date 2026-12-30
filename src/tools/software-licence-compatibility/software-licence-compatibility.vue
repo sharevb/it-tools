@@ -29,39 +29,57 @@ const compatibility = computed(() => {
 });
 
 const permissions = [
-  { key: 'commercial-use', desc: 'This software and derivatives may be used for commercial purposes.' },
-  { key: 'modifications', desc: 'This software may be modified.' },
-  { key: 'distribution', desc: 'This software may be distributed.' },
-  { key: 'private-use', desc: 'This software may be used and modified in private.' },
-  { key: 'patent-use', desc: 'This license provides an express grant of patent rights from contributors.' },
+  {
+    key: 'commercial-use',
+    desc: t('tools.software-licence-compatibility.texts.rule-this-software-and-derivatives-may-be-used-for'),
+  },
+  { key: 'modifications', desc: t('tools.software-licence-compatibility.texts.rule-this-software-may-be-modified') },
+  { key: 'distribution', desc: t('tools.software-licence-compatibility.texts.rule-this-software-may-be-distributed') },
+  {
+    key: 'private-use',
+    desc: t('tools.software-licence-compatibility.texts.rule-this-software-may-be-used-and-modified-in'),
+  },
+  {
+    key: 'patent-use',
+    desc: t('tools.software-licence-compatibility.texts.rule-this-license-provides-an-express-grant-of-from'),
+  },
 ];
 const permissionsInfos = permissions.map((l) => {
   return { value: l.key, label: l.key, desc: l.desc };
 });
 
 const conditions = [
-  { key: 'include-copyright', desc: 'A copy of the license and copyright notice must be included with the software.' },
+  {
+    key: 'include-copyright',
+    desc: t('tools.software-licence-compatibility.texts.rule-a-copy-of-the-license-and-copyright-notice-be'),
+  },
   {
     key: 'include-copyright--source',
-    desc: 'A copy of the license and copyright notice must be included with the software in source form, but is not required for binaries.',
+    desc: t('tools.software-licence-compatibility.texts.rule-a-copy-of-the-license-and-copyright-notice-be-2'),
   },
-  { key: 'document-changes', desc: 'Changes made to the code must be documented.' },
-  { key: 'disclose-source', desc: 'Source code must be made available when the software is distributed.' },
+  {
+    key: 'document-changes',
+    desc: t('tools.software-licence-compatibility.texts.rule-changes-made-to-the-code-must-be-documented'),
+  },
+  {
+    key: 'disclose-source',
+    desc: t('tools.software-licence-compatibility.texts.rule-source-code-must-be-made-available-when-the-is'),
+  },
   {
     key: 'network-use-disclose',
-    desc: 'Users who interact with the software via network are given the right to receive a copy of the source code.',
+    desc: t('tools.software-licence-compatibility.texts.rule-users-who-interact-with-the-software-via-are-a'),
   },
   {
     key: 'same-license',
-    desc: 'Modifications must be released under the same license when distributing the software. In some cases a similar or related license may be used.',
+    desc: t('tools.software-licence-compatibility.texts.rule-modifications-must-be-released-under-the-same'),
   },
   {
     key: 'same-license--file',
-    desc: 'Modifications of existing files must be released under the same license when distributing the software. In some cases a similar or related license may be used.',
+    desc: t('tools.software-licence-compatibility.texts.rule-modifications-of-existing-files-must-be-under'),
   },
   {
     key: 'same-license--library',
-    desc: 'Modifications must be released under the same license when distributing the software. In some cases a similar or related license may be used, or this condition may not apply to works that use the software as a library.',
+    desc: t('tools.software-licence-compatibility.texts.rule-modifications-must-be-released-under-the-same-2'),
   },
 ];
 const conditionsInfos = conditions.map((l) => {
@@ -70,14 +88,20 @@ const conditionsInfos = conditions.map((l) => {
 const limitations = [
   {
     key: 'trademark-use',
-    desc: 'This license explicitly states that it does NOT grant trademark rights, even though licenses without such a statement probably do not grant any implicit trademark rights.',
+    desc: t('tools.software-licence-compatibility.texts.rule-this-license-explicitly-states-that-it-does-a'),
   },
-  { key: 'liability', desc: 'This license includes a limitation of liability.' },
+  {
+    key: 'liability',
+    desc: t('tools.software-licence-compatibility.texts.rule-this-license-includes-a-limitation-of'),
+  },
   {
     key: 'patent-use',
-    desc: 'This license explicitly states that it does NOT grant any rights in the patents of contributors.',
+    desc: t('tools.software-licence-compatibility.texts.rule-this-license-explicitly-states-that-it-does-in'),
   },
-  { key: 'warranty', desc: 'The license explicitly states that it does NOT provide any warranty.' },
+  {
+    key: 'warranty',
+    desc: t('tools.software-licence-compatibility.texts.rule-the-license-explicitly-states-that-it-does-not'),
+  },
 ];
 const limitationsInfos = limitations.map((l) => {
   return { value: l.key, label: l.key, desc: l.desc };
@@ -293,7 +317,13 @@ function handleLicenceFallback() {
         :fallback-option="handleLicenceFallback"
       />
 
-      <n-p text-center> Applicable licences: {{ filteredLicencesInfos.length }} </n-p>
+      <n-p text-center>
+        {{
+          $t('tools.software-licence-compatibility.texts.tag-applicable-licences', {
+            count: filteredLicencesInfos.length,
+          })
+        }}
+      </n-p>
 
       <n-divider />
 

@@ -324,7 +324,9 @@ watch(qrcode, (newValue) => {
               <icon-mdi-content-copy v-else ml-2 />
             </c-button>
             <c-button @click="download">
-              Download ({{ outputType.toString().toUpperCase() }})
+              {{
+                $t('tools.qr-code-generator.texts.button-download-as', { format: outputType.toString().toUpperCase() })
+              }}
               <icon-mdi-download ml-2 />
             </c-button>
           </div>

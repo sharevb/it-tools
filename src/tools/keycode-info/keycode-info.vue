@@ -26,7 +26,7 @@ const fields = computed(() => {
     {
       label: t('tools.keycode-info.texts.label-key'),
       value: event.value.key,
-      placeholder: 'Key name...',
+      placeholder: t('tools.keycode-info.texts.placeholder-key-name'),
     },
     {
       label: t('tools.keycode-info.texts.label-keycode'),
@@ -74,10 +74,10 @@ const fields = computed(() => {
   <div>
     <c-select
       v-model:value="layout"
-      label="Keyboard Layout:"
+      :label="$t('tools.keycode-info.texts.label-keyboard-layout')"
       label-position="left"
       :options="layoutOptions"
-      placeholder="Select keyboard layout"
+      :placeholder="$t('tools.keycode-info.texts.placeholder-keyboard-layout')"
       mb-2
     />
     <c-card mb-5 text-center important:py-12>

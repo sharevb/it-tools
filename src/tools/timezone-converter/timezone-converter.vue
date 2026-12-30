@@ -10,7 +10,7 @@ const { t } = useI18n();
 const browserTimezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
 const allTimezones = Object.values(ctz.getAllTimezones()).map((tz) => ({
   value: tz.name,
-  label: `${tz.name === browserTimezone ? 'Browser TZ - ' : ''}${tz.name} (${tz.utcOffset === tz.dstOffset ? tz.utcOffsetStr : `${tz.utcOffsetStr}/${tz.dstOffsetStr}`})`,
+  label: `${tz.name === browserTimezone ? `${t('ui.browser-timezone')} - ` : ''}${tz.name} (${tz.utcOffset === tz.dstOffset ? tz.utcOffsetStr : `${tz.utcOffsetStr}/${tz.dstOffsetStr}`})`,
 }));
 
 function convertMinsToHrsMins(minutes: number) {

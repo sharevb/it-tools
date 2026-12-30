@@ -88,7 +88,7 @@ const umask = computed(() => computeUmaskRepresentation({ permissions: permissio
 <template>
   <div>
     <div mb-2 flex justify-center>
-      <c-link target="_blank" to="/chmod-memo"> See <code>chmod</code> command cheatsheet. </c-link>
+      <c-link target="_blank" to="/chmod-memo"> {{ $t('tools.chmod-calculator.texts.link-cheatsheet') }} </c-link>
     </div>
 
     <n-space justify="center">

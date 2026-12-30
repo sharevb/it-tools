@@ -75,7 +75,7 @@ const mimeTypeFound = computed(() => (selectedExtension.value ? extensionToMimeT
       }}<n-tag round :bordered="false">
         {{ selectedExtension }}
       </n-tag>
-      file extension:
+      {{ $t('tools.mime-types.texts.tag-file-extension') }}
       <div style="margin-top: 10px">
         <n-tag round :bordered="false" type="primary" style="margin-right: 10px">
           {{ mimeTypeFound }}

@@ -242,6 +242,38 @@ tools:
         hour: uair an chloig
         minute: nóiméad
         second: dara
+  landscape-portrait:
+    title: Tírdhreach ↔ Portráid
+    description: Tiontaigh grianghraf go dtí an treoshuíomh eile agus líon an spás nua le doiléiriú, dathanna nó imill shínte.
+    texts:
+      drag-drop: Tarraing agus scaoil do ghrianghraf anseo, nó cliceáil chun ceann a roghnú
+      change-image: Athraigh an grianghraf
+      size: Méid
+      size-swap: Malartaigh na taobhanna
+      size-post: Postáil ({width} × {height})
+      size-wide: Scéal / leathan ({width} × {height})
+      size-custom: Saincheaptha
+      width: Leithead (px)
+      height: Airde (px)
+      already-square: Tá an grianghraf seo cearnógach cheana féin – níl aon treoshuíomh eile ann le hathrú chuige
+      fill: Líon an spás nua le
+      fill-blur: Grianghraf doiléirithe
+      fill-color: Dathanna soladacha
+      fill-stretch: Imill shínte
+      fill-crop: Dada (bearr chun an spás a líonadh)
+      blur-radius: Ga an doiléirithe
+      top-color: Dath ag an mbarr
+      bottom-color: Dath ag an mbun
+      left-color: Dath ar chlé
+      right-color: Dath ar dheis
+      stretch-depth: Doimhneacht an tsínte
+      photo-position: Suíomh an ghrianghraif
+      part-to-keep: An chuid le coinneáil
+      format: Formáid
+      quality: Cáilíocht
+      download: Íoslódáil
+      error-open: Níorbh fhéidir an comhad seo a oscailt. Bain triail as íomhá JPEG, PNG nó WebP.
+      error-export: Níorbh fhéidir an grianghraf a chruthú. Bain triail as méid níos lú.
   chronometer:
     title: Cróniméadar
     description: Monatóireacht a dhéanamh ar fhad an ruda. Go bunúsach  chronometer
@@ -267,7 +299,7 @@ tools:
     texts:
       label-denied-characters-ie-visually-similar-oo01li-or-punctuations:
         Carachtair Diúltaithe (i.e., carachtair atá cosúil ó thaobh amhairc de
-        nó poncaíocht)
+        oO01lI nó poncaíocht)
       placeholder-put-characters-to-deny-from-token: Cuir carachtair le diúltú ón gcomhartha
       label-number-of-token-to-generate: Líon na dtocán le giniúint
       label-allow-ambiguous-characters: Ceadaíonn sé Carachtair atá Doiléir ó Thaobh Amhairc de
@@ -332,6 +364,7 @@ tools:
     title: Taifeadta ceamara
     description: Glac pictiúr nó taifead físeán ó do ceamara gréasáin nó ceamara.
     texts:
+      message-permission-blocked: Chuir do bhrabhsálaí bac ar an iarratas ar chead nó ní thacaíonn sé leis. Ní mór duit cead a thabhairt de láimh i socruithe do bhrabhsálaí (deilbhín an ghlais sa bharra seoltaí de ghnáth).
       label-video: "Físeán:"
       placeholder-select-camera: Roghnaigh ceamara
       label-audio: "Fuaim:"
@@ -351,6 +384,9 @@ tools:
     description: Faigh eochairchód javascript, cód, suíomh agus  mionathraithe aon
       eochair brúite.
     texts:
+      placeholder-key-name: Ainm eochrach...
+      label-keyboard-layout: "Leagan amach an mhéarchláir:"
+      placeholder-keyboard-layout: Roghnaigh leagan amach an mhéarchláir
       label-key: "Eochair:"
       label-keycode: "Cód Eochrach:"
       label-code: "Cód:"
@@ -429,6 +465,30 @@ tools:
     description: Bailíochtaigh agus gin crontab agus faigh an cur síos inléite ag an
       duine ar an sceideal cron.
     texts:
+      meaning-any-value: Luach ar bith
+      meaning-range-of-values: Raon luachanna
+      meaning-list-of-values: Liosta luachanna
+      meaning-step-values: Luachanna céime
+      meaning-once-every-year-at-midnight-of-1-january: Uair amháin sa bhliain ag meán oíche an 1 Eanáir
+      meaning-same-as: Mar an gcéanna le {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Uair amháin sa mhí ag meán oíche an chéad lá
+      meaning-once-a-week-at-midnight-on-sunday-morning: Uair amháin sa tseachtain ag meán oíche, maidin Dé Domhnaigh
+      meaning-once-a-day-at-midnight: Uair amháin sa lá ag meán oíche
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Uair amháin san uair ag tús na huaire
+      meaning-run-at-startup: Rith ag an tosú
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Ceann amháin nó ceann eile. Sa réimse lá den mhí d'fhéadfá 7 a chur isteach, agus mura mbeadh sé tábhachtach cén lá den tseachtain é an seachtú lá, d'fhéadfá ? a chur isteach sa réimse lá den tseachtain
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Sonraíonn an saoróg L sna réimsí lá den mhí nó lá den tseachtain an lá deireanach den mhí nó den tseachtain.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Sonraíonn an saoróg W sa réimse lá den mhí lá oibre. Sa réimse lá den mhí, sonraíonn 3W an lá oibre is gaire don 3ú lá den mhí.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Sonraíonn an saoróg # sa réimse lá den tseachtain an n-ú teagmhas de lá den tseachtain sa mhí. Sonraíonn 3#5 an cúigiú Céadaoin den mhí"
+      equivalent-every-minute: Gach nóiméad
+      equivalent-minutes-1-through-10: Nóiméid 1 go 10
+      equivalent-at-minutes-1-and-10: Ag nóiméid 1 agus 10
+      equivalent-every-10-minutes: Gach 10 nóiméad
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: Ag 9 nóiméad tar éis na huaire, gach uair an chloig, ar an 7ú, 9ú agus 11ú lá den mhí, i mí na Bealtaine amháin, in 2021 amháin
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: Ag 9 nóiméad tar éis na huaire, gach uair an chloig, ar an lá deireanach den mhí, i mí na Bealtaine amháin, in 2019 agus 2020 amháin
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Ag 04:19 AM, ar an lá oibre is gaire don 3ú lá den mhí, i mí Mheán Fómhair amháin, in 2019 agus 2020 amháin
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: Ag 9 nóiméad tar éis na huaire, idir 08:00 AM agus 08:59 PM, ar an gcúigiú Céadaoin den mhí, i mí na Nollag amháin, in 2019 agus 2020 amháin
+      text-next-execution-times: "Na chéad 5 am rite eile:"
       message-this-cron-is-invalid: Tá an cron seo neamhbhailí
       placeholder-: "* * * * *"
       label-unix-standard: Caighdeán Unix
@@ -446,6 +506,7 @@ tools:
     title: Cóid stádais HTTP
     description: An liosta de na cóid stádais HTTP go léir, a n-ainm, agus a gciall.
     texts:
+      title-search-results: Torthaí cuardaigh
       placeholder-search-http-status: Cuardaigh stádas http...
       title-view-mdn-documentation: Féach ar dhoiciméadú MDN
     constants:
@@ -719,6 +780,7 @@ tools:
     description: "Déan comparáid éasca le ham feidhmithe na dtascanna leis an
       tógálaí  tagarmharcála ar líne an-simplí seo.      "
     texts:
+      tooltip-delete-value: Scrios an luach seo
       label-suite-name: Ainm an tseomra
       placeholder-suite-name: Ainm an tseomra...
       label-suite-values: Luachanna an tSraith
@@ -789,6 +851,7 @@ tools:
       garbh de thasc a chinneadh, mar shampla, am críochnaithe agus fad
       íoslódála comhad.
     texts:
+      text-example: Mar shampla nithiúil, má níonn tú 5 phláta in 3 nóiméad agus má tá 500 pláta le ní agat, tógfaidh sé 5 huaire an chloig ort iad go léir a ní.
       label-milliseconds: milleasoicindí
       label-seconds: soicindí
       label-minutes: nóiméad
@@ -805,6 +868,7 @@ tools:
     description: Tiontaigh uimhreacha Rómhánacha go huimhreacha agus tiontaigh
       uimhreacha go huimhreacha Rómhánacha.
     texts:
+      message-out-of-range: Ní féidir linn ach uimhreacha idir {min} agus {max} a thiontú
       message-the-input-you-entered-is-not-a-valid-roman-number: Ní uimhir Rómhánach bhailí an ionchur a chuir tú isteach
       text-roman-number-copied-to-the-clipboard: Uimhir Rómhánach cóipeáilte chuig an ghearrthaisce
       text-arabic-number-copied-to-the-clipboard: Uimhir Arabach cóipeáilte chuig an ghearrthaisce
@@ -1167,6 +1231,7 @@ tools:
     title: Cineálacha MIME
     description: Tiontaigh cineálacha MIME go síntí comhad agus vice-versa.
     texts:
+      tag-file-extension: "síneadh comhaid:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Roghnaigh do chineál mime anseo... (m.sh.: application/pdf)"
       tag-mime-type-to-extension: Cineál mime chuig síneadh
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Bíodh a fhios agat cé na síntí comhaid atá bainteach le cineál mime
@@ -1257,6 +1322,7 @@ tools:
       output-label-formatted-xml-from-your-xml: XML formáidithe ó do XML
       tag-foo: foo
       tag-bar: barra
+      label-auto-repair: Deisiú uathoibríoch?
   temperature-converter:
     title: Tiontaire teochta
     description: Tiontuithe teochta céimeanna do Kelvin, Celsius,
@@ -1266,6 +1332,7 @@ tools:
     description: Ríomh do cheadanna agus orduithe chmod  leis an áireamhán chmod ar
       líne seo.
     texts:
+      link-cheatsheet: Féach ar an mbileog leideanna don ordú chmod.
       message-invalid-octal-permission-string: Teaghrán ceadanna ochtánach neamhbhailí
       message-invalid-symbolic-permission-string: Teaghrán cead siombalach neamhbhailí
       placeholder-put-your-octal-permissions-here: Cuir do cheadanna ochtacha anseo...
@@ -1334,6 +1401,7 @@ tools:
       input-label-your-yaml: Do YAML
       input-placeholder-paste-your-yaml-here: Greamaigh do YAML anseo...
       output-label-toml-from-your-yaml: TOML ó do YAML
+      message-provided-yaml-is-not-valid: Níl an YAML a cuireadh ar fáil bailí.
   mac-address-generator:
     title: Gineadóir seoladh MAC
     description: Cuir isteach an chainníocht agus an réimír. Ginfear seoltaí MAC i
@@ -1355,6 +1423,8 @@ tools:
     title: Difríocht JSON
     description: Déan comparáid idir dhá réad JSON agus faigh na difríochtaí eatarthu.
     texts:
+      label-only-differences: Taispeáin na difríochtaí amháin
+      message-same: Tá na JSONanna a cuireadh ar fáil mar an gcéanna
       message-invalid-json-format: Formáid JSON neamhbhailí
       label-your-first-json: Do chéad JSON
       placeholder-paste-your-first-json-here: Greamaigh do chéad JSON anseo...
@@ -1437,6 +1507,7 @@ tools:
     description: Gin do sheoltaí IP áitiúla féin, neamh-inrothraithe,  le do líonra
       de réir RFC4193.
     texts:
+      text-method: "Úsáideann an uirlis seo an chéad mhodh a mhol an IETF: déantar an stampa ama reatha móide an seoladh MAC a haisáil le SHA1, agus úsáidtear na 40 giotán is ísle chun d'ULA randamach a ghiniúint."
       label-ipv6-ula: "ULA IPv6:"
       label-first-routable-block: "An chéad bhloc inrothraithe:"
       label-last-routable-block: "Bloc inrothraithe deireanach:"
@@ -1480,6 +1551,7 @@ tools:
     description: Faigh faisnéis faoi do ghléas reatha (méid scáileáin, cóimheas
       picteilín,  gníomhaire úsáideora, ...)
     texts:
+      label-time-zone: Crios ama
       label-screen-size: Méid an scáileáin
       label-orientation: Treoshuíomh
       label-orientation-angle: Uillinn threoshuímh
@@ -1665,6 +1737,7 @@ tools:
     title: Téacs go aibítir NATO
     description: Trasfhoirmigh téacs go aibítir foghraíochta NATO chun é a tharchur ó bhéal.
     texts:
+      tag-result: Do théacs in aibítir foghraíochta NATO ({lang})
       text-nato-alphabet-string-copied: Cóipeáladh teaghrán aibítre NATO.
       label-use-digits-pronunciation: Úsáid fuaimniú digití
       label-use-punctuations-pronunciation: Úsáid poncaíocht agus fuaimniú
@@ -1714,6 +1787,7 @@ tools:
     description: Nuair a thugtar seoladh tosaigh agus deireadh IPv4, ríomhann
       an  uirlis seo folíon IPv4 bailí mar aon lena nodaireacht CIDR.
     texts:
+      text-end-lower-than-start: Tá an seoladh IPv4 deiridh níos ísle ná an seoladh IPv4 tosaigh. Níl sé seo bailí agus níorbh fhéidir aon toradh a ríomh. I bhformhór na gcásanna, is é an réiteach ná an seoladh tosaigh agus an seoladh deiridh a mhalartú.
       label-start-address: Seoladh tosaigh
       label-end-address: Seoladh deiridh
       label-addresses-in-range: Seoltaí sa raon
@@ -1794,6 +1868,10 @@ tools:
     description: Athraigh leithead agus airde na híomhá, réamhamharc uirthi agus
       íoslódáil í san fhormáid atá uait.
     texts:
+      tag-original-dimensions: "Toisí na híomhá bunaidh: {width}x{height}px"
+      message-canvas-too-large: "Sáraíonn méid an chanbháis teorainneacha an bhrabhsálaí (uasmhéid: {side}px an taobh, uasachar: {area} milliún picteilín)"
+      tag-preview-dimensions: "Réamhamharc: {width}x{height}px"
+      message-preview-too-large: Níl an réamhamharc á thaispeáint – tá na toisí rómhór ({width}x{height}px)
       label-custom: Saincheaptha
       label-original: Bunaidh
       label-21-9-ultrawide: 21:9 (Ultraleathan)
@@ -1930,6 +2008,7 @@ tools:
     title: Tástálaí API
     description: Tástálaí API HTTP
     texts:
+      tag-status-code: Cód stádais = {code}
       title-api-calling: Glao API
       label-base-api-url: URL API Bunúsach
       placeholder-base-api-url: URL API Bunúsach
@@ -2253,6 +2332,7 @@ tools:
     title: Comhaireamh síos
     description: Comhaireamh síos agus aláram ag an am atá caite
     texts:
+      tag-alarm-at: "Aláram ag: {date}"
       title-countdown-time: Am comhaireamh síos
       title-timer-finished: Amadóir críochnaithe
       title-history: Stair
@@ -2348,6 +2428,8 @@ tools:
     description: Tiontaigh luachanna airgeadra ag baint úsáide as
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} ionad deachúlach] (in úsáid freisin in: {countries})"
+      tag-digits: "{digits} ionad deachúlach]"
       title-currency-converter: Tiontaire Airgeadra
       label-from: Ó
       label-amount: "Méid:"
@@ -2803,6 +2885,7 @@ tools:
     title: Hais Comhaid
     description: Ríomh Hais na gcomhad
     texts:
+      message-error-hashing: Tharla earráid agus an comhad '{file}' á haisáil.
       label-binary-base-2: Dénártha (bonn 2)
       label-hexadecimal-base-16: Heicseadachúil (bonn 16)
       label-base64-base-64: Bonn64 (bonn 64)
@@ -2951,6 +3034,7 @@ tools:
     title: Sláintitheoir HAR
     description: Glantóir Comhad HAR
     texts:
+      tag-all: "{title} uile"
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Tarraing agus scaoil comhad HAR anseo, nó cliceáil chun comhad a roghnú
       title-error: Earráid
       tag-sanitize-and-download: Glanadh agus íoslódáil
@@ -2991,6 +3075,8 @@ tools:
       (giotáin, deireadh, comhartha nó  snámhphointe nó carachtair) agus
       struchtúir
     texts:
+      tag-types-syntax: "Comhréir na gcineálacha:"
+      tag-types-legend: áit a gciallaíonn "u" "unsigned" (gan sín) ; ciallaíonn "be" "Big Endian" ; is é {size} líon na ngiotán ; is é {arraySize} an méid seasta d'eagair
       message-struct-definition-is-not-a-valid-json: Ní JSON bailí é sainmhíniú struchtúir
       label-decimal: Deicheamhach
       label-binary: Dénártha
@@ -3104,6 +3190,7 @@ tools:
     title: Gineadóir Htpasswd/htaccess
     description: gineadóir úsáideora/pasfhocal htpasswd/htaccess
     texts:
+      message-empty: ní féidir leis an ainm úsáideora ná leis an bpasfhocal a bheith folamh
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (1 Aibreán)
@@ -3219,6 +3306,12 @@ tools:
     description: Léigh EXIF, IPTC, XMP, GPS agus meiteashonraí eile,  Cáilíocht
       JPEG, agus eolas eile ó chomhaid íomhánna
     texts:
+      title-file-tags: Clibeanna comhaid
+      title-png-file-tags: Clibeanna comhaid PNG
+      title-png-text-tags: Clibeanna téacs PNG
+      title-thumbnail-tags: Clibeanna mionsamhla
+      title-tags: Clibeanna {format}
+      message-error-parsing: "Earráid agus an comhad íomhá á pharsáil: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Tarraing agus scaoil comhad Íomhá anseo, nó cliceáil chun comhad a roghnú
       title-jpeg-quality: Cáilíocht JPEG
       label-jpeg-quality: Cáilíocht JPEG (%)
@@ -3292,6 +3385,14 @@ tools:
     title: Geoshuíomh IP
     description: Aisghabháil faisnéise faoi sheoladh IPv4/6 nó suíomh fearainn
     texts:
+      field-host-name: Óstainm
+      field-country-code: Cód tíre
+      field-region-state-code: Cód réigiúin/stáit
+      field-city: Cathair
+      field-postal-code: Cód poist
+      field-latitude-longitude: Domhanleithead/Domhanfhad
+      field-timezone: Crios ama
+      field-organization-name: Ainm na heagraíochta
       placeholder-enter-an-ipv4-6: Cuir isteach IPv4/6
       placeholder-optional-ipinfo-io-token: Comhartha ipinfo.io roghnach
       title-errors-occured: Tharla earráidí
@@ -3317,6 +3418,7 @@ tools:
     title: Áireamhán Raon IPv4/6 go CIDR(anna)
     description: Ríomh CIDR(anna) ó Raon IP (IPv4/6)
     texts:
+      text-end-lower-than-start: Tá an seoladh IPv4/6 deiridh níos ísle ná an seoladh IPv4/6 tosaigh. Níl sé seo bailí agus níorbh fhéidir aon toradh a ríomh. I bhformhór na gcásanna, is é an réiteach ná an seoladh tosaigh agus an seoladh deiridh a mhalartú.
       message-invalid-ipv4-6-address: Seoladh IPv4/6 neamhbhailí
       label-start-address: Seoladh tosaigh
       placeholder-start-ipv4-6-address: Seoladh tosaigh IPv4/6...
@@ -3629,6 +3731,8 @@ tools:
     description: Parsáil agus díchódaigh do Chomhartha Gréasáin JSON (jwt) agus
       taispeáin a ábhar.
     texts:
+      message-no-key: Níor soláthraíodh rún ná eochair
+      message-no-token: Níor soláthraíodh comhartha JWT
       message-invalid-jwt: JWT neamhbhailí
       label-jwt-to-decode: JWT le díchódú
       placeholder-put-your-token-here: Cuir do chomhartha anseo...
@@ -3953,6 +4057,8 @@ tools:
     title: Tiontaire IdRéadaí MongoDB
     description: Tiontaigh idir MongoDB ObjectId agus stampa ama inmheánach
     texts:
+      title-objectid-to-date: ObjectId go dáta ({timezone})
+      title-date-to-objectid: Dáta go ObjectId ({timezone})
       placeholder-put-your-objectid-here: Cuir d’AitheantasOibiachta anseo...
       label-objectid-to-encode: AitheantasRéada le hionchódú
       label-date-and-time: Dáta agus am
@@ -3978,6 +4084,7 @@ tools:
     description: Faigh Seoladh IP do chliaint (IPv4/6) ag baint úsáide as
       https://www.ipify.org/
     texts:
+      message-not-detected: Níor braitheadh ({error})
       title-your-ipv4-6-address-details: Sonraí do sheoladh IPv4/6
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Do IPv4
@@ -4027,6 +4134,7 @@ tools:
     title: Gineadóir Option43
     description: Gin cumraíocht DHCP Wifi Option43
     texts:
+      text-raw-values: "Luachanna amha:"
       label-native: Dúchasach
       label-cisco-ios-device: Gléas Cisco IOS
       label-juniper-ex-device: Gléas Juniper EX
@@ -4231,6 +4339,7 @@ tools:
     title: Gineadóir Cód PIN
     description: Gin cóid PIN (digití) uathúla
     texts:
+      label-number-of-digits: Líon na ndigití ({count})
       text-pin-code-copied-to-clipboard: Cód PIN cóipeáilte chuig an ghearrthaisce!
       label-allow-repeated-digits: Ceadaigh digití arís agus arís eile
       label-number-of-pin-codes-to-generate: Líon na gcód PIN le giniúint
@@ -4516,6 +4625,7 @@ tools:
     title: Bain EXIF
     description: Bain Exif as Comhaid JPEG
     texts:
+      message-error-processing: Tharla earráid agus {file} á phróiseáil
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Tarraing agus scaoil comhad Íomhá anseo, nó cliceáil chun comhad a roghnú
   rmb-numbers:
     title: Tiontaire Cás Uachtarach RMB
@@ -4650,6 +4760,7 @@ tools:
     title: Tiontaire SMART Raw
     description: Tiontaigh luachanna SMART Raw go luachanna atá inléite ag an duine
     texts:
+      tag-in-operations: in {count} oibríocht
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'Ní mór don Luach Amh Cliste a bheith deachúil nó heicsidheachúlach "0x".'
       label-smart-raw-value: Luach Amh Cliste
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Cuir do Luach Amh Cliste (deachúil nó heicseagánach ''0x'')'
@@ -4697,6 +4808,24 @@ tools:
     title: Comhoiriúnacht ceadúnas bogearraí
     description: Seiceálaí comhoiriúnachta Ceadúnas Bogearraí agus faisnéis
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Is féidir na bogearraí seo agus saothair dhíorthaithe a úsáid chun críocha tráchtála.
+      rule-this-software-may-be-modified: Is féidir na bogearraí seo a mhodhnú.
+      rule-this-software-may-be-distributed: Is féidir na bogearraí seo a dháileadh.
+      rule-this-software-may-be-used-and-modified-in: Is féidir na bogearraí seo a úsáid agus a mhodhnú go príobháideach.
+      rule-this-license-provides-an-express-grant-of-from: Tugann an ceadúnas seo deonú sainráite cearta paitinne ó rannpháirtithe.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Ní mór cóip den cheadúnas agus den fhógra cóipchirt a chur leis na bogearraí.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Ní mór cóip den cheadúnas agus den fhógra cóipchirt a chur leis na bogearraí i bhfoirm foinse, ach níl sé riachtanach i gcás comhad dénártha.
+      rule-changes-made-to-the-code-must-be-documented: Ní mór athruithe a dhéantar ar an gcód a dhoiciméadú.
+      rule-source-code-must-be-made-available-when-the-is: Ní mór an cód foinse a chur ar fáil nuair a dháiltear na bogearraí.
+      rule-users-who-interact-with-the-software-via-are-a: Tugtar an ceart d'úsáideoirí a idirghníomhaíonn leis na bogearraí tríd an líonra cóip den chód foinse a fháil.
+      rule-modifications-must-be-released-under-the-same: Ní mór modhnuithe a eisiúint faoin gceadúnas céanna agus na bogearraí á ndáileadh. I gcásanna áirithe, is féidir ceadúnas cosúil leis nó gaolmhar a úsáid.
+      rule-modifications-of-existing-files-must-be-under: Ní mór modhnuithe ar chomhaid atá ann cheana a eisiúint faoin gceadúnas céanna agus na bogearraí á ndáileadh. I gcásanna áirithe, is féidir ceadúnas cosúil leis nó gaolmhar a úsáid.
+      rule-modifications-must-be-released-under-the-same-2: Ní mór modhnuithe a eisiúint faoin gceadúnas céanna agus na bogearraí á ndáileadh. I gcásanna áirithe, is féidir ceadúnas cosúil leis nó gaolmhar a úsáid, nó b'fhéidir nach mbaineann an coinníoll seo le saothair a úsáideann na bogearraí mar leabharlann.
+      rule-this-license-explicitly-states-that-it-does-a: Deir an ceadúnas seo go sainráite NACH dtugann sé cearta trádmhairc, cé gur dócha nach dtugann ceadúnais gan ráiteas dá leithéid aon chearta trádmhairc intuigthe.
+      rule-this-license-includes-a-limitation-of: Tá teorannú dliteanais sa cheadúnas seo.
+      rule-this-license-explicitly-states-that-it-does-in: Deir an ceadúnas seo go sainráite NACH dtugann sé aon chearta i bpaitinní na rannpháirtithe.
+      rule-the-license-explicitly-states-that-it-does-not: Deir an ceadúnas go sainráite NACH dtugann sé aon bharántas.
+      tag-applicable-licences: "Ceadúnais is infheidhme: {count}"
       title-software-licences-compatibility: Comhoiriúnacht ceadúnais bogearraí
       label-first-license-spdx: "Céad Cheadúnas (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Cuir do chéad cheadúnas SPDX isteach...
@@ -5212,6 +5341,7 @@ tools:
     input-placeholder: Greamaigh d’ábhar XML anseo...
     output: JSON tiontaithe
     error: Níl an XML a cuireadh ar fáil bailí.
+    label-auto-repair: Deisiú uathoibríoch?
   email-normalizer:
     title: Normalaitheoir ríomhphoist
     description: Gnáthlaigh seoltaí ríomhphoist go formáid chaighdeánach le haghaidh
@@ -5283,6 +5413,7 @@ tools:
       tag-unicode-sets: Tacair Unicode (
       tag-v: i
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Coinnigh meaitseálacha folmha
   age-crypto:
     title: Cripteagrafaíocht AOIS
     description: Soláthraíonn sé uirlis foinse oscailte simplí agus éasca le húsáid
@@ -5380,6 +5511,7 @@ tools:
     title: Gineadóir Sleachta
     description: Gin lua páipéir/leabhar i bhformáid MLA nó APA
     texts:
+      message-fill-fields: Líon isteach an teideal, an foilsitheoir, an bhliain agus na húdair
       label-apa: CAD
       label-mla: CTR
       title-citation-generator: Gineadóir Sleachta
@@ -5416,6 +5548,8 @@ tools:
     title: Aláram Cron/Laethanta na Seachtaine
     description: Aláram bunaithe ar am agus ar léiriú laethanta na seachtaine
     texts:
+      tag-next-alarm-at: "An chéad aláram eile ag: {date}"
+      tag-at-days: "Ag: {at} ; Laethanta: {days}"
       title-alarm: Aláram
       label-alarm-at: "Aláram ag:"
       label-monday: Dé Luain
@@ -5462,6 +5596,25 @@ tools:
     title: Gineadóir Ordú Curl
     description: Gin línte ordaithe CURL
     texts:
+      option-request-compressed-response: Iarr freagra comhbhrúite
+      option-enable-ssh-compression: Cumasaigh comhbhrú SSH
+      option-fail-silently-on-http-errors: Teip go ciúin ar earráidí HTTP
+      option-fail-on-first-transfer-error-do-not-continue: Teip ar an gcéad earráid aistrithe, ná lean ar aghaidh
+      option-show-document-info-only: Taispeáin faisnéis an doiciméid amháin
+      option-include-protocol-response-headers-in-output: Cuir ceanntásca freagra an phrótacail san aschur
+      option-allow-insecure-server-connections-when-using: Ceadaigh naisc neamhshlána leis an bhfreastalaí agus SSL in úsáid
+      option-resolve-names-to-ipv4-addresses: Réitigh ainmneacha ina seoltaí IPv4
+      option-resolve-names-to-ipv6-addresses: Réitigh ainmneacha ina seoltaí IPv6
+      option-list-only-mode: Mód liosta amháin
+      option-follow-redirects: Lean atreoruithe
+      option-follow-redirects-and-send-auth-to-other-hosts: Lean atreoruithe agus seol fíordheimhniú chuig óstaigh eile
+      option-disable-tcp-keepalive-on-connection: Díchumasaigh TCP keepalive ar an nasc
+      option-show-error-even-when-silent-mode-is-used: Taispeáin earráidí fiú agus an mód ciúin in úsáid
+      option-suppress-output: Cuir an t-aschur faoi chois
+      option-try-ssl-tls-connection: Bain triail as nasc SSL/TLS
+      option-use-sslv2: Úsáid SSLv2
+      option-use-sslv3: Úsáid SSLv3
+      option-increase-output-verbosity: Méadaigh leibhéal sonraí an aschuir
       message-invalid-json-string: Teaghrán JSON neamhbhailí
       label-url: "URL:"
       placeholder-enter-url: Cuir isteach URL
@@ -5965,6 +6118,7 @@ tools:
     description: Gin eochracha príobháideacha agus poiblí randamacha PGP  nua (le nó
       gan frása faire).
     texts:
+      message-invalid-bits: Ba chóir go mbeadh 256 <= giotáin <= 16384 agus gur iolraí de 8 iad na giotáin
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Ba chóir go mbeadh 256 giotán <= giotán <= 16384 agus iolraí de 8.'
       label-format: "Formáid:"
       placeholder-select-a-key-format: Roghnaigh formáid eochrach
@@ -6031,7 +6185,7 @@ tools:
         otpmigration: Imirce OTP
   quote-converter:
     title: Tiontaire Lua
-    description: Tiontaigh teaghrán athfhriotail ó/go \
+    description: 'Tiontaigh teaghráin ó chineál amháin comharthaí athfhriotail go cineál eile'
     texts:
       title-single-quotes-to-double-quotes: Sleachta aonair go dúbailte
       input-label-single-quoted-string: Teaghrán athfhriotail aonair
@@ -6045,6 +6199,18 @@ tools:
     title: Gineadóir Rsync
     description: Gineadóir orduithe Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: Insamhlaíonn sé an sioncrónú gan aon athruithe a dhéanamh
+      option-preserves-permissions-timestamps-symbolic-and: Caomhnaíonn sé ceadanna, stampaí ama, naisc shiombalacha agus meiteashonraí
+      option-compresses-files-during-transfer-to-save: Comhbhrúnn sé comhaid le linn an aistrithe chun bandaleithead a shábháil
+      option-displays-detailed-progress-information: Taispeánann sé faisnéis mhionsonraithe faoin dul chun cinn
+      option-keeps-partially-transferred-files-in-case-of: Coinníonn sé comhaid atá aistrithe go páirteach i gcás briseadh isteach
+      option-outputs-more-information-about-the-transfer: Aschuireann sé tuilleadh faisnéise faoin bpróiseas aistrithe
+      option-formats-output-in-a-more-readable-way: Formáidíonn sé an t-aschur ar bhealach níos inléite
+      option-copies-directories-recursively: Cóipeálann sé eolairí go hathchúrsach
+      option-follows-symbolic-links-and-copies-the-target: Leanann sé naisc shiombalacha agus cóipeálann sé na spriocchomhaid
+      option-deletes-source-files-after-transfer: Scriosann sé na comhaid foinse tar éis an aistrithe
+      option-removes-files-in-destination-that-no-longer-in: Baineann sé comhaid as an gceann scríbe nach bhfuil sa bhfoinse a thuilleadh
+      option-copies-files-only-if-the-source-is-newer-than: Ní chóipeálann sé comhaid ach amháin má tá an fhoinse níos nuaí ná an ceann scríbe
       label-dry-run: Rith Tirim
       label-archive-mode: Mód cartlainne
       label-compress: Comhbhrúigh
@@ -6121,6 +6287,9 @@ tools:
     title: Gineadóir TCPDump
     description: Gin líne ordaithe tcpdump
     texts:
+      option-basic-packet-information: Bunfhaisnéis faoi phaicéid.
+      option-more-packet-details: Tuilleadh sonraí faoi phaicéid.
+      option-full-packet-decoding: Díchódú iomlán paicéad.
       label-normal: Gnáth
       label-minimal-verbosity-v: Íosmhéid focal (-v)
       label-increased-verbosity-vv: Méadú ar fhoclaíocht (-vv)
@@ -6206,6 +6375,7 @@ tools:
     title: Aláram Ama
     description: Aláram ag dáta agus am ar leith
     texts:
+      tag-alarm-at: "Aláram ag: {date}"
       title-alarm: Aláram
       label-alarm-at: "Aláram ag:"
       title-timer-finished: Amadóir críochnaithe
@@ -6278,6 +6448,17 @@ tools:
       title-settings: Socruithe
   date-time-converter:
     texts:
+      format-js-locale-date-string: Teaghrán dáta logánta JS
+      format-unix-timestamp: Stampa ama Unix
+      format-timestamp: Stampa ama
+      format-utc-format: Formáid UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Dáta/am Excel
+      format-js-date: Dáta JS
+      format-ldap-ymd-timestamp: Stampa ama YMD LDAP
+      format-julian-date-yyyy-ddd: Dáta Iúlach (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/Stampa ama LDAP 18 ndigit
+      format-net-ticks: Ticeanna .Net
       message-this-date-is-invalid-for-this-format: Tá an dáta seo neamhbhailí don fhormáid seo
       placeholder-put-your-date-string-here: Cuir do theaghrán dáta anseo...
       placeholder-invalid-date: Dáta neamhbhailí...
@@ -6293,6 +6474,8 @@ tools:
     description: 'Greamaigh do HTML sa bhfoirm ionchuir ar chlé agus gheobhaidh tú téacs láithreach. Ó am go ham, b’fhéidir go mbeadh ort téacs simplí a bhaint as leathanach HTML ina gcoisceann airíonna CSS (cosúil le rogha úsáideora: gan aon cheann;) roghnú téacs. Is é an gnáthréiteach ná úsáid a bhaint as na DevTools (F12) chun "Cóipeáil → HTML seachtrach" a roghnú. Dhéanfadh an uirlis atá beartaithe an próiseas seo a shimpliú tríd an "Téacs inmheánach" a bhaint go díreach as an HTML cóipeáilte.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Gin rún randamach nua
+      tag-next-in: An chéad cheann eile i gceann {seconds}s
       message-secret-should-be-a-base32-string: Ba chóir go mbeadh an rún ina theaghrán base32
       message-please-set-a-secret: Socraigh rún le do thoil
       label-secret: Rúnda
@@ -6403,6 +6586,7 @@ tools:
       state-or-province-name: Ainm an stáit nó an chúige
   qr-code-generator:
     texts:
+      button-download-as: Íoslódáil ({format})
       label-text: "Téacs:"
       placeholder-your-link-or-text: Do nasc nó téacs...
       label-foreground-color: "Dath an tulra:"
@@ -6577,6 +6761,7 @@ tools:
         label-description: Cur síos
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Beidh bonn {base} anseo...
       label-input-number: Uimhir ionchuir
       placeholder-put-your-number-here-ex-42: "Cuir d’uimhir anseo (m.sh.: 42)"
       label-input-base: Bonn ionchuir
@@ -6768,6 +6953,7 @@ tools:
     title: Docker Compose go Quadlets
     description: Tiontaigh ábhar comhaid chumadóireachta Docker go Ceathairéid Podman
     texts:
+      title-quadlet-file: "Comhad quadlet: {file}"
       label-no: níl
       label-always: i gcónaí
       label-on-failure: ar theip
@@ -6915,6 +7101,47 @@ tools:
     description: Seiceáil an bhfuil IP ar leith ar aon cheann de na freastalaithe
       DNS Blacklist aitheanta (bloc turscair)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Comhcheanglaíonn sé Spamhaus SBL, XBL agus PBL le haghaidh turscair agus dúshaothrú leochaileachtaí
+      list-spamcops-dynamic-spam-reporting-list: Liosta dinimiciúil SpamCop de thuairiscí turscair
+      list-barracudas-reputation-based-spam-blacklist: Dúliosta turscair Barracuda atá bunaithe ar cháil
+      list-sorbs-aggregate-list-for-spam-and-relays: Comhliosta SORBS le haghaidh turscair agus athsheachadán
+      list-passive-spam-block-list-based-on-reports: Liosta éighníomhach blocála turscair bunaithe ar thuairiscí
+      list-botnet-and-malware-source-blacklist: Dúliosta foinsí botnet agus bogearraí mailíseacha
+      list-user-based-spam-and-unsubscribe-abuse-list: Liosta turscair agus mí-úsáid díliostála bunaithe ar úsáideoirí
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Seachfhreastalaithe oscailte agus róbait turscair (in úsáid ag Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: foinsí díreacha turscair"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: líonraí a sheolann go leor turscair"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: bloic iomlána ISP"
+      list-spamlabs-real-time-spam-blacklist: Dúliosta turscair fíor-ama Spamlab
+      list-german-based-spam-dnsbl: DNSBL turscair atá lonnaithe sa Ghearmáin
+      list-manitus-spam-and-abuse-blacklist: Dúliosta turscair agus mí-úsáide Manitu
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: DNSBL illeibhéil le hiontrálacha bánliosta agus dúliosta
+      list-real-time-blacklist-for-spam-and-abuse: Dúliosta fíor-ama le haghaidh turscair agus mí-úsáide
+      list-swiss-based-spam-dnsbl: DNSBL turscair atá lonnaithe san Eilvéis
+      list-justspams-spam-and-phishing-list: Liosta turscair agus fioscaireachta JustSpam
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist (dúliosta príobháideach ualaithe) d'fhoinsí turscair
+      list-kempts-spam-dnsbl: DNSBL turscair Kempt
+      list-efnets-irc-abuse-and-spam-blacklist: Dúliosta EFNet le haghaidh mí-úsáid IRC agus turscair
+      list-tor-exit-node-blacklist: Dúliosta nóid scoir TOR
+      list-japanese-short-url-spam-blacklist: Dúliosta Seapánach turscair de URLanna gearra
+      list-megarbl-for-spam-and-malware-sources: MegaRBL d'fhoinsí turscair agus bogearraí mailíseacha
+      list-rats-spam-and-dynamic-ip-blacklists: Dúliostaí RATS de thurscar agus de sheoltaí IP dinimiciúla
+      list-blocklist-des-abuse-based-blacklist: Dúliosta Blocklist.de atá bunaithe ar mhí-úsáid
+      list-cyberlogics-spam-dnsbl: DNSBL turscair Cyberlogic
+      list-sorbs-spam-specific-list: Liosta SORBS do thurscar go sonrach
+      list-sorbs-smtp-open-relay-list: Liosta SORBS d'athsheachadáin oscailte SMTP
+      list-sorbs-web-server-spam-list: Liosta SORBS d'fhreastalaithe gréasáin a sheolann turscar
+      list-sorbs-zombie-host-list: Liosta SORBS d'óstaigh zombaí
+      list-sorbs-http-spam-list: Liosta SORBS de thurscar HTTP
+      list-sorbs-miscellaneous-spam-sources: Foinsí éagsúla turscair SORBS
+      list-spfbls-spam-and-phishing-blacklist: Dúliosta turscair agus fioscaireachta SPFBL
+      list-finnish-spam-dnsbl: DNSBL turscair Fionlannach
+      list-nordspams-spam-blacklist: Dúliosta turscair Nordspam
+      list-fabelsources-spam-dnsbl: DNSBL turscair Fabelsources
+      list-romanian-abuse-dnsbl: DNSBL mí-úsáide Rómánach
+      list-indonesian-anti-spam-blacklist: Dúliosta frith-thurscair Indinéiseach
+      tag-error: Earráid
+      message-invalid-domain: Fearann neamhbhailí nó ní bhfuarthas aon taifead A
       title-dnsbl-multi-checker: Il-Seiceálaí DNSBL
       placeholder-enter-ip-or-domain: Cuir isteach IP nó fearann
       label-show-listed-only: Taispeáin Liostaithe Amháin
@@ -7345,6 +7572,7 @@ tools:
     description: Pacáil eolaire de chomhaid foinse cóid chuig foirm aonair
       inpharsáilte AI (cosúil le repomix)
     texts:
+      button-generate: Gin {format}
       title-repomix-like-ai-pack-generator: Gineadóir Pacáiste AI cosúil le Repomix
       label-directory-structure: "Struchtúr Eolaire:"
       label-include-files-regexp: "Cuir Comhaid san Áireamh (RegExp):"
@@ -7370,6 +7598,7 @@ tools:
     title: Áireamhán Friotóra
     description: Ríomh luachanna friotóirí ó/go dathanna banda
     texts:
+      tag-valid-colors: "Dathanna bailí: {colors}"
       label-4-band: 4-bhanda
       label-5-band: 5-bhanda
       label-6-band: 6-bhanda
@@ -7455,6 +7684,8 @@ tools:
     description: Ullmhaigh ráiteas SQL ó cheist agus paraiméadair SQL
       paraiméadraithe ar leith
     texts:
+      message-missing-named: Luach ar iarraidh don pharaiméadar ainmnithe "{name}"
+      message-missing-positional: Luach ar iarraidh don pharaiméadar ionaid ag innéacs {index}
       title-sql-generator: Gineadóir SQL
       label-parameterized-sql-statement: "Ráiteas SQL paraiméadairithe:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7478,6 +7709,8 @@ tools:
     title: Aistritheoir Téacs
     description: Aistrigh téacs ó theanga amháin go teanga eile (ag baint úsáide as opus-mt)
     texts:
+      message-loading-model: An tsamhail aistriúcháin á lódáil...
+      message-translating: Ag aistriú...
       label-afrikaans: Afracach
       label-amharic: Amáiris
       label-arabic: Araibis
@@ -7952,6 +8185,8 @@ tools:
     title: Tiontaire Aonad CSS
     description: Tiontaigh luachanna ó aonaid CSS coitianta (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (do mhéid cló bunúsach {size}px)
+      tag-for-viewport: (d'amharcphort {width}x{height})
       label-pixels-px: Picteilíní (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rems (rem)
@@ -7980,6 +8215,9 @@ tools:
       aonair a bhfuil brí leathnaithe acu (amhail TVR (Clib 95), Cumais
       Chríochfoirt (Clib 9F33), srl.)
     texts:
+      form-factor-plastic-card: Cárta plaisteach
+      form-factor-mobile-device: Gléas soghluaiste
+      form-factor-tokenized-device: Gléas comharthaithe
       tag-: —
       tag-tag: Clib
       tag-length: Fad
@@ -8019,6 +8257,7 @@ tools:
     title: Scoilteoir Comhad
     description: Scoilt comhad JSON, XML nó téacs de réir grúpa nóid nó de réir grúpa línte
     texts:
+      tag-chunk: Píosa {number}
       placeholder-strategy-value: Luach straitéise...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Tarraing agus scaoil comhad TXT, JSON nó XML anseo, nó cliceáil chun
@@ -8171,7 +8410,7 @@ tools:
       tag-send: Seol
   shamirs-secret-sharing:
     title: Roinnt Rúnda Shamirs
-    description: Ceadaigh rún a roinnt agus a athchumadh ag baint úsáide as Shamir\
+    description: 'Ceadaigh rún a roinnt agus a athchumadh ag baint úsáide as Shamir'
     texts:
       label-text: Téacs
       label-hexadecimal: Heicseagánach
@@ -8532,6 +8771,8 @@ tools:
     externalAccess: Íoslódálann an uirlis seo Íomhánna Docker ón gclárlann (agus
       leis an ainm úsáideora, an pasfhocal nó an comhartha a sholáthraíonn tú)
     texts:
+      title-download-started: Cuireadh tús leis an íoslódáil
+      text-downloading: "{file} á íoslódáil"
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9082,6 +9323,9 @@ tools:
       tag-male: Fireann
       tag-female: Baineann
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Calraí (cothaitheacha, kcal)
+      unit-calories-cal: Calraí (cal)
     title: Tiontaire Fuinnimh Bia
     description: Tiontaigh idir bia (giúl, calraí)
     externalAccess: nialas
@@ -9291,7 +9535,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Ní mór ceann de na teachtaireachtaí a shocrú | feidhm
+        must-set-one-of-messages-or-function: Ní mór ceann de na teachtaireachtaí a shocrú {'|'} feidhm
         function-must-set-messages: Ní mór don fheidhm teachtaireachtaí a shocrú
   dead-pixel-tester:
     title: Tástálaí Picteil Marbh
@@ -9310,6 +9554,7 @@ tools:
     externalAccess: Seolann an uirlis seo URLanna agus ábhar HTML chuig an tseirbhís
       gréasáin *féinóstáilte* Puppeteer atá cumraithe.
     texts:
+      tag-processed: "{done} / {total} próiseáilte"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9549,6 +9794,7 @@ tools:
       fearainn ar líne ag baint úsáide as Cloudflare DNS/RDAP.org.
     externalAccess: nialas
     texts:
+      message-query-failed: Theip ar an iarratas DNS
       message-please-enter-a-valid-domain-name: Cuir isteach ainm fearainn bailí le do thoil
       text-dns-records-copied-to-the-clipboard: Taifid DNS cóipeáilte chuig an ghearrthaisce
       label-domain-name: Ainm fearainn
@@ -9846,6 +10092,7 @@ tools:
     description: Tógálaí orduithe simplí chun orduithe scanadh Nmap a ghiniúint.
     externalAccess: nialas
     texts:
+      message-no-target: "EARRÁID: Tá an sprioc ar iarraidh"
       label-default-scan: Scanadh Réamhshocraithe
       label-quick-scan: Scanadh Tapa
       label-intense-scan: Scanadh Dian
@@ -9893,6 +10140,7 @@ tools:
       meaitseáil patrún glob.
     externalAccess: nialas
     texts:
+      tag-no-extglob: Gan Extglob (cosúil le {example})
       label-pattern: "Patrún:"
       placeholder-enter-a-glob-pattern-like-js: Cuir isteach patrún glob cosúil le *.js
       label-options: "Roghanna:"
@@ -9920,6 +10168,7 @@ tools:
       aimsigh do chriosanna traenála.
     externalAccess: nialas
     texts:
+      label-presets: "Réamhshocruithe:"
       label-length: "Fad:"
       placeholder-e-g-10km-or-100m: m.sh. 10km nó 100m
       label-time: "Am:"
@@ -10071,6 +10320,7 @@ tools:
     description: Tiontaigh idir formáidí caighdeánacha Markdown, Obsidian, Logseq,
       Slack, Jira, agus formáidí eile.
     texts:
+      message-nothing-to-preview: Níl aon rud le réamhamharc
       label-source-format: Formáid Foinse
       label-target-format: Formáid Sprioc
       placeholder-input-markdown: Greamaigh nó clóscríobh do Mharc-líne caighdeánach,
@@ -10396,6 +10646,8 @@ tools:
       preset-16-bits: 16 giotán (0 go 65535)
   paste-image:
     texts:
+      label-format: "Formáid:"
+      label-quality: "Cáilíocht:"
       copy-image: Cóipeáil íomhá
       copy-as-base64: Cóipeáil mar base64
       getoutputextension-image: .{0}
@@ -10568,10 +10820,15 @@ tools:
     uppercase: Cás Uachtarach (ABC...)
     lowercase: Litir Bheag (abc...)
     numbers: Uimhreacha (123...)
-    symbols: Siombailí (!,
+    symbols: "Siombailí (!, #, $...)"
     length: Fad an phasfhocail
     count: Líon na bpasfhocal le giniúint
     excludeSimilar: Eisiamh carachtair chomhchosúla (Il1O0o)
+    minLetters: "Íosmhéid litreacha"
+    minNumbers: "Íosmhéid uimhreacha"
+    minSymbols: "Íosmhéid siombailí"
+    minimumsExceedLength: "Tá suim na n-íosmhéideanna níos mó ná fad an phasfhocail"
+    noPasswordGenerated: "Níorbh fhéidir pasfhocal a ghiniúint leis na socruithe reatha. Cumasaigh cineál carachtair amháin ar a laghad nó laghdaigh na híosmhéideanna."
     customCharacters: Carachtair bhreise
     customCharactersPlaceholder: Cuir do charachtair féin leis an aibítir pasfhocail
     passwordPlaceholder: Do phasfhocal...
@@ -10580,6 +10837,30 @@ tools:
     copied: Pasfhocal cóipeáilte chuig an ghearrthaisce
     linkToPassphraseGenerator: An fearr leat pasfhocail mheabhraithe? Bain triail as
       an gineadóir frásaí faire
+  nano-address:
+    title: Tiontaire seoltaí agus aonad Nano (XNO)
+    description: Bailíochtaigh seoladh cuntais Nano (XNO) agus díchódaigh é go dtí a eochair phoiblí, ionchódaigh eochair phoiblí mar sheoladh, agus tiontaigh idir raw agus XNO. Oibríonn sé as líne; ní sheoltar aon rud áit ar bith.
+    texts:
+      title-decode: Díchódaigh agus bailíochtaigh seoladh
+      label-address: Seoladh Nano
+      label-valid: Bailí
+      yes: Tá
+      label-public-key: Eochair phoiblí (heics)
+      label-checksum: Suim sheiceála (heics)
+      label-prefix: Réimír
+      label-normalized-address: Seoladh (réimír nano_)
+      title-encode: Eochair phoiblí go seoladh
+      label-public-key-hex: Eochair phoiblí (64 carachtar heicsidheachúlach)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Tiontaire raw / XNO
+      label-raw: Méid in raw
+      label-xno: Méid in XNO
+      hint-units: 1 XNO = 10^30 raw, an t-aonad is lú sa phrótacal. Tá na tiontuithe cruinn.
+      error-invalid-format: Ní seoladh Nano é seo (bhíothas ag súil le nano_ nó xrb_ agus 60 carachtar d'aibítir Nano ina dhiaidh)
+      error-invalid-checksum: Suim sheiceála neamhbhailí – tá botún clóscríofa sa seoladh
+      error-invalid-public-key: 32 beart atá in eochair phoiblí, scríofa mar 64 carachtar heicsidheachúlach
+      error-invalid-raw: Ní mór do raw a bheith ina shlánuimhir neamhdhiúltach
+      error-invalid-xno: Ní mór don mhéid XNO a bheith ina uimhir neamhdhiúltach le 30 ionad deachúlach ar a mhéad
   matter-qr-code-decoder:
     title: Díchódóir cód QR Matter
     description: "Díchódaigh ualach ionduchtaithe Matter (MT:... téacs cód QR) ina
@@ -10735,3 +11016,16 @@ analogSignalConverter:
     formula-value: luach
     formula-signal: comhartha
     column-percent: Raon
+ui:
+  invalid-mac-address: Seoladh MAC neamhbhailí
+  invalid-partial-mac-address: Seoladh MAC páirteach neamhbhailí
+  browser-timezone: Crios ama an bhrabhsálaí
+  original-text: téacs bunaidh
+  modified-text: téacs modhnaithe
+  input-text: Téacs ionchuir
+  data-table: Tábla sonraí
+  drop-files: Tarraing agus scaoil comhaid anseo, nó cliceáil chun comhaid a roghnú
+  search: Cuardaigh...
+  no-results: Níor aimsíodh aon torthaí
+  browse-files: Brabhsáil comhaid
+  paste-image: Greamaigh íomhá ón ngearrthaisce

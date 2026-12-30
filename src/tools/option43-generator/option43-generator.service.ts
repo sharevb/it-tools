@@ -1,3 +1,4 @@
+import { translate as t } from '@/plugins/i18n.plugin';
 // from option43.org
 
 function IPToHexDigit(ip_addr: string) {
@@ -128,7 +129,7 @@ function renderSettings(
       output = `${output}</p></div>`;
       return output;
     default:
-      output = '<p>Raw values:</p><p><b>Option ';
+      output = `<p>${t('tools.option43-generator.texts.text-raw-values')}</p><p><b>Option `;
       if (typeof diff_number !== 'undefined') {
         output = output + diff_number;
       } else {

@@ -20,7 +20,7 @@ const algos = [
 
 const htpasswd = computed(() => {
   if (username.value === '' || password.value === '') {
-    return '# username and password must not be empty';
+    return `# ${t('tools.htpasswd-generator.texts.message-empty')}`;
   }
 
   return generateHtpasswd({

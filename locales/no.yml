@@ -220,6 +220,38 @@ tools:
         hour: time
         minute: minutt
         second: sekund
+  landscape-portrait:
+    title: Liggende ↔ stående
+    description: Gjør om et bilde til motsatt retning og fyll den nye plassen med uskarphet, farger eller strukne kanter.
+    texts:
+      drag-drop: Dra og slipp bildet ditt hit, eller klikk for å velge
+      change-image: Bytt bilde
+      size: Størrelse
+      size-swap: Bytt om sidene
+      size-post: Innlegg ({width} × {height})
+      size-wide: Story / bred ({width} × {height})
+      size-custom: Egendefinert
+      width: Bredde (px)
+      height: Høyde (px)
+      already-square: Dette bildet er allerede kvadratisk – det finnes ingen motsatt retning å bytte til
+      fill: Fyll ny plass med
+      fill-blur: Uskarpt bilde
+      fill-color: Ensfargede flater
+      fill-stretch: Strukne kanter
+      fill-crop: Ingenting (beskjær for å fylle)
+      blur-radius: Uskarphetsradius
+      top-color: Farge øverst
+      bottom-color: Farge nederst
+      left-color: Farge til venstre
+      right-color: Farge til høyre
+      stretch-depth: Strekkdybde
+      photo-position: Bildets plassering
+      part-to-keep: Del som beholdes
+      format: Format
+      quality: Kvalitet
+      download: Last ned
+      error-open: Denne filen kunne ikke åpnes. Prøv et JPEG-, PNG- eller WebP-bilde.
+      error-export: Bildet kunne ikke lages. Prøv en mindre størrelse.
   chronometer:
     title: Kronometer
     description: Overvåk varigheten av noe. I bunn og grunn et kronometer med enkle
@@ -243,7 +275,7 @@ tools:
       copy: Kopier
       refresh: Oppfrisk
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Avviste tegn (dvs. visuelt like {oO01lI} eller tegnsetting)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Avviste tegn (dvs. visuelt like oO01lI eller tegnsetting)
       placeholder-put-characters-to-deny-from-token: Sett inn tegn som skal avvises fra token
       label-number-of-token-to-generate: Antall tokener som skal genereres
       label-allow-ambiguous-characters: Tillater visuelt tvetydige tegn
@@ -300,6 +332,7 @@ tools:
     title: Kameraopptak
     description: Ta et bilde eller spill inn en video med webkamera eller kameraet ditt.
     texts:
+      message-permission-blocked: Nettleseren din har blokkert forespørselen om tillatelse eller støtter den ikke. Du må gi tillatelse manuelt i nettleserinnstillingene (vanligvis hengelåsikonet i adressefeltet).
       label-video: "Video:"
       placeholder-select-camera: Velg kamera
       label-audio: "Lyd:"
@@ -319,6 +352,9 @@ tools:
     description: Finn javascript tastekode, kode, plassering og modifikatorer av
       hvilken som helst tast.
     texts:
+      placeholder-key-name: Navn på tast...
+      label-keyboard-layout: "Tastaturoppsett:"
+      placeholder-keyboard-layout: Velg tastaturoppsett
       label-key: "Nøkkel:"
       label-keycode: "Nøkkelkode:"
       label-code: "Kode:"
@@ -394,6 +430,30 @@ tools:
     description: Verifiser og generer crontab og få den mennesklig leselige
       beskrivelsen av cron timeplanen.
     texts:
+      meaning-any-value: Hvilken som helst verdi
+      meaning-range-of-values: Område av verdier
+      meaning-list-of-values: Liste over verdier
+      meaning-step-values: Trinnverdier
+      meaning-once-every-year-at-midnight-of-1-january: Én gang i året ved midnatt 1. januar
+      meaning-same-as: Samme som {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Én gang i måneden ved midnatt den første dagen
+      meaning-once-a-week-at-midnight-on-sunday-morning: Én gang i uken ved midnatt natt til søndag
+      meaning-once-a-day-at-midnight: Én gang om dagen ved midnatt
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Én gang i timen ved starten av timen
+      meaning-run-at-startup: Kjør ved oppstart
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Den ene eller den andre. I feltet for dag i måneden kan du skrive 7, og hvis det ikke spiller noen rolle hvilken ukedag den sjuende er, kan du skrive ? i feltet for ukedag
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Jokertegnet L i feltene for dag i måneden eller ukedag angir den siste dagen i måneden eller uken.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Jokertegnet W i feltet for dag i måneden angir en hverdag. I feltet for dag i måneden angir 3W hverdagen som er nærmest den 3. i måneden.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Jokertegnet # i feltet for ukedag angir den n-te forekomsten av en ukedag i måneden. 3#5 angir den femte onsdagen i måneden"
+      equivalent-every-minute: Hvert minutt
+      equivalent-minutes-1-through-10: Minutt 1 til og med 10
+      equivalent-at-minutes-1-and-10: I minutt 1 og 10
+      equivalent-every-10-minutes: Hvert 10. minutt
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 9 minutter over hver hele time, den 7., 9. og 11. i måneden, bare i mai, bare i 2021
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 9 minutter over hver hele time, den siste dagen i måneden, bare i mai, bare i 2019 og 2020
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Kl. 04.19, på hverdagen nærmest den 3. i måneden, bare i september, bare i 2019 og 2020
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 9 minutter over hel time, mellom kl. 08.00 og 20.59, den femte onsdagen i måneden, bare i desember, bare i 2019 og 2020
+      text-next-execution-times: "De neste 5 kjøretidspunktene:"
       message-this-cron-is-invalid: Denne cron-filen er ugyldig
       placeholder-: "* * * * *"
       label-unix-standard: Unix-standarden
@@ -411,6 +471,7 @@ tools:
     title: HTTP status koder
     description: Liste over alle HTTP status koder, navnet dems, og betydningen.
     texts:
+      title-search-results: Søkeresultater
       placeholder-search-http-status: Søk http-status...
       title-view-mdn-documentation: Se MDN-dokumentasjonen
     constants:
@@ -680,6 +741,7 @@ tools:
     description: Sammenlign enkelt kjøretiden av oppgaver med denne enkle
       referansemåls byggeren.
     texts:
+      tooltip-delete-value: Slett denne verdien
       label-suite-name: Suitenavn
       placeholder-suite-name: Suitenavn...
       label-suite-values: Suiteverdier
@@ -749,6 +811,7 @@ tools:
       sannsynelige slutt tiden for en oppgave, for eksempel, slutttiden og
       varigheten av en filnedlastning.
     texts:
+      text-example: "Et konkret eksempel: Hvis du vasker 5 tallerkener på 3 minutter og har 500 tallerkener å vaske, tar det deg 5 timer å vaske alle sammen."
       label-milliseconds: millisekunder
       label-seconds: sekunder
       label-minutes: minutter
@@ -764,6 +827,7 @@ tools:
     title: Romertall konverter
     description: Konverter romertall til tall eller konverter tall til romertall.
     texts:
+      message-out-of-range: Vi kan bare konvertere tall mellom {min} og {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: Inndataene du skrev inn er ikke et gyldig romersk tall
       text-roman-number-copied-to-the-clipboard: Romertall kopiert til utklippstavlen
       text-arabic-number-copied-to-the-clipboard: Arabisk tall kopiert til utklippstavlen
@@ -1105,6 +1169,7 @@ tools:
     title: MIME typer
     description: Konverter MIME typer til fil utvidelser og visa-versa.
     texts:
+      tag-file-extension: "filendelse:"
       placeholder-select-your-mimetype-here-ex-application-pdf: Velg mime-type her... (f.eks. applikasjon/pdf)
       tag-mime-type-to-extension: Mime-type til utvidelse
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Vit hvilke filtyper som er knyttet til en mime-type
@@ -1166,6 +1231,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Formatert XML fra XML-filen din
       tag-foo: mat
       tag-bar: bar
+      label-auto-repair: Reparere automatisk?
   temperature-converter:
     title: Temperatur konverter
     description: Temperatur konversjoner mellom Kelvin, Celsius, Fahrenheit,
@@ -1174,6 +1240,7 @@ tools:
     title: Chmod kalkulator
     description: Beregn chmod tillatelser og kommandoer med denne chmod kalkulatoren.
     texts:
+      link-cheatsheet: Se jukseark for chmod-kommandoen.
       message-invalid-octal-permission-string: Ugyldig oktal tillatelsesstreng
       message-invalid-symbolic-permission-string: Ugyldig symbolsk tillatelsesstreng
       placeholder-put-your-octal-permissions-here: Sett inn dine oktale tillatelser her...
@@ -1240,6 +1307,7 @@ tools:
       input-label-your-yaml: Din YAML
       input-placeholder-paste-your-yaml-here: Lim inn YAML-filen din her...
       output-label-toml-from-your-yaml: TOML fra din YAML
+      message-provided-yaml-is-not-valid: Den oppgitte YAML-koden er ikke gyldig.
   mac-address-generator:
     title: MAC adresse generator
     description: Sett inn antall og prefix. MAC addressene blir generert i ønsket format
@@ -1260,6 +1328,8 @@ tools:
     title: JSON-forskjell
     description: Sammenlign to JSON objekter og finn forskjellene mellom dem.
     texts:
+      label-only-differences: Vis bare forskjeller
+      message-same: De oppgitte JSON-ene er like
       message-invalid-json-format: Ugyldig JSON-format
       label-your-first-json: Din første JSON
       placeholder-paste-your-first-json-here: Lim inn din første JSON her...
@@ -1269,6 +1339,8 @@ tools:
     title: JWT-parser
     description: Parse og dekode et JSON Web Token (jwt) og vis innholdet.
     texts:
+      message-no-key: Ingen hemmelighet eller nøkkel er oppgitt
+      message-no-token: Ingen JWT-token er oppgitt
       message-invalid-jwt: Ugyldig JWT
       label-jwt-to-decode: JWT å dekode
       placeholder-put-your-token-here: Legg poletten din her ...
@@ -1442,6 +1514,7 @@ tools:
     description: Generer din egen lokale, ikke-rutbare IP adresse til nettverket
       ditt i henhold til RFC4193.
     texts:
+      text-method: "Dette verktøyet bruker den første metoden som IETF foreslår: Gjeldende tidsstempel og MAC-adressen hashes med SHA1, og de laveste 40 bitene brukes til å generere en tilfeldig ULA."
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "Første rutebare blokk:"
       label-last-routable-block: "Siste rutebare blokk:"
@@ -1477,6 +1550,7 @@ tools:
     description: Få informasjon om din nåværende enhet (skjermstørrelse,
       piksel-forhold, user agent, etc.)
     texts:
+      label-time-zone: Tidssone
       label-screen-size: Skjermstørrelse
       label-orientation: Orientering
       label-orientation-angle: Orienteringsvinkel
@@ -1611,6 +1685,7 @@ tools:
     description: Transformer teksten til det NATO fonetiske alfabetet for muntlig
       gjengivelse.
     texts:
+      tag-result: Teksten din i NATOs fonetiske alfabet ({lang})
       text-nato-alphabet-string-copied: NATO-alfabetstrengen er kopiert.
       label-use-digits-pronunciation: Bruk sifreuttale
       label-use-punctuations-pronunciation: Bruk tegnsetting i uttale
@@ -1660,6 +1735,7 @@ tools:
     description: Gitt en start og en slutt IPv4 adresse, kalkulerer dette verktøyet
       et gyldig IPv4 subnet sammen med sin CIDR notasjon.
     texts:
+      text-end-lower-than-start: Slutt-IPv4-adressen er lavere enn start-IPv4-adressen. Dette er ikke gyldig, og det kunne ikke beregnes noe resultat. I de fleste tilfeller er løsningen å bytte om start- og sluttadressen.
       label-start-address: Startadresse
       label-end-address: Sluttadresse
       label-addresses-in-range: Adresser innenfor rekkevidde
@@ -1830,6 +1906,10 @@ tools:
     description: Endre bredden og høyden på bildet, forhåndsvis og last det ned i
       ønsket format.
     texts:
+      tag-original-dimensions: "Bildets opprinnelige mål: {width}x{height}px"
+      message-canvas-too-large: "Lerretet er større enn nettleseren tillater (maks. {side}px per side, maks. areal: {area} mill. piksler)"
+      tag-preview-dimensions: "Forhåndsvisning: {width}x{height}px"
+      message-preview-too-large: Forhåndsvisningen vises ikke – målene er for store ({width}x{height}px)
       label-custom: Skikk
       label-original: Opprinnelig
       label-21-9-ultrawide: 21:9 (Ultravidvinkel)
@@ -1937,6 +2017,7 @@ tools:
     title: API Tester
     description: HTTP API-tester
     texts:
+      tag-status-code: Statuskode = {code}
       title-api-calling: API-kall
       label-base-api-url: Basis-API-URL
       placeholder-base-api-url: Basis-API-URL
@@ -2169,6 +2250,7 @@ tools:
     title: Nedtelling
     description: Nedtelling og alarm ved forløpt varighet
     texts:
+      tag-alarm-at: "Alarm satt til: {date}"
       title-countdown-time: Nedtellingstid
       title-timer-finished: Timeren er ferdig
       title-history: Historie
@@ -2263,6 +2345,8 @@ tools:
     description: Konverter valutaverdier ved hjelp av
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} desimaler] (også i: {countries})"
+      tag-digits: "{digits} desimaler]"
       title-currency-converter: Valutakonverterer
       label-from: Fra
       label-amount: "Beløp:"
@@ -2678,6 +2762,7 @@ tools:
     title: Filhasher
     description: Beregn hash av filer
     texts:
+      message-error-hashing: Det oppstod en feil under hashing av filen «{file}».
       label-binary-base-2: Binær (base 2)
       label-hexadecimal-base-16: Heksadesimal (grunntall 16)
       label-base64-base-64: Base64 (base 64)
@@ -2825,6 +2910,7 @@ tools:
     title: HAR Sanitizer
     description: HAR Files Sanitizer
     texts:
+      tag-all: Alle {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Dra og slipp en HAR-fil hit, eller klikk for å velge en fil
       title-error: Feil
       tag-sanitize-and-download: Rens og last ned
@@ -2952,6 +3038,12 @@ tools:
     description: Les EXIF, IPTC, XMP, GPS og andre metadata, JPEG-kvalitet og annen
       informasjon fra bildefiler
     texts:
+      title-file-tags: Filtagger
+      title-png-file-tags: PNG-filtagger
+      title-png-text-tags: PNG-teksttagger
+      title-thumbnail-tags: Miniatyrbildetagger
+      title-tags: "{format}-tagger"
+      message-error-parsing: "Feil ved lesing av bildefilen: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Dra og slipp en bildefil hit, eller klikk for å velge en fil
       title-jpeg-quality: JPEG-kvalitet
       label-jpeg-quality: JPEG-kvalitet (%)
@@ -3025,6 +3117,14 @@ tools:
     title: IP-geografisk plassering
     description: Hent informasjon om en IPv4/6-adresse eller domenelokasjon
     texts:
+      field-host-name: Vertsnavn
+      field-country-code: Landskode
+      field-region-state-code: Kode for region/delstat
+      field-city: By
+      field-postal-code: Postnummer
+      field-latitude-longitude: Breddegrad/lengdegrad
+      field-timezone: Tidssone
+      field-organization-name: Organisasjonsnavn
       placeholder-enter-an-ipv4-6: Skriv inn en IPv4/6
       placeholder-optional-ipinfo-io-token: Valgfritt ipinfo.io-token
       title-errors-occured: Feil oppsto
@@ -3050,6 +3150,7 @@ tools:
     title: Kalkulator for IPv4/6-område til CIDR(er)
     description: Beregn CIDR(er) fra et IP-område (IPv4/6)
     texts:
+      text-end-lower-than-start: Slutt-IPv4/6-adressen er lavere enn start-IPv4/6-adressen. Dette er ikke gyldig, og det kunne ikke beregnes noe resultat. I de fleste tilfeller er løsningen å bytte om start- og sluttadressen.
       message-invalid-ipv4-6-address: Ugyldig IPv4/6-adresse
       label-start-address: Startadresse
       placeholder-start-ipv4-6-address: Start IPv4/6-adresse...
@@ -3576,6 +3677,8 @@ tools:
     title: MongoDB ObjectId-konverterer
     description: Konverter mellom MongoDB ObjectId og internt tidsstempel
     texts:
+      title-objectid-to-date: ObjectId til dato ({timezone})
+      title-date-to-objectid: Dato til ObjectId ({timezone})
       placeholder-put-your-objectid-here: Skriv inn objekt-ID-en din her ...
       label-objectid-to-encode: Objekt-ID som skal kodes
       label-date-and-time: Dato og klokkeslett
@@ -3600,6 +3703,7 @@ tools:
     title: Min IP-adresse
     description: Få klientens IP-adresse (IPv4/6) ved å bruke https://www.ipify.org/
     texts:
+      message-not-detected: Ikke oppdaget ({error})
       title-your-ipv4-6-address-details: Dine IPv4/6-adressedetaljer
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Din IPv4
@@ -3650,6 +3754,7 @@ tools:
     title: Option43-generator
     description: Generer Option43 Wifi DHCP-konfigurasjon
     texts:
+      text-raw-values: "Råverdier:"
       label-native: Innfødt
       label-cisco-ios-device: Cisco IOS-enhet
       label-juniper-ex-device: Juniper EX-enhet
@@ -3853,6 +3958,7 @@ tools:
     title: Postkodegenerator
     description: Generer unike PIN-koder (sifrede)
     texts:
+      label-number-of-digits: Antall sifre ({count})
       text-pin-code-copied-to-clipboard: PIN-koden er kopiert til utklippstavlen!
       label-allow-repeated-digits: Tillat gjentatte sifre
       label-number-of-pin-codes-to-generate: Antall PIN-koder som skal genereres
@@ -3985,6 +4091,7 @@ tools:
     title: Fjern EXIF
     description: Fjern Exif fra JPEG-filer
     texts:
+      message-error-processing: Det oppstod en feil under behandlingen av {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Dra og slipp en bildefil hit, eller klikk for å velge en fil
   rmb-numbers:
     title: RMB store bokstaver konverter
@@ -4111,6 +4218,7 @@ tools:
     title: SMART Raw-konverter
     description: Konverter SMART Raw-verdier til menneskelig lesbare
     texts:
+      tag-in-operations: på {count} operasjoner
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Smart Raw-verdien må være desimal eller «0x» heksadesimal.
       label-smart-raw-value: Smart råverdi
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Skriv inn din smarte råverdi (desimal eller ''0x'' heksadesimal)'
@@ -4155,6 +4263,24 @@ tools:
     title: Kompatibilitet med programvarelisenser
     description: Kompatibilitetskontroll og informasjon for programvarelisenser
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Denne programvaren og avledede verk kan brukes til kommersielle formål.
+      rule-this-software-may-be-modified: Denne programvaren kan endres.
+      rule-this-software-may-be-distributed: Denne programvaren kan distribueres.
+      rule-this-software-may-be-used-and-modified-in: Denne programvaren kan brukes og endres privat.
+      rule-this-license-provides-an-express-grant-of-from: Denne lisensen gir en uttrykkelig tildeling av patentrettigheter fra bidragsyterne.
+      rule-a-copy-of-the-license-and-copyright-notice-be: En kopi av lisensen og opphavsrettsmerknaden må følge med programvaren.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: En kopi av lisensen og opphavsrettsmerknaden må følge med programvaren i kildeform, men kreves ikke for binærfiler.
+      rule-changes-made-to-the-code-must-be-documented: Endringer i koden må dokumenteres.
+      rule-source-code-must-be-made-available-when-the-is: Kildekoden må gjøres tilgjengelig når programvaren distribueres.
+      rule-users-who-interact-with-the-software-via-are-a: Brukere som bruker programvaren over nettverk, har rett til å få en kopi av kildekoden.
+      rule-modifications-must-be-released-under-the-same: Endringer må utgis under den samme lisensen når programvaren distribueres. I noen tilfeller kan en lignende eller beslektet lisens brukes.
+      rule-modifications-of-existing-files-must-be-under: Endringer i eksisterende filer må utgis under den samme lisensen når programvaren distribueres. I noen tilfeller kan en lignende eller beslektet lisens brukes.
+      rule-modifications-must-be-released-under-the-same-2: Endringer må utgis under den samme lisensen når programvaren distribueres. I noen tilfeller kan en lignende eller beslektet lisens brukes, eller det kan hende at dette vilkåret ikke gjelder verk som bruker programvaren som bibliotek.
+      rule-this-license-explicitly-states-that-it-does-a: Denne lisensen sier uttrykkelig at den IKKE gir varemerkerettigheter, selv om lisenser uten en slik uttalelse trolig heller ikke gir noen implisitte varemerkerettigheter.
+      rule-this-license-includes-a-limitation-of: Denne lisensen inneholder en ansvarsbegrensning.
+      rule-this-license-explicitly-states-that-it-does-in: Denne lisensen sier uttrykkelig at den IKKE gir noen rettigheter til bidragsyternes patenter.
+      rule-the-license-explicitly-states-that-it-does-not: Lisensen sier uttrykkelig at den IKKE gir noen garanti.
+      tag-applicable-licences: "Aktuelle lisenser: {count}"
       title-software-licences-compatibility: Kompatibilitet med programvarelisenser
       label-first-license-spdx: "Første lisens (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Sett inn ditt første førerkort, SPDX-førerkort...
@@ -4520,6 +4646,7 @@ tools:
     input-placeholder: Lim inn XML-innholdet ditt her ...
     output: Konvertert JSON
     error: Den oppgitte XML-filen er ikke gyldig.
+    label-auto-repair: Reparere automatisk?
   email-normalizer:
     title: E-postnormalisering
     description: Normaliser e-postadresser til et standardformat for enklere
@@ -4645,6 +4772,7 @@ tools:
     title: Sitasjonsgenerator
     description: Generer sitater fra artikler/bøker i MLA- eller APA-format
     texts:
+      message-fill-fields: Fyll ut tittel, forlegger, år og forfattere
       label-apa: HVA
       label-mla: MLA
       title-citation-generator: Sitasjonsgenerator
@@ -4679,6 +4807,8 @@ tools:
     title: Cron/Ukedagsalarm
     description: Alarm basert på tid og ukedagsuttrykk
     texts:
+      tag-next-alarm-at: "Neste alarm: {date}"
+      tag-at-days: "Kl.: {at} ; dager: {days}"
       title-alarm: Alarm
       label-alarm-at: "Alarm kl.:"
       label-monday: mandag
@@ -4725,6 +4855,25 @@ tools:
     title: Krøllekommandogenerator
     description: Generer CURL-kommandolinjer
     texts:
+      option-request-compressed-response: Be om komprimert svar
+      option-enable-ssh-compression: Slå på SSH-komprimering
+      option-fail-silently-on-http-errors: Avslutt uten melding ved HTTP-feil
+      option-fail-on-first-transfer-error-do-not-continue: Stopp ved den første overføringsfeilen, ikke fortsett
+      option-show-document-info-only: Vis bare dokumentinformasjon
+      option-include-protocol-response-headers-in-output: Ta med protokollens svarhoder i utdataene
+      option-allow-insecure-server-connections-when-using: Tillat usikre servertilkoblinger ved bruk av SSL
+      option-resolve-names-to-ipv4-addresses: Slå opp navn til IPv4-adresser
+      option-resolve-names-to-ipv6-addresses: Slå opp navn til IPv6-adresser
+      option-list-only-mode: Bare listemodus
+      option-follow-redirects: Følg omdirigeringer
+      option-follow-redirects-and-send-auth-to-other-hosts: Følg omdirigeringer og send autentisering til andre verter
+      option-disable-tcp-keepalive-on-connection: Slå av TCP keepalive for tilkoblingen
+      option-show-error-even-when-silent-mode-is-used: Vis feil selv om stille modus brukes
+      option-suppress-output: Skjul utdata
+      option-try-ssl-tls-connection: Prøv SSL/TLS-tilkobling
+      option-use-sslv2: Bruk SSLv2
+      option-use-sslv3: Bruk SSLv3
+      option-increase-output-verbosity: Gi mer detaljerte utdata
       message-invalid-json-string: Ugyldig JSON-streng
       label-url: "Nettadresse:"
       placeholder-enter-url: Skriv inn URL-adressen
@@ -5224,6 +5373,7 @@ tools:
     description: Generer nye tilfeldige PGP private og offentlige nøkler (med eller
       uten passordfrase).
     texts:
+      message-invalid-bits: Biter må være 256 <= biter <= 16384 og være et multiplum av 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Bitene skal være 256 <= bits <= 16384 og være et multiplum av 8'
       label-format: "Format:"
       placeholder-select-a-key-format: Velg et nøkkelformat
@@ -5272,7 +5422,7 @@ tools:
       label-domain-name-or-email-to-encode: Domenenavn eller e-post som skal kodes
   quote-converter:
     title: Sitatkonverterer
-    description: Konverter anførselstegn fra/til \
+    description: 'Konverter strenger fra én type anførselstegn til en annen'
     texts:
       title-single-quotes-to-double-quotes: Enkle anførselstegn til doble anførselstegn
       input-label-single-quoted-string: Enkel streng i anførselstegn
@@ -5286,6 +5436,18 @@ tools:
     title: Rsync-generator
     description: Rsync-kommandogenerator
     texts:
+      option-simulates-the-sync-without-making-changes: Simulerer synkroniseringen uten å gjøre endringer
+      option-preserves-permissions-timestamps-symbolic-and: Bevarer tillatelser, tidsstempler, symbolske lenker og metadata
+      option-compresses-files-during-transfer-to-save: Komprimerer filer under overføringen for å spare båndbredde
+      option-displays-detailed-progress-information: Viser detaljert informasjon om fremdriften
+      option-keeps-partially-transferred-files-in-case-of: Beholder delvis overførte filer ved avbrudd
+      option-outputs-more-information-about-the-transfer: Skriver ut mer informasjon om overføringen
+      option-formats-output-in-a-more-readable-way: Formaterer utdataene på en mer lesbar måte
+      option-copies-directories-recursively: Kopierer mapper rekursivt
+      option-follows-symbolic-links-and-copies-the-target: Følger symbolske lenker og kopierer målfilene
+      option-deletes-source-files-after-transfer: Sletter kildefilene etter overføringen
+      option-removes-files-in-destination-that-no-longer-in: Fjerner filer i målet som ikke lenger finnes i kilden
+      option-copies-files-only-if-the-source-is-newer-than: Kopierer filer bare hvis kilden er nyere enn målet
       label-dry-run: Tørrløp
       label-archive-mode: Arkivmodus
       label-compress: Komprimere
@@ -5337,6 +5499,9 @@ tools:
     title: TCPDump-generator
     description: Generer tcpdump-kommandolinjen
     texts:
+      option-basic-packet-information: Grunnleggende pakkeinformasjon.
+      option-more-packet-details: Flere pakkedetaljer.
+      option-full-packet-decoding: Full dekoding av pakker.
       label-normal: Normal
       label-minimal-verbosity-v: Minimal ordrikhet (-v)
       label-increased-verbosity-vv: Økt ordrikhet (-vv)
@@ -5415,6 +5580,7 @@ tools:
     title: Tidsalarm
     description: Alarm på en bestemt dato og klokkeslett
     texts:
+      tag-alarm-at: "Alarm satt til: {date}"
       title-alarm: Alarm
       label-alarm-at: "Alarm kl.:"
       title-timer-finished: Timeren er ferdig
@@ -5456,6 +5622,17 @@ tools:
     description: Vim tekstredigeringskommandoer
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS-datostreng etter språkinnstilling
+      format-unix-timestamp: Unix-tidsstempel
+      format-timestamp: Tidsstempel
+      format-utc-format: UTC-format
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel-dato/-klokkeslett
+      format-js-date: JS-dato
+      format-ldap-ymd-timestamp: LDAP YMD-tidsstempel
+      format-julian-date-yyyy-ddd: Juliansk dato (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime / LDAP-tidsstempel med 18 sifre
+      format-net-ticks: .Net-ticks
       message-this-date-is-invalid-for-this-format: Denne datoen er ugyldig for dette formatet
       placeholder-put-your-date-string-here: Sett inn datoen din her...
       placeholder-invalid-date: Ugyldig dato...
@@ -5471,6 +5648,8 @@ tools:
     description: 'Lim inn HTML-koden din i inndataskjemaet til venstre, så får du tekst umiddelbart. Av og til må du kanskje trekke ut ren tekst fra en HTML-side der CSS-egenskaper (som brukervalg: ingen;) forhindrer tekstvalg. Den typiske løsningen innebærer å bruke DevTools (F12) til å velge "Kopier → ytre HTML". Det foreslåtte verktøyet vil forenkle denne prosessen ved å trekke ut den "indre teksten" direkte fra den kopierte HTML-koden.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Generer en ny tilfeldig hemmelighet
+      tag-next-in: Neste om {seconds} s
       message-secret-should-be-a-base32-string: Hemmeligheten bør være en base32-streng
       message-please-set-a-secret: Vennligst angi en hemmelighet
       label-secret: Hemmelig
@@ -5936,6 +6115,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: "Mikrofontilgang nektet (feilen er også i konsollen):"
   qr-code-generator:
     texts:
+      button-download-as: Last ned ({format})
       label-text: "Tekst:"
       placeholder-your-link-or-text: Lenken eller teksten din...
       label-foreground-color: "Forgrunnsfarge:"
@@ -6161,6 +6341,7 @@ tools:
       tag-unicode-sets: Unicode-sett (
       tag-v: i
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Behold tomme treff
     groups: Grupper
   email-parser:
     title: E-postparser
@@ -6200,6 +6381,7 @@ tools:
     title: Htpasswd/htaccess-generator
     description: htpassword/htaccess bruker/passordgenerator
     texts:
+      message-empty: brukernavn og passord kan ikke være tomme
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (apr1)
@@ -6240,6 +6422,7 @@ tools:
       regenerate-uids: Regenerer UID-er
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Grunntall {base} vises her...
       label-input-number: Inndatanummer
       placeholder-put-your-number-here-ex-42: Skriv inn nummeret ditt her (f.eks. 42)
       label-input-base: Inndatabase
@@ -6419,6 +6602,8 @@ tools:
     description: Kode og dekode heksadesimale buffere til tall (biter, endiahet,
       fortegn eller flyttall eller tegn) og strukturer
     texts:
+      tag-types-syntax: "Syntaks for typer:"
+      tag-types-legend: der "u" betyr "unsigned" (uten fortegn) ; "be" betyr "Big Endian" ; {size} er antall biter ; {arraySize} er fast størrelse for matriser
       message-struct-definition-is-not-a-valid-json: Strukturdefinisjonen er ikke en gyldig JSON
       label-decimal: Desimal
       label-binary: Binær
@@ -6671,6 +6856,7 @@ tools:
     title: Docker Compose til Quadlets
     description: Konverter innhold fra Docker-skrivefiler til Podman Quadlets
     texts:
+      title-quadlet-file: "Quadlet-fil: {file}"
       label-no: ingen
       label-always: alltid
       label-on-failure: feilmelding
@@ -6819,6 +7005,47 @@ tools:
     description: Sjekk om en gitt IP-adresse er på noen av de kjente
       DNS-svartelisteserverne (spamblokkering)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Kombinerer Spamhaus SBL, XBL og PBL for spam og sårbarhetsutnyttelse
+      list-spamcops-dynamic-spam-reporting-list: SpamCops dynamiske liste basert på spamrapporter
+      list-barracudas-reputation-based-spam-blacklist: Barracudas omdømmebaserte svarteliste mot spam
+      list-sorbs-aggregate-list-for-spam-and-relays: SORBS' samleliste for spam og releer
+      list-passive-spam-block-list-based-on-reports: Passiv blokkeringsliste mot spam, basert på rapporter
+      list-botnet-and-malware-source-blacklist: Svarteliste over kilder til botnett og skadevare
+      list-user-based-spam-and-unsubscribe-abuse-list: Brukerbasert liste over spam og misbruk av avmelding
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Åpne proxyer og spamroboter (brukes av Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: direkte spamkilder"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: nettverk med mye spam"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: hele blokker hos internettleverandører"
+      list-spamlabs-real-time-spam-blacklist: Spamlabs sanntidssvarteliste mot spam
+      list-german-based-spam-dnsbl: Tyskbasert DNSBL mot spam
+      list-manitus-spam-and-abuse-blacklist: Manitus svarteliste mot spam og misbruk
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: DNSBL med flere nivåer, med oppføringer for hviteliste og svarteliste
+      list-real-time-blacklist-for-spam-and-abuse: Sanntidssvarteliste mot spam og misbruk
+      list-swiss-based-spam-dnsbl: Sveitsisk DNSBL mot spam
+      list-justspams-spam-and-phishing-list: JustSpams liste over spam og nettfisking
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist (vektet privat svarteliste) for spamkilder
+      list-kempts-spam-dnsbl: Kempts DNSBL mot spam
+      list-efnets-irc-abuse-and-spam-blacklist: EFNets svarteliste mot IRC-misbruk og spam
+      list-tor-exit-node-blacklist: Svarteliste over TOR-utgangsnoder
+      list-japanese-short-url-spam-blacklist: Japansk svarteliste over korte URL-er brukt i spam
+      list-megarbl-for-spam-and-malware-sources: MegaRBL for kilder til spam og skadevare
+      list-rats-spam-and-dynamic-ip-blacklists: RATS' svartelister over spam og dynamiske IP-adresser
+      list-blocklist-des-abuse-based-blacklist: Blocklist.des misbruksbaserte svarteliste
+      list-cyberlogics-spam-dnsbl: Cyberlogics DNSBL mot spam
+      list-sorbs-spam-specific-list: SORBS' egen liste for spam
+      list-sorbs-smtp-open-relay-list: SORBS' liste over åpne SMTP-releer
+      list-sorbs-web-server-spam-list: SORBS' liste over webservere som sender spam
+      list-sorbs-zombie-host-list: SORBS' liste over zombieverter
+      list-sorbs-http-spam-list: SORBS' liste over HTTP-spam
+      list-sorbs-miscellaneous-spam-sources: SORBS' liste over diverse spamkilder
+      list-spfbls-spam-and-phishing-blacklist: SPFBLs svarteliste mot spam og nettfisking
+      list-finnish-spam-dnsbl: Finsk DNSBL mot spam
+      list-nordspams-spam-blacklist: Nordspams svarteliste mot spam
+      list-fabelsources-spam-dnsbl: Fabelsources' DNSBL mot spam
+      list-romanian-abuse-dnsbl: Rumensk DNSBL mot misbruk
+      list-indonesian-anti-spam-blacklist: Indonesisk svarteliste mot spam
+      tag-error: Feil
+      message-invalid-domain: Ugyldig domene, eller ingen A-post funnet
       title-dnsbl-multi-checker: DNSBL Multi-Checker
       placeholder-enter-ip-or-domain: Skriv inn IP-adresse eller domene
       label-show-listed-only: Vis kun oppførte
@@ -7242,6 +7469,7 @@ tools:
     description: Pakk en katalog med kodekildefiler til et enkelt AI-parserbart
       skjema (som repomix)
     texts:
+      button-generate: Generer {format}
       title-repomix-like-ai-pack-generator: Repomix-lignende AI-pakkegenerator
       label-directory-structure: "Katalogstruktur:"
       label-include-files-regexp: "Inkluder filer (RegExp):"
@@ -7267,6 +7495,7 @@ tools:
     title: Motstandskalkulator
     description: Beregn motstandsverdier fra/til båndfarger
     texts:
+      tag-valid-colors: "Gyldige farger: {colors}"
       label-4-band: 4-bånds
       label-5-band: 5-bånds
       label-6-band: 6-bånds
@@ -7351,6 +7580,8 @@ tools:
     title: SQL-parametergenerator
     description: Forbered SQL-setning fra en gitt parametrisert SQL-spørring og parametere
     texts:
+      message-missing-named: Manglende verdi for den navngitte parameteren "{name}"
+      message-missing-positional: Manglende verdi for posisjonsparameteren ved indeks {index}
       title-sql-generator: SQL-generator
       label-parameterized-sql-statement: "Parameterisert SQL-setning:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7374,6 +7605,8 @@ tools:
     title: Tekstoversetter
     description: Oversett tekst fra ett språk til et annet (ved hjelp av opus-mt)
     texts:
+      message-loading-model: Laster inn oversettelsesmodellen...
+      message-translating: Oversetter...
       label-afrikaans: afrikansk
       label-amharic: Amharisk
       label-arabic: Arabisk
@@ -7844,6 +8077,8 @@ tools:
     title: CSS-enhetskonverterer
     description: Konverter verdier fra vanlige CSS-enheter (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (for en basisskriftstørrelse på {size}px)
+      tag-for-viewport: (for en visningsflate på {width}x{height})
       label-pixels-px: Piksler (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rems (rem)
@@ -7872,6 +8107,9 @@ tools:
       taggene med utvidet betydning (som TVR (tag 95), terminalfunksjoner (tag
       9F33) osv.)
     texts:
+      form-factor-plastic-card: Plastkort
+      form-factor-mobile-device: Mobil enhet
+      form-factor-tokenized-device: Tokenisert enhet
       tag-: —
       tag-tag: Tagg
       tag-length: Lengde
@@ -7912,6 +8150,7 @@ tools:
     description: Del JSON-, XML- eller tekstfilen enten etter gruppe noder eller
       etter gruppe linjer
     texts:
+      tag-chunk: Del {number}
       placeholder-strategy-value: Strategiverdi...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Dra og slipp en TXT-, JSON- eller XML-fil hit, eller klikk for å velge
@@ -8064,7 +8303,7 @@ tools:
       tag-send: Sende
   shamirs-secret-sharing:
     title: Shamirs hemmelige deling
-    description: Tillat deling og omskriving av en hemmelighet ved hjelp av Shamir\
+    description: 'Tillat deling og omskriving av en hemmelighet ved hjelp av Shamir'
     texts:
       label-text: Tekst
       label-hexadecimal: Heksadesimal
@@ -8419,6 +8658,8 @@ tools:
     externalAccess: Dette verktøyet laster ned Docker-bilder fra registeret (og med
       brukernavn, passord eller token du oppgir)
     texts:
+      title-download-started: Nedlasting startet
+      text-downloading: Laster ned {file}
       label-linux-amd64: Linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -8966,6 +9207,9 @@ tools:
       tag-male: Mann
       tag-female: Hunn
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Kalorier (matkalorier, kcal)
+      unit-calories-cal: Kalorier (cal)
     title: Matenergiomformer
     description: Konverter mellom mat (joule, kalorier)
     externalAccess: "null"
@@ -9174,7 +9418,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Må angi en av meldingene | funksjonen
+        must-set-one-of-messages-or-function: Må angi en av meldingene {'|'} funksjonen
         function-must-set-messages: Funksjonen må angi meldinger
   dead-pixel-tester:
     title: Død pikseltester
@@ -9193,6 +9437,7 @@ tools:
     externalAccess: Dette verktøyet sender URL-er og HTML-innhold til den
       *selvhostede* Puppeteer-webtjenesten som er konfigurert.
     texts:
+      tag-processed: "{done} / {total} behandlet"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9434,6 +9679,7 @@ tools:
       av Cloudflare DNS/RDAP.org.
     externalAccess: "null"
     texts:
+      message-query-failed: DNS-spørringen mislyktes
       message-please-enter-a-valid-domain-name: Vennligst skriv inn et gyldig domenenavn
       text-dns-records-copied-to-the-clipboard: DNS-oppføringer kopiert til utklippstavlen
       label-domain-name: Domenenavn
@@ -9730,6 +9976,7 @@ tools:
     description: En enkel kommandobygger for å generere Nmap-skanningskommandoer.
     externalAccess: "null"
     texts:
+      message-no-target: "FEIL: Målet mangler"
       label-default-scan: Standardskanning
       label-quick-scan: Hurtigskanning
       label-intense-scan: Intens skanning
@@ -9777,6 +10024,7 @@ tools:
       glob-mønstermatching.
     externalAccess: "null"
     texts:
+      tag-no-extglob: Ingen Extglob (som {example})
       label-pattern: "Mønster:"
       placeholder-enter-a-glob-pattern-like-js: Skriv inn et glob-mønster som *.js
       label-options: "Alternativer:"
@@ -9802,6 +10050,7 @@ tools:
       del opp mellomtider og finn treningssonene dine.
     externalAccess: "null"
     texts:
+      label-presets: "Forhåndsinnstillinger:"
       label-length: "Lengde:"
       placeholder-e-g-10km-or-100m: f.eks. 10 km eller 100 m
       label-time: "Tid:"
@@ -9945,6 +10194,7 @@ tools:
     description: Konverter mellom standard Markdown, Obsidian, Logseq, Slack, Jira
       og andre formater.
     texts:
+      message-nothing-to-preview: Ingenting å forhåndsvise
       label-source-format: Kildeformat
       label-target-format: Målformat
       placeholder-input-markdown: Lim inn eller skriv inn standard-, obsidian- eller
@@ -10264,6 +10514,8 @@ tools:
       preset-16-bits: 16 bits (0 til 65535)
   paste-image:
     texts:
+      label-format: "Format:"
+      label-quality: "Kvalitet:"
       copy-image: Kopier bilde
       copy-as-base64: Kopier som base64
       getoutputextension-image: .{0}
@@ -10433,10 +10685,15 @@ tools:
     uppercase: Store bokstaver (ABC...)
     lowercase: Små bokstaver (abc...)
     numbers: Tall (123...)
-    symbols: Symboler (!,
+    symbols: "Symboler (!, #, $...)"
     length: Passordlengde
     count: Antall passord som skal genereres
     excludeSimilar: Ekskluder lignende tegn (Il1O0o)
+    minLetters: "Minste antall bokstaver"
+    minNumbers: "Minste antall tall"
+    minSymbols: "Minste antall symboler"
+    minimumsExceedLength: "Minimumskravene er til sammen større enn passordlengden"
+    noPasswordGenerated: "Kunne ikke generere et passord med gjeldende innstillinger. Slå på minst én tegntype, eller senk minimumskravene."
     customCharacters: Ytterligere tegn
     customCharactersPlaceholder: Legg til dine egne tegn i passordalfabetet
     passwordPlaceholder: Passordet ditt...
@@ -10444,6 +10701,30 @@ tools:
     refresh: Generer nye passord
     copied: Passord kopiert til utklippstavlen
     linkToPassphraseGenerator: Foretrekker du minneverdige passord? Prøv passordgeneratoren
+  nano-address:
+    title: Konvertering av Nano-adresser og -enheter (XNO)
+    description: Valider en Nano-kontoadresse (XNO) og dekod den til den offentlige nøkkelen, kod en offentlig nøkkel som adresse, og konverter mellom raw og XNO. Fungerer uten nett; ingenting sendes noe sted.
+    texts:
+      title-decode: Dekod og valider en adresse
+      label-address: Nano-adresse
+      label-valid: Gyldig
+      yes: Ja
+      label-public-key: Offentlig nøkkel (hex)
+      label-checksum: Sjekksum (hex)
+      label-prefix: Prefiks
+      label-normalized-address: Adresse (prefikset nano_)
+      title-encode: Offentlig nøkkel til adresse
+      label-public-key-hex: Offentlig nøkkel (64 heksadesimale tegn)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Konvertering mellom raw og XNO
+      label-raw: Beløp i raw
+      label-xno: Beløp i XNO
+      hint-units: 1 XNO = 10^30 raw, den minste enheten i protokollen. Konverteringene er nøyaktige.
+      error-invalid-format: Ikke en Nano-adresse (forventet nano_ eller xrb_ etterfulgt av 60 tegn fra Nano-alfabetet)
+      error-invalid-checksum: Ugyldig sjekksum – adressen har en skrivefeil
+      error-invalid-public-key: En offentlig nøkkel er på 32 byte, skrevet som 64 heksadesimale tegn
+      error-invalid-raw: raw må være et ikke-negativt heltall
+      error-invalid-xno: XNO-beløpet må være et ikke-negativt tall med høyst 30 desimaler
   matter-qr-code-decoder:
     title: Matter QR-kodedekoder
     description: "Dekoder en onboarding-nyttelast for Matter (MT:... QR-kodetekst)
@@ -10609,3 +10890,16 @@ analogSignalConverter:
     formula-value: verdi
     formula-signal: signal
     column-percent: Spekter
+ui:
+  invalid-mac-address: Ugyldig MAC-adresse
+  invalid-partial-mac-address: Ugyldig delvis MAC-adresse
+  browser-timezone: Nettleserens tidssone
+  original-text: opprinnelig tekst
+  modified-text: endret tekst
+  input-text: Inndatatekst
+  data-table: Datatabell
+  drop-files: Dra og slipp filer hit, eller klikk for å velge filer
+  search: Søk...
+  no-results: Ingen resultater funnet
+  browse-files: Bla gjennom filer
+  paste-image: Lim inn et bilde fra utklippstavlen

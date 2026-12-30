@@ -216,6 +216,38 @@ tools:
         hour: ساعة
         minute: دقيقة
         second: ثانية
+  landscape-portrait:
+    title: أفقي ↔ عمودي
+    description: حوّل الصورة إلى الاتجاه المعاكس واملأ المساحة الجديدة بالتمويه أو الألوان أو الحواف الممدّدة.
+    texts:
+      drag-drop: اسحب وأفلِت صورتك هنا، أو انقر للتصفح
+      change-image: تغيير الصورة
+      size: الحجم
+      size-swap: تبديل العرض والارتفاع
+      size-post: منشور ({width} × {height})
+      size-wide: قصة / عريض ({width} × {height})
+      size-custom: مخصص
+      width: العرض (بكسل)
+      height: الارتفاع (بكسل)
+      already-square: هذه الصورة مربعة بالفعل — لا يوجد اتجاه معاكس للتبديل إليه
+      fill: ملء المساحة الجديدة بـ
+      fill-blur: صورة مموّهة
+      fill-color: ألوان سادة
+      fill-stretch: حواف ممدّدة
+      fill-crop: لا شيء (اقتصاص للملء)
+      blur-radius: نصف قطر التمويه
+      top-color: اللون العلوي
+      bottom-color: اللون السفلي
+      left-color: اللون الأيسر
+      right-color: اللون الأيمن
+      stretch-depth: عمق التمديد
+      photo-position: موضع الصورة
+      part-to-keep: الجزء المراد الاحتفاظ به
+      format: التنسيق
+      quality: الجودة
+      download: تنزيل
+      error-open: تعذّر فتح هذا الملف. جرّب صورة JPEG أو PNG أو WebP.
+      error-export: تعذّر إنشاء الصورة. جرّب حجمًا أصغر.
   chronometer:
     title: مقياس الزمن
     description: مراقبة مدة حدوث شيء ما. عبارة عن مقياس زمني بميزات أساسية.
@@ -238,7 +270,7 @@ tools:
       copy: نسخ
       refresh: تحديث
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: الأحرف المرفوضة (أي الأحرف المتشابهة بصريًا { oO01lI } أو علامات الترقيم)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: الأحرف المرفوضة (أي الأحرف المتشابهة بصريًا oO01lI أو علامات الترقيم)
       placeholder-put-characters-to-deny-from-token: ضع الأحرف للرفض من الرمز
       label-number-of-token-to-generate: عدد الرموز المراد إنشاؤها
       label-allow-ambiguous-characters: يسمح باستخدام شخصيات ذات مظهر غامض
@@ -303,6 +335,7 @@ tools:
     title: مسجل الكاميرا
     description: التقاط صورة أو تسجيل فيديو من كاميرا الويب أو كاميرا الجهاز.
     texts:
+      message-permission-blocked: حظر متصفحك طلب الإذن أو أنه لا يدعمه. يجب عليك منح الإذن يدويًا من إعدادات المتصفح (عادةً عبر أيقونة القفل في شريط العنوان).
       label-video: "فيديو:"
       placeholder-select-camera: حدد الكاميرا
       label-audio: "صوتي:"
@@ -322,6 +355,9 @@ tools:
     description: استكشاف الرمز المميز في جافا سكريبت والكود والموقع والمعدِّلات لأي
       مفتاح يتم الضغط عليه.
     texts:
+      placeholder-key-name: اسم المفتاح...
+      label-keyboard-layout: "تخطيط لوحة المفاتيح:"
+      placeholder-keyboard-layout: اختر تخطيط لوحة المفاتيح
       label-key: "مفتاح :"
       label-keycode: "رمز المفتاح :"
       label-code: "شفرة :"
@@ -399,6 +435,30 @@ tools:
     description: توليد تعبيرات crontab والتحقق منها والحصول على وصف سهل القراءة
       للجدول الزمني للـ cron.
     texts:
+      meaning-any-value: أي قيمة
+      meaning-range-of-values: نطاق من القيم
+      meaning-list-of-values: قائمة قيم
+      meaning-step-values: قيم بخطوات
+      meaning-once-every-year-at-midnight-of-1-january: مرة واحدة كل سنة عند منتصف ليل 1 يناير
+      meaning-same-as: مثل {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: مرة واحدة في الشهر عند منتصف ليل اليوم الأول
+      meaning-once-a-week-at-midnight-on-sunday-morning: مرة واحدة في الأسبوع عند منتصف الليل صباح الأحد
+      meaning-once-a-day-at-midnight: مرة واحدة في اليوم عند منتصف الليل
+      meaning-once-an-hour-at-the-beginning-of-the-hour: مرة واحدة في الساعة عند بداية الساعة
+      meaning-run-at-startup: التشغيل عند بدء النظام
+      meaning-one-or-another-in-the-day-of-month-field-you-7: أحدهما أو الآخر. يمكنك إدخال 7 في حقل يوم الشهر، وإذا كان لا يهمك أي يوم من أيام الأسبوع يوافق اليوم السابع، فيمكنك إدخال ? في حقل يوم الأسبوع
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: يحدد حرف البدل L في حقل يوم الشهر أو يوم الأسبوع اليومَ الأخير من الشهر أو الأسبوع.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: يحدد حرف البدل W في حقل يوم الشهر يومَ عمل. في حقل يوم الشهر، يحدد 3W أقرب يوم عمل إلى اليوم الثالث من الشهر.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "يحدد حرف البدل # في حقل يوم الأسبوع رقم تكرار ذلك اليوم في الشهر. يحدد 3#5 يوم الأربعاء الخامس من الشهر"
+      equivalent-every-minute: كل دقيقة
+      equivalent-minutes-1-through-10: الدقائق من 1 إلى 10
+      equivalent-at-minutes-1-and-10: عند الدقيقتين 1 و 10
+      equivalent-every-10-minutes: كل 10 دقائق
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: عند الدقيقة 9 من كل ساعة، في الأيام 7 و 9 و 11 من الشهر، في مايو فقط، في 2021 فقط
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: عند الدقيقة 9 من كل ساعة، في اليوم الأخير من الشهر، في مايو فقط، في 2019 و 2020 فقط
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: عند الساعة 04:19 صباحًا، في أقرب يوم عمل إلى اليوم 3 من الشهر، في سبتمبر فقط، في 2019 و 2020 فقط
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: عند الدقيقة 9 من كل ساعة، بين 08:00 صباحًا و 08:59 مساءً، في يوم الأربعاء الخامس من الشهر، في ديسمبر فقط، في 2019 و 2020 فقط
+      text-next-execution-times: "أوقات التنفيذ الخمسة التالية:"
       message-this-cron-is-invalid: هذا cron غير صالح
       placeholder-: "* * * * *"
       label-unix-standard: معيار يونكس
@@ -416,6 +476,7 @@ tools:
     title: رموز حالة HTTP
     description: قائمة تضم كافة رموز حالة HTTP واسمائها ومعانيها.
     texts:
+      title-search-results: نتائج البحث
       placeholder-search-http-status: البحث عن حالة http...
       title-view-mdn-documentation: عرض وثائق MDN
     constants:
@@ -634,6 +695,7 @@ tools:
     description: مقارنة وقت تنفيذ المهام بسهولة باستخدام أداة صنع مقاييس الأداء
       البسيطة جدًا المتاحة عبر الإنترنت.
     texts:
+      tooltip-delete-value: حذف هذه القيمة
       label-suite-name: اسم الجناح
       placeholder-suite-name: اسم الجناح...
       label-suite-values: قيم الجناح
@@ -702,6 +764,7 @@ tools:
     description: حاسبة وقت الوصول المتوقع (ETA) لحساب الوقت التقريبي لانتهاء مهمة
       ما، على سبيل المثال، وقت انتهاء تنزيل ملف ومدته.
     texts:
+      text-example: كمثال ملموس، إذا كنت تغسل 5 أطباق في 3 دقائق ولديك 500 طبق لغسلها، فسيستغرق غسلها كلها 5 ساعات.
       label-milliseconds: ميلي ثانية
       label-seconds: ثواني
       label-minutes: دقائق
@@ -717,6 +780,7 @@ tools:
     title: محول الأرقام الرومانية
     description: تحويل الأرقام الرومانية إلى أرقام والعكس.
     texts:
+      message-out-of-range: يمكننا فقط تحويل الأرقام بين {min} و {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: إن المدخلات التي أدخلتها ليست رقمًا رومانيًا صالحًا
       text-roman-number-copied-to-the-clipboard: تم نسخ الرقم الروماني إلى الحافظة
       text-arabic-number-copied-to-the-clipboard: تم نسخ الرقم العربي إلى الحافظة
@@ -1077,6 +1141,7 @@ tools:
     title: أنواع الوسائط (MIME types)
     description: تحويل أنواع الوسائط (MIME types) إلى امتدادات ملفات وبالعكس.
     texts:
+      tag-file-extension: "امتداد الملف:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "حدد نوع MIME الخاص بك هنا... (على سبيل المثال: application/pdf)"
       tag-mime-type-to-extension: نوع MIME إلى الامتداد
       tag-know-which-file-extensions-are-associated-to-a-mime-type: تعرف على ملحقات الملفات المرتبطة بنوع MIME
@@ -1177,6 +1242,7 @@ tools:
     description: حساب أذونات وأوامر chmod الخاصة بك باستخدام هذه الآلة الحاسبة
       المتوفرة على الويب.
     texts:
+      link-cheatsheet: انظر ورقة الغش الخاصة بأمر chmod.
       message-invalid-octal-permission-string: سلسلة أذونات ثماني غير صالحة
       message-invalid-symbolic-permission-string: سلسلة أذونات رمزية غير صالحة
       placeholder-put-your-octal-permissions-here: ضع أذوناتك الثمانية هنا...
@@ -1264,6 +1330,8 @@ tools:
     title: مقارنة JSON
     description: مقارنة كائنين بتنسيق JSON وعرض الاختلافات بينهما.
     texts:
+      label-only-differences: إظهار الاختلافات فقط
+      message-same: ملفا JSON المقدَّمان متطابقان
       message-invalid-json-format: تنسيق JSON غير صالح
       label-your-first-json: ملف JSON الأول الخاص بك
       placeholder-paste-your-first-json-here: قم بلصق ملف JSON الأول الخاص بك هنا...
@@ -1274,6 +1342,8 @@ tools:
     description: تحليل وفك تشفير رمز JSON Web Token (الذي يُعرف اختصارًا بـ JWT) ثم
       عرض محتواه.
     texts:
+      message-no-key: لم يتم تقديم مفتاح سري أو عام
+      message-no-token: لم يتم تقديم رمز JWT
       message-invalid-jwt: JWT غير صالح
       label-jwt-to-decode: JWT لفك التشفير
       placeholder-put-your-token-here: ضع الرمز الخاص بك هنا...
@@ -1448,6 +1518,7 @@ tools:
     description: توليد عناوين IP محلية خاصة بك وغير قابلة للتوجيه للشبكة الخاصة بك
       وفقًا لـ RFC4193.
     texts:
+      text-method: تستخدم هذه الأداة الطريقة الأولى التي اقترحتها IETF، إذ تجمع الطابع الزمني الحالي مع عنوان MAC، ثم تطبّق عليهما تجزئة sha1، وتستخدم أدنى 40 بت لإنشاء عنوان ULA عشوائي خاص بك.
       label-ipv6-ula: "اتفاقية ترخيص المستخدم النهائي IPv6:"
       label-first-routable-block: "الكتلة القابلة للتوجيه الأولى:"
       label-last-routable-block: "آخر كتلة قابلة للتوجيه:"
@@ -1491,6 +1562,7 @@ tools:
     description: الحصول على معلومات حول جهازك الحالي (حجم الشاشة ونسبة البكسل ووكيل
       المستخدم ...)
     texts:
+      label-time-zone: المنطقة الزمنية
       label-screen-size: حجم الشاشة
       label-orientation: توجيه
       label-orientation-angle: زاوية الاتجاه
@@ -1668,6 +1740,7 @@ tools:
     title: نص إلى أبجدية الناتو
     description: تحويل نص إلى أبجدية الناتو الصوتية للإرسال الشفهي.
     texts:
+      tag-result: نصك بالأبجدية الصوتية لحلف الناتو ({lang})
       text-nato-alphabet-string-copied: تم نسخ سلسلة أبجدية الناتو.
       label-use-digits-pronunciation: استخدم نطق الأرقام
       label-use-punctuations-pronunciation: استخدم علامات الترقيم في النطق
@@ -1716,6 +1789,7 @@ tools:
     title: موسع نطاقات IPv4
     description: احسب CIDR والمساحة المتاحة من نطاق عناوين IPv4.
     texts:
+      text-end-lower-than-start: عنوان IPv4 للنهاية أصغر من عنوان IPv4 للبداية. هذا غير صالح ولا يمكن حساب أي نتيجة. في معظم الحالات، يكون الحل هو تبديل عنواني البداية والنهاية.
       label-start-address: عنوان البداية
       label-end-address: عنوان النهاية
       label-addresses-in-range: العناوين في النطاق
@@ -1796,6 +1870,10 @@ tools:
     description: تغيير العرض والارتفاع لملف صورة مع عرض معاينة للصورة الجديدة
       وتنزيلها بالصيغة المرغوبة (.jpg أو .jpeg أو .png أو .bmp أو .ico أو .svg)
     texts:
+      tag-original-dimensions: "أبعاد الصورة الأصلية: {width}x{height}px"
+      message-canvas-too-large: "حجم اللوحة يتجاوز حدود المتصفح (الحد الأقصى: {side}px لكل ضلع، والمساحة القصوى: {area} مليون بكسل)"
+      tag-preview-dimensions: "معاينة: {width}x{height}px"
+      message-preview-too-large: المعاينة غير معروضة - الأبعاد كبيرة جدًا ({width}x{height}px)
       label-custom: مخصص
       label-original: إبداعي
       label-21-9-ultrawide: 21:9 (عريض جدًا)
@@ -1929,6 +2007,7 @@ tools:
     title: اختبارات API
     description: اختبار واجهة برمجة التطبيقات HTTP
     texts:
+      tag-status-code: رمز الحالة = {code}
       title-api-calling: استدعاء واجهة برمجة التطبيقات
       label-base-api-url: عنوان URL لواجهة برمجة التطبيقات الأساسية
       placeholder-base-api-url: عنوان URL لواجهة برمجة التطبيقات الأساسية
@@ -2161,6 +2240,7 @@ tools:
     title: العد التنازلي
     description: العد التنازلي والتنبيه عند انقضاء المدة
     texts:
+      tag-alarm-at: "المنبه في: {date}"
       title-countdown-time: وقت العد التنازلي
       title-timer-finished: انتهى المؤقت
       title-history: تاريخ
@@ -2254,6 +2334,8 @@ tools:
     title: محول العملات
     description: تحويل قيم العملات باستخدام https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} منازل عشرية] (أيضًا في: {countries})"
+      tag-digits: "{digits} منازل عشرية]"
       title-currency-converter: محول العملات
       label-from: من
       label-amount: "كمية:"
@@ -2666,6 +2748,7 @@ tools:
     title: هاشر الملفات
     description: حساب تجزئة الملفات
     texts:
+      message-error-hashing: حدث خطأ أثناء حساب تجزئة الملف '{file}'.
       label-binary-base-2: ثنائي (القاعدة 2)
       label-hexadecimal-base-16: النظام السداسي عشر (القاعدة 16)
       label-base64-base-64: قاعدة 64 (قاعدة 64)
@@ -2812,6 +2895,7 @@ tools:
     title: يحتوي على مطهر
     description: مطهر ملفات HAR
     texts:
+      tag-all: كل {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف HAR هنا، أو انقر لتحديد ملف
       title-error: خطأ
       tag-sanitize-and-download: تعقيم وتنزيل
@@ -2937,6 +3021,12 @@ tools:
     description: قراءة EXIF وIPTC وXMP وGPS والبيانات الوصفية الأخرى وجودة JPEG
       والمعلومات الأخرى من ملفات الصور
     texts:
+      title-file-tags: وسوم الملف
+      title-png-file-tags: وسوم ملف PNG
+      title-png-text-tags: وسوم نص PNG
+      title-thumbnail-tags: وسوم الصورة المصغّرة
+      title-tags: وسوم {format}
+      message-error-parsing: "خطأ في تحليل ملف الصورة: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف الصورة هنا، أو انقر لتحديد ملف
       title-jpeg-quality: جودة JPEG
       label-jpeg-quality: جودة JPEG (%)
@@ -3010,6 +3100,14 @@ tools:
     title: تحديد الموقع الجغرافي عبر IP
     description: استرداد معلومات حول عنوان IPv4/6 أو موقع المجال
     texts:
+      field-host-name: اسم المضيف
+      field-country-code: رمز الدولة
+      field-region-state-code: رمز المنطقة/الولاية
+      field-city: المدينة
+      field-postal-code: الرمز البريدي
+      field-latitude-longitude: خط العرض/خط الطول
+      field-timezone: المنطقة الزمنية
+      field-organization-name: اسم المنظمة
       placeholder-enter-an-ipv4-6: أدخل IPv4/6
       placeholder-optional-ipinfo-io-token: رمز ipinfo.io اختياري
       title-errors-occured: حدثت أخطاء
@@ -3035,6 +3133,7 @@ tools:
     title: حاسبة نطاق IPv4/6 إلى CIDR(s)
     description: حساب CIDR(s) من نطاق IP (IPv4/6)
     texts:
+      text-end-lower-than-start: عنوان IPv4/6 للنهاية أصغر من عنوان IPv4/6 للبداية. هذا غير صالح ولا يمكن حساب أي نتيجة. في معظم الحالات، يكون الحل هو تبديل عنواني البداية والنهاية.
       message-invalid-ipv4-6-address: عنوان IPv4/6 غير صالح
       label-start-address: عنوان البداية
       placeholder-start-ipv4-6-address: بدء عنوان IPv4/6...
@@ -3561,6 +3660,8 @@ tools:
     title: محول معرف كائن MongoDB
     description: التحويل بين MongoDB ObjectId والطابع الزمني الداخلي
     texts:
+      title-objectid-to-date: من ObjectId إلى تاريخ ({timezone})
+      title-date-to-objectid: من تاريخ إلى ObjectId ({timezone})
       placeholder-put-your-objectid-here: ضع معرف الكائن الخاص بك هنا...
       label-objectid-to-encode: معرف الكائن المراد ترميزه
       label-date-and-time: التاريخ والوقت
@@ -3585,6 +3686,7 @@ tools:
     title: عنوان IP الخاص بي
     description: احصل على عنوان IP الخاص بالعميل (IPv4/6) باستخدام https://www.ipify.org/
     texts:
+      message-not-detected: لم يُكتشف ({error})
       title-your-ipv4-6-address-details: تفاصيل عنوان IPv4/6 الخاص بك
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: عنوان IPv4 الخاص بك
@@ -3634,6 +3736,7 @@ tools:
     title: مولد الخيار 43
     description: إنشاء تكوين Option43 Wifi DHCP
     texts:
+      text-raw-values: "القيم الخام:"
       label-native: محلي
       label-cisco-ios-device: جهاز Cisco IOS
       label-juniper-ex-device: جهاز Juniper EX
@@ -3832,6 +3935,7 @@ tools:
     title: مولد الرمز البريدي
     description: إنشاء رموز PIN فريدة (أرقام)
     texts:
+      label-number-of-digits: عدد الأرقام ({count})
       text-pin-code-copied-to-clipboard: تم نسخ الرمز البريدي إلى الحافظة!
       label-allow-repeated-digits: السماح بالأرقام المتكررة
       label-number-of-pin-codes-to-generate: عدد رموز PIN المراد إنشاؤها
@@ -3962,6 +4066,7 @@ tools:
     title: إزالة EXIF
     description: إزالة Exif من ملفات JPEG
     texts:
+      message-error-processing: حدث خطأ أثناء معالجة {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف الصورة هنا، أو انقر لتحديد ملف
   rmb-numbers:
     title: محول الأحرف الكبيرة من RMB
@@ -4086,6 +4191,7 @@ tools:
     title: محول SMART Raw
     description: تحويل قيم SMART Raw إلى قيم قابلة للقراءة من قبل البشر
     texts:
+      tag-in-operations: في {count} عملية
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'يجب أن تكون القيمة الخام الذكية عشرية أو "0x" سداسية عشرية.'
       label-smart-raw-value: القيمة الخام الذكية
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'ضع قيمة Smart Raw الخاصة بك (عشرية أو سداسية عشرية "0x")'
@@ -4130,6 +4236,24 @@ tools:
     title: توافق ترخيص البرنامج
     description: أداة التحقق من توافق تراخيص البرامج والمعلومات
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: يجوز استخدام هذا البرنامج والأعمال المشتقة منه لأغراض تجارية.
+      rule-this-software-may-be-modified: يجوز تعديل هذا البرنامج.
+      rule-this-software-may-be-distributed: يجوز توزيع هذا البرنامج.
+      rule-this-software-may-be-used-and-modified-in: يجوز استخدام هذا البرنامج وتعديله بشكل خاص.
+      rule-this-license-provides-an-express-grant-of-from: يمنح هذا الترخيص صراحةً حقوق براءات الاختراع من المساهمين.
+      rule-a-copy-of-the-license-and-copyright-notice-be: يجب إرفاق نسخة من الترخيص وإشعار حقوق النشر مع البرنامج.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: يجب إرفاق نسخة من الترخيص وإشعار حقوق النشر مع البرنامج في صيغته المصدرية، لكن ذلك غير مطلوب للملفات الثنائية.
+      rule-changes-made-to-the-code-must-be-documented: يجب توثيق التغييرات التي تُجرى على الشيفرة.
+      rule-source-code-must-be-made-available-when-the-is: يجب إتاحة الشيفرة المصدرية عند توزيع البرنامج.
+      rule-users-who-interact-with-the-software-via-are-a: يُمنح المستخدمون الذين يتفاعلون مع البرنامج عبر الشبكة الحق في الحصول على نسخة من الشيفرة المصدرية.
+      rule-modifications-must-be-released-under-the-same: يجب إصدار التعديلات بموجب الترخيص نفسه عند توزيع البرنامج. وفي بعض الحالات يجوز استخدام ترخيص مشابه أو ذي صلة.
+      rule-modifications-of-existing-files-must-be-under: يجب إصدار التعديلات على الملفات الموجودة بموجب الترخيص نفسه عند توزيع البرنامج. وفي بعض الحالات يجوز استخدام ترخيص مشابه أو ذي صلة.
+      rule-modifications-must-be-released-under-the-same-2: يجب إصدار التعديلات بموجب الترخيص نفسه عند توزيع البرنامج. وفي بعض الحالات يجوز استخدام ترخيص مشابه أو ذي صلة، أو قد لا ينطبق هذا الشرط على الأعمال التي تستخدم البرنامج كمكتبة.
+      rule-this-license-explicitly-states-that-it-does-a: ينص هذا الترخيص صراحةً على أنه لا يمنح حقوق العلامات التجارية، مع أن التراخيص التي لا تتضمن مثل هذا النص لا تمنح على الأرجح أي حقوق ضمنية في العلامات التجارية.
+      rule-this-license-includes-a-limitation-of: يتضمن هذا الترخيص تحديدًا للمسؤولية.
+      rule-this-license-explicitly-states-that-it-does-in: ينص هذا الترخيص صراحةً على أنه لا يمنح أي حقوق في براءات اختراع المساهمين.
+      rule-the-license-explicitly-states-that-it-does-not: ينص الترخيص صراحةً على أنه لا يقدّم أي ضمان.
+      tag-applicable-licences: "التراخيص القابلة للتطبيق: {count}"
       title-software-licences-compatibility: توافق تراخيص البرامج
       label-first-license-spdx: "الرخصة الأولى (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: ضع رخصتك الأولى رخصة SPDX...
@@ -4626,6 +4750,7 @@ tools:
     title: مولد الاستشهادات
     description: إنشاء الاستشهادات للأوراق/الكتب بتنسيق MLA أو APA
     texts:
+      message-fill-fields: يرجى ملء العنوان والناشر والسنة والمؤلفين
       label-apa: ماذا
       label-mla: الجمعية التشريعية
       title-citation-generator: مولد الاستشهادات
@@ -4660,6 +4785,8 @@ tools:
     title: إنذار كرون/أيام الأسبوع
     description: تنبيه يعتمد على الوقت وأيام الأسبوع
     texts:
+      tag-next-alarm-at: "المنبه التالي في: {date}"
+      tag-at-days: "الوقت: {at} ؛ الأيام: {days}"
       title-alarm: إنذار
       label-alarm-at: "إنذار في:"
       label-monday: الاثنين
@@ -4707,6 +4834,25 @@ tools:
     title: مولد أوامر Curl
     description: إنشاء أسطر أوامر CURL
     texts:
+      option-request-compressed-response: طلب استجابة مضغوطة
+      option-enable-ssh-compression: تمكين ضغط SSH
+      option-fail-silently-on-http-errors: الفشل بصمت عند أخطاء HTTP
+      option-fail-on-first-transfer-error-do-not-continue: الفشل عند أول خطأ في النقل وعدم المتابعة
+      option-show-document-info-only: عرض معلومات المستند فقط
+      option-include-protocol-response-headers-in-output: تضمين ترويسات استجابة البروتوكول في المخرجات
+      option-allow-insecure-server-connections-when-using: السماح باتصالات خادم غير آمنة عند استخدام SSL
+      option-resolve-names-to-ipv4-addresses: تحويل الأسماء إلى عناوين IPv4
+      option-resolve-names-to-ipv6-addresses: تحويل الأسماء إلى عناوين IPv6
+      option-list-only-mode: وضع عرض القائمة فقط
+      option-follow-redirects: اتباع عمليات إعادة التوجيه
+      option-follow-redirects-and-send-auth-to-other-hosts: اتباع عمليات إعادة التوجيه وإرسال بيانات المصادقة إلى مضيفين آخرين
+      option-disable-tcp-keepalive-on-connection: تعطيل TCP keepalive على الاتصال
+      option-show-error-even-when-silent-mode-is-used: عرض الأخطاء حتى عند استخدام الوضع الصامت
+      option-suppress-output: إخفاء المخرجات
+      option-try-ssl-tls-connection: محاولة الاتصال عبر SSL/TLS
+      option-use-sslv2: استخدام SSLv2
+      option-use-sslv3: استخدام SSLv3
+      option-increase-output-verbosity: زيادة تفصيل المخرجات
       message-invalid-json-string: سلسلة JSON غير صالحة
       label-url: "الرابط:"
       placeholder-enter-url: أدخل عنوان URL
@@ -5198,6 +5344,7 @@ tools:
     title: مولد مفاتيح PGP
     description: إنشاء مفاتيح PGP خاصة وعامة جديدة عشوائية (مع أو بدون عبارة مرور).
     texts:
+      message-invalid-bits: يجب أن يكون عدد البتات 256 <= bits <= 16384 وأن يكون من مضاعفات 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'يجب أن تكون البتات 256 <= بت <= 16384 وأن تكون مضاعفًا لـ 8'
       label-format: "شكل:"
       placeholder-select-a-key-format: حدد تنسيق المفتاح
@@ -5242,7 +5389,7 @@ tools:
       label-domain-name-or-email-to-encode: اسم النطاق أو البريد الإلكتروني للترميز
   quote-converter:
     title: محول الاقتباس
-    description: تحويل السلسلة المقتبسة من/إلى \
+    description: 'تحويل السلاسل النصية من نوع من علامات الاقتباس إلى نوع آخر'
     texts:
       title-single-quotes-to-double-quotes: علامات الاقتباس المفردة إلى علامات الاقتباس المزدوجة
       input-label-single-quoted-string: سلسلة مقتبسة مفردة
@@ -5256,6 +5403,18 @@ tools:
     title: مولد Rsync
     description: مولد أوامر Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: يحاكي المزامنة دون إجراء أي تغييرات
+      option-preserves-permissions-timestamps-symbolic-and: يحافظ على الأذونات والطوابع الزمنية والروابط الرمزية والبيانات الوصفية
+      option-compresses-files-during-transfer-to-save: يضغط الملفات أثناء النقل لتوفير عرض النطاق الترددي
+      option-displays-detailed-progress-information: يعرض معلومات مفصلة عن التقدم
+      option-keeps-partially-transferred-files-in-case-of: يحتفظ بالملفات المنقولة جزئيًا في حالة الانقطاع
+      option-outputs-more-information-about-the-transfer: يعرض معلومات أكثر عن عملية النقل
+      option-formats-output-in-a-more-readable-way: ينسّق المخرجات بطريقة أسهل للقراءة
+      option-copies-directories-recursively: ينسخ المجلدات بشكل متكرر مع محتوياتها
+      option-follows-symbolic-links-and-copies-the-target: يتبع الروابط الرمزية وينسخ الملفات الهدف
+      option-deletes-source-files-after-transfer: يحذف الملفات المصدر بعد النقل
+      option-removes-files-in-destination-that-no-longer-in: يزيل من الوجهة الملفات التي لم تعد موجودة في المصدر
+      option-copies-files-only-if-the-source-is-newer-than: ينسخ الملفات فقط إذا كان المصدر أحدث من الوجهة
       label-dry-run: تشغيل تجريبي
       label-archive-mode: وضع الأرشيف
       label-compress: ضغط
@@ -5307,6 +5466,9 @@ tools:
     title: مولد TCPDump
     description: إنشاء سطر أوامر tcpdump
     texts:
+      option-basic-packet-information: معلومات الحزم الأساسية.
+      option-more-packet-details: مزيد من تفاصيل الحزم.
+      option-full-packet-decoding: فك ترميز كامل للحزم.
       label-normal: طبيعي
       label-minimal-verbosity-v: الحد الأدنى من الإسهاب (-v)
       label-increased-verbosity-vv: زيادة الإسهاب (-vv)
@@ -5386,6 +5548,7 @@ tools:
     title: إنذار الوقت
     description: التنبيه في تاريخ ووقت محددين
     texts:
+      tag-alarm-at: "المنبه في: {date}"
       title-alarm: إنذار
       label-alarm-at: "إنذار في:"
       title-timer-finished: انتهى المؤقت
@@ -5426,6 +5589,17 @@ tools:
     description: أوامر محرر النصوص Vim
   date-time-converter:
     texts:
+      format-js-locale-date-string: سلسلة تاريخ JS بالإعدادات المحلية
+      format-unix-timestamp: طابع زمني Unix
+      format-timestamp: الطابع الزمني
+      format-utc-format: تنسيق UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: تاريخ/وقت Excel
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: طابع زمني LDAP YMD
+      format-julian-date-yyyy-ddd: التاريخ اليولياني (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: طابع زمني Win32 FileTime/LDAP من 18 رقمًا
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: هذا التاريخ غير صالح لهذا التنسيق
       placeholder-put-your-date-string-here: ضع سلسلة التاريخ الخاصة بك هنا...
       placeholder-invalid-date: تاريخ غير صالح...
@@ -5441,6 +5615,8 @@ tools:
     description: 'ألصق نص HTML في نموذج الإدخال على اليسار، وستحصل على النص فورًا. قد تحتاج أحيانًا إلى استخراج نص عادي من صفحة HTML حيث تمنع خصائص CSS (مثل user-select: none;) تحديد النص. الحل البديل عادةً هو استخدام أدوات التطوير (F12) لاختيار "نسخ ← HTML خارجي". ستُبسط الأداة المقترحة هذه العملية باستخراج "النص الداخلي" مباشرةً من HTML المنسوخ.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: إنشاء مفتاح سري عشوائي جديد
+      tag-next-in: التالي خلال {seconds} ث
       message-secret-should-be-a-base32-string: يجب أن يكون السر عبارة عن سلسلة base32
       message-please-set-a-secret: الرجاء تعيين سر
       label-secret: سر
@@ -5848,6 +6024,7 @@ tools:
       state-or-province-name: اسم الولاية أو المقاطعة
   qr-code-generator:
     texts:
+      button-download-as: تنزيل ({format})
       label-text: "نص:"
       placeholder-your-link-or-text: رابطك أو نصك...
       label-foreground-color: "لون المقدمة:"
@@ -6112,6 +6289,7 @@ tools:
     title: مولد Htpasswd/htaccess
     description: مولد كلمة مرور/مستخدم htpassword/htaccess
     texts:
+      message-empty: يجب ألا يكون اسم المستخدم وكلمة المرور فارغين
       label-bcrypt: بيكريبت
       label-md5: MD5
       label-apache-md5-apr1: أباتشي MD5 (أبريل 1)
@@ -6152,6 +6330,7 @@ tools:
       regenerate-uids: تجديد معرفات المستخدم الفريدة
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: سيكون العدد بالأساس {base} هنا...
       label-input-number: رقم الإدخال
       placeholder-put-your-number-here-ex-42: "ضع رقمك هنا (مثال: 42)"
       label-input-base: قاعدة الإدخال
@@ -6331,6 +6510,8 @@ tools:
     description: ترميز وفك تشفير مخازن Hex إلى أرقام (بتات، أو نهاية، أو علامة، أو
       نقطة عائمة، أو أحرف) وهياكل
     texts:
+      tag-types-syntax: "صيغة الأنواع:"
+      tag-types-legend: حيث "u" تعني "unsigned" (بدون إشارة) ؛ و"be" تعني "Big Endian" ؛ و{size} هو عدد البتات ؛ و{arraySize} هو الحجم الثابت للمصفوفات
       message-struct-definition-is-not-a-valid-json: تعريف الهيكل ليس JSON صالحًا
       label-decimal: عشري
       label-binary: ثنائي
@@ -6574,6 +6755,7 @@ tools:
     title: Docker Compose إلى Quadlets
     description: تحويل محتوى ملف Docker compose إلى Podman Quadlets
     texts:
+      title-quadlet-file: "ملف Quadlet: {file}"
       label-no: لا
       label-always: دائماً
       label-on-failure: عند الفشل
@@ -6722,6 +6904,47 @@ tools:
     description: التحقق مما إذا كان عنوان IP معين موجودًا في أي من خوادم القائمة
       السوداء DNS المعروفة (حظر البريد العشوائي)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: تجمع قوائم Spamhaus SBL و XBL و PBL للبريد المزعج والثغرات المستغلة
+      list-spamcops-dynamic-spam-reporting-list: قائمة SpamCop الديناميكية للإبلاغ عن البريد المزعج
+      list-barracudas-reputation-based-spam-blacklist: قائمة Barracuda السوداء للبريد المزعج المستندة إلى السمعة
+      list-sorbs-aggregate-list-for-spam-and-relays: قائمة SORBS المجمّعة للبريد المزعج وخوادم الترحيل
+      list-passive-spam-block-list-based-on-reports: قائمة حظر سلبية للبريد المزعج مستندة إلى البلاغات
+      list-botnet-and-malware-source-blacklist: قائمة سوداء لمصادر شبكات البوتات والبرامج الضارة
+      list-user-based-spam-and-unsubscribe-abuse-list: قائمة للبريد المزعج وإساءة استخدام إلغاء الاشتراك مستندة إلى المستخدمين
+      list-open-proxies-and-spam-bots-used-by-spamhaus: الوكلاء المفتوحون وبوتات البريد المزعج (تستخدمها Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT المستوى 1: مصادر البريد المزعج المباشرة"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT المستوى 2: الشبكات المولّدة للبريد المزعج"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT المستوى 3: نطاقات كاملة لمزودي خدمة الإنترنت"
+      list-spamlabs-real-time-spam-blacklist: قائمة Spamlab السوداء الفورية للبريد المزعج
+      list-german-based-spam-dnsbl: قائمة DNSBL للبريد المزعج مقرها ألمانيا
+      list-manitus-spam-and-abuse-blacklist: قائمة Manitu السوداء للبريد المزعج وإساءة الاستخدام
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: قائمة DNSBL متعددة المستويات تضم إدخالات قوائم بيضاء وسوداء
+      list-real-time-blacklist-for-spam-and-abuse: قائمة سوداء فورية للبريد المزعج وإساءة الاستخدام
+      list-swiss-based-spam-dnsbl: قائمة DNSBL للبريد المزعج مقرها سويسرا
+      list-justspams-spam-and-phishing-list: قائمة JustSpam للبريد المزعج والتصيد الاحتيالي
+      list-weighted-private-blacklist-for-spam-sources: قائمة Weighted Private Blacklist لمصادر البريد المزعج
+      list-kempts-spam-dnsbl: قائمة DNSBL للبريد المزعج من Kempt
+      list-efnets-irc-abuse-and-spam-blacklist: قائمة EFNet السوداء لإساءة استخدام IRC والبريد المزعج
+      list-tor-exit-node-blacklist: قائمة سوداء لعُقد الخروج في TOR
+      list-japanese-short-url-spam-blacklist: قائمة سوداء يابانية للروابط القصيرة المزعجة
+      list-megarbl-for-spam-and-malware-sources: قائمة MegaRBL لمصادر البريد المزعج والبرامج الضارة
+      list-rats-spam-and-dynamic-ip-blacklists: قوائم RATS السوداء للبريد المزعج وعناوين IP الديناميكية
+      list-blocklist-des-abuse-based-blacklist: قائمة Blocklist.de السوداء المستندة إلى حالات إساءة الاستخدام
+      list-cyberlogics-spam-dnsbl: قائمة DNSBL للبريد المزعج من Cyberlogic
+      list-sorbs-spam-specific-list: قائمة SORBS المخصصة للبريد المزعج
+      list-sorbs-smtp-open-relay-list: قائمة SORBS لخوادم ترحيل SMTP المفتوحة
+      list-sorbs-web-server-spam-list: قائمة SORBS للبريد المزعج من خوادم الويب
+      list-sorbs-zombie-host-list: قائمة SORBS للمضيفين المخترقين (الزومبي)
+      list-sorbs-http-spam-list: قائمة SORBS للبريد المزعج عبر HTTP
+      list-sorbs-miscellaneous-spam-sources: مصادر متنوعة للبريد المزعج من SORBS
+      list-spfbls-spam-and-phishing-blacklist: قائمة SPFBL السوداء للبريد المزعج والتصيد الاحتيالي
+      list-finnish-spam-dnsbl: قائمة DNSBL فنلندية للبريد المزعج
+      list-nordspams-spam-blacklist: قائمة Nordspam السوداء للبريد المزعج
+      list-fabelsources-spam-dnsbl: قائمة DNSBL للبريد المزعج من Fabelsources
+      list-romanian-abuse-dnsbl: قائمة DNSBL رومانية لإساءة الاستخدام
+      list-indonesian-anti-spam-blacklist: قائمة سوداء إندونيسية لمكافحة البريد المزعج
+      tag-error: خطأ
+      message-invalid-domain: نطاق غير صالح أو لم يتم العثور على سجل A
       title-dnsbl-multi-checker: مدقق DNSBL المتعدد
       placeholder-enter-ip-or-domain: أدخل عنوان IP أو المجال
       label-show-listed-only: إظهار المدرج فقط
@@ -7138,6 +7361,7 @@ tools:
     description: قم بتجميع دليل ملفات مصدر التعليمات البرمجية في نموذج واحد قابل
       للتحليل بواسطة الذكاء الاصطناعي (مثل repomix)
     texts:
+      button-generate: إنشاء {format}
       title-repomix-like-ai-pack-generator: مولد حزمة الذكاء الاصطناعي مثل Repomix
       label-directory-structure: "هيكل الدليل:"
       label-include-files-regexp: "تضمين الملفات (RegExp):"
@@ -7163,6 +7387,7 @@ tools:
     title: حاسبة المقاومة
     description: حساب قيم المقاومة من/إلى ألوان النطاق
     texts:
+      tag-valid-colors: "الألوان الصالحة: {colors}"
       label-4-band: 4 نطاقات
       label-5-band: 5 نطاقات
       label-6-band: 6 نطاقات
@@ -7247,6 +7472,8 @@ tools:
     title: مولد معلمات SQL
     description: إعداد عبارة SQL من استعلام SQL ذو معلمات معينة ومعلمات
     texts:
+      message-missing-named: قيمة مفقودة للمعامل المسمّى "{name}"
+      message-missing-positional: قيمة مفقودة للمعامل الموضعي عند الفهرس {index}
       title-sql-generator: مولد SQL
       label-parameterized-sql-statement: "عبارة SQL ذات المعلمات:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7270,6 +7497,8 @@ tools:
     title: مترجم النصوص
     description: ترجمة النص من لغة إلى أخرى (باستخدام opus-mt)
     texts:
+      message-loading-model: جارٍ تحميل نموذج الترجمة...
+      message-translating: جارٍ الترجمة...
       label-afrikaans: الأفريقي
       label-amharic: الأمهرية
       label-arabic: عربي
@@ -7737,6 +7966,8 @@ tools:
     title: محول وحدات CSS
     description: تحويل القيم من وحدات CSS الشائعة (em، rem، px، vw، vh، %)
     texts:
+      tag-for-base-font-size: (لحجم خط أساسي قدره {size}px)
+      tag-for-viewport: (لإطار عرض بحجم {width}x{height})
       label-pixels-px: بكسل (بكسل)
       label-ems-em: إمس (إم)
       label-rems-rem: ريمس (ريم)
@@ -7765,6 +7996,9 @@ tools:
       الفردية ذات المعنى الموسع (مثل TVR (العلامة 95)، والقدرات الطرفية (العلامة
       9F33)، وما إلى ذلك).
     texts:
+      form-factor-plastic-card: بطاقة بلاستيكية
+      form-factor-mobile-device: جهاز محمول
+      form-factor-tokenized-device: جهاز بترميز مميز (Tokenized)
       tag-: —
       tag-tag: العلامة
       tag-length: طول
@@ -7805,6 +8039,7 @@ tools:
     title: مقسم الملفات
     description: تقسيم ملف JSON أو XML أو النص إما حسب مجموعة العقد أو حسب مجموعة الأسطر
     texts:
+      tag-chunk: القطعة {number}
       placeholder-strategy-value: قيمة الاستراتيجية...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف TXT أو JSON أو XML هنا، أو انقر لتحديد ملف
       tag-split-by-lines: تقسيم حسب الخطوط
@@ -7953,7 +8188,7 @@ tools:
       tag-send: يرسل
   shamirs-secret-sharing:
     title: مشاركة أسرار شامير
-    description: السماح بمشاركة وإعادة تكوين سر باستخدام Shamir\
+    description: 'السماح بمشاركة وإعادة تكوين سر باستخدام Shamir'
     texts:
       label-text: نص
       label-hexadecimal: سداسي عشري
@@ -8305,6 +8540,8 @@ tools:
     externalAccess: تقوم هذه الأداة بتنزيل صور Docker من السجل (وباستخدام اسم
       المستخدم أو كلمة المرور أو الرمز المميز الذي تقدمه)
     texts:
+      title-download-started: بدأ التنزيل
+      text-downloading: جارٍ تنزيل {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -8847,6 +9084,9 @@ tools:
       tag-male: ذكر
       tag-female: أنثى
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: سعرات حرارية (غذائية، kcal)
+      unit-calories-cal: سعرات حرارية (cal)
     title: محول طاقة الطعام
     description: التحويل بين أنواع الطعام (الجول، السعرات الحرارية)
     externalAccess: باطل
@@ -9054,7 +9294,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: يجب تحديد إحدى الرسائل | الوظيفة
+        must-set-one-of-messages-or-function: يجب تحديد إحدى الرسائل {'|'} الوظيفة
         function-must-set-messages: يجب أن تقوم الدالة بتعيين الرسائل
   dead-pixel-tester:
     title: مختبر البكسلات الميتة
@@ -9073,6 +9313,7 @@ tools:
     externalAccess: تقوم هذه الأداة بإرسال عناوين URL ومحتوى HTML إلى خدمة الويب
       Puppeteer *المستضافة ذاتيًا* التي تم تكوينها.
     texts:
+      tag-processed: تمت معالجة {done} / {total}
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9312,6 +9553,7 @@ tools:
       الإنترنت باستخدام Cloudflare DNS/RDAP.org.
     externalAccess: باطل
     texts:
+      message-query-failed: فشل استعلام DNS
       message-please-enter-a-valid-domain-name: الرجاء إدخال اسم نطاق صالح
       text-dns-records-copied-to-the-clipboard: تم نسخ سجلات نظام أسماء النطاقات إلى الحافظة
       label-domain-name: اسم النطاق
@@ -9609,6 +9851,7 @@ tools:
     description: أداة بسيطة لإنشاء أوامر مسح Nmap.
     externalAccess: باطل
     texts:
+      message-no-target: "خطأ: الهدف مفقود"
       label-default-scan: المسح الافتراضي
       label-quick-scan: المسح السريع
       label-intense-scan: فحص مكثف
@@ -9655,6 +9898,7 @@ tools:
     description: أداة اختبار بسيطة لمكتبة picomatch، والتي تُستخدم لمطابقة أنماط glob.
     externalAccess: باطل
     texts:
+      tag-no-extglob: بدون Extglob (مثل {example})
       label-pattern: "نمط:"
       placeholder-enter-a-glob-pattern-like-js: أدخل نمطًا عامًا مثل *.js
       label-options: "خيارات:"
@@ -9678,6 +9922,7 @@ tools:
       الفترات الزمنية، واعثر على مناطق التدريب الخاصة بك.
     externalAccess: باطل
     texts:
+      label-presets: "الإعدادات المسبقة:"
       label-length: "طول:"
       placeholder-e-g-10km-or-100m: "مثال: 10 كيلومترات أو 100 متر"
       label-time: "وقت:"
@@ -9821,6 +10066,7 @@ tools:
     description: التحويل بين تنسيقات Markdown القياسية، و Obsidian، و Logseq، و
       Slack، و Jira، وغيرها من التنسيقات.
     texts:
+      message-nothing-to-preview: لا يوجد شيء للمعاينة
       label-source-format: تنسيق المصدر
       label-target-format: تنسيق الهدف
       placeholder-input-markdown: ألصق أو اكتب هنا تنسيق Markdown القياسي أو تنسيق
@@ -10140,6 +10386,8 @@ tools:
       preset-16-bits: 16 بت (من 0 إلى 65535)
   paste-image:
     texts:
+      label-format: "التنسيق:"
+      label-quality: "الجودة:"
       copy-image: انسخ الصورة
       copy-as-base64: انسخ بصيغة base64
       getoutputextension-image: .{0}
@@ -10302,11 +10550,16 @@ tools:
     uppercase: الأحرف الكبيرة (ABC...)
     lowercase: الأحرف الصغيرة (abc...)
     numbers: الأرقام (123...)
-    symbols: الرموز (!,
+    symbols: "الرموز (!, #, $...)"
     length: طول كلمة المرور
     count: عدد كلمات المرور المراد إنشاؤها
     excludeSimilar: استبعاد الأحرف المتشابهة (Il1O0o)
-    customCharacters: شخصيات إضافية
+    minLetters: "الحد الأدنى للأحرف"
+    minNumbers: "الحد الأدنى للأرقام"
+    minSymbols: "الحد الأدنى للرموز"
+    minimumsExceedLength: "مجموع الحدود الدنيا أكبر من طول كلمة المرور"
+    noPasswordGenerated: "تعذر إنشاء كلمة مرور بالإعدادات الحالية. فعّل نوعًا واحدًا من الأحرف على الأقل أو خفّض الحدود الدنيا."
+    customCharacters: "أحرف إضافية"
     customCharactersPlaceholder: أضف أحرفك الخاصة إلى أبجدية كلمة المرور
     passwordPlaceholder: كلمة مرورك...
     copy: ينسخ
@@ -10501,3 +10754,16 @@ analogSignalConverter:
     formula-value: قيمة
     formula-signal: إشارة
     column-percent: يتراوح
+ui:
+  invalid-mac-address: عنوان MAC غير صالح
+  invalid-partial-mac-address: عنوان MAC جزئي غير صالح
+  browser-timezone: المنطقة الزمنية للمتصفح
+  original-text: النص الأصلي
+  modified-text: النص المعدَّل
+  input-text: نص الإدخال
+  data-table: جدول البيانات
+  drop-files: اسحب وأفلِت الملفات هنا، أو انقر لتحديد الملفات
+  search: بحث...
+  no-results: لم يتم العثور على نتائج
+  browse-files: تصفح الملفات
+  paste-image: لصق صورة من الحافظة

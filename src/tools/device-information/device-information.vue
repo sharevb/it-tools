@@ -58,7 +58,7 @@ const sections = [
     ],
   },
   {
-    name: 'Time zone',
+    name: t('tools.device-information.texts.label-time-zone'),
     information: [
       {
         label: t('tools.device-information.texts.label-time-zone-name'),

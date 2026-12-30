@@ -192,7 +192,7 @@ tools:
     tokenPlaceholder: Token...
     texts:
       label-denied-characters-ie-visually-similar-oo01li-or-punctuations:
-        Zabronione znaki (tj. wizualnie podobne { oO01lI } lub znaki
+        Zabronione znaki (tj. wizualnie podobne oO01lI lub znaki
         interpunkcyjne)
       placeholder-put-characters-to-deny-from-token: Umieść znaki do odrzucenia z tokena
       label-number-of-token-to-generate: Liczba tokenów do wygenerowania
@@ -220,6 +220,38 @@ tools:
       edytować, i generuj wynikowe polecenia z wartościami wejściowymi.
     command: Rozkaz
     placeholder: Wklej tutaj polecenie
+  landscape-portrait:
+    title: Poziomo ↔ pionowo
+    description: Zmień orientację zdjęcia na przeciwną i wypełnij nową przestrzeń rozmyciem, kolorami lub rozciągniętymi krawędziami.
+    texts:
+      drag-drop: Przeciągnij i upuść zdjęcie tutaj lub kliknij, aby je wybrać
+      change-image: Zmień zdjęcie
+      size: Rozmiar
+      size-swap: Zamień boki
+      size-post: Post ({width} × {height})
+      size-wide: Relacja / szeroki ({width} × {height})
+      size-custom: Niestandardowy
+      width: Szerokość (px)
+      height: Wysokość (px)
+      already-square: To zdjęcie jest już kwadratowe – nie ma przeciwnej orientacji, na którą można je zmienić
+      fill: Wypełnienie
+      fill-blur: Rozmyte zdjęcie
+      fill-color: Jednolite kolory
+      fill-stretch: Rozciągnięte krawędzie
+      fill-crop: Brak (przytnij, aby wypełnić)
+      blur-radius: Promień rozmycia
+      top-color: Kolor u góry
+      bottom-color: Kolor u dołu
+      left-color: Kolor z lewej
+      right-color: Kolor z prawej
+      stretch-depth: Głębokość rozciągania
+      photo-position: Położenie zdjęcia
+      part-to-keep: Zachowywana część
+      format: Format
+      quality: Jakość
+      download: Pobierz
+      error-open: Nie udało się otworzyć tego pliku. Spróbuj użyć obrazu JPEG, PNG lub WebP.
+      error-export: Nie udało się utworzyć zdjęcia. Spróbuj użyć mniejszego rozmiaru.
   chronometer:
     title: Chronometr
     description: Monitoruj czas trwania czegoś. Zasadniczo jest to chronometr z
@@ -284,6 +316,7 @@ tools:
     title: Rejestrator kamery
     description: Zrób zdjęcie lub nagraj wideo za pomocą kamery internetowej lub aparatu.
     texts:
+      message-permission-blocked: Twoja przeglądarka zablokowała prośbę o uprawnienia lub jej nie obsługuje. Musisz ręcznie udzielić uprawnień w ustawieniach przeglądarki (zwykle ikona kłódki na pasku adresu).
       label-video: "Wideo:"
       placeholder-select-camera: Wybierz kamerę
       label-audio: "Audio:"
@@ -303,6 +336,9 @@ tools:
     description: Znajdź kod klawisza JavaScript, kod, lokalizację i modyfikatory
       dowolnego naciśniętego klawisza.
     texts:
+      placeholder-key-name: Nazwa klawisza...
+      label-keyboard-layout: "Układ klawiatury:"
+      placeholder-keyboard-layout: Wybierz układ klawiatury
       label-key: "Klucz:"
       label-keycode: "Kod klucza:"
       label-code: "Kod:"
@@ -339,6 +375,30 @@ tools:
     description: Sprawdź poprawność i wygeneruj plik crontab oraz pobierz czytelny
       dla człowieka opis harmonogramu cron.
     texts:
+      meaning-any-value: Dowolna wartość
+      meaning-range-of-values: Zakres wartości
+      meaning-list-of-values: Lista wartości
+      meaning-step-values: Wartości krokowe
+      meaning-once-every-year-at-midnight-of-1-january: Raz w roku o północy 1 stycznia
+      meaning-same-as: To samo co {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Raz w miesiącu o północy pierwszego dnia
+      meaning-once-a-week-at-midnight-on-sunday-morning: Raz w tygodniu o północy z soboty na niedzielę
+      meaning-once-a-day-at-midnight: Raz dziennie o północy
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Raz na godzinę o pełnej godzinie
+      meaning-run-at-startup: Uruchom przy starcie systemu
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Jedno albo drugie. W polu dnia miesiąca można wpisać 7, a jeśli nie ma znaczenia, jakim dniem tygodnia jest siódmy, w polu dnia tygodnia można wpisać ?
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Symbol wieloznaczny L w polu dnia miesiąca lub dnia tygodnia oznacza ostatni dzień miesiąca lub tygodnia.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Symbol wieloznaczny W w polu dnia miesiąca oznacza dzień roboczy. W polu dnia miesiąca 3W oznacza dzień roboczy najbliższy 3. dniowi miesiąca.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Symbol wieloznaczny # w polu dnia tygodnia oznacza n-te wystąpienie dnia tygodnia w miesiącu. 3#5 oznacza piątą środę miesiąca"
+      equivalent-every-minute: Co minutę
+      equivalent-minutes-1-through-10: Minuty od 1 do 10
+      equivalent-at-minutes-1-and-10: W minutach 1 i 10
+      equivalent-every-10-minutes: Co 10 minut
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 9 minut po pełnej godzinie, co godzinę, 7., 9. i 11. dnia miesiąca, tylko w maju, tylko w 2021 r.
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 9 minut po pełnej godzinie, co godzinę, ostatniego dnia miesiąca, tylko w maju, tylko w 2019 i 2020 r.
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: O 04:19, w dniu roboczym najbliższym 3. dniowi miesiąca, tylko we wrześniu, tylko w 2019 i 2020 r.
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 9 minut po pełnej godzinie, między 08:00 a 20:59, w piątą środę miesiąca, tylko w grudniu, tylko w 2019 i 2020 r.
+      text-next-execution-times: "5 następnych terminów wykonania:"
       message-this-cron-is-invalid: Ten cron jest nieprawidłowy
       placeholder-: "* * * * *"
       label-unix-standard: Standard Unix
@@ -397,6 +457,7 @@ tools:
     description: Łatwo porównaj czas wykonania zadań dzięki temu prostemu w obsłudze
       internetowemu kreatorowi testów porównawczych.
     texts:
+      tooltip-delete-value: Usuń tę wartość
       label-suite-name: Nazwa apartamentu
       placeholder-suite-name: Nazwa apartamentu...
       label-suite-values: Wartości pakietu
@@ -468,6 +529,7 @@ tools:
       określenie przybliżonego czasu zakończenia zadania, na przykład czasu
       zakończenia i czasu trwania pobierania pliku.
     texts:
+      text-example: "Konkretny przykład: jeśli myjesz 5 talerzy w 3 minuty, a masz do umycia 500 talerzy, umycie ich wszystkich zajmie Ci 5 godzin."
       label-milliseconds: milisekundy
       label-seconds: towary drugiej jakości
       label-minutes: protokół
@@ -483,6 +545,7 @@ tools:
     title: Konwerter cyfr rzymskich
     description: Zamień cyfry rzymskie na liczby i zamień liczby na cyfry rzymskie.
     texts:
+      message-out-of-range: Możemy konwertować tylko liczby od {min} do {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: Podane dane nie są prawidłową liczbą rzymską
       text-roman-number-copied-to-the-clipboard: Liczba rzymska skopiowana do schowka
       text-arabic-number-copied-to-the-clipboard: Liczba arabska skopiowana do schowka
@@ -789,6 +852,7 @@ tools:
     title: Typy MIME
     description: Konwertuj typy MIME na rozszerzenia plików i odwrotnie.
     texts:
+      tag-file-extension: "rozszerzenie pliku:"
       placeholder-select-your-mimetype-here-ex-application-pdf: Wybierz tutaj swój typ MIME... (np. application/pdf)
       tag-mime-type-to-extension: Typ MIME do rozszerzenia
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Dowiedz się, które rozszerzenia plików są powiązane z typem MIME
@@ -851,6 +915,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Sformatowany XML z Twojego XML
       tag-foo: foo
       tag-bar: bar
+      label-auto-repair: Naprawić automatycznie?
   temperature-converter:
     title: Konwerter temperatury
     description: 'Konwersja stopni temperatury: Kelvin, Celsjusza, Fahrenheita, Rankine''a, Delisle''a, Newtona, Réaumura i Rømera.'
@@ -904,10 +969,13 @@ tools:
       input-label-your-yaml: Twój YAML
       input-placeholder-paste-your-yaml-here: Wklej tutaj swój plik YAML...
       output-label-toml-from-your-yaml: TOML z Twojego YAML
+      message-provided-yaml-is-not-valid: Podany kod YAML jest nieprawidłowy.
   json-diff:
     title: Różnica JSON
     description: Porównaj dwa obiekty JSON i znajdź różnice między nimi.
     texts:
+      label-only-differences: Pokaż tylko różnice
+      message-same: Podane kody JSON są takie same
       message-invalid-json-format: Nieprawidłowy format JSON
       label-your-first-json: Twój pierwszy JSON
       placeholder-paste-your-first-json-here: Wklej tutaj swój pierwszy kod JSON...
@@ -955,6 +1023,7 @@ tools:
     description: Wygeneruj własne lokalne, nieroutowalne adresy IP dla swojej sieci
       zgodnie z RFC4193.
     texts:
+      text-method: "To narzędzie używa pierwszej metody zalecanej przez IETF: bieżący znacznik czasu i adres MAC są haszowane algorytmem SHA1, a z 40 najmłodszych bitów generowany jest losowy adres ULA."
       label-ipv6-ula: "ULA IPv6:"
       label-first-routable-block: "Pierwszy blok możliwy do routingu:"
       label-last-routable-block: "Ostatni blok możliwy do routingu:"
@@ -998,6 +1067,7 @@ tools:
     description: Uzyskaj informacje o swoim obecnym urządzeniu (rozmiar ekranu,
       współczynnik pikseli, agent użytkownika, ...)
     texts:
+      label-time-zone: Strefa czasowa
       label-screen-size: Rozmiar ekranu
       label-orientation: Orientacja
       label-orientation-angle: Kąt orientacji
@@ -1185,6 +1255,7 @@ tools:
     title: Tekst w alfabecie NATO
     description: Przekształć tekst na alfabet fonetyczny NATO w celu przekazania ustnego.
     texts:
+      tag-result: Twój tekst w alfabecie fonetycznym NATO ({lang})
       text-nato-alphabet-string-copied: Skopiowano ciąg znaków alfabetu NATO.
       label-use-digits-pronunciation: Użyj wymowy cyfr
       label-use-punctuations-pronunciation: Użyj znaków interpunkcyjnych i wymowy
@@ -1222,6 +1293,7 @@ tools:
     description: Mając adres początkowy i końcowy IPv4, narzędzie oblicza prawidłową
       podsieć IPv4 wraz z jej notacją CIDR.
     texts:
+      text-end-lower-than-start: Końcowy adres IPv4 jest niższy niż początkowy adres IPv4. To nieprawidłowe dane i nie można było obliczyć wyniku. W większości przypadków rozwiązaniem jest zamiana adresu początkowego z końcowym.
       label-start-address: Adres początkowy
       label-end-address: Adres końcowy
       label-addresses-in-range: Adresy w zakresie
@@ -1275,6 +1347,10 @@ tools:
     description: Zmień szerokość i wysokość obrazu, wyświetl podgląd i pobierz go w
       wybranym formacie.
     texts:
+      tag-original-dimensions: "Oryginalne wymiary obrazu: {width}x{height}px"
+      message-canvas-too-large: "Rozmiar płótna przekracza limity przeglądarki (maks. {side}px na bok, maks. powierzchnia: {area} mln pikseli)"
+      tag-preview-dimensions: "Podgląd: {width}x{height}px"
+      message-preview-too-large: Podgląd nie jest wyświetlany – zbyt duże wymiary ({width}x{height}px)
       label-custom: Zwyczaj
       label-original: Oryginalny
       label-21-9-ultrawide: 21:9 (ultraszeroki)
@@ -1383,6 +1459,7 @@ tools:
     title: Testy API
     description: Tester API HTTP
     texts:
+      tag-status-code: Kod stanu = {code}
       title-api-calling: Wywołanie API
       label-base-api-url: Podstawowy adres URL API
       placeholder-base-api-url: Podstawowy adres URL API
@@ -1620,6 +1697,7 @@ tools:
     title: Odliczanie
     description: Odliczanie i alarm po upływie czasu
     texts:
+      tag-alarm-at: "Alarm ustawiony na: {date}"
       title-countdown-time: Czas odliczania
       title-timer-finished: Timer zakończony
       title-history: Historia
@@ -1717,6 +1795,8 @@ tools:
     description: Konwertuj wartości walut za pomocą
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "miejsca po przecinku: {digits}] (także w: {countries})"
+      tag-digits: "miejsca po przecinku: {digits}]"
       title-currency-converter: Konwerter walut
       label-from: Z
       label-amount: "Kwota:"
@@ -2139,6 +2219,7 @@ tools:
     title: Hasher plików
     description: Oblicz skrót plików
     texts:
+      message-error-hashing: Wystąpił błąd podczas haszowania pliku „{file}”.
       label-binary-base-2: Binarny (podstawa 2)
       label-hexadecimal-base-16: Szesnastkowy (podstawa 16)
       label-base64-base-64: Base64 (podstawa 64)
@@ -2287,6 +2368,7 @@ tools:
     title: Środek dezynfekujący HAS
     description: Sanitizer plików HAR
     texts:
+      tag-all: "Wszystkie: {title}"
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Przeciągnij i upuść plik HAR tutaj lub kliknij, aby wybrać plik
       title-error: Błąd
       tag-sanitize-and-download: Zdezynfekuj i pobierz
@@ -2415,6 +2497,12 @@ tools:
     description: Odczyt danych EXIF, IPTC, XMP, GPS i innych metadanych, jakości
       JPEG i innych informacji z plików graficznych
     texts:
+      title-file-tags: Znaczniki pliku
+      title-png-file-tags: Znaczniki pliku PNG
+      title-png-text-tags: Znaczniki tekstowe PNG
+      title-thumbnail-tags: Znaczniki miniatury
+      title-tags: Znaczniki {format}
+      message-error-parsing: "Błąd podczas analizowania pliku obrazu: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Przeciągnij i upuść plik obrazu tutaj lub kliknij, aby wybrać plik
       title-jpeg-quality: Jakość JPEG
       label-jpeg-quality: Jakość JPEG (%)
@@ -2488,6 +2576,14 @@ tools:
     title: Lokalizacja geograficzna IP
     description: Pobierz informacje o adresie IPv4/6 lub lokalizacji domeny
     texts:
+      field-host-name: Nazwa hosta
+      field-country-code: Kod kraju
+      field-region-state-code: Kod regionu/stanu
+      field-city: Miasto
+      field-postal-code: Kod pocztowy
+      field-latitude-longitude: Szerokość/długość geograficzna
+      field-timezone: Strefa czasowa
+      field-organization-name: Nazwa organizacji
       placeholder-enter-an-ipv4-6: Wprowadź adres IPv4/6
       placeholder-optional-ipinfo-io-token: Opcjonalny token ipinfo.io
       title-errors-occured: Wystąpiły błędy
@@ -2513,6 +2609,7 @@ tools:
     title: Kalkulator zakresu IPv4/6 do CIDR(s)
     description: Obliczanie CIDR z zakresu adresów IP (IPv4/6)
     texts:
+      text-end-lower-than-start: Końcowy adres IPv4/6 jest niższy niż początkowy adres IPv4/6. To nieprawidłowe dane i nie można było obliczyć wyniku. W większości przypadków rozwiązaniem jest zamiana adresu początkowego z końcowym.
       message-invalid-ipv4-6-address: Nieprawidłowy adres ipv4/6
       label-start-address: Adres początkowy
       placeholder-start-ipv4-6-address: Adres początkowy IPv4/6...
@@ -3046,6 +3143,8 @@ tools:
     description: Konwersja między identyfikatorem obiektu MongoDB a wewnętrznym
       znacznikiem czasu
     texts:
+      title-objectid-to-date: ObjectId na datę ({timezone})
+      title-date-to-objectid: Data na ObjectId ({timezone})
       placeholder-put-your-objectid-here: Wpisz tutaj swój ObjectId...
       label-objectid-to-encode: ObjectId do zakodowania
       label-date-and-time: Data i godzina
@@ -3070,6 +3169,7 @@ tools:
     title: Mój adres IP
     description: Uzyskaj adres IP klienta (IPv4/6) za pomocą https://www.ipify.org/
     texts:
+      message-not-detected: Nie wykryto ({error})
       title-your-ipv4-6-address-details: Szczegóły Twojego adresu IPv4/6
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Twój adres IPv4
@@ -3118,6 +3218,7 @@ tools:
     title: Generator Option43
     description: Wygeneruj konfigurację DHCP Wi-Fi Option43
     texts:
+      text-raw-values: "Surowe wartości:"
       label-native: Rodzinny
       label-cisco-ios-device: Urządzenie Cisco IOS
       label-juniper-ex-device: Urządzenie Juniper EX
@@ -3320,6 +3421,7 @@ tools:
     title: Generator kodu PIN
     description: Generuj unikalne kody PIN (cyfry)
     texts:
+      label-number-of-digits: Liczba cyfr ({count})
       text-pin-code-copied-to-clipboard: Kod PIN skopiowany do schowka!
       label-allow-repeated-digits: Zezwalaj na powtarzające się cyfry
       label-number-of-pin-codes-to-generate: Liczba kodów PIN do wygenerowania
@@ -3452,6 +3554,7 @@ tools:
     title: Usuń EXIF
     description: Usuń Exif z plików JPEG
     texts:
+      message-error-processing: Wystąpił błąd podczas przetwarzania {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Przeciągnij i upuść plik obrazu tutaj lub kliknij, aby wybrać plik
   rmb-numbers:
     title: Konwerter wielkich liter RMB
@@ -3579,6 +3682,7 @@ tools:
     title: Konwerter SMART Raw
     description: Konwertuj wartości SMART Raw na czytelne dla człowieka
     texts:
+      tag-in-operations: na {count} operacji
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Wartość Smart Raw musi być wartością dziesiętną lub szesnastkową „0x”.
       label-smart-raw-value: Inteligentna wartość surowa
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Wprowadź swoją wartość Smart Raw (dziesiętną lub szesnastkową „0x”)
@@ -3625,6 +3729,24 @@ tools:
     title: Zgodność licencji oprogramowania
     description: Sprawdzanie zgodności licencji oprogramowania i informacje
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: To oprogramowanie i utwory zależne mogą być używane w celach komercyjnych.
+      rule-this-software-may-be-modified: To oprogramowanie może być modyfikowane.
+      rule-this-software-may-be-distributed: To oprogramowanie może być rozpowszechniane.
+      rule-this-software-may-be-used-and-modified-in: To oprogramowanie może być używane i modyfikowane prywatnie.
+      rule-this-license-provides-an-express-grant-of-from: Ta licencja zawiera wyraźne udzielenie praw patentowych przez współtwórców.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Do oprogramowania należy dołączyć kopię licencji i informację o prawach autorskich.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Do oprogramowania w postaci źródłowej należy dołączyć kopię licencji i informację o prawach autorskich, ale nie jest to wymagane w przypadku plików binarnych.
+      rule-changes-made-to-the-code-must-be-documented: Zmiany wprowadzone w kodzie muszą być udokumentowane.
+      rule-source-code-must-be-made-available-when-the-is: Przy rozpowszechnianiu oprogramowania należy udostępnić kod źródłowy.
+      rule-users-who-interact-with-the-software-via-are-a: Użytkownicy korzystający z oprogramowania przez sieć mają prawo otrzymać kopię kodu źródłowego.
+      rule-modifications-must-be-released-under-the-same: Przy rozpowszechnianiu oprogramowania modyfikacje muszą być wydawane na tej samej licencji. W niektórych przypadkach można użyć licencji podobnej lub pokrewnej.
+      rule-modifications-of-existing-files-must-be-under: Przy rozpowszechnianiu oprogramowania modyfikacje istniejących plików muszą być wydawane na tej samej licencji. W niektórych przypadkach można użyć licencji podobnej lub pokrewnej.
+      rule-modifications-must-be-released-under-the-same-2: Przy rozpowszechnianiu oprogramowania modyfikacje muszą być wydawane na tej samej licencji. W niektórych przypadkach można użyć licencji podobnej lub pokrewnej albo warunek ten może nie dotyczyć utworów, które używają oprogramowania jako biblioteki.
+      rule-this-license-explicitly-states-that-it-does-a: Ta licencja wyraźnie stwierdza, że NIE udziela praw do znaków towarowych, mimo że licencje bez takiego zapisu prawdopodobnie również nie udzielają żadnych dorozumianych praw do znaków towarowych.
+      rule-this-license-includes-a-limitation-of: Ta licencja zawiera ograniczenie odpowiedzialności.
+      rule-this-license-explicitly-states-that-it-does-in: Ta licencja wyraźnie stwierdza, że NIE udziela żadnych praw do patentów współtwórców.
+      rule-the-license-explicitly-states-that-it-does-not: Licencja wyraźnie stwierdza, że NIE udziela żadnej gwarancji.
+      tag-applicable-licences: "Pasujące licencje: {count}"
       title-software-licences-compatibility: Zgodność licencji oprogramowania
       label-first-license-spdx: "Pierwsza licencja (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Złóż swoją pierwszą licencję SPDX...
@@ -3994,6 +4116,7 @@ tools:
     input-placeholder: Wklej tutaj swoją zawartość XML...
     output: Przekonwertowany JSON
     error: Podany kod XML jest nieprawidłowy.
+    label-auto-repair: Naprawić automatycznie?
   email-normalizer:
     title: Normalizator poczty e-mail
     description: Normalizuj adresy e-mail do standardowego formatu, aby ułatwić
@@ -4119,6 +4242,7 @@ tools:
     title: Generator cytowań
     description: Generuj cytowania artykułów/książek w formacie MLA lub APA
     texts:
+      message-fill-fields: Wypełnij tytuł, wydawcę, rok i autorów
       label-apa: CO
       label-mla: MLA
       title-citation-generator: Generator cytowań
@@ -4155,6 +4279,8 @@ tools:
     title: Alarm Cron/dni powszednich
     description: Alarm oparty na wyrażeniu czasu i dni tygodnia
     texts:
+      tag-next-alarm-at: "Następny alarm: {date}"
+      tag-at-days: "Godzina: {at} ; Dni: {days}"
       title-alarm: Alarm
       label-alarm-at: "Alarm o:"
       label-monday: Poniedziałek
@@ -4202,6 +4328,25 @@ tools:
     title: Generator poleceń Curl
     description: Generuj wiersze poleceń CURL
     texts:
+      option-request-compressed-response: Żądaj skompresowanej odpowiedzi
+      option-enable-ssh-compression: Włącz kompresję SSH
+      option-fail-silently-on-http-errors: Kończ bez komunikatu przy błędach HTTP
+      option-fail-on-first-transfer-error-do-not-continue: Przerwij przy pierwszym błędzie transferu, nie kontynuuj
+      option-show-document-info-only: Pokaż tylko informacje o dokumencie
+      option-include-protocol-response-headers-in-output: Dołącz nagłówki odpowiedzi protokołu do danych wyjściowych
+      option-allow-insecure-server-connections-when-using: Zezwalaj na niezabezpieczone połączenia z serwerem przy użyciu SSL
+      option-resolve-names-to-ipv4-addresses: Rozwiązuj nazwy na adresy IPv4
+      option-resolve-names-to-ipv6-addresses: Rozwiązuj nazwy na adresy IPv6
+      option-list-only-mode: Tryb samej listy
+      option-follow-redirects: Podążaj za przekierowaniami
+      option-follow-redirects-and-send-auth-to-other-hosts: Podążaj za przekierowaniami i wysyłaj dane uwierzytelniające do innych hostów
+      option-disable-tcp-keepalive-on-connection: Wyłącz TCP keepalive dla połączenia
+      option-show-error-even-when-silent-mode-is-used: Pokazuj błędy nawet w trybie cichym
+      option-suppress-output: Pomiń dane wyjściowe
+      option-try-ssl-tls-connection: Spróbuj połączenia SSL/TLS
+      option-use-sslv2: Użyj SSLv2
+      option-use-sslv3: Użyj SSLv3
+      option-increase-output-verbosity: Zwiększ szczegółowość danych wyjściowych
       message-invalid-json-string: Nieprawidłowy ciąg JSON
       label-url: "Adres URL:"
       placeholder-enter-url: Wprowadź adres URL
@@ -4703,6 +4848,7 @@ tools:
     title: Generator kluczy PGP
     description: Generuj nowe losowe klucze prywatne i publiczne PGP (z hasłem lub bez).
     texts:
+      message-invalid-bits: Liczba bitów musi spełniać warunek 256 <= bity <= 16384 i być wielokrotnością 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
         'Liczba bitów powinna wynosić 256 <= bitów <= 16384 i być wielokrotnością 8'
       label-format: "Format:"
@@ -4750,7 +4896,7 @@ tools:
       label-domain-name-or-email-to-encode: Nazwa domeny lub adres e-mail do zakodowania
   quote-converter:
     title: Konwerter cytatów
-    description: Konwertuj ciąg znaków w cudzysłowie z/na \
+    description: 'Konwertuj ciągi znaków z jednego rodzaju cudzysłowów na inny'
     texts:
       title-single-quotes-to-double-quotes: Pojedyncze cudzysłowy na podwójne cudzysłowy
       input-label-single-quoted-string: Ciąg w pojedynczych cudzysłowach
@@ -4764,6 +4910,18 @@ tools:
     title: Generator Rsync
     description: Generator poleceń Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: Symuluje synchronizację bez wprowadzania zmian
+      option-preserves-permissions-timestamps-symbolic-and: Zachowuje uprawnienia, znaczniki czasu, dowiązania symboliczne i metadane
+      option-compresses-files-during-transfer-to-save: Kompresuje pliki podczas transferu, aby oszczędzać przepustowość
+      option-displays-detailed-progress-information: Wyświetla szczegółowe informacje o postępie
+      option-keeps-partially-transferred-files-in-case-of: Zachowuje częściowo przesłane pliki w razie przerwania
+      option-outputs-more-information-about-the-transfer: Wypisuje więcej informacji o przebiegu transferu
+      option-formats-output-in-a-more-readable-way: Formatuje dane wyjściowe w bardziej czytelny sposób
+      option-copies-directories-recursively: Kopiuje katalogi rekurencyjnie
+      option-follows-symbolic-links-and-copies-the-target: Podąża za dowiązaniami symbolicznymi i kopiuje pliki docelowe
+      option-deletes-source-files-after-transfer: Usuwa pliki źródłowe po transferze
+      option-removes-files-in-destination-that-no-longer-in: Usuwa w miejscu docelowym pliki, których nie ma już w źródle
+      option-copies-files-only-if-the-source-is-newer-than: Kopiuje pliki tylko wtedy, gdy źródło jest nowsze niż cel
       label-dry-run: Próba generalna
       label-archive-mode: Tryb archiwizacji
       label-compress: Kompres
@@ -4815,6 +4973,9 @@ tools:
     title: Generator zrzutów TCP
     description: Wygeneruj wiersz poleceń tcpdump
     texts:
+      option-basic-packet-information: Podstawowe informacje o pakietach.
+      option-more-packet-details: Więcej szczegółów pakietów.
+      option-full-packet-decoding: Pełne dekodowanie pakietów.
       label-normal: Normalna
       label-minimal-verbosity-v: Minimalna szczegółowość (-v)
       label-increased-verbosity-vv: Zwiększona szczegółowość (-vv)
@@ -4905,6 +5066,7 @@ tools:
     title: Alarm czasowy
     description: Alarm w określonym dniu i godzinie
     texts:
+      tag-alarm-at: "Alarm ustawiony na: {date}"
       title-alarm: Alarm
       label-alarm-at: "Alarm o:"
       title-timer-finished: Timer zakończony
@@ -4946,6 +5108,17 @@ tools:
     description: Polecenia edytora tekstu Vim
   date-time-converter:
     texts:
+      format-js-locale-date-string: Data JS w formacie lokalnym
+      format-unix-timestamp: Uniksowy znacznik czasu
+      format-timestamp: Znacznik czasu
+      format-utc-format: Format UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Data/godzina Excel
+      format-js-date: Data JS
+      format-ldap-ymd-timestamp: Znacznik czasu LDAP YMD
+      format-julian-date-yyyy-ddd: Data juliańska (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime / 18-cyfrowy znacznik czasu LDAP
+      format-net-ticks: Takty .Net
       message-this-date-is-invalid-for-this-format: Ta data jest nieprawidłowa dla tego formatu
       placeholder-put-your-date-string-here: Wpisz tutaj datę...
       placeholder-invalid-date: Nieprawidłowa data...
@@ -4967,6 +5140,8 @@ tools:
       wyodrębniając „tekst wewnętrzny” bezpośrednio z skopiowanego kodu HTML."
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Wygeneruj nowy losowy sekret
+      tag-next-in: Następny za {seconds} s
       message-secret-should-be-a-base32-string: Sekret powinien być ciągiem znaków base32
       message-please-set-a-secret: Proszę ustawić sekret
       label-secret: Sekret
@@ -5509,6 +5684,7 @@ tools:
     description: Oblicz swoje uprawnienia i polecenia chmod za pomocą tego
       internetowego kalkulatora chmod.
     texts:
+      link-cheatsheet: Zobacz ściągawkę dotyczącą polecenia chmod.
       message-invalid-octal-permission-string: Nieprawidłowy ciąg uprawnień ósemkowych
       message-invalid-symbolic-permission-string: Nieprawidłowy ciąg symbolicznych uprawnień
       placeholder-put-your-octal-permissions-here: Tutaj wpisz swoje uprawnienia ósemkowe...
@@ -5608,6 +5784,7 @@ tools:
       przeglądarce.
   qr-code-generator:
     texts:
+      button-download-as: Pobierz ({format})
       label-text: "Tekst:"
       placeholder-your-link-or-text: Twój link lub tekst...
       label-foreground-color: "Kolor pierwszego planu:"
@@ -5849,6 +6026,7 @@ tools:
       tag-unicode-sets: Zestawy Unicode (
       tag-v: W
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Zachowaj puste dopasowania
     groups: Grupy
   email-parser:
     title: Parser e-maili
@@ -5901,6 +6079,8 @@ tools:
     title: Parser JWT
     description: Analizuj i dekoduj swój JSON Web Token (jwt) i wyświetl jego zawartość.
     texts:
+      message-no-key: Nie podano sekretu ani klucza
+      message-no-token: Nie podano tokena JWT
       message-invalid-jwt: Nieprawidłowy token JWT
       label-jwt-to-decode: JWT do dekodowania
       placeholder-put-your-token-here: Wpisz swój token tutaj...
@@ -6004,6 +6184,7 @@ tools:
     title: Generator htpasswd/htaccess
     description: generator użytkownika/hasła htpassword/htaccess
     texts:
+      message-empty: nazwa użytkownika i hasło nie mogą być puste
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (1 kwietnia)
@@ -6074,6 +6255,7 @@ tools:
       regenerate-uids: Regeneruj UID-y
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Tutaj pojawi się wartość o podstawie {base}...
       label-input-number: Wprowadź numer
       placeholder-put-your-number-here-ex-42: Wpisz tutaj swój numer (np. 42)
       label-input-base: Baza wejściowa
@@ -6255,6 +6437,8 @@ tools:
       (bitów, kolejności bajtów, znaku, zmiennoprzecinkowej lub znaków) i
       struktur
     texts:
+      tag-types-syntax: "Składnia typów:"
+      tag-types-legend: gdzie "u" oznacza "unsigned" (bez znaku) ; "be" oznacza "Big Endian" ; {size} to liczba bitów ; {arraySize} to stały rozmiar tablic
       message-struct-definition-is-not-a-valid-json: Definicja struktury nie jest prawidłowym plikiem JSON
       label-decimal: Dziesiętny
       label-binary: Dwójkowy
@@ -6522,6 +6706,7 @@ tools:
     title: Kody stanu HTTP
     description: Lista wszystkich kodów stanu HTTP, ich nazwa i znaczenie.
     texts:
+      title-search-results: Wyniki wyszukiwania
       placeholder-search-http-status: Wyszukaj status http...
       title-view-mdn-documentation: Zobacz dokumentację MDN
     constants:
@@ -6730,6 +6915,7 @@ tools:
     title: Docker Compose do Quadlets
     description: Konwertuj zawartość pliku Docker Compose na Podman Quadlets
     texts:
+      title-quadlet-file: "Plik quadlet: {file}"
       label-no: NIE
       label-always: zawsze
       label-on-failure: w przypadku awarii
@@ -6877,6 +7063,47 @@ tools:
     description: Sprawdź, czy dany adres IP znajduje się na którymś ze znanych
       serwerów DNS Blacklist (blokada spamu)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Łączy Spamhaus SBL, XBL i PBL dla spamu i exploitów
+      list-spamcops-dynamic-spam-reporting-list: Dynamiczna lista zgłoszeń spamu SpamCop
+      list-barracudas-reputation-based-spam-blacklist: Czarna lista spamu Barracuda oparta na reputacji
+      list-sorbs-aggregate-list-for-spam-and-relays: Zbiorcza lista SORBS dla spamu i serwerów przekazujących
+      list-passive-spam-block-list-based-on-reports: Pasywna lista blokowania spamu oparta na zgłoszeniach
+      list-botnet-and-malware-source-blacklist: Czarna lista źródeł botnetów i złośliwego oprogramowania
+      list-user-based-spam-and-unsubscribe-abuse-list: Oparta na użytkownikach lista spamu i nadużyć związanych z wypisywaniem się
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Otwarte serwery proxy i boty spamowe (używana przez Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: bezpośrednie źródła spamu"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: sieci rozsyłające spam"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: całe bloki dostawców internetu"
+      list-spamlabs-real-time-spam-blacklist: Czarna lista spamu Spamlab działająca w czasie rzeczywistym
+      list-german-based-spam-dnsbl: Niemiecka lista DNSBL dotycząca spamu
+      list-manitus-spam-and-abuse-blacklist: Czarna lista spamu i nadużyć Manitu
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: Wielopoziomowa lista DNSBL z wpisami białej i czarnej listy
+      list-real-time-blacklist-for-spam-and-abuse: Czarna lista spamu i nadużyć działająca w czasie rzeczywistym
+      list-swiss-based-spam-dnsbl: Szwajcarska lista DNSBL dotycząca spamu
+      list-justspams-spam-and-phishing-list: Lista spamu i phishingu JustSpam
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist (ważona prywatna czarna lista) źródeł spamu
+      list-kempts-spam-dnsbl: Lista DNSBL Kempt dotycząca spamu
+      list-efnets-irc-abuse-and-spam-blacklist: Czarna lista nadużyć IRC i spamu EFNet
+      list-tor-exit-node-blacklist: Czarna lista węzłów wyjściowych TOR
+      list-japanese-short-url-spam-blacklist: Japońska czarna lista krótkich adresów URL ze spamu
+      list-megarbl-for-spam-and-malware-sources: MegaRBL dla źródeł spamu i złośliwego oprogramowania
+      list-rats-spam-and-dynamic-ip-blacklists: Czarne listy RATS dotyczące spamu i dynamicznych adresów IP
+      list-blocklist-des-abuse-based-blacklist: Czarna lista Blocklist.de oparta na zgłoszeniach nadużyć
+      list-cyberlogics-spam-dnsbl: Lista DNSBL Cyberlogic dotycząca spamu
+      list-sorbs-spam-specific-list: Lista SORBS dotycząca wyłącznie spamu
+      list-sorbs-smtp-open-relay-list: Lista otwartych serwerów przekazujących SMTP SORBS
+      list-sorbs-web-server-spam-list: Lista SORBS serwerów WWW rozsyłających spam
+      list-sorbs-zombie-host-list: Lista hostów zombie SORBS
+      list-sorbs-http-spam-list: Lista spamu HTTP SORBS
+      list-sorbs-miscellaneous-spam-sources: Różne źródła spamu SORBS
+      list-spfbls-spam-and-phishing-blacklist: Czarna lista spamu i phishingu SPFBL
+      list-finnish-spam-dnsbl: Fińska lista DNSBL dotycząca spamu
+      list-nordspams-spam-blacklist: Czarna lista spamu Nordspam
+      list-fabelsources-spam-dnsbl: Lista DNSBL Fabelsources dotycząca spamu
+      list-romanian-abuse-dnsbl: Rumuńska lista DNSBL dotycząca nadużyć
+      list-indonesian-anti-spam-blacklist: Indonezyjska czarna lista antyspamowa
+      tag-error: Błąd
+      message-invalid-domain: Nieprawidłowa domena lub nie znaleziono rekordu A
       title-dnsbl-multi-checker: Wielofunkcyjny kontroler DNSBL
       placeholder-enter-ip-or-domain: Wprowadź adres IP lub domenę
       label-show-listed-only: Pokaż tylko wymienione
@@ -7300,6 +7527,7 @@ tools:
     description: Spakuj katalog plików źródłowych kodu do pojedynczej formy
       parsowalnej przez sztuczną inteligencję (np. repomix)
     texts:
+      button-generate: Generuj {format}
       title-repomix-like-ai-pack-generator: Repomix jak generator pakietów AI
       label-directory-structure: "Struktura katalogów:"
       label-include-files-regexp: "Dołącz pliki (RegExp):"
@@ -7325,6 +7553,7 @@ tools:
     title: Kalkulator rezystorów
     description: Oblicz wartości rezystorów od/do kolorów pasm
     texts:
+      tag-valid-colors: "Prawidłowe kolory: {colors}"
       label-4-band: 4-pasmowy
       label-5-band: 5-pasmowy
       label-6-band: 6-pasmowy
@@ -7410,6 +7639,8 @@ tools:
     description: Przygotuj instrukcję SQL z podanego sparametryzowanego zapytania
       SQL i parametrów
     texts:
+      message-missing-named: Brak wartości parametru nazwanego "{name}"
+      message-missing-positional: Brak wartości parametru pozycyjnego o indeksie {index}
       title-sql-generator: Generator SQL
       label-parameterized-sql-statement: "Sparametryzowane polecenie SQL:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7435,6 +7666,8 @@ tools:
     title: Tłumacz tekstu
     description: Tłumaczenie tekstu z jednego języka na drugi (za pomocą opus-mt)
     texts:
+      message-loading-model: Wczytywanie modelu tłumaczenia...
+      message-translating: Tłumaczenie...
       label-afrikaans: afrykanin
       label-amharic: amharski
       label-arabic: arabski
@@ -7907,6 +8140,8 @@ tools:
     title: Konwerter jednostek CSS
     description: Konwertuj wartości z popularnych jednostek CSS (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (dla podstawowego rozmiaru czcionki {size}px)
+      tag-for-viewport: (dla obszaru widoku {width}x{height})
       label-pixels-px: Piksele (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rems (rem)
@@ -7935,6 +8170,9 @@ tools:
       rozszerzonym znaczeniu (takie jak TVR (tag 95), Terminal Capabilities (tag
       9F33) itd.)
     texts:
+      form-factor-plastic-card: Karta plastikowa
+      form-factor-mobile-device: Urządzenie mobilne
+      form-factor-tokenized-device: Urządzenie tokenizowane
       tag-: —
       tag-tag: Etykietka
       tag-length: Długość
@@ -7976,6 +8214,7 @@ tools:
     title: Rozdzielacz plików
     description: Podziel plik JSON, XML lub tekstowy według grupy węzłów lub grupy wierszy
     texts:
+      tag-chunk: Fragment {number}
       placeholder-strategy-value: Wartość strategii...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Przeciągnij i upuść plik TXT, JSON lub XML tutaj lub kliknij, aby wybrać
@@ -8128,7 +8367,7 @@ tools:
       tag-send: Wysłać
   shamirs-secret-sharing:
     title: Tajemnica Shamira
-    description: Zezwalaj na udostępnianie i ponowne tworzenie sekretu za pomocą Shamir\
+    description: 'Zezwalaj na udostępnianie i ponowne tworzenie sekretu za pomocą Shamir'
     texts:
       label-text: Tekst
       label-hexadecimal: Szesnastkowy
@@ -8484,6 +8723,8 @@ tools:
     externalAccess: To narzędzie pobiera obrazy Docker z rejestru (za pomocą podanej
       nazwy użytkownika, hasła lub tokena)
     texts:
+      title-download-started: Rozpoczęto pobieranie
+      text-downloading: Pobieranie {file}
       label-linux-amd64: Linux/AMD64
       label-linux-arm64: Linux/arm64
       label-linux-arm-v7: Linux/arm/v7
@@ -9032,6 +9273,9 @@ tools:
       tag-male: Mężczyzna
       tag-female: Kobieta
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Kalorie (żywieniowe, kcal)
+      unit-calories-cal: Kalorie (cal)
     title: Konwerter energii żywności
     description: Przeliczanie między żywnością (dżule, kalorie)
     externalAccess: nieważny
@@ -9261,6 +9505,7 @@ tools:
     externalAccess: To narzędzie wysyła adresy URL i zawartość HTML do *samodzielnie
       hostowanej* skonfigurowanej usługi internetowej Puppeteer.
     texts:
+      tag-processed: "Przetworzono: {done} / {total}"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9501,6 +9746,7 @@ tools:
       korzystając z Cloudflare DNS/RDAP.org.
     externalAccess: nieważny
     texts:
+      message-query-failed: Zapytanie DNS nie powiodło się
       message-please-enter-a-valid-domain-name: Proszę podać prawidłową nazwę domeny
       text-dns-records-copied-to-the-clipboard: Rekordy DNS skopiowane do schowka
       label-domain-name: Nazwa domeny
@@ -9797,6 +10043,7 @@ tools:
     description: Prosty kreator poleceń do generowania poleceń skanowania Nmap.
     externalAccess: nieważny
     texts:
+      message-no-target: "BŁĄD: Brak celu"
       label-default-scan: Domyślne skanowanie
       label-quick-scan: Szybkie skanowanie
       label-intense-scan: Intensywne skanowanie
@@ -9844,6 +10091,7 @@ tools:
       wzorców glob.
     externalAccess: nieważny
     texts:
+      tag-no-extglob: Bez Extglob (np. {example})
       label-pattern: "Wzór:"
       placeholder-enter-a-glob-pattern-like-js: Wprowadź wzorzec globalny, taki jak *.js
       label-options: "Opcje:"
@@ -9868,6 +10116,7 @@ tools:
       biegów, rozbij dystans na odcinki i znajdź swoje strefy treningowe.
     externalAccess: nieważny
     texts:
+      label-presets: "Ustawienia wstępne:"
       label-length: "Długość:"
       placeholder-e-g-10km-or-100m: np. 10 km lub 100 m
       label-time: "Czas:"
@@ -10016,6 +10265,7 @@ tools:
     description: Konwertuj między standardowymi formatami Markdown, Obsidian,
       Logseq, Slack, Jira i innymi.
     texts:
+      message-nothing-to-preview: Brak treści do podglądu
       label-source-format: Format źródłowy
       label-target-format: Format docelowy
       placeholder-input-markdown: Wklej lub wpisz tutaj swój standardowy kod Markdown,
@@ -10338,6 +10588,8 @@ tools:
       preset-16-bits: 16 bitów (od 0 do 65535)
   paste-image:
     texts:
+      label-format: "Format:"
+      label-quality: "Jakość:"
       copy-image: Kopiuj obraz
       copy-as-base64: Kopiuj jako base64
       getoutputextension-image: .{0}
@@ -10508,10 +10760,15 @@ tools:
     uppercase: Wielkie litery (ABC...)
     lowercase: Małe litery (abc...)
     numbers: Liczby (123...)
-    symbols: Symbole (!,
+    symbols: "Symbole (!, #, $...)"
     length: Długość hasła
     count: Liczba haseł do wygenerowania
     excludeSimilar: Wyklucz podobne znaki (Il1O0o)
+    minLetters: "Minimalna liczba liter"
+    minNumbers: "Minimalna liczba cyfr"
+    minSymbols: "Minimalna liczba symboli"
+    minimumsExceedLength: "Suma wartości minimalnych przekracza długość hasła"
+    noPasswordGenerated: "Nie udało się wygenerować hasła przy bieżących ustawieniach. Włącz co najmniej jeden typ znaków lub zmniejsz wartości minimalne."
     customCharacters: Dodatkowe znaki
     customCharactersPlaceholder: Dodaj własne znaki do alfabetu hasła
     passwordPlaceholder: Twoje hasło...
@@ -10519,6 +10776,30 @@ tools:
     refresh: Wygeneruj nowe hasła
     copied: Hasło skopiowane do schowka
     linkToPassphraseGenerator: Wolisz łatwe do zapamiętania hasła? Wypróbuj generator haseł
+  nano-address:
+    title: Konwerter adresów i jednostek Nano (XNO)
+    description: Sprawdź poprawność adresu konta Nano (XNO) i zdekoduj go do klucza publicznego, zakoduj klucz publiczny jako adres oraz przeliczaj między raw i XNO. Działa offline; nic nie jest nigdzie wysyłane.
+    texts:
+      title-decode: Dekodowanie i sprawdzanie adresu
+      label-address: Adres Nano
+      label-valid: Prawidłowy
+      yes: Tak
+      label-public-key: Klucz publiczny (hex)
+      label-checksum: Suma kontrolna (hex)
+      label-prefix: Prefiks
+      label-normalized-address: Adres (prefiks nano_)
+      title-encode: Klucz publiczny na adres
+      label-public-key-hex: Klucz publiczny (64 znaki szesnastkowe)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Konwerter raw / XNO
+      label-raw: Kwota w raw
+      label-xno: Kwota w XNO
+      hint-units: 1 XNO = 10^30 raw; raw to najmniejsza jednostka protokołu. Przeliczenia są dokładne.
+      error-invalid-format: To nie jest adres Nano (oczekiwano nano_ lub xrb_, a po nim 60 znaków alfabetu Nano)
+      error-invalid-checksum: Nieprawidłowa suma kontrolna – w adresie jest literówka
+      error-invalid-public-key: Klucz publiczny ma 32 bajty, zapisane jako 64 znaki szesnastkowe
+      error-invalid-raw: raw musi być nieujemną liczbą całkowitą
+      error-invalid-xno: Kwota XNO musi być liczbą nieujemną z maksymalnie 30 miejscami po przecinku
   matter-qr-code-decoder:
     title: Dekoder kodów QR Matter
     description: "Rozszyfruj ładunek wprowadzający Matter (MT:... tekst kodu QR) i
@@ -10694,3 +10975,16 @@ analogSignalConverter:
     formula-value: wartość
     formula-signal: sygnał
     column-percent: Zakres
+ui:
+  invalid-mac-address: Nieprawidłowy adres MAC
+  invalid-partial-mac-address: Nieprawidłowy częściowy adres MAC
+  browser-timezone: Strefa czasowa przeglądarki
+  original-text: tekst oryginalny
+  modified-text: tekst zmieniony
+  input-text: Tekst wejściowy
+  data-table: Tabela danych
+  drop-files: Przeciągnij i upuść pliki tutaj lub kliknij, aby wybrać pliki
+  search: Szukaj...
+  no-results: Nie znaleziono wyników
+  browse-files: Przeglądaj pliki
+  paste-image: Wklej obraz ze schowka

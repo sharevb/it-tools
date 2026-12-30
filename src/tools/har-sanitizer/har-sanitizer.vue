@@ -135,7 +135,7 @@ function processHar() {
               Object.keys(scrubItemsToClean[key]).forEach((name) => (scrubItemsToClean[key][name] = allChecked))
           "
         >
-          All {{ title }}
+          {{ $t('tools.har-sanitizer.texts.tag-all', { title }) }}
         </n-checkbox>
         <n-space size="large">
           <n-checkbox

@@ -262,10 +262,10 @@ const encodedStructOutput = computed(() => {
                 'tools.hex-converter.texts.tag-define-you-struct-definition-in-json-format-keys-struct-member-names-value-type',
               )
             }}<br />
-            Types syntax: u?int{size}(be)? | float(be)? | double(be)? | char | wchar(be)? | &lt;type&gt;[{array size}]
+            {{ $t('tools.hex-converter.texts.tag-types-syntax') }} u?int{size}(be)? | float(be)? | double(be)? | char |
+            wchar(be)? | &lt;type&gt;[{array size}]
             <br />
-            where "u" means "unsigned" ; "be" means "Big Endian" ; {size} is number of bits ; {array size} fixed size
-            for arrays
+            {{ $t('tools.hex-converter.texts.tag-types-legend', { size: '{size}', arraySize: '{array size}' }) }}
             <br />{{ t('tools.hex-converter.texts.tag-can-prefix-integer-with-0x-or-0b-to-display-as-hex-and-binary') }}
           </n-p>
         </details>

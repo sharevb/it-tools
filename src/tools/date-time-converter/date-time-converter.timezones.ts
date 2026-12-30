@@ -1,3 +1,4 @@
+import { translate as t } from '@/plugins/i18n.plugin';
 import { getAllTimezones, getTimezone } from 'countries-and-timezones';
 
 interface TimezoneInfo {
@@ -77,7 +78,7 @@ export function getTimeZoneOptionLabel({
   name: string;
   utcOffsetStr: string;
 }) {
-  const browserPrefix = name === browserTimezone ? 'Browser TZ - ' : '';
+  const browserPrefix = name === browserTimezone ? `${t('ui.browser-timezone')} - ` : '';
   const offsetLabel = utcOffsetStr === dstOffsetStr ? utcOffsetStr : `${utcOffsetStr}/${dstOffsetStr}`;
 
   return `${browserPrefix}${name} (${offsetLabel})`;

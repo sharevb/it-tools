@@ -16,7 +16,8 @@ const demoRoutes =
 const $loading = useLoading();
 const toolsRoutes = tools.map(({ path, name, component, ...config }) => ({
   path,
-  name,
+  // Not the name of the tool: it is translated, and two routes cannot have the same one
+  name: path,
   component,
   meta: { isTool: true, layout: layouts.toolLayout, name, ...config },
 }));

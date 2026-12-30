@@ -1,13 +1,25 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
-import cronstrue from 'cronstrue';
+import cronstrue from 'cronstrue/i18n';
 import * as ctz from 'countries-and-timezones';
 import getTimezoneOffset from 'get-timezone-offset';
 import { type CronType, getLastExecutionTimes, isCronValid } from './crontab-generator.service';
 import { useStyleStore } from '@/stores/style.store';
 import { useQueryParam, useQueryParamOrStorage } from '@/composable/queryParams';
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
+
+// The names of the languages which differ in cronstrue; it has no Greek, Irish and Hindi
+const cronstrueLocales: Record<string, string> = {
+  no: 'nb',
+  pt: 'pt_BR',
+  zh: 'zh_CN',
+  'zh-TW': 'zh_TW',
+  el: 'en',
+  ga: 'en',
+  hi: 'en',
+};
+const cronstrueLocale = computed(() => cronstrueLocales[locale.value] ?? locale.value);
 
 const styleStore = useStyleStore();
 
@@ -19,6 +31,7 @@ const cronstrueConfig = reactive({
   throwExceptionOnParseError: true,
   monthStartIndexZero: false,
   tzOffset: new Date().getTimezoneOffset() / 60,
+  locale: cronstrueLocale,
 });
 
 // getTimezoneOffset(tz.name, now) / 60
@@ -28,7 +41,7 @@ const allTimezones = Object.values(ctz.getAllTimezones()).map((tz) => {
     tz.utcOffset === tz.dstOffset ? tz.utcOffsetStr : `${tz.utcOffsetStr}/${tz.dstOffsetStr}`;
   return {
     value: tz.name,
-    label: `${tz.name === browserTimezone ? 'Browser TZ - ' : ''}${tz.name} (${timezoneUTCDSTOffset})`,
+    label: `${tz.name === browserTimezone ? `${t('ui.browser-timezone')} - ` : ''}${tz.name} (${timezoneUTCDSTOffset})`,
   };
 });
 const currentTimezone = useQueryParamOrStorage({
@@ -43,27 +56,27 @@ watchEffect(() => {
 const commonHelpers = [
   {
     symbol: '*',
-    meaning: 'Any value',
+    meaning: t('tools.crontab-generator.texts.meaning-any-value'),
     example: '* * * * *',
-    equivalent: 'Every minute',
+    equivalent: t('tools.crontab-generator.texts.equivalent-every-minute'),
   },
   {
     symbol: '-',
-    meaning: 'Range of values',
+    meaning: t('tools.crontab-generator.texts.meaning-range-of-values'),
     example: '1-10 * * * *',
-    equivalent: 'Minutes 1 through 10',
+    equivalent: t('tools.crontab-generator.texts.equivalent-minutes-1-through-10'),
   },
   {
     symbol: ',',
-    meaning: 'List of values',
+    meaning: t('tools.crontab-generator.texts.meaning-list-of-values'),
     example: '1,10 * * * *',
-    equivalent: 'At minutes 1 and 10',
+    equivalent: t('tools.crontab-generator.texts.equivalent-at-minutes-1-and-10'),
   },
   {
     symbol: '/',
-    meaning: 'Step values',
+    meaning: t('tools.crontab-generator.texts.meaning-step-values'),
     example: '*/10 * * * *',
-    equivalent: 'Every 10 minutes',
+    equivalent: t('tools.crontab-generator.texts.equivalent-every-10-minutes'),
   },
 ];
 
@@ -71,50 +84,50 @@ const standardHelpers = [
   ...commonHelpers,
   {
     symbol: '@yearly',
-    meaning: 'Once every year at midnight of 1 January',
+    meaning: t('tools.crontab-generator.texts.meaning-once-every-year-at-midnight-of-1-january'),
     example: '@yearly',
     equivalent: '0 0 1 1 *',
   },
   {
     symbol: '@annually',
-    meaning: 'Same as @yearly',
+    meaning: t('tools.crontab-generator.texts.meaning-same-as', { name: '@yearly' }),
     example: '@annually',
     equivalent: '0 0 1 1 *',
   },
   {
     symbol: '@monthly',
-    meaning: 'Once a month at midnight on the first day',
+    meaning: t('tools.crontab-generator.texts.meaning-once-a-month-at-midnight-on-the-first-day'),
     example: '@monthly',
     equivalent: '0 0 1 * *',
   },
   {
     symbol: '@weekly',
-    meaning: 'Once a week at midnight on Sunday morning',
+    meaning: t('tools.crontab-generator.texts.meaning-once-a-week-at-midnight-on-sunday-morning'),
     example: '@weekly',
     equivalent: '0 0 * * 0',
   },
   {
     symbol: '@daily',
-    meaning: 'Once a day at midnight',
+    meaning: t('tools.crontab-generator.texts.meaning-once-a-day-at-midnight'),
     example: '@daily',
     equivalent: '0 0 * * *',
   },
   {
     symbol: '@midnight',
-    meaning: 'Same as @daily',
+    meaning: t('tools.crontab-generator.texts.meaning-same-as', { name: '@daily' }),
     example: '@midnight',
     equivalent: '0 0 * * *',
   },
   {
     symbol: '@hourly',
-    meaning: 'Once an hour at the beginning of the hour',
+    meaning: t('tools.crontab-generator.texts.meaning-once-an-hour-at-the-beginning-of-the-hour'),
     example: '@hourly',
     equivalent: '0 * * * *',
   },
   {
     symbol: '@reboot',
-    meaning: 'Run at startup',
-    example: '',
+    meaning: t('tools.crontab-generator.texts.meaning-run-at-startup'),
+    example: '@reboot',
     equivalent: '',
   },
 ];
@@ -123,32 +136,27 @@ const awsHelpers = [
   ...commonHelpers,
   {
     symbol: '?',
-    meaning:
-      "One or another. In the Day-of-month field you could enter 7, and if you didn't care what day of the week the seventh was, you could enter ? in the Day-of-week field",
+    meaning: t('tools.crontab-generator.texts.meaning-one-or-another-in-the-day-of-month-field-you-7'),
     example: '9 * 7,9,11 5 ? 2021',
-    equivalent: 'At 9 minutes past the hour, every hour, on day 7, 9, and 11 of the month, only in May, only in 2021',
+    equivalent: t('tools.crontab-generator.texts.equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7'),
   },
   {
     symbol: 'L',
-    meaning: 'The L wildcard in the Day-of-month or Day-of-week fields specifies the last day of the month or week.',
+    meaning: t('tools.crontab-generator.texts.meaning-the-l-wildcard-in-the-day-of-month-or-day-of'),
     example: '9 * L 5 ? 2019,2020',
-    equivalent:
-      'At 9 minutes past the hour, every hour, on the last day of the month, only in May, only in 2019 and 2020',
+    equivalent: t('tools.crontab-generator.texts.equivalent-at-9-minutes-past-the-hour-every-hour-on-the'),
   },
   {
     symbol: 'W',
-    meaning:
-      'The W wildcard in the Day-of-month field specifies a weekday. In the Day-of-month field, 3W specifies the day closest to the third weekday of the month.',
+    meaning: t('tools.crontab-generator.texts.meaning-the-w-wildcard-in-the-day-of-month-field-a-in'),
     example: '19 4 3W 9 ? 2019,2020',
-    equivalent: 'At 04:19 AM, on the weekday nearest day 3 of the month, only in September, only in 2019 and 2020',
+    equivalent: t('tools.crontab-generator.texts.equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in'),
   },
   {
     symbol: '#',
-    meaning:
-      'The # wildcard in the Day-of-week field specifies the nieth weekday of the month. 3#5 specifies the fifth Wednesday of the month',
+    meaning: t('tools.crontab-generator.texts.meaning-the-wildcard-in-the-day-of-week-field-the-of-3'),
     example: '9 8-20 ? 12 3#5 2019,2020',
-    equivalent:
-      'At 9 minutes past the hour, between 08:00 AM and 08:59 PM, on the fifth Wednesday of the month, only in December, only in 2019 and 2020',
+    equivalent: t('tools.crontab-generator.texts.equivalent-at-9-minutes-past-the-hour-between-08-00-am-08'),
   },
 ];
 
@@ -197,7 +205,7 @@ const executionTimesString = computed(() => {
     try {
       const lastExecutionTimes = getLastExecutionTimes(cron.value, currentTimezone.value);
       const executionTimesString = lastExecutionTimes.join('\n');
-      return `Next 5 execution times:\n${executionTimesString}`;
+      return `${t('tools.crontab-generator.texts.text-next-execution-times')}\n${executionTimesString}`;
     } catch (e: any) {
       return e.toString();
     }

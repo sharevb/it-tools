@@ -224,6 +224,38 @@ tools:
         hour: час
         minute: минута
         second: второй
+  landscape-portrait:
+    title: Альбомная ↔ книжная ориентация
+    description: Измените ориентацию фото на противоположную и заполните новое пространство размытием, цветами или растянутыми краями.
+    texts:
+      drag-drop: Перетащите фото сюда или щелкните, чтобы выбрать его
+      change-image: Сменить фото
+      size: Размер
+      size-swap: Поменять стороны местами
+      size-post: Пост ({width} × {height})
+      size-wide: История / широкий ({width} × {height})
+      size-custom: Свой размер
+      width: Ширина (px)
+      height: Высота (px)
+      already-square: Это фото уже квадратное – противоположной ориентации для него нет
+      fill: Чем заполнить
+      fill-blur: Размытое фото
+      fill-color: Сплошные цвета
+      fill-stretch: Растянутые края
+      fill-crop: Ничем (обрезать под размер)
+      blur-radius: Радиус размытия
+      top-color: Цвет сверху
+      bottom-color: Цвет снизу
+      left-color: Цвет слева
+      right-color: Цвет справа
+      stretch-depth: Глубина растяжения
+      photo-position: Положение фото
+      part-to-keep: Сохраняемая часть
+      format: Формат
+      quality: Качество
+      download: Скачать
+      error-open: Не удалось открыть этот файл. Попробуйте изображение JPEG, PNG или WebP.
+      error-export: Не удалось создать фото. Попробуйте размер поменьше.
   chronometer:
     title: Хронометр
     description: Следите за продолжительностью времени. В основном это хронометр с
@@ -248,7 +280,7 @@ tools:
       refresh: Обновить
     texts:
       label-denied-characters-ie-visually-similar-oo01li-or-punctuations:
-        Запрещенные символы (т. е. визуально похожие { oO01lI } или знаки
+        Запрещенные символы (т. е. визуально похожие oO01lI или знаки
         препинания)
       placeholder-put-characters-to-deny-from-token: Поместите символы, которые следует запретить, в токен
       label-number-of-token-to-generate: Количество токенов для генерации
@@ -307,6 +339,7 @@ tools:
     title: Запись с камеры
     description: Сделайте фото или запишите видео с веб-камеры или камеры.
     texts:
+      message-permission-blocked: Ваш браузер заблокировал запрос разрешения или не поддерживает его. Вам нужно предоставить разрешение вручную в настройках браузера (обычно это значок замка в адресной строке).
       label-video: "Видео:"
       placeholder-select-camera: Выберите камеру
       label-audio: "Аудио:"
@@ -327,6 +360,9 @@ tools:
     title: Информация о коде кнопки
     description: Узнайте код кнопки, местоположение и модификаторы любой нажатой кнопки.
     texts:
+      placeholder-key-name: Название клавиши...
+      label-keyboard-layout: "Раскладка клавиатуры:"
+      placeholder-keyboard-layout: Выберите раскладку клавиатуры
       label-key: "Ключ :"
       label-keycode: "Код ключа:"
       label-code: "Код :"
@@ -403,6 +439,30 @@ tools:
     description: Проверяйте и генерируйте crontab и получайте описание расписания
       cron в удобном для чтения формате.
     texts:
+      meaning-any-value: Любое значение
+      meaning-range-of-values: Диапазон значений
+      meaning-list-of-values: Список значений
+      meaning-step-values: Значения с шагом
+      meaning-once-every-year-at-midnight-of-1-january: Раз в год в полночь 1 января
+      meaning-same-as: То же, что {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Раз в месяц в полночь первого числа
+      meaning-once-a-week-at-midnight-on-sunday-morning: Раз в неделю в полночь с субботы на воскресенье
+      meaning-once-a-day-at-midnight: Раз в день в полночь
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Раз в час в начале часа
+      meaning-run-at-startup: Запуск при загрузке системы
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Одно или другое. В поле дня месяца можно ввести 7, а если не важно, каким днем недели будет седьмое число, в поле дня недели можно ввести ?
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Подстановочный знак L в поле дня месяца или дня недели обозначает последний день месяца или недели.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Подстановочный знак W в поле дня месяца обозначает рабочий день. В поле дня месяца 3W обозначает рабочий день, ближайший к 3-му числу месяца.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Подстановочный знак # в поле дня недели обозначает n-й по счету день недели в месяце. 3#5 обозначает пятую среду месяца"
+      equivalent-every-minute: Каждую минуту
+      equivalent-minutes-1-through-10: Минуты с 1 по 10
+      equivalent-at-minutes-1-and-10: В 1-ю и 10-ю минуты
+      equivalent-every-10-minutes: Каждые 10 минут
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: В 9 минут каждого часа, 7, 9 и 11 числа месяца, только в мае, только в 2021 году
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: В 9 минут каждого часа, в последний день месяца, только в мае, только в 2019 и 2020 годах
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: В 04:19, в рабочий день, ближайший к 3 числу месяца, только в сентябре, только в 2019 и 2020 годах
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: В 9 минут каждого часа, с 08:00 до 20:59, в пятую среду месяца, только в декабре, только в 2019 и 2020 годах
+      text-next-execution-times: "Следующие 5 запусков:"
       message-this-cron-is-invalid: Этот cron недействителен
       placeholder-: "* * * * *"
       label-unix-standard: стандарт Unix
@@ -420,6 +480,7 @@ tools:
     title: Коды состояния HTTP
     description: Список всех кодов состояния HTTP, их названия и значения.
     texts:
+      title-search-results: Результаты поиска
       placeholder-search-http-status: Поиск http-статуса...
       title-view-mdn-documentation: Просмотреть документацию MDN
     constants:
@@ -673,6 +734,7 @@ tools:
     description: Легко сравнивайте время выполнения задач с помощью этого очень
       простого онлайн-конструктора бенчмарков.
     texts:
+      tooltip-delete-value: Удалить это значение
       label-suite-name: Название люкса
       placeholder-suite-name: Название люкса...
       label-suite-values: Значения набора
@@ -744,6 +806,7 @@ tools:
       приблизительного времени завершения задачи, например, времени завершения и
       продолжительности загрузки файла.
     texts:
+      text-example: "Конкретный пример: если вы моете 5 тарелок за 3 минуты и вам нужно вымыть 500 тарелок, то на все уйдет 5 часов."
       label-milliseconds: миллисекунды
       label-seconds: секунды
       label-minutes: минут
@@ -759,6 +822,7 @@ tools:
     title: Конвертер римских цифр
     description: Конвертируйте римские цифры в числа и числа в римские цифры.
     texts:
+      message-out-of-range: Можно преобразовать только числа от {min} до {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: Введенные вами данные не являются допустимым римским числом.
       text-roman-number-copied-to-the-clipboard: Римское число скопировано в буфер обмена.
       text-arabic-number-copied-to-the-clipboard: Арабская цифра скопирована в буфер обмена.
@@ -1098,6 +1162,7 @@ tools:
     title: MIME типы
     description: Конвертируйте MIME типы в расширения файлов и наоборот.
     texts:
+      tag-file-extension: "расширение файла:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Выберите здесь свой MIME-тип... (например: application/pdf)"
       tag-mime-type-to-extension: Тип MIME для расширения
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Узнайте, какие расширения файлов связаны с MIME-типом
@@ -1159,6 +1224,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Форматированный XML из вашего XML
       tag-foo: фу
       tag-bar: бар
+      label-auto-repair: Исправить автоматически?
   temperature-converter:
     title: Конвертер температуры
     description: Конвертация температуры в градусах для Кельвина, Цельсия,
@@ -1168,6 +1234,7 @@ tools:
     description: Вычисляйте свои разрешения и команды chmod с помощью этого
       онлайн-калькулятора chmod.
     texts:
+      link-cheatsheet: См. шпаргалку по команде chmod.
       message-invalid-octal-permission-string: Недопустимая восьмеричная строка разрешения
       message-invalid-symbolic-permission-string: Недопустимая символическая строка разрешения
       placeholder-put-your-octal-permissions-here: Введите здесь ваши восьмеричные разрешения...
@@ -1238,6 +1305,7 @@ tools:
       input-label-your-yaml: Ваш YAML
       input-placeholder-paste-your-yaml-here: Вставьте сюда свой YAML...
       output-label-toml-from-your-yaml: TOML из вашего YAML
+      message-provided-yaml-is-not-valid: Предоставленный YAML недействителен.
   mac-address-generator:
     title: Генератор MAC-адресов
     description: Введите количество и префикс. MAC-адреса будут сгенерированы в
@@ -1259,6 +1327,8 @@ tools:
     title: Сравнение JSON
     description: Сравнивайте два JSON объекта и получайте различия между ними.
     texts:
+      label-only-differences: Показывать только различия
+      message-same: Предоставленные JSON одинаковы
       message-invalid-json-format: Неверный формат JSON
       label-your-first-json: Ваш первый JSON
       placeholder-paste-your-first-json-here: Вставьте сюда свой первый JSON...
@@ -1269,6 +1339,8 @@ tools:
     description: Парсинг и декодирование вашего JSON Web Token (jwt) и отображение
       его содержимого.
     texts:
+      message-no-key: Не указан секрет или ключ
+      message-no-token: Не указан токен JWT
       message-invalid-jwt: Недействительный JWT
       label-jwt-to-decode: JWT для декодирования
       placeholder-put-your-token-here: Оставьте свой токен здесь...
@@ -1451,6 +1523,7 @@ tools:
     description: Генерируйте свои собственные локальные, не маршрутизируемые
       IP-адреса для вашей сети в соответствии с RFC4193.
     texts:
+      text-method: "Этот инструмент использует первый метод, предложенный IETF: текущая метка времени и MAC-адрес хешируются с помощью SHA1, а младшие 40 бит используются для генерации случайного ULA."
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "Первый маршрутизируемый блок:"
       label-last-routable-block: "Последний маршрутизируемый блок:"
@@ -1486,6 +1559,7 @@ tools:
     description: Получайте информацию о вашем текущем устройстве (размер экрана,
       пиксельное соотношение, user agent и т.д.).
     texts:
+      label-time-zone: Часовой пояс
       label-screen-size: Размер экрана
       label-orientation: Ориентация
       label-orientation-angle: Угол ориентации
@@ -1622,6 +1696,7 @@ tools:
     title: Текст в алфавит НАТО
     description: Преобразуйте текст в фонетический алфавит НАТО для устной передачи.
     texts:
+      tag-result: Ваш текст в фонетическом алфавите НАТО ({lang})
       text-nato-alphabet-string-copied: Строка алфавита НАТО скопирована.
       label-use-digits-pronunciation: Используйте произношение цифр
       label-use-punctuations-pronunciation: Используйте знаки препинания и произношение
@@ -1672,6 +1747,7 @@ tools:
     description: Введите начальный и конечный IPv4 адрес, этот инструмент вычислит
       действительную подсеть IPv4 вместе с ее нотацией CIDR.
     texts:
+      text-end-lower-than-start: Конечный IPv4-адрес меньше начального IPv4-адреса. Это недопустимо, поэтому результат вычислить не удалось. В большинстве случаев достаточно поменять местами начальный и конечный адреса.
       label-start-address: Начальный адрес
       label-end-address: Конечный адрес
       label-addresses-in-range: Адреса в диапазоне
@@ -1861,6 +1937,10 @@ tools:
     description: Изменяйте ширину и высоту изображения, предварительно
       просматривайте и загружайте его в нужном формате.
     texts:
+      tag-original-dimensions: "Исходные размеры изображения: {width}x{height}px"
+      message-canvas-too-large: "Размер холста превышает ограничения браузера (макс. {side}px по каждой стороне, макс. площадь: {area} млн пикселей)"
+      tag-preview-dimensions: "Предпросмотр: {width}x{height}px"
+      message-preview-too-large: Предпросмотр не показан – слишком большие размеры ({width}x{height}px)
       label-custom: Обычай
       label-original: Оригинал
       label-21-9-ultrawide: 21:9 (сверхширокий)
@@ -1988,6 +2068,7 @@ tools:
     title: Тестер API
     description: HTTP API тестер
     texts:
+      tag-status-code: Код состояния = {code}
       title-api-calling: API-вызов
       label-base-api-url: Базовый URL-адрес API
       placeholder-base-api-url: Базовый URL-адрес API
@@ -2323,6 +2404,7 @@ tools:
     title: Таймер обратного отсчета
     description: Таймер обратного отсчета с сигналом по истечении времени
     texts:
+      tag-alarm-at: "Будильник на: {date}"
       title-countdown-time: Обратный отсчет времени
       title-timer-finished: Таймер закончился
       title-history: История
@@ -2415,6 +2497,8 @@ tools:
     description: Конвертируйте значения валют с использованием
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "знаков после запятой: {digits}] (также в: {countries})"
+      tag-digits: "знаков после запятой: {digits}]"
       title-currency-converter: Конвертер валют
       label-from: От
       label-amount: "Количество:"
@@ -2882,6 +2966,7 @@ tools:
     title: Хеширование файлов
     description: Вычисляйте хеш файлов
     texts:
+      message-error-hashing: Произошла ошибка при хешировании файла «{file}».
       label-binary-base-2: Двоичный (основание 2)
       label-hexadecimal-base-16: Шестнадцатеричная система счисления (основание 16)
       label-base64-base-64: Base64 (база 64)
@@ -3029,6 +3114,7 @@ tools:
     title: Санитайзер HAR
     description: Очистка файлов HAR
     texts:
+      tag-all: "Все: {title}"
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Перетащите сюда файл HAR или щелкните, чтобы выбрать файл.
       title-error: Ошибка
       tag-sanitize-and-download: Очистить и скачать
@@ -3067,6 +3153,8 @@ tools:
     description: Кодируйте и декодируйте Hex буферы в числа (биты, порядок байтов,
       знак или плавающая точка) и структуры
     texts:
+      tag-types-syntax: "Синтаксис типов:"
+      tag-types-legend: где "u" означает "unsigned" (без знака) ; "be" означает "Big Endian" ; {size} – число бит ; {arraySize} – фиксированный размер массивов
       message-struct-definition-is-not-a-valid-json: Определение структуры не является допустимым JSON
       label-decimal: Десятичная дробь
       label-binary: Двоичный
@@ -3180,6 +3268,7 @@ tools:
     title: Генератор Htpasswd/Htaccess
     description: Генератор пользователей/паролей для htpasswd/htaccess
     texts:
+      message-empty: имя пользователя и пароль не должны быть пустыми
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (апр1)
@@ -3295,6 +3384,12 @@ tools:
     description: Читайте EXIF, IPTC, XMP, GPS и другие метаданные, качество JPEG и
       другую информацию из файлов изображений
     texts:
+      title-file-tags: Теги файла
+      title-png-file-tags: Теги файла PNG
+      title-png-text-tags: Текстовые теги PNG
+      title-thumbnail-tags: Теги миниатюры
+      title-tags: Теги {format}
+      message-error-parsing: "Ошибка при разборе файла изображения: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Перетащите сюда файл изображения или щелкните, чтобы выбрать файл.
       title-jpeg-quality: Качество JPEG
       label-jpeg-quality: Качество JPEG (%)
@@ -3368,6 +3463,14 @@ tools:
     title: Геолокация IP
     description: Получайте информацию о местоположении IPv4/6 адреса или домена
     texts:
+      field-host-name: Имя хоста
+      field-country-code: Код страны
+      field-region-state-code: Код региона/штата
+      field-city: Город
+      field-postal-code: Почтовый индекс
+      field-latitude-longitude: Широта/долгота
+      field-timezone: Часовой пояс
+      field-organization-name: Название организации
       placeholder-enter-an-ipv4-6: Введите IPv4/6
       placeholder-optional-ipinfo-io-token: Дополнительный токен ipinfo.io
       title-errors-occured: Произошли ошибки
@@ -3393,6 +3496,7 @@ tools:
     title: Диапазон IPv4/6 в CIDR
     description: Рассчитывайте CIDR из диапазона IP (IPv4/6)
     texts:
+      text-end-lower-than-start: Конечный IPv4/6-адрес меньше начального IPv4/6-адреса. Это недопустимо, поэтому результат вычислить не удалось. В большинстве случаев достаточно поменять местами начальный и конечный адреса.
       message-invalid-ipv4-6-address: Неверный адрес IPv4/6
       label-start-address: Начальный адрес
       placeholder-start-ipv4-6-address: Начальный адрес IPv4/6...
@@ -3945,6 +4049,8 @@ tools:
     title: Конвертер MongoDB ObjectId
     description: Конвертируйте между MongoDB ObjectId и внутренней временной меткой
     texts:
+      title-objectid-to-date: ObjectId в дату ({timezone})
+      title-date-to-objectid: Дата в ObjectId ({timezone})
       placeholder-put-your-objectid-here: Введите здесь свой ObjectId...
       label-objectid-to-encode: ObjectId для кодирования
       label-date-and-time: Дата и время
@@ -3970,6 +4076,7 @@ tools:
     description: Узнайте ваш клиентский IP-адрес (IPv4/6) с использованием
       https://www.ipify.org/
     texts:
+      message-not-detected: Не обнаружено ({error})
       title-your-ipv4-6-address-details: Данные вашего адреса IPv4/6
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Ваш IPv4
@@ -4021,6 +4128,7 @@ tools:
     title: Генератор Option43
     description: Генерируйте конфигурацию DHCP Option43 для WiFi
     texts:
+      text-raw-values: "Необработанные значения:"
       label-native: Родной
       label-cisco-ios-device: Устройство Cisco IOS
       label-juniper-ex-device: Устройство Juniper EX
@@ -4223,6 +4331,7 @@ tools:
     title: Генератор PIN-кодов
     description: Генерируйте уникальные PIN-коды (цифры)
     texts:
+      label-number-of-digits: Количество цифр ({count})
       text-pin-code-copied-to-clipboard: Пин-код скопирован в буфер обмена!
       label-allow-repeated-digits: Разрешить повторяющиеся цифры
       label-number-of-pin-codes-to-generate: Количество генерируемых PIN-кодов
@@ -4535,6 +4644,7 @@ tools:
       tag-unicode-sets: Наборы Unicode (
       tag-v: в
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Сохранять пустые совпадения
     groups: Группы
   rem-px-converter:
     title: Конвертер REM в пиксели
@@ -4550,6 +4660,7 @@ tools:
     title: Удаление EXIF
     description: Удаляйте EXIF из JPEG-файлов
     texts:
+      message-error-processing: Произошла ошибка при обработке {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Перетащите сюда файл изображения или щелкните, чтобы выбрать файл.
   rmb-numbers:
     title: Конвертер RMB в прописной формат
@@ -4692,6 +4803,7 @@ tools:
     title: Конвертер SMART Raw
     description: Преобразуйте значения SMART Raw в читаемый формат
     texts:
+      tag-in-operations: на {count} операций
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Значение Smart Raw должно быть десятичным или шестнадцатеричным «0x».
       label-smart-raw-value: Умная необработанная ценность
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Введите ваше исходное
@@ -4741,6 +4853,24 @@ tools:
     title: Совместимость лицензий ПО
     description: Проверка совместимости лицензий программного обеспечения и информация о них
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Это программное обеспечение и производные работы можно использовать в коммерческих целях.
+      rule-this-software-may-be-modified: Это программное обеспечение можно изменять.
+      rule-this-software-may-be-distributed: Это программное обеспечение можно распространять.
+      rule-this-software-may-be-used-and-modified-in: Это программное обеспечение можно использовать и изменять в частном порядке.
+      rule-this-license-provides-an-express-grant-of-from: Эта лицензия прямо предоставляет патентные права от участников разработки.
+      rule-a-copy-of-the-license-and-copyright-notice-be: К программному обеспечению должна прилагаться копия лицензии и уведомления об авторских правах.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: К программному обеспечению в исходном виде должна прилагаться копия лицензии и уведомления об авторских правах, но для двоичных файлов это не требуется.
+      rule-changes-made-to-the-code-must-be-documented: Изменения, внесенные в код, должны быть задокументированы.
+      rule-source-code-must-be-made-available-when-the-is: При распространении программного обеспечения должен быть доступен исходный код.
+      rule-users-who-interact-with-the-software-via-are-a: Пользователи, взаимодействующие с программным обеспечением по сети, имеют право получить копию исходного кода.
+      rule-modifications-must-be-released-under-the-same: При распространении программного обеспечения изменения должны выпускаться под той же лицензией. В некоторых случаях можно использовать похожую или связанную лицензию.
+      rule-modifications-of-existing-files-must-be-under: При распространении программного обеспечения изменения существующих файлов должны выпускаться под той же лицензией. В некоторых случаях можно использовать похожую или связанную лицензию.
+      rule-modifications-must-be-released-under-the-same-2: При распространении программного обеспечения изменения должны выпускаться под той же лицензией. В некоторых случаях можно использовать похожую или связанную лицензию, либо это условие может не распространяться на работы, использующие программное обеспечение как библиотеку.
+      rule-this-license-explicitly-states-that-it-does-a: В этой лицензии прямо указано, что она НЕ предоставляет прав на товарные знаки, хотя лицензии без такого указания, вероятно, тоже не предоставляют никаких подразумеваемых прав на товарные знаки.
+      rule-this-license-includes-a-limitation-of: Эта лицензия содержит ограничение ответственности.
+      rule-this-license-explicitly-states-that-it-does-in: В этой лицензии прямо указано, что она НЕ предоставляет никаких прав на патенты участников разработки.
+      rule-the-license-explicitly-states-that-it-does-not: В лицензии прямо указано, что она НЕ предоставляет никаких гарантий.
+      tag-applicable-licences: "Подходящие лицензии: {count}"
       title-software-licences-compatibility: Совместимость лицензий на программное обеспечение
       label-first-license-spdx: "Первая лицензия (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Поместите свою первую лицензию SPDX...
@@ -5175,6 +5305,7 @@ tools:
     input-placeholder: Вставьте сюда ваш XML-контент...
     output: Преобразованный JSON
     error: Предоставленный XML недействителен.
+    label-auto-repair: Исправить автоматически?
   xpath-memo:
     title: Шпаргалка по XPath
     description: Шпаргалка по синтаксису XPath
@@ -5337,6 +5468,7 @@ tools:
     title: Генератор цитирований
     description: Генерация цитирования статей/книг в формате MLA или APA
     texts:
+      message-fill-fields: Заполните заголовок, издателя, год и авторов
       label-apa: ЧТО
       label-mla: MLA
       title-citation-generator: Генератор цитирований
@@ -5373,6 +5505,8 @@ tools:
     title: Cron/Будильник по будням
     description: Сигнализация с учетом времени и дней недели
     texts:
+      tag-next-alarm-at: "Следующий сигнал: {date}"
+      tag-at-days: "Время: {at} ; Дни: {days}"
       title-alarm: Тревога
       label-alarm-at: "Сигнализация в:"
       label-monday: Понедельник
@@ -5420,6 +5554,25 @@ tools:
     title: Генератор команд Curl
     description: Генерация командных строк CURL
     texts:
+      option-request-compressed-response: Запросить сжатый ответ
+      option-enable-ssh-compression: Включить сжатие SSH
+      option-fail-silently-on-http-errors: Завершаться без сообщений при ошибках HTTP
+      option-fail-on-first-transfer-error-do-not-continue: Прервать при первой ошибке передачи, не продолжать
+      option-show-document-info-only: Показать только информацию о документе
+      option-include-protocol-response-headers-in-output: Включить заголовки ответа протокола в вывод
+      option-allow-insecure-server-connections-when-using: Разрешить небезопасные подключения к серверу при использовании SSL
+      option-resolve-names-to-ipv4-addresses: Разрешать имена в IPv4-адреса
+      option-resolve-names-to-ipv6-addresses: Разрешать имена в IPv6-адреса
+      option-list-only-mode: Режим только списка
+      option-follow-redirects: Следовать перенаправлениям
+      option-follow-redirects-and-send-auth-to-other-hosts: Следовать перенаправлениям и отправлять данные аутентификации другим хостам
+      option-disable-tcp-keepalive-on-connection: Отключить TCP keepalive для соединения
+      option-show-error-even-when-silent-mode-is-used: Показывать ошибки даже в тихом режиме
+      option-suppress-output: Подавить вывод
+      option-try-ssl-tls-connection: Попробовать соединение SSL/TLS
+      option-use-sslv2: Использовать SSLv2
+      option-use-sslv3: Использовать SSLv3
+      option-increase-output-verbosity: Повысить подробность вывода
       message-invalid-json-string: Недопустимая строка JSON
       label-url: "URL-адрес:"
       placeholder-enter-url: Введите URL-адрес
@@ -5923,6 +6076,7 @@ tools:
     description: Сгенерируйте новые случайные закрытые и открытые ключи PGP (с
       парольной фразой или без нее).
     texts:
+      message-invalid-bits: Количество бит должно удовлетворять условию 256 <= bits <= 16384 и быть кратным 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Биты должны быть 256 <= бит <= 16384 и быть кратными 8'
       label-format: "Формат:"
       placeholder-select-a-key-format: Выберите формат ключа
@@ -5971,7 +6125,7 @@ tools:
       label-domain-name-or-email-to-encode: Доменное имя или адрес электронной почты для кодирования
   quote-converter:
     title: Конвертер цитат
-    description: Преобразовать строку в кавычках из/в \
+    description: 'Преобразование строк из одного вида кавычек в другой'
     texts:
       title-single-quotes-to-double-quotes: Одинарные кавычки в двойные кавычки
       input-label-single-quoted-string: Строка в одинарных кавычках
@@ -5985,6 +6139,18 @@ tools:
     title: Генератор Rsync
     description: Генератор команд Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: Имитирует синхронизацию без внесения изменений
+      option-preserves-permissions-timestamps-symbolic-and: Сохраняет права доступа, метки времени, символические ссылки и метаданные
+      option-compresses-files-during-transfer-to-save: Сжимает файлы при передаче для экономии трафика
+      option-displays-detailed-progress-information: Показывает подробную информацию о ходе выполнения
+      option-keeps-partially-transferred-files-in-case-of: Сохраняет частично переданные файлы в случае прерывания
+      option-outputs-more-information-about-the-transfer: Выводит больше информации о процессе передачи
+      option-formats-output-in-a-more-readable-way: Форматирует вывод в более удобном для чтения виде
+      option-copies-directories-recursively: Копирует каталоги рекурсивно
+      option-follows-symbolic-links-and-copies-the-target: Следует по символическим ссылкам и копирует целевые файлы
+      option-deletes-source-files-after-transfer: Удаляет исходные файлы после передачи
+      option-removes-files-in-destination-that-no-longer-in: Удаляет в месте назначения файлы, которых больше нет в источнике
+      option-copies-files-only-if-the-source-is-newer-than: Копирует файлы, только если источник новее, чем файл назначения
       label-dry-run: Пробный прогон
       label-archive-mode: Архивный режим
       label-compress: Компресс
@@ -6036,6 +6202,9 @@ tools:
     title: Генератор TCPDump
     description: Сгенерировать командную строку tcpdump
     texts:
+      option-basic-packet-information: Основная информация о пакетах.
+      option-more-packet-details: Больше сведений о пакетах.
+      option-full-packet-decoding: Полное декодирование пакетов.
       label-normal: Нормальный
       label-minimal-verbosity-v: Минимальная многословность (-v)
       label-increased-verbosity-vv: Повышенная многословность (-vv)
@@ -6126,6 +6295,7 @@ tools:
     title: Будильник времени
     description: Будильник на определенную дату и время
     texts:
+      tag-alarm-at: "Будильник на: {date}"
       title-alarm: Тревога
       label-alarm-at: "Сигнализация в:"
       title-timer-finished: Таймер закончился
@@ -6167,6 +6337,17 @@ tools:
     description: Команды текстового редактора Vim
   date-time-converter:
     texts:
+      format-js-locale-date-string: Локализованная строка даты JS
+      format-unix-timestamp: Метка времени Unix
+      format-timestamp: Метка времени
+      format-utc-format: Формат UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Дата/время Excel
+      format-js-date: Дата JS
+      format-ldap-ymd-timestamp: Метка времени LDAP YMD
+      format-julian-date-yyyy-ddd: Юлианская дата (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime / 18-значная метка времени LDAP
+      format-net-ticks: Такты .Net
       message-this-date-is-invalid-for-this-format: Эта дата недопустима для этого формата.
       placeholder-put-your-date-string-here: Введите здесь строку даты...
       placeholder-invalid-date: Неверная дата...
@@ -6188,6 +6369,8 @@ tools:
       непосредственно из скопированного HTML-кода."
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Сгенерировать новый случайный секрет
+      tag-next-in: Следующий через {seconds} с
       message-secret-should-be-a-base32-string: Секрет должен быть строкой в формате base32
       message-please-set-a-secret: Пожалуйста, установите секрет
       label-secret: Секрет
@@ -6346,6 +6529,7 @@ tools:
       state-or-province-name: Название штата или провинции
   qr-code-generator:
     texts:
+      button-download-as: Скачать ({format})
       label-text: "Текст:"
       placeholder-your-link-or-text: Ваша ссылка или текст...
       label-foreground-color: "Цвет переднего плана:"
@@ -6521,6 +6705,7 @@ tools:
         label-description: Описание
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Здесь будет значение по основанию {base}...
       label-input-number: Введите число
       placeholder-put-your-number-here-ex-42: "Введите здесь свой номер (например: 42)"
       label-input-base: Входная база
@@ -6736,6 +6921,7 @@ tools:
     title: Docker Compose в Quadlets
     description: Преобразовать содержимое файла Docker Compose в Podman Quadlets
     texts:
+      title-quadlet-file: "Файл quadlet: {file}"
       label-no: нет
       label-always: всегда
       label-on-failure: при отказе
@@ -6884,6 +7070,47 @@ tools:
     description: Проверьте, находится ли заданный IP-адрес в каком-либо из известных
       DNS-серверов черного списка (блокировка спама)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Объединяет Spamhaus SBL, XBL и PBL для спама и эксплойтов
+      list-spamcops-dynamic-spam-reporting-list: Динамический список сообщений о спаме SpamCop
+      list-barracudas-reputation-based-spam-blacklist: Черный список спама Barracuda на основе репутации
+      list-sorbs-aggregate-list-for-spam-and-relays: Сводный список SORBS для спама и релеев
+      list-passive-spam-block-list-based-on-reports: Пассивный список блокировки спама на основе жалоб
+      list-botnet-and-malware-source-blacklist: Черный список источников ботнетов и вредоносного ПО
+      list-user-based-spam-and-unsubscribe-abuse-list: Список спама и злоупотреблений отпиской на основе данных пользователей
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Открытые прокси и спам-боты (используется Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: прямые источники спама"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: сети, рассылающие спам"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: целые блоки интернет-провайдеров"
+      list-spamlabs-real-time-spam-blacklist: Черный список спама Spamlab в реальном времени
+      list-german-based-spam-dnsbl: Немецкий DNSBL для спама
+      list-manitus-spam-and-abuse-blacklist: Черный список спама и злоупотреблений Manitu
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: Многоуровневый DNSBL с записями белого и черного списков
+      list-real-time-blacklist-for-spam-and-abuse: Черный список спама и злоупотреблений в реальном времени
+      list-swiss-based-spam-dnsbl: Швейцарский DNSBL для спама
+      list-justspams-spam-and-phishing-list: Список спама и фишинга JustSpam
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist (взвешенный частный черный список) источников спама
+      list-kempts-spam-dnsbl: DNSBL Kempt для спама
+      list-efnets-irc-abuse-and-spam-blacklist: Черный список EFNet для злоупотреблений в IRC и спама
+      list-tor-exit-node-blacklist: Черный список выходных узлов TOR
+      list-japanese-short-url-spam-blacklist: Японский черный список коротких URL-адресов из спама
+      list-megarbl-for-spam-and-malware-sources: MegaRBL для источников спама и вредоносного ПО
+      list-rats-spam-and-dynamic-ip-blacklists: Черные списки RATS для спама и динамических IP-адресов
+      list-blocklist-des-abuse-based-blacklist: Черный список Blocklist.de на основе жалоб на злоупотребления
+      list-cyberlogics-spam-dnsbl: DNSBL Cyberlogic для спама
+      list-sorbs-spam-specific-list: Список SORBS только для спама
+      list-sorbs-smtp-open-relay-list: Список открытых SMTP-релеев SORBS
+      list-sorbs-web-server-spam-list: Список SORBS веб-серверов, рассылающих спам
+      list-sorbs-zombie-host-list: Список зомби-хостов SORBS
+      list-sorbs-http-spam-list: Список HTTP-спама SORBS
+      list-sorbs-miscellaneous-spam-sources: Прочие источники спама SORBS
+      list-spfbls-spam-and-phishing-blacklist: Черный список спама и фишинга SPFBL
+      list-finnish-spam-dnsbl: Финский DNSBL для спама
+      list-nordspams-spam-blacklist: Черный список спама Nordspam
+      list-fabelsources-spam-dnsbl: DNSBL Fabelsources для спама
+      list-romanian-abuse-dnsbl: Румынский DNSBL для злоупотреблений
+      list-indonesian-anti-spam-blacklist: Индонезийский антиспам-список
+      tag-error: Ошибка
+      message-invalid-domain: Недействительный домен или A-запись не найдена
       title-dnsbl-multi-checker: DNSBL Multi-Checker
       placeholder-enter-ip-or-domain: Введите IP или домен
       label-show-listed-only: Показать только перечисленные
@@ -7315,6 +7542,7 @@ tools:
     description: Упакуйте каталог файлов исходного кода в единую форму, пригодную
       для анализа ИИ (например, repomix)
     texts:
+      button-generate: Сгенерировать {format}
       title-repomix-like-ai-pack-generator: Repomix как AI Pack Generator
       label-directory-structure: "Структура каталога:"
       label-include-files-regexp: "Включаемые файлы (RegExp):"
@@ -7340,6 +7568,7 @@ tools:
     title: Калькулятор резисторов
     description: Вычислить значения резисторов из/в цвета полос
     texts:
+      tag-valid-colors: "Допустимые цвета: {colors}"
       label-4-band: 4-полосный
       label-5-band: 5-полосный
       label-6-band: 6-полосный
@@ -7425,6 +7654,8 @@ tools:
     description: Подготовить SQL-оператор на основе заданного параметризованного
       SQL-запроса и параметров
     texts:
+      message-missing-named: Отсутствует значение именованного параметра "{name}"
+      message-missing-positional: Отсутствует значение позиционного параметра с индексом {index}
       title-sql-generator: Генератор SQL
       label-parameterized-sql-statement: "Параметризованный оператор SQL:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7449,6 +7680,8 @@ tools:
     title: Переводчик текстов
     description: Перевести текст с одного языка на другой (используя opus-mt)
     texts:
+      message-loading-model: Загрузка модели перевода...
+      message-translating: Перевод...
       label-afrikaans: африканский
       label-amharic: амхарский
       label-arabic: арабский
@@ -7924,6 +8157,8 @@ tools:
     title: Конвертер единиц CSS
     description: Преобразование значений из общепринятых единиц CSS (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (для базового размера шрифта {size}px)
+      tag-for-viewport: (для области просмотра {width}x{height})
       label-pixels-px: Пиксели (px)
       label-ems-em: Эмс (эм)
       label-rems-rem: Бэр (рем)
@@ -7952,6 +8187,9 @@ tools:
       имеющие расширенное значение (например, TVR (тег 95), возможности
       терминала (тег 9F33) и т. д.)
     texts:
+      form-factor-plastic-card: Пластиковая карта
+      form-factor-mobile-device: Мобильное устройство
+      form-factor-tokenized-device: Токенизированное устройство
       tag-: —
       tag-tag: Ярлык
       tag-length: Длина
@@ -7992,6 +8230,7 @@ tools:
     title: Разделитель файлов
     description: Разделить JSON, XML или текстовый файл по группе узлов или по группе строк
     texts:
+      tag-chunk: Фрагмент {number}
       placeholder-strategy-value: Стратегическая ценность...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: Перетащите сюда файл TXT, JSON или XML или щелкните, чтобы выбрать файл.
       tag-split-by-lines: Разделить по линиям
@@ -8142,7 +8381,7 @@ tools:
       tag-send: Отправлять
   shamirs-secret-sharing:
     title: Секретный обмен Шамира
-    description: Разрешить делиться и пересоставлять секрет с помощью Шамира\
+    description: 'Разрешить делиться и пересоставлять секрет с помощью Шамира'
     texts:
       label-text: Текст
       label-hexadecimal: Шестнадцатеричный
@@ -8499,6 +8738,8 @@ tools:
     externalAccess: Этот инструмент загружает образы Docker из реестра (используя
       предоставленные вами имя пользователя, пароль или токен).
     texts:
+      title-download-started: Скачивание начато
+      text-downloading: Скачивание {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9057,6 +9298,9 @@ tools:
       tag-male: Мужской
       tag-female: Женский
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Калории (пищевые, kcal)
+      unit-calories-cal: Калории (cal)
     title: Преобразователь пищевой энергии
     description: Перевод единиц измерения (джоули, калории) между продуктами питания.
     externalAccess: нулевой
@@ -9267,7 +9511,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Необходимо установить одно из сообщений | функцию
+        must-set-one-of-messages-or-function: Необходимо установить одно из сообщений {'|'} функцию
         function-must-set-messages: Функция должна устанавливать сообщения.
   dead-pixel-tester:
     title: Тестер битых пикселей
@@ -9287,6 +9531,7 @@ tools:
       *самостоятельно размещенный* веб-сервис Puppeteer, который был настроен
       соответствующим образом.
     texts:
+      tag-processed: "Обработано: {done} / {total}"
       label-a2: А2
       label-a3: А3
       label-a4: А4
@@ -9530,6 +9775,7 @@ tools:
       и RDAP-доступ для любого доменного имени в режиме онлайн.
     externalAccess: нулевой
     texts:
+      message-query-failed: Ошибка DNS-запроса
       message-please-enter-a-valid-domain-name: Пожалуйста, введите допустимое доменное имя.
       text-dns-records-copied-to-the-clipboard: DNS-записи скопированы в буфер обмена
       label-domain-name: Доменное имя
@@ -9830,6 +10076,7 @@ tools:
     description: Простой конструктор команд для генерации команд сканирования Nmap.
     externalAccess: нулевой
     texts:
+      message-no-target: "ОШИБКА: не указана цель"
       label-default-scan: Сканирование по умолчанию
       label-quick-scan: Быстрое сканирование
       label-intense-scan: Интенсивное сканирование
@@ -9877,6 +10124,7 @@ tools:
       сопоставления шаблонов glob.
     externalAccess: нулевой
     texts:
+      tag-no-extglob: Без Extglob (например, {example})
       label-pattern: "Шаблон:"
       placeholder-enter-a-glob-pattern-like-js: Введите шаблон glob, например, *.js
       label-options: "Параметры:"
@@ -9904,6 +10152,7 @@ tools:
       свои тренировочные зоны.
     externalAccess: нулевой
     texts:
+      label-presets: "Готовые варианты:"
       label-length: "Длина:"
       placeholder-e-g-10km-or-100m: например, 10 км или 100 м
       label-time: "Время:"
@@ -10055,6 +10304,7 @@ tools:
     description: Конвертация между стандартным Markdown, Obsidian, Logseq, Slack,
       Jira и другими форматами.
     texts:
+      message-nothing-to-preview: Нечего показывать в предпросмотре
       label-source-format: Исходный формат
       label-target-format: Целевой формат
       placeholder-input-markdown: Вставьте или введите здесь свой стандартный
@@ -10382,6 +10632,8 @@ tools:
       preset-16-bits: 16 бит (от 0 до 65535)
   paste-image:
     texts:
+      label-format: "Формат:"
+      label-quality: "Качество:"
       copy-image: Скопировать изображение
       copy-as-base64: Скопировать в формате base64
       getoutputextension-image: .{0}
@@ -10552,17 +10804,46 @@ tools:
     uppercase: Заглавные буквы (ABC...)
     lowercase: Строчные буквы (abc...)
     numbers: Числа (123...)
-    symbols: Символы (!,
+    symbols: "Символы (!, #, $...)"
     length: длина пароля
     count: Количество паролей для генерации
     excludeSimilar: Исключить похожие символы (Il1O0o)
-    customCharacters: Дополнительные персонажи
+    minLetters: "Минимум букв"
+    minNumbers: "Минимум цифр"
+    minSymbols: "Минимум символов"
+    minimumsExceedLength: "Сумма минимальных значений превышает длину пароля"
+    noPasswordGenerated: "Не удалось создать пароль с текущими настройками. Включите хотя бы один тип символов или уменьшите минимальные значения."
+    customCharacters: "Дополнительные символы"
     customCharactersPlaceholder: Добавьте свои собственные символы в алфавит паролей.
     passwordPlaceholder: Ваш пароль...
     copy: Копия
     refresh: Сгенерировать новые пароли
     copied: Пароль скопирован в буфер обмена
     linkToPassphraseGenerator: Предпочитаете запоминающиеся пароли? Попробуйте генератор кодовых фраз.
+  nano-address:
+    title: Конвертер адресов и единиц Nano (XNO)
+    description: Проверьте адрес счета Nano (XNO) и декодируйте его в открытый ключ, закодируйте открытый ключ в адрес и переводите суммы между raw и XNO. Работает офлайн; данные никуда не отправляются.
+    texts:
+      title-decode: Декодирование и проверка адреса
+      label-address: Адрес Nano
+      label-valid: Действителен
+      yes: Да
+      label-public-key: Открытый ключ (hex)
+      label-checksum: Контрольная сумма (hex)
+      label-prefix: Префикс
+      label-normalized-address: Адрес (префикс nano_)
+      title-encode: Открытый ключ в адрес
+      label-public-key-hex: Открытый ключ (64 шестнадцатеричных символа)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Конвертер raw / XNO
+      label-raw: Сумма в raw
+      label-xno: Сумма в XNO
+      hint-units: 1 XNO = 10^30 raw; raw – наименьшая единица протокола. Преобразования точные.
+      error-invalid-format: Это не адрес Nano (ожидается nano_ или xrb_, а затем 60 символов алфавита Nano)
+      error-invalid-checksum: Неверная контрольная сумма – в адресе опечатка
+      error-invalid-public-key: Открытый ключ – это 32 байта, записанные как 64 шестнадцатеричных символа
+      error-invalid-raw: raw должно быть неотрицательным целым числом
+      error-invalid-xno: Сумма в XNO должна быть неотрицательным числом не более чем с 30 знаками после запятой
   matter-qr-code-decoder:
     title: Декодер QR-кодов Matter
     description: "Расшифруйте полезную нагрузку для регистрации в Matter (текст
@@ -10644,7 +10925,7 @@ tools:
         указывать на попытку подмены, хотя легитимный многоязычный текст также
         может их использовать."
       invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: Обнаружены невидимые или форматирующие символы {0}.
-      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Обнаружены потенциально вводящие в заблуждение символы Юникода (0).
+      confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: Обнаружены потенциально вводящие в заблуждение символы Юникода ({0}).
       text-to-analyze: "Текст для анализа:"
       text-to-analyze-placeholder: Введите текст, содержащий символы Юникода.
       invisible-characters-detected: Обнаружены невидимые символы
@@ -10737,3 +11018,16 @@ analogSignalConverter:
     formula-value: ценить
     formula-signal: сигнал
     column-percent: Диапазон
+ui:
+  invalid-mac-address: Недействительный MAC-адрес
+  invalid-partial-mac-address: Недействительный частичный MAC-адрес
+  browser-timezone: Часовой пояс браузера
+  original-text: исходный текст
+  modified-text: измененный текст
+  input-text: Входной текст
+  data-table: Таблица данных
+  drop-files: Перетащите файлы сюда или щелкните, чтобы выбрать файлы
+  search: Поиск...
+  no-results: Ничего не найдено
+  browse-files: Выбрать файлы
+  paste-image: Вставить изображение из буфера обмена

@@ -219,6 +219,38 @@ tools:
         hour: giờ
         minute: phút
         second: thứ hai
+  landscape-portrait:
+    title: Ngang ↔ Dọc
+    description: Chuyển ảnh sang hướng ngược lại và lấp đầy khoảng trống mới bằng hiệu ứng mờ, màu sắc hoặc các cạnh kéo giãn.
+    texts:
+      drag-drop: Kéo và thả ảnh của bạn vào đây hoặc nhấp để chọn
+      change-image: Đổi ảnh
+      size: Kích thước
+      size-swap: Hoán đổi chiều rộng và chiều cao
+      size-post: Bài đăng ({width} × {height})
+      size-wide: Story / khổ rộng ({width} × {height})
+      size-custom: Tùy chỉnh
+      width: Chiều rộng (px)
+      height: Chiều cao (px)
+      already-square: Ảnh này đã là hình vuông — không có hướng ngược lại để chuyển
+      fill: Lấp đầy khoảng trống mới bằng
+      fill-blur: Ảnh làm mờ
+      fill-color: Màu đơn sắc
+      fill-stretch: Cạnh kéo giãn
+      fill-crop: Không có gì (cắt cho vừa khung)
+      blur-radius: Bán kính làm mờ
+      top-color: Màu phía trên
+      bottom-color: Màu phía dưới
+      left-color: Màu bên trái
+      right-color: Màu bên phải
+      stretch-depth: Độ sâu kéo giãn
+      photo-position: Vị trí ảnh
+      part-to-keep: Phần cần giữ lại
+      format: Định dạng
+      quality: Chất lượng
+      download: Tải xuống
+      error-open: Không thể mở tệp này. Hãy thử ảnh JPEG, PNG hoặc WebP.
+      error-export: Không thể tạo ảnh. Hãy thử kích thước nhỏ hơn.
   chronometer:
     title: Đồng hồ bấm giờ
     description: Giám sát thời gian của một sự việc. Cơ bản là một đồng hồ bấm giờ
@@ -242,7 +274,7 @@ tools:
       copy: Sao chép
       refresh: Làm mới
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Ký tự bị từ chối (tức là, { oO01lI } hoặc dấu câu có hình ảnh tương tự)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Ký tự bị từ chối (tức là, oO01lI hoặc dấu câu có hình ảnh tương tự)
       placeholder-put-characters-to-deny-from-token: Đặt ký tự để từ chối từ mã thông báo
       label-number-of-token-to-generate: Số lượng mã thông báo để tạo
       label-allow-ambiguous-characters: Cho phép các nhân vật có hình dạng không rõ ràng về mặt thị giác
@@ -299,6 +331,7 @@ tools:
     title: Ghi lại camera
     description: Chụp ảnh hoặc quay video từ webcam hoặc máy ảnh của bạn.
     texts:
+      message-permission-blocked: Trình duyệt của bạn đã chặn yêu cầu cấp quyền hoặc không hỗ trợ tính năng này. Bạn cần cấp quyền thủ công trong phần cài đặt trình duyệt (thường là biểu tượng ổ khóa trên thanh địa chỉ).
       label-video: "Băng hình:"
       placeholder-select-camera: Chọn máy ảnh
       label-audio: "Âm thanh:"
@@ -318,6 +351,9 @@ tools:
     description: Tìm mã keycode, mã, vị trí và các phím điều khiển của bất kỳ phím
       nào được nhấn.
     texts:
+      placeholder-key-name: Tên phím...
+      label-keyboard-layout: "Bố cục bàn phím:"
+      placeholder-keyboard-layout: Chọn bố cục bàn phím
       label-key: "Chìa khóa :"
       label-keycode: "Mã khóa:"
       label-code: "Mã số :"
@@ -394,6 +430,30 @@ tools:
     title: Trình tạo Crontab
     description: Xác thực và tạo crontab và lấy mô tả đọc được của lịch trình cron.
     texts:
+      meaning-any-value: Giá trị bất kỳ
+      meaning-range-of-values: Khoảng giá trị
+      meaning-list-of-values: Danh sách giá trị
+      meaning-step-values: Giá trị theo bước
+      meaning-once-every-year-at-midnight-of-1-january: Mỗi năm một lần vào nửa đêm ngày 1 tháng 1
+      meaning-same-as: Giống như {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Mỗi tháng một lần vào nửa đêm ngày đầu tiên
+      meaning-once-a-week-at-midnight-on-sunday-morning: Mỗi tuần một lần vào nửa đêm rạng sáng Chủ nhật
+      meaning-once-a-day-at-midnight: Mỗi ngày một lần vào nửa đêm
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Mỗi giờ một lần vào đầu giờ
+      meaning-run-at-startup: Chạy khi khởi động
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Một trong hai. Trong trường Ngày trong tháng bạn có thể nhập 7, và nếu không quan tâm ngày mùng bảy rơi vào thứ mấy, bạn có thể nhập ? trong trường Ngày trong tuần
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Ký tự đại diện L trong trường Ngày trong tháng hoặc Ngày trong tuần chỉ ngày cuối cùng của tháng hoặc tuần.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Ký tự đại diện W trong trường Ngày trong tháng chỉ một ngày làm việc. Trong trường Ngày trong tháng, 3W chỉ ngày làm việc gần nhất với ngày 3 của tháng.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Ký tự đại diện # trong trường Ngày trong tuần chỉ lần xuất hiện thứ n của thứ đó trong tháng. 3#5 chỉ thứ Tư thứ năm của tháng"
+      equivalent-every-minute: Mỗi phút
+      equivalent-minutes-1-through-10: Từ phút 1 đến phút 10
+      equivalent-at-minutes-1-and-10: Vào phút 1 và phút 10
+      equivalent-every-10-minutes: Mỗi 10 phút
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: Vào phút thứ 9 của mỗi giờ, vào ngày 7, 9 và 11 của tháng, chỉ trong tháng 5, chỉ trong năm 2021
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: Vào phút thứ 9 của mỗi giờ, vào ngày cuối cùng của tháng, chỉ trong tháng 5, chỉ trong năm 2019 và 2020
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Vào lúc 04:19 sáng, vào ngày làm việc gần ngày 3 của tháng nhất, chỉ trong tháng 9, chỉ trong năm 2019 và 2020
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: Vào phút thứ 9 của mỗi giờ, từ 08:00 sáng đến 08:59 tối, vào thứ Tư thứ năm của tháng, chỉ trong tháng 12, chỉ trong năm 2019 và 2020
+      text-next-execution-times: "5 lần thực thi tiếp theo:"
       message-this-cron-is-invalid: cron này không hợp lệ
       placeholder-: "* * * * *"
       label-unix-standard: Tiêu chuẩn Unix
@@ -411,6 +471,7 @@ tools:
     title: Mã trạng thái HTTP
     description: Danh sách tất cả các mã trạng thái HTTP, tên và ý nghĩa của chúng.
     texts:
+      title-search-results: Kết quả tìm kiếm
       placeholder-search-http-status: Tìm kiếm trạng thái http...
       title-view-mdn-documentation: Xem tài liệu MDN
     constants:
@@ -669,6 +730,7 @@ tools:
     description: Dễ dàng so sánh thời gian thực thi của các nhiệm vụ với trình tạo
       bảng đánh giá trực tuyến đơn giản này.
     texts:
+      tooltip-delete-value: Xóa giá trị này
       label-suite-name: Tên phòng
       placeholder-suite-name: Tên phòng...
       label-suite-values: Giá trị bộ
@@ -739,6 +801,7 @@ tools:
       xấp xỉ của một nhiệm vụ, ví dụ như thời điểm kết thúc của một quá trình
       tải xuống.
     texts:
+      text-example: Ví dụ cụ thể, nếu bạn rửa 5 chiếc đĩa trong 3 phút và có 500 chiếc đĩa cần rửa, bạn sẽ mất 5 giờ để rửa hết.
       label-milliseconds: mili giây
       label-seconds: giây
       label-minutes: phút
@@ -754,6 +817,7 @@ tools:
     title: Bộ chuyển đổi số La Mã
     description: Chuyển đổi số La Mã thành số và chuyển đổi số thành số La Mã.
     texts:
+      message-out-of-range: Chúng tôi chỉ có thể chuyển đổi các số từ {min} đến {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: Số bạn nhập không phải là số La Mã hợp lệ
       text-roman-number-copied-to-the-clipboard: Số La Mã đã được sao chép vào bảng tạm
       text-arabic-number-copied-to-the-clipboard: Số Ả Rập đã được sao chép vào bảng tạm
@@ -1107,6 +1171,7 @@ tools:
     title: Loại Mime
     description: Chuyển đổi loại mime thành phần mở rộng và ngược lại.
     texts:
+      tag-file-extension: "phần mở rộng tệp:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Chọn MIMETYPE của bạn ở đây... (ví dụ: application/pdf)"
       tag-mime-type-to-extension: Loại MIME để mở rộng
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Biết phần mở rộng tệp nào được liên kết với loại MIME
@@ -1169,6 +1234,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Định dạng XML từ XML của bạn
       tag-foo: đồ ăn
       tag-bar: thanh
+      label-auto-repair: Tự động sửa?
   temperature-converter:
     title: Bộ chuyển đổi nhiệt độ
     description: Chuyển đổi độ nhiệt độ cho Kelvin, Celsius, Fahrenheit, Rankine,
@@ -1177,6 +1243,7 @@ tools:
     title: Máy tính Chmod
     description: Tính toán quyền và lệnh chmod của bạn với máy tính Chmod trực tuyến này.
     texts:
+      link-cheatsheet: Xem bảng ghi nhớ lệnh chmod.
       message-invalid-octal-permission-string: Chuỗi quyền bát phân không hợp lệ
       message-invalid-symbolic-permission-string: Chuỗi quyền tượng trưng không hợp lệ
       placeholder-put-your-octal-permissions-here: Đặt quyền bát phân của bạn ở đây...
@@ -1241,6 +1308,7 @@ tools:
       input-label-your-yaml: YAML của bạn
       input-placeholder-paste-your-yaml-here: Dán YAML của bạn vào đây...
       output-label-toml-from-your-yaml: TOML từ YAML của bạn
+      message-provided-yaml-is-not-valid: YAML được cung cấp không hợp lệ.
   mac-address-generator:
     title: Trình tạo địa chỉ MAC
     description: Nhập số lượng và tiền tố. Địa chỉ MAC sẽ được tạo ra theo kiểu chữ
@@ -1262,6 +1330,8 @@ tools:
     title: So sánh JSON
     description: So sánh hai đối tượng JSON và lấy ra sự khác biệt giữa chúng.
     texts:
+      label-only-differences: Chỉ hiển thị khác biệt
+      message-same: Các JSON được cung cấp giống nhau
       message-invalid-json-format: Định dạng JSON không hợp lệ
       label-your-first-json: JSON đầu tiên của bạn
       placeholder-paste-your-first-json-here: Dán JSON đầu tiên của bạn vào đây...
@@ -1271,6 +1341,8 @@ tools:
     title: Giải mã JWT
     description: Giải mã và hiển thị nội dung của JSON Web Token (jwt).
     texts:
+      message-no-key: Chưa cung cấp khóa bí mật hoặc khóa công khai
+      message-no-token: Chưa cung cấp JWT token
       message-invalid-jwt: JWT không hợp lệ
       label-jwt-to-decode: JWT để giải mã
       placeholder-put-your-token-here: Đặt mã thông báo của bạn ở đây...
@@ -1443,6 +1515,7 @@ tools:
     title: Trình tạo địa chỉ IPv6 ULA
     description: Tạo địa chỉ IP cục bộ, không thể định tuyến trên mạng của bạn theo RFC4193.
     texts:
+      text-method: "Công cụ này sử dụng phương pháp đầu tiên do IETF đề xuất: lấy dấu thời gian hiện tại cộng với địa chỉ MAC, băm bằng sha1, rồi dùng 40 bit thấp để tạo ULA ngẫu nhiên của bạn."
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "Khối định tuyến đầu tiên:"
       label-last-routable-block: "Khối định tuyến cuối cùng:"
@@ -1486,6 +1559,7 @@ tools:
     description: Lấy thông tin về thiết bị hiện tại của bạn (kích thước màn hình, tỷ
       lệ pixel, user agent, ...)
     texts:
+      label-time-zone: Múi giờ
       label-screen-size: Kích thước màn hình
       label-orientation: Định hướng
       label-orientation-angle: Góc định hướng
@@ -1622,6 +1696,7 @@ tools:
     description: Chuyển đổi văn bản thành bảng chữ cái phiên âm NATO để truyền tải
       bằng miệng.
     texts:
+      tag-result: Văn bản của bạn theo bảng chữ cái ngữ âm NATO ({lang})
       text-nato-alphabet-string-copied: Đã sao chép chuỗi chữ cái NATO.
       label-use-digits-pronunciation: Sử dụng cách phát âm chữ số
       label-use-punctuations-pronunciation: Sử dụng dấu câu phát âm
@@ -1671,6 +1746,7 @@ tools:
     description: Cho một địa chỉ IPv4 bắt đầu và kết thúc, công cụ này tính toán một
       mạng IPv4 hợp lệ với ký hiệu CIDR của nó.
     texts:
+      text-end-lower-than-start: Địa chỉ IPv4 kết thúc nhỏ hơn địa chỉ IPv4 bắt đầu. Điều này không hợp lệ và không thể tính được kết quả. Trong hầu hết các trường hợp, giải pháp là đổi chỗ địa chỉ bắt đầu và kết thúc.
       label-start-address: Địa chỉ bắt đầu
       label-end-address: Địa chỉ cuối
       label-addresses-in-range: Địa chỉ trong phạm vi
@@ -1824,6 +1900,10 @@ tools:
     description: Thay đổi chiều rộng và chiều cao của hình ảnh, xem trước và tải
       xuống theo định dạng mong muốn.
     texts:
+      tag-original-dimensions: "Kích thước ảnh gốc: {width}x{height}px"
+      message-canvas-too-large: "Kích thước canvas vượt quá giới hạn của trình duyệt (tối đa: {side}px mỗi cạnh, diện tích tối đa: {area} triệu pixel)"
+      tag-preview-dimensions: "Xem trước: {width}x{height}px"
+      message-preview-too-large: Không hiển thị bản xem trước - kích thước quá lớn ({width}x{height}px)
       label-custom: Phong tục
       label-original: Nguyên bản
       label-21-9-ultrawide: 21:9 (Siêu rộng)
@@ -1928,6 +2008,7 @@ tools:
     title: Kiểm tra API
     description: Trình kiểm tra API HTTP
     texts:
+      tag-status-code: Mã trạng thái = {code}
       title-api-calling: Gọi API
       label-base-api-url: URL API cơ sở
       placeholder-base-api-url: URL API cơ sở
@@ -2162,6 +2243,7 @@ tools:
     title: Đếm ngược
     description: Đếm ngược và báo động khi thời gian trôi qua
     texts:
+      tag-alarm-at: "Báo thức lúc: {date}"
       title-countdown-time: Thời gian đếm ngược
       title-timer-finished: Bộ đếm thời gian đã hoàn thành
       title-history: Lịch sử
@@ -2256,6 +2338,8 @@ tools:
     description: Chuyển đổi giá trị tiền tệ bằng cách sử dụng
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} chữ số thập phân] (cũng dùng tại: {countries})"
+      tag-digits: "{digits} chữ số thập phân]"
       title-currency-converter: Bộ chuyển đổi tiền tệ
       label-from: Từ
       label-amount: "Số lượng:"
@@ -2672,6 +2756,7 @@ tools:
     title: File Hasher
     description: Tính toán băm của các tập tin
     texts:
+      message-error-hashing: Đã xảy ra lỗi khi băm tệp '{file}'.
       label-binary-base-2: Nhị phân (cơ số 2)
       label-hexadecimal-base-16: Hệ thập lục phân (cơ số 16)
       label-base64-base-64: Base64 (cơ số 64)
@@ -2819,6 +2904,7 @@ tools:
     title: Có chất khử trùng
     description: Dung dịch vệ sinh HAR Files
     texts:
+      tag-all: Tất cả {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Kéo và thả tệp HAR vào đây hoặc nhấp để chọn tệp
       title-error: Lỗi
       tag-sanitize-and-download: Vệ sinh và tải xuống
@@ -2945,6 +3031,12 @@ tools:
     description: Đọc EXIF, IPTC, XMP, GPS và các siêu dữ liệu khác, Chất lượng JPEG
       và các thông tin khác từ các tệp hình ảnh
     texts:
+      title-file-tags: Thẻ tệp
+      title-png-file-tags: Thẻ tệp PNG
+      title-png-text-tags: Thẻ văn bản PNG
+      title-thumbnail-tags: Thẻ ảnh thu nhỏ
+      title-tags: Thẻ {format}
+      message-error-parsing: "Lỗi khi phân tích tệp hình ảnh: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Kéo và thả tệp Hình ảnh vào đây hoặc nhấp để chọn tệp
       title-jpeg-quality: Chất lượng JPEG
       label-jpeg-quality: Chất lượng JPEG (%)
@@ -3018,6 +3110,14 @@ tools:
     title: Vị trí địa lý IP
     description: Truy xuất thông tin về địa chỉ IPv4/6 hoặc vị trí tên miền
     texts:
+      field-host-name: Tên máy chủ
+      field-country-code: Mã quốc gia
+      field-region-state-code: Mã vùng/tiểu bang
+      field-city: Thành phố
+      field-postal-code: Mã bưu chính
+      field-latitude-longitude: Vĩ độ/Kinh độ
+      field-timezone: Múi giờ
+      field-organization-name: Tên tổ chức
       placeholder-enter-an-ipv4-6: Nhập IPv4/6
       placeholder-optional-ipinfo-io-token: Mã thông báo ipinfo.io tùy chọn
       title-errors-occured: Đã xảy ra lỗi
@@ -3043,6 +3143,7 @@ tools:
     title: Máy tính phạm vi IPv4/6 đến CIDR(s)
     description: Tính toán CIDR(s) từ một phạm vi IP (IPv4/6)
     texts:
+      text-end-lower-than-start: Địa chỉ IPv4/6 kết thúc nhỏ hơn địa chỉ IPv4/6 bắt đầu. Điều này không hợp lệ và không thể tính được kết quả. Trong hầu hết các trường hợp, giải pháp là đổi chỗ địa chỉ bắt đầu và kết thúc.
       message-invalid-ipv4-6-address: Địa chỉ ipv4/6 không hợp lệ
       label-start-address: Địa chỉ bắt đầu
       placeholder-start-ipv4-6-address: Bắt đầu địa chỉ IPv4/6...
@@ -3568,6 +3669,8 @@ tools:
     title: Bộ chuyển đổi ObjectId MongoDB
     description: Chuyển đổi giữa MongoDB ObjectId và dấu thời gian nội bộ
     texts:
+      title-objectid-to-date: ObjectId sang ngày ({timezone})
+      title-date-to-objectid: Ngày sang ObjectId ({timezone})
       placeholder-put-your-objectid-here: Đặt ObjectId của bạn ở đây...
       label-objectid-to-encode: ObjectId để mã hóa
       label-date-and-time: Ngày và giờ
@@ -3593,6 +3696,7 @@ tools:
     description: Nhận Địa chỉ IP của khách hàng (IPv4/6) bằng cách sử dụng
       https://www.ipify.org/
     texts:
+      message-not-detected: Không phát hiện được ({error})
       title-your-ipv4-6-address-details: Chi tiết địa chỉ IPv4/6 của bạn
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: IPv4 của bạn
@@ -3642,6 +3746,7 @@ tools:
     title: Trình tạo Option43
     description: Tạo cấu hình DHCP Wifi Option43
     texts:
+      text-raw-values: "Giá trị thô:"
       label-native: Tự nhiên
       label-cisco-ios-device: Thiết bị Cisco IOS
       label-juniper-ex-device: Thiết bị Juniper EX
@@ -3843,6 +3948,7 @@ tools:
     title: Máy tạo mã PIN
     description: Tạo mã PIN duy nhất (chữ số)
     texts:
+      label-number-of-digits: Số chữ số ({count})
       text-pin-code-copied-to-clipboard: Mã PIN đã được sao chép vào bảng tạm!
       label-allow-repeated-digits: Cho phép lặp lại các chữ số
       label-number-of-pin-codes-to-generate: Số lượng mã PIN cần tạo
@@ -3975,6 +4081,7 @@ tools:
     title: Xóa EXIF
     description: Xóa Exif khỏi tệp JPEG
     texts:
+      message-error-processing: Đã xảy ra lỗi khi xử lý {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Kéo và thả tệp Hình ảnh vào đây hoặc nhấp để chọn tệp
   rmb-numbers:
     title: Bộ chuyển đổi chữ hoa RMB
@@ -4100,6 +4207,7 @@ tools:
     title: Bộ chuyển đổi SMART Raw
     description: Chuyển đổi giá trị SMART Raw thành giá trị con người có thể đọc được
     texts:
+      tag-in-operations: trong {count} thao tác
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'Giá trị thô thông minh phải ở dạng thập phân hoặc thập lục phân "0x".'
       label-smart-raw-value: Giá trị thô thông minh
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Đặt Giá trị thô thông minh của bạn (thập phân hoặc ''0x'' hexa)'
@@ -4145,6 +4253,24 @@ tools:
     title: Khả năng tương thích giấy phép phần mềm
     description: Kiểm tra khả năng tương thích Giấy phép phần mềm và thông tin
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Phần mềm này và các sản phẩm phái sinh có thể được sử dụng cho mục đích thương mại.
+      rule-this-software-may-be-modified: Phần mềm này có thể được sửa đổi.
+      rule-this-software-may-be-distributed: Phần mềm này có thể được phân phối.
+      rule-this-software-may-be-used-and-modified-in: Phần mềm này có thể được sử dụng và sửa đổi trong phạm vi riêng tư.
+      rule-this-license-provides-an-express-grant-of-from: Giấy phép này cấp rõ ràng quyền sáng chế từ những người đóng góp.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Phải kèm theo bản sao của giấy phép và thông báo bản quyền cùng với phần mềm.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Phải kèm theo bản sao của giấy phép và thông báo bản quyền cùng với phần mềm ở dạng mã nguồn, nhưng không bắt buộc với tệp nhị phân.
+      rule-changes-made-to-the-code-must-be-documented: Các thay đổi đối với mã phải được ghi lại.
+      rule-source-code-must-be-made-available-when-the-is: Phải cung cấp mã nguồn khi phân phối phần mềm.
+      rule-users-who-interact-with-the-software-via-are-a: Người dùng tương tác với phần mềm qua mạng có quyền nhận bản sao mã nguồn.
+      rule-modifications-must-be-released-under-the-same: Các sửa đổi phải được phát hành theo cùng giấy phép khi phân phối phần mềm. Trong một số trường hợp, có thể dùng giấy phép tương tự hoặc có liên quan.
+      rule-modifications-of-existing-files-must-be-under: Các sửa đổi đối với tệp hiện có phải được phát hành theo cùng giấy phép khi phân phối phần mềm. Trong một số trường hợp, có thể dùng giấy phép tương tự hoặc có liên quan.
+      rule-modifications-must-be-released-under-the-same-2: Các sửa đổi phải được phát hành theo cùng giấy phép khi phân phối phần mềm. Trong một số trường hợp, có thể dùng giấy phép tương tự hoặc có liên quan, hoặc điều kiện này có thể không áp dụng cho các tác phẩm sử dụng phần mềm như một thư viện.
+      rule-this-license-explicitly-states-that-it-does-a: Giấy phép này nêu rõ rằng nó KHÔNG cấp quyền nhãn hiệu, mặc dù các giấy phép không có tuyên bố như vậy có lẽ cũng không ngầm cấp quyền nhãn hiệu nào.
+      rule-this-license-includes-a-limitation-of: Giấy phép này có điều khoản giới hạn trách nhiệm.
+      rule-this-license-explicitly-states-that-it-does-in: Giấy phép này nêu rõ rằng nó KHÔNG cấp bất kỳ quyền nào đối với bằng sáng chế của những người đóng góp.
+      rule-the-license-explicitly-states-that-it-does-not: Giấy phép nêu rõ rằng nó KHÔNG cung cấp bất kỳ bảo hành nào.
+      tag-applicable-licences: "Giấy phép có thể áp dụng: {count}"
       title-software-licences-compatibility: Khả năng tương thích của giấy phép phần mềm
       label-first-license-spdx: "Giấy phép đầu tiên (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Đặt giấy phép SPDX đầu tiên của bạn...
@@ -4511,6 +4637,7 @@ tools:
     input-placeholder: Dán nội dung XML của bạn vào đây...
     output: JSON đã chuyển đổi
     error: XML được cung cấp không hợp lệ.
+    label-auto-repair: Tự động sửa?
   email-normalizer:
     title: Trình chuẩn hóa email
     description: Chuẩn hóa địa chỉ email theo định dạng chuẩn để dễ so sánh hơn. Hữu
@@ -4636,6 +4763,7 @@ tools:
     title: Trình tạo trích dẫn
     description: Tạo trích dẫn các bài báo/sách theo định dạng MLA hoặc APA
     texts:
+      message-fill-fields: Vui lòng điền Tiêu đề, Nhà xuất bản, Năm và Tác giả
       label-apa: CÁI GÌ
       label-mla: MLA
       title-citation-generator: Trình tạo trích dẫn
@@ -4670,6 +4798,8 @@ tools:
     title: Báo thức Cron/Ngày trong tuần
     description: Báo thức dựa trên thời gian và biểu thức ngày trong tuần
     texts:
+      tag-next-alarm-at: "Báo thức tiếp theo lúc: {date}"
+      tag-at-days: "Lúc: {at} ; Các ngày trong tuần: {days}"
       title-alarm: Báo thức
       label-alarm-at: "Báo động tại:"
       label-monday: Thứ hai
@@ -4717,6 +4847,25 @@ tools:
     title: Trình tạo lệnh Curl
     description: Tạo dòng lệnh CURL
     texts:
+      option-request-compressed-response: Yêu cầu phản hồi được nén
+      option-enable-ssh-compression: Bật nén SSH
+      option-fail-silently-on-http-errors: Thất bại không báo khi gặp lỗi HTTP
+      option-fail-on-first-transfer-error-do-not-continue: Dừng ngay ở lỗi truyền đầu tiên, không tiếp tục
+      option-show-document-info-only: Chỉ hiển thị thông tin tài liệu
+      option-include-protocol-response-headers-in-output: Đưa tiêu đề phản hồi của giao thức vào đầu ra
+      option-allow-insecure-server-connections-when-using: Cho phép kết nối máy chủ không an toàn khi dùng SSL
+      option-resolve-names-to-ipv4-addresses: Phân giải tên thành địa chỉ IPv4
+      option-resolve-names-to-ipv6-addresses: Phân giải tên thành địa chỉ IPv6
+      option-list-only-mode: Chế độ chỉ liệt kê
+      option-follow-redirects: Theo chuyển hướng
+      option-follow-redirects-and-send-auth-to-other-hosts: Theo chuyển hướng và gửi thông tin xác thực đến các máy chủ khác
+      option-disable-tcp-keepalive-on-connection: Tắt TCP keepalive trên kết nối
+      option-show-error-even-when-silent-mode-is-used: Hiển thị lỗi ngay cả khi dùng chế độ im lặng
+      option-suppress-output: Ẩn đầu ra
+      option-try-ssl-tls-connection: Thử kết nối SSL/TLS
+      option-use-sslv2: Dùng SSLv2
+      option-use-sslv3: Dùng SSLv3
+      option-increase-output-verbosity: Tăng mức chi tiết của đầu ra
       message-invalid-json-string: Chuỗi JSON không hợp lệ
       label-url: "Địa chỉ:"
       placeholder-enter-url: Nhập URL
@@ -5211,6 +5360,7 @@ tools:
     description: Tạo khóa riêng tư và khóa công khai PGP ngẫu nhiên mới (có hoặc
       không có mật khẩu).
     texts:
+      message-invalid-bits: Số bit phải là 256 <= bits <= 16384 và là bội số của 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Số bit phải là 256 <= bit <= 16384 và là bội số của 8'
       label-format: "Định dạng:"
       placeholder-select-a-key-format: Chọn định dạng khóa
@@ -5257,7 +5407,7 @@ tools:
       label-domain-name-or-email-to-encode: Tên miền hoặc email để mã hóa
   quote-converter:
     title: Bộ chuyển đổi báo giá
-    description: Chuyển đổi chuỗi được trích dẫn từ/sang \
+    description: 'Chuyển đổi chuỗi từ loại dấu ngoặc kép này sang loại khác'
     texts:
       title-single-quotes-to-double-quotes: Dấu ngoặc đơn thành dấu ngoặc kép
       input-label-single-quoted-string: Chuỗi được trích dẫn đơn
@@ -5271,6 +5421,18 @@ tools:
     title: Trình tạo Rsync
     description: Trình tạo lệnh Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: Mô phỏng việc đồng bộ mà không thực hiện thay đổi
+      option-preserves-permissions-timestamps-symbolic-and: Giữ nguyên quyền, dấu thời gian, liên kết tượng trưng và siêu dữ liệu
+      option-compresses-files-during-transfer-to-save: Nén tệp trong khi truyền để tiết kiệm băng thông
+      option-displays-detailed-progress-information: Hiển thị thông tin tiến trình chi tiết
+      option-keeps-partially-transferred-files-in-case-of: Giữ lại các tệp đã truyền một phần nếu bị gián đoạn
+      option-outputs-more-information-about-the-transfer: Hiển thị thêm thông tin về quá trình truyền
+      option-formats-output-in-a-more-readable-way: Định dạng đầu ra theo cách dễ đọc hơn
+      option-copies-directories-recursively: Sao chép thư mục theo cách đệ quy
+      option-follows-symbolic-links-and-copies-the-target: Theo liên kết tượng trưng và sao chép các tệp đích
+      option-deletes-source-files-after-transfer: Xóa tệp nguồn sau khi truyền
+      option-removes-files-in-destination-that-no-longer-in: Xóa các tệp ở đích không còn tồn tại ở nguồn
+      option-copies-files-only-if-the-source-is-newer-than: Chỉ sao chép tệp nếu nguồn mới hơn đích
       label-dry-run: Chạy thử
       label-archive-mode: Chế độ lưu trữ
       label-compress: Nén
@@ -5322,6 +5484,9 @@ tools:
     title: Trình tạo TCPDump
     description: Tạo dòng lệnh tcpdump
     texts:
+      option-basic-packet-information: Thông tin gói tin cơ bản.
+      option-more-packet-details: Chi tiết gói tin đầy đủ hơn.
+      option-full-packet-decoding: Giải mã toàn bộ gói tin.
       label-normal: Bình thường
       label-minimal-verbosity-v: Độ dài dòng tối thiểu (-v)
       label-increased-verbosity-vv: Tăng cường tính chi tiết (-vv)
@@ -5406,6 +5571,7 @@ tools:
     title: Báo thức thời gian
     description: Báo thức vào ngày và giờ cụ thể
     texts:
+      tag-alarm-at: "Báo thức lúc: {date}"
       title-alarm: Báo thức
       label-alarm-at: "Báo động tại:"
       title-timer-finished: Bộ đếm thời gian đã hoàn thành
@@ -5447,6 +5613,17 @@ tools:
     description: Các lệnh soạn thảo văn bản Vim
   date-time-converter:
     texts:
+      format-js-locale-date-string: Chuỗi ngày theo ngôn ngữ JS
+      format-unix-timestamp: Dấu thời gian Unix
+      format-timestamp: Dấu thời gian
+      format-utc-format: Định dạng UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Ngày/giờ Excel
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: Dấu thời gian LDAP YMD
+      format-julian-date-yyyy-ddd: Ngày Julian (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Dấu thời gian 18 chữ số Win32 FileTime/LDAP
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: Ngày này không hợp lệ cho định dạng này
       placeholder-put-your-date-string-here: Đặt chuỗi ngày của bạn vào đây...
       placeholder-invalid-date: Ngày không hợp lệ...
@@ -5462,6 +5639,8 @@ tools:
     description: 'Dán mã HTML của bạn vào biểu mẫu nhập liệu bên trái và bạn sẽ nhận được văn bản ngay lập tức. Đôi khi, bạn có thể cần trích xuất văn bản thuần túy từ một trang HTML mà các thuộc tính CSS (như user-select: none;) ngăn không cho chọn văn bản. Giải pháp thay thế thông thường là sử dụng DevTools (F12) để chọn "Sao chép → HTML bên ngoài". Công cụ được đề xuất sẽ đơn giản hóa quy trình này bằng cách trích xuất "Văn bản bên trong" trực tiếp từ HTML đã sao chép.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Tạo khóa bí mật ngẫu nhiên mới
+      tag-next-in: Mã tiếp theo sau {seconds} giây
       message-secret-should-be-a-base32-string: Bí mật phải là một chuỗi base32
       message-please-set-a-secret: Vui lòng đặt bí mật
       label-secret: Bí mật
@@ -5929,6 +6108,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: "Quyền truy cập micrô bị từ chối (lỗi cũng nằm ở bảng điều khiển):"
   qr-code-generator:
     texts:
+      button-download-as: Tải xuống ({format})
       label-text: "Chữ:"
       placeholder-your-link-or-text: Liên kết hoặc văn bản của bạn...
       label-foreground-color: "Màu nền trước:"
@@ -6157,6 +6337,7 @@ tools:
       tag-unicode-sets: Bộ Unicode (
       tag-v: TRONG
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: Giữ lại kết quả khớp trống
     groups: Nhóm
   email-parser:
     title: Trình phân tích email
@@ -6196,6 +6377,7 @@ tools:
     title: Trình tạo htpasswd/htaccess
     description: trình tạo người dùng/mật khẩu htpassword/htaccess
     texts:
+      message-empty: tên người dùng và mật khẩu không được để trống
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (apr1)
@@ -6236,6 +6418,7 @@ tools:
       regenerate-uids: Tạo lại UID
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Hệ cơ số {base} sẽ ở đây...
       label-input-number: Số đầu vào
       placeholder-put-your-number-here-ex-42: "Điền số của bạn vào đây (ví dụ: 42)"
       label-input-base: Cơ sở đầu vào
@@ -6415,6 +6598,8 @@ tools:
     description: Mã hóa và giải mã bộ đệm Hex thành số (bit, endianess, dấu hoặc dấu
       phẩy động hoặc ký tự) và cấu trúc
     texts:
+      tag-types-syntax: "Cú pháp kiểu dữ liệu:"
+      tag-types-legend: trong đó "u" nghĩa là "unsigned" (không dấu) ; "be" nghĩa là "Big Endian" ; {size} là số bit ; {arraySize} là kích thước cố định của mảng
       message-struct-definition-is-not-a-valid-json: Định nghĩa cấu trúc không phải là JSON hợp lệ
       label-decimal: Số thập phân
       label-binary: Nhị phân
@@ -6665,6 +6850,7 @@ tools:
     title: Docker Compose thành Quadlets
     description: Chuyển đổi nội dung tệp Docker compose sang Podman Quadlets
     texts:
+      title-quadlet-file: "Tệp Quadlet: {file}"
       label-no: KHÔNG
       label-always: luôn luôn
       label-on-failure: khi thất bại
@@ -6813,6 +6999,47 @@ tools:
     description: Kiểm tra xem một IP nhất định có nằm trong bất kỳ máy chủ DNS
       Blacklist nào đã biết (chặn thư rác) không
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Kết hợp Spamhaus SBL, XBL và PBL cho thư rác và khai thác lỗ hổng
+      list-spamcops-dynamic-spam-reporting-list: Danh sách báo cáo thư rác động của SpamCop
+      list-barracudas-reputation-based-spam-blacklist: Danh sách đen thư rác dựa trên uy tín của Barracuda
+      list-sorbs-aggregate-list-for-spam-and-relays: Danh sách tổng hợp của SORBS cho thư rác và máy chuyển tiếp
+      list-passive-spam-block-list-based-on-reports: Danh sách chặn thư rác thụ động dựa trên báo cáo
+      list-botnet-and-malware-source-blacklist: Danh sách đen nguồn botnet và phần mềm độc hại
+      list-user-based-spam-and-unsubscribe-abuse-list: Danh sách thư rác và lạm dụng hủy đăng ký dựa trên người dùng
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Proxy mở và bot gửi thư rác (được Spamhaus sử dụng)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Cấp 1: nguồn thư rác trực tiếp"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Cấp 2: mạng phát tán nhiều thư rác"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Cấp 3: toàn bộ khối địa chỉ của ISP"
+      list-spamlabs-real-time-spam-blacklist: Danh sách đen thư rác thời gian thực của Spamlab
+      list-german-based-spam-dnsbl: DNSBL thư rác đặt tại Đức
+      list-manitus-spam-and-abuse-blacklist: Danh sách đen thư rác và lạm dụng của Manitu
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: DNSBL nhiều cấp với các mục danh sách trắng và danh sách đen
+      list-real-time-blacklist-for-spam-and-abuse: Danh sách đen thời gian thực cho thư rác và lạm dụng
+      list-swiss-based-spam-dnsbl: DNSBL thư rác đặt tại Thụy Sĩ
+      list-justspams-spam-and-phishing-list: Danh sách thư rác và lừa đảo của JustSpam
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist cho các nguồn thư rác
+      list-kempts-spam-dnsbl: DNSBL thư rác của Kempt
+      list-efnets-irc-abuse-and-spam-blacklist: Danh sách đen lạm dụng IRC và thư rác của EFNet
+      list-tor-exit-node-blacklist: Danh sách đen nút thoát TOR
+      list-japanese-short-url-spam-blacklist: Danh sách đen thư rác URL rút gọn của Nhật Bản
+      list-megarbl-for-spam-and-malware-sources: MegaRBL cho các nguồn thư rác và phần mềm độc hại
+      list-rats-spam-and-dynamic-ip-blacklists: Danh sách đen thư rác và IP động của RATS
+      list-blocklist-des-abuse-based-blacklist: Danh sách đen dựa trên hành vi lạm dụng của Blocklist.de
+      list-cyberlogics-spam-dnsbl: DNSBL thư rác của Cyberlogic
+      list-sorbs-spam-specific-list: Danh sách dành riêng cho thư rác của SORBS
+      list-sorbs-smtp-open-relay-list: Danh sách máy chuyển tiếp SMTP mở của SORBS
+      list-sorbs-web-server-spam-list: Danh sách thư rác từ máy chủ web của SORBS
+      list-sorbs-zombie-host-list: Danh sách máy zombie của SORBS
+      list-sorbs-http-spam-list: Danh sách thư rác HTTP của SORBS
+      list-sorbs-miscellaneous-spam-sources: Các nguồn thư rác khác của SORBS
+      list-spfbls-spam-and-phishing-blacklist: Danh sách đen thư rác và lừa đảo của SPFBL
+      list-finnish-spam-dnsbl: DNSBL thư rác của Phần Lan
+      list-nordspams-spam-blacklist: Danh sách đen thư rác của Nordspam
+      list-fabelsources-spam-dnsbl: DNSBL thư rác của Fabelsources
+      list-romanian-abuse-dnsbl: DNSBL lạm dụng của Romania
+      list-indonesian-anti-spam-blacklist: Danh sách đen chống thư rác của Indonesia
+      tag-error: Lỗi
+      message-invalid-domain: Tên miền không hợp lệ hoặc không tìm thấy bản ghi A
       title-dnsbl-multi-checker: DNSBL Multi-Checker
       placeholder-enter-ip-or-domain: Nhập IP hoặc tên miền
       label-show-listed-only: Chỉ hiển thị danh sách
@@ -7235,6 +7462,7 @@ tools:
     description: Đóng gói một thư mục các tệp nguồn mã vào một dạng AI có thể phân
       tích cú pháp duy nhất (như repomix)
     texts:
+      button-generate: Tạo {format}
       title-repomix-like-ai-pack-generator: Repomix giống như AI Pack Generator
       label-directory-structure: "Cấu trúc thư mục:"
       label-include-files-regexp: "Bao gồm các tệp (RegExp):"
@@ -7260,6 +7488,7 @@ tools:
     title: Máy tính điện trở
     description: Tính toán giá trị điện trở từ/đến màu dải
     texts:
+      tag-valid-colors: "Màu hợp lệ: {colors}"
       label-4-band: 4 băng tần
       label-5-band: 5 băng tần
       label-6-band: 6 băng tần
@@ -7344,6 +7573,8 @@ tools:
     title: Trình tạo tham số SQL
     description: Chuẩn bị câu lệnh SQL từ truy vấn SQL có tham số và các tham số nhất định
     texts:
+      message-missing-named: Thiếu giá trị cho tham số có tên "{name}"
+      message-missing-positional: Thiếu giá trị cho tham số theo vị trí tại chỉ mục {index}
       title-sql-generator: Trình tạo SQL
       label-parameterized-sql-statement: "Câu lệnh SQL có tham số:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7367,6 +7598,8 @@ tools:
     title: Trình dịch văn bản
     description: Dịch văn bản từ ngôn ngữ này sang ngôn ngữ khác (sử dụng opus-mt)
     texts:
+      message-loading-model: Đang tải mô hình dịch...
+      message-translating: Đang dịch...
       label-afrikaans: Châu Phi
       label-amharic: Tiếng Amharic
       label-arabic: Tiếng Ả Rập
@@ -7839,6 +8072,8 @@ tools:
     title: Bộ chuyển đổi đơn vị CSS
     description: Chuyển đổi giá trị từ các đơn vị CSS phổ biến (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (với cỡ chữ cơ sở {size}px)
+      tag-for-viewport: (với khung nhìn {width}x{height})
       label-pixels-px: Điểm ảnh (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rems (rem)
@@ -7866,6 +8101,9 @@ tools:
     description: Giải mã dữ liệu EMV TLV (chiều dài thẻ-giá trị) và các thẻ riêng lẻ
       có ý nghĩa mở rộng (như TVR (Thẻ 95), Khả năng đầu cuối (Thẻ 9F33), v.v.)
     texts:
+      form-factor-plastic-card: Thẻ nhựa
+      form-factor-mobile-device: Thiết bị di động
+      form-factor-tokenized-device: Thiết bị được token hóa
       tag-: —
       tag-tag: Nhãn
       tag-length: Chiều dài
@@ -7906,6 +8144,7 @@ tools:
     title: Bộ chia tệp
     description: Chia tách tệp JSON, XML hoặc văn bản theo nhóm nút hoặc theo nhóm dòng
     texts:
+      tag-chunk: Khối {number}
       placeholder-strategy-value: Giá trị chiến lược...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: Kéo và thả tệp TXT, JSON hoặc XML vào đây hoặc nhấp để chọn tệp
       tag-split-by-lines: Chia theo dòng
@@ -8056,7 +8295,7 @@ tools:
       tag-send: Gửi
   shamirs-secret-sharing:
     title: Chia sẻ bí mật của Shamir
-    description: Cho phép chia sẻ và biên soạn lại bí mật bằng Shamir\
+    description: 'Cho phép chia sẻ và biên soạn lại bí mật bằng Shamir'
     texts:
       label-text: Chữ
       label-hexadecimal: Hệ thập lục phân
@@ -8414,6 +8653,8 @@ tools:
     externalAccess: Công cụ này tải xuống các ảnh Docker từ kho lưu trữ (với tên
       người dùng, mật khẩu hoặc mã thông báo do bạn cung cấp).
     texts:
+      title-download-started: Đã bắt đầu tải xuống
+      text-downloading: Đang tải xuống {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -8963,6 +9204,9 @@ tools:
       tag-male: Nam giới
       tag-female: Nữ giới
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Calo (dinh dưỡng, kcal)
+      unit-calories-cal: Calo (cal)
     title: Bộ chuyển đổi năng lượng thực phẩm
     description: Quy đổi giữa các loại thực phẩm (joule, calo)
     externalAccess: vô giá trị
@@ -9173,7 +9417,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Phải thiết lập một trong các thông báo | chức năng
+        must-set-one-of-messages-or-function: Phải thiết lập một trong các thông báo {'|'} chức năng
         function-must-set-messages: Chức năng phải thiết lập thông báo
   dead-pixel-tester:
     title: Công cụ kiểm tra điểm ảnh chết
@@ -9192,6 +9436,7 @@ tools:
     externalAccess: Công cụ này gửi URL và nội dung HTML đến dịch vụ web Puppeteer
       *tự lưu trữ* đã được cấu hình.
     texts:
+      tag-processed: Đã xử lý {done} / {total}
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9434,6 +9679,7 @@ tools:
       bằng Cloudflare DNS/RDAP.org.
     externalAccess: vô giá trị
     texts:
+      message-query-failed: Truy vấn DNS thất bại
       message-please-enter-a-valid-domain-name: Vui lòng nhập tên miền hợp lệ.
       text-dns-records-copied-to-the-clipboard: Bản ghi DNS đã được sao chép vào clipboard
       label-domain-name: Tên miền
@@ -9730,6 +9976,7 @@ tools:
     description: Một công cụ đơn giản để tạo các lệnh quét Nmap.
     externalAccess: vô giá trị
     texts:
+      message-no-target: "LỖI: Thiếu mục tiêu"
       label-default-scan: Quét mặc định
       label-quick-scan: Quét nhanh
       label-intense-scan: Quét chuyên sâu
@@ -9777,6 +10024,7 @@ tools:
       để so khớp mẫu glob.
     externalAccess: vô giá trị
     texts:
+      tag-no-extglob: Không dùng Extglob (như {example})
       label-pattern: "Mẫu:"
       placeholder-enter-a-glob-pattern-like-js: Nhập mẫu glob như *.js
       label-options: "Tùy chọn:"
@@ -9802,6 +10050,7 @@ tools:
       phù hợp.
     externalAccess: vô giá trị
     texts:
+      label-presets: "Thiết lập sẵn:"
       label-length: "Chiều dài:"
       placeholder-e-g-10km-or-100m: "Ví dụ: 10km hoặc 100m"
       label-time: "Thời gian:"
@@ -9948,6 +10197,7 @@ tools:
     description: Chuyển đổi giữa các định dạng chuẩn như Markdown, Obsidian, Logseq,
       Slack, Jira và các định dạng khác.
     texts:
+      message-nothing-to-preview: Không có gì để xem trước
       label-source-format: Định dạng nguồn
       label-target-format: Định dạng mục tiêu
       placeholder-input-markdown: Sao chép hoặc nhập mã Markdown tiêu chuẩn, Obsidian
@@ -10272,6 +10522,8 @@ tools:
       preset-16-bits: 16 bit (0 đến 65535)
   paste-image:
     texts:
+      label-format: "Định dạng:"
+      label-quality: "Chất lượng:"
       copy-image: Sao chép hình ảnh
       copy-as-base64: Sao chép dưới dạng base64
       getoutputextension-image: .{0}
@@ -10439,10 +10691,15 @@ tools:
     uppercase: Chữ in hoa (ABC...)
     lowercase: Chữ thường (abc...)
     numbers: Số (123...)
-    symbols: Biểu tượng (!,
+    symbols: "Biểu tượng (!, #, $...)"
     length: Độ dài mật khẩu
     count: Số lượng mật khẩu cần tạo
     excludeSimilar: Loại trừ các ký tự tương tự (Il1O0o)
+    minLetters: "Số chữ cái tối thiểu"
+    minNumbers: "Số chữ số tối thiểu"
+    minSymbols: "Số ký hiệu tối thiểu"
+    minimumsExceedLength: "Tổng các giá trị tối thiểu vượt quá độ dài mật khẩu"
+    noPasswordGenerated: "Không thể tạo mật khẩu với cài đặt hiện tại. Hãy bật ít nhất một loại ký tự hoặc giảm các giá trị tối thiểu."
     customCharacters: Các ký tự bổ sung
     customCharactersPlaceholder: Thêm các ký tự của riêng bạn vào bảng chữ cái mật khẩu.
     passwordPlaceholder: Mật khẩu của bạn...
@@ -10450,6 +10707,30 @@ tools:
     refresh: Tạo mật khẩu mới
     copied: Mật khẩu đã được sao chép vào clipboard
     linkToPassphraseGenerator: Bạn muốn mật khẩu dễ nhớ hơn? Hãy thử công cụ tạo mật khẩu.
+  nano-address:
+    title: Trình chuyển đổi địa chỉ và đơn vị Nano (XNO)
+    description: Xác thực địa chỉ tài khoản Nano (XNO) và giải mã thành khóa công khai, mã hóa khóa công khai thành địa chỉ, và chuyển đổi giữa raw và XNO. Hoạt động ngoại tuyến; không có gì được gửi đi đâu.
+    texts:
+      title-decode: Giải mã và xác thực địa chỉ
+      label-address: Địa chỉ Nano
+      label-valid: Hợp lệ
+      yes: Có
+      label-public-key: Khóa công khai (hex)
+      label-checksum: Tổng kiểm tra (hex)
+      label-prefix: Tiền tố
+      label-normalized-address: Địa chỉ (tiền tố nano_)
+      title-encode: Khóa công khai sang địa chỉ
+      label-public-key-hex: Khóa công khai (64 ký tự hex)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Trình chuyển đổi raw / XNO
+      label-raw: Số lượng theo raw
+      label-xno: Số lượng theo XNO
+      hint-units: 1 XNO = 10^30 raw, đơn vị nhỏ nhất của giao thức. Các phép chuyển đổi là chính xác tuyệt đối.
+      error-invalid-format: Không phải địa chỉ Nano (cần có nano_ hoặc xrb_ theo sau là 60 ký tự thuộc bảng chữ cái Nano)
+      error-invalid-checksum: Tổng kiểm tra không hợp lệ - địa chỉ có lỗi gõ
+      error-invalid-public-key: Khóa công khai dài 32 byte, được viết bằng 64 ký tự hex
+      error-invalid-raw: raw phải là một số nguyên không âm
+      error-invalid-xno: Số lượng XNO phải là một số không âm có tối đa 30 chữ số thập phân
   matter-qr-code-decoder:
     title: Bộ giải mã mã QR Matter
     description: "Giải mã dữ liệu đầu vào Matter (MT:... văn bản mã QR) thành các
@@ -10620,3 +10901,16 @@ analogSignalConverter:
     formula-value: giá trị
     formula-signal: tín hiệu
     column-percent: Phạm vi
+ui:
+  invalid-mac-address: Địa chỉ MAC không hợp lệ
+  invalid-partial-mac-address: Địa chỉ MAC một phần không hợp lệ
+  browser-timezone: Múi giờ của trình duyệt
+  original-text: văn bản gốc
+  modified-text: văn bản đã sửa đổi
+  input-text: Văn bản đầu vào
+  data-table: Bảng dữ liệu
+  drop-files: Kéo và thả tệp vào đây hoặc nhấp để chọn tệp
+  search: Tìm kiếm...
+  no-results: Không tìm thấy kết quả nào
+  browse-files: Duyệt tệp
+  paste-image: Dán hình ảnh từ bảng tạm

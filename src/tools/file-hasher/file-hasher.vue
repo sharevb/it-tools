@@ -195,7 +195,9 @@ const hashWasmValues = computed(() =>
     </c-card>
 
     <div mt-3 flex justify-center>
-      <c-alert v-if="status === 'error'" type="error"> An error occured hashing file '{{ file?.name }}'. </c-alert>
+      <c-alert v-if="status === 'error'" type="error">
+        {{ $t('tools.file-hasher.texts.message-error-hashing', { file: file?.name }) }}
+      </c-alert>
       <n-spin v-if="status === 'processing'" size="small" />
     </div>
 
