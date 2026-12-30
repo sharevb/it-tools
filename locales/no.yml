@@ -8126,9 +8126,7 @@ tools:
       failed: Mislyktes
       no-redirect: Ingen omdirigering
       expanded: Utvidet
-    externalAccess: Dette verktøyet bruker en CORS Anywhere-instans (som standard
-      https://cors.outils-libre.org) for å sende en HEAD http-forespørsel (ingen
-      data lastet ned) for å hente HTTP-overskrifter og omdirigeringer.
+    externalAccess: Dette verktøyet sender lenkene til CORS Anywhere-instansen du har konfigurert, som gjør en HEAD-forespørsel over HTTP (ingen data lastes ned) for å hente HTTP-hoder og omdirigeringer
   amortization-calculator:
     title: Amortiseringskalkulator
     description: Beregn låneavdragsplaner med månedlige betalingsfordelinger

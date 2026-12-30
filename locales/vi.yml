@@ -8125,9 +8125,7 @@ tools:
       failed: Thất bại
       no-redirect: Không chuyển hướng
       expanded: Mở rộng
-    externalAccess: Công cụ này sử dụng một phiên bản CORS Anywhere (mặc định là
-      https://cors.outils-libre.org) để gửi yêu cầu HTTP HEAD (không tải xuống
-      dữ liệu) nhằm lấy các tiêu đề HTTP và chuyển hướng.
+    externalAccess: Công cụ này gửi các liên kết đến phiên bản CORS Anywhere mà bạn cấu hình, phiên bản này thực hiện yêu cầu HTTP HEAD (không tải dữ liệu xuống) để lấy các tiêu đề HTTP và chuyển hướng
   amortization-calculator:
     title: Máy tính khấu hao
     description: Tính toán lịch trả nợ vay với phân tích chi tiết các khoản thanh

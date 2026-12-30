@@ -8406,9 +8406,9 @@ tools:
       no-redirect: No redirect
       expanded: Expanded
     externalAccess: >-
-      This tool use a CORS Anywhere instance (by default,
-      https://cors.outils-libre.org) to send HEAD http request (no data
-      downloaded) to get HTTP headers and redirects
+      This tool sends the links to the CORS Anywhere instance you configure, which
+      makes a HEAD http request (no data downloaded) to get HTTP headers and
+      redirects
   copy:
     text:
       copied-to-the-clipboard: Copied to the clipboard

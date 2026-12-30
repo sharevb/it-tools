@@ -8079,9 +8079,7 @@ tools:
       failed: Mislykkedes
       no-redirect: Ingen omdirigering
       expanded: Udvidet
-    externalAccess: Dette værktøj bruger en CORS Anywhere-instans (som standard
-      https://cors.outils-libre.org) til at sende en HEAD http-anmodning (ingen
-      data downloadet) for at få HTTP-headere og omdirigeringer.
+    externalAccess: Dette værktøj sender linkene til den CORS Anywhere-instans, du konfigurerer, som foretager en HTTP HEAD-anmodning (ingen data downloades) for at hente HTTP-headere og omdirigeringer
   amortization-calculator:
     title: Amortiseringsberegner
     description: Beregn låneafdragsplaner med månedlige betalingsfordelinger

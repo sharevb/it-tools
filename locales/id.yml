@@ -8336,9 +8336,7 @@ tools:
       failed: Gagal
       no-redirect: Tidak ada pengalihan
       expanded: Diperluas
-    externalAccess: Alat ini menggunakan instance CORS Anywhere (secara default,
-      https://cors.outils-libre.org) untuk mengirim permintaan HTTP HEAD (tanpa
-      data yang diunduh) untuk mendapatkan header HTTP dan pengalihan.
+    externalAccess: Alat ini mengirim tautan ke instance CORS Anywhere yang Anda konfigurasikan, yang membuat permintaan HTTP HEAD (tanpa mengunduh data) untuk mendapatkan header HTTP dan pengalihan
   copy:
     text:
       copied-to-the-clipboard: Disalin ke papan klip

@@ -8181,9 +8181,7 @@ tools:
       failed: Przegrany
       no-redirect: Brak przekierowania
       expanded: Rozszerzony
-    externalAccess: To narzędzie korzysta z instancji CORS Anywhere (domyślnie
-      https://cors.outils-libre.org) w celu wysłania żądania HEAD http (bez
-      pobierania danych) w celu pobrania nagłówków HTTP i przekierowań
+    externalAccess: To narzędzie wysyła linki do skonfigurowanej przez Ciebie instancji CORS Anywhere, która wykonuje żądanie HTTP HEAD (bez pobierania danych), aby uzyskać nagłówki HTTP i przekierowania
   amortization-calculator:
     title: Kalkulator amortyzacji
     description: Oblicz harmonogramy spłat kredytu z podziałem na miesięczne raty

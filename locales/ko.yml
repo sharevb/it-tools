@@ -7716,8 +7716,7 @@ tools:
       failed: 실패한
       no-redirect: 리디렉션 없음
       expanded: 퍼지는
-    externalAccess: "이 도구는 CORS Anywhere 인스턴스(기본값: https://cors.outils-libre.org)를
-      사용하여 HEAD HTTP 요청(데이터 다운로드 없음)을 전송하여 HTTP 헤더 및 리디렉션을 가져옵니다."
+    externalAccess: 이 도구는 사용자가 구성한 CORS Anywhere 인스턴스로 링크를 전송하며, 해당 인스턴스는 HTTP 헤더와 리디렉션을 가져오기 위해 HEAD HTTP 요청을 보냅니다(데이터는 다운로드하지 않음)
   amortization-calculator:
     title: 상환 계산기
     description: 월별 상환 내역을 포함한 대출 상환 일정을 계산하세요.
