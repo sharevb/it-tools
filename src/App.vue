@@ -2,11 +2,12 @@
 import { RouterView, useRoute } from 'vue-router';
 import { NGlobalStyle, NMessageProvider, NNotificationProvider, darkTheme } from 'naive-ui';
 import { get } from '@vueuse/core';
-import { darkThemeOverrides, lightThemeOverrides } from './themes';
+import { darkThemeOverrides, lightThemeOverrides, withPersianFont } from './themes';
 import BaseLayout from './layouts/base.layout.vue';
 import { layouts } from './layouts';
 import { useStyleStore } from './stores/style.store';
 import { useAppTheme } from './ui/theme/themes';
+import { loadNaiveLocale } from './ui/naive-locales';
 import { getITToolsSetting } from './composable/queryParams';
 
 const route = useRoute();
@@ -14,9 +15,16 @@ const layout = computed(() => route?.meta?.layout ?? layouts.base);
 const styleStore = useStyleStore();
 
 const theme = computed(() => (styleStore.isDarkTheme ? darkTheme : null));
-const themeOverrides = computed(() => (styleStore.isDarkTheme ? darkThemeOverrides : lightThemeOverrides));
-
 const { locale } = useI18n();
+
+const themeOverrides = computed(() => {
+  const overrides = styleStore.isDarkTheme ? darkThemeOverrides : lightThemeOverrides;
+  return ['ar', 'fa'].includes(locale.value) ? withPersianFont(overrides) : overrides;
+});
+
+const naiveLocale = computedAsync(() => loadNaiveLocale(locale.value), undefined, {
+  onError: (error) => console.error('Cannot load the language of the components:', error),
+});
 
 const colorPalette = useAppTheme();
 
@@ -48,7 +56,12 @@ syncRef(locale, useStorage('locale', locale));
 </script>
 
 <template>
-  <n-config-provider :theme="theme" :theme-overrides="themeOverrides">
+  <n-config-provider
+    :theme="theme"
+    :theme-overrides="themeOverrides"
+    :locale="naiveLocale?.common"
+    :date-locale="naiveLocale?.date"
+  >
     <NGlobalStyle />
     <NMessageProvider placement="bottom">
       <NNotificationProvider placement="bottom-right">
@@ -87,6 +100,36 @@ body {
 
 * {
   box-sizing: border-box;
+}
+
+/*
+  Texts written from right to left, which often include names such as JSON or PDF: each one goes in the direction of
+  its first letter, while the layout of the page and the code stay from left to right.
+*/
+html:is(:lang(ar), :lang(fa)) body {
+  text-align: left;
+  --arabic-font: 'Vazirmatn Arabic';
+}
+
+html:is(:lang(ar), :lang(fa)) button {
+  font-family: inherit;
+}
+
+/* Code in a sentence keeps its own order, and doesn't change the one of the sentence */
+html:is(:lang(ar), :lang(fa)) :is(pre, code, kbd, samp) {
+  font-family: 'Vazirmatn Arabic', v-mono, SFMono-Regular, Menlo, Consolas, Courier, monospace;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+html:is(:lang(ar), :lang(fa)) body :not(pre, pre *, code, code *, kbd, samp, input, textarea, .monaco-editor *),
+html:is(:lang(ar), :lang(fa)) :is(input, textarea)::placeholder {
+  unicode-bidi: plaintext;
+}
+
+/* Fields don't take the alignment of the page */
+html:is(:lang(ar), :lang(fa)) :is(input, textarea)::placeholder {
+  text-align: left;
 }
 
 /* No transform/contain here: they would make .app-root the containing block

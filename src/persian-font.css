@@ -1,0 +1,11 @@
+@import '@fontsource-variable/vazirmatn';
+
+/* Only the Persian and Arabic letters of the same font, for code: the other characters keep a fixed width */
+@font-face {
+  font-family: 'Vazirmatn Arabic';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/vazirmatn/files/vazirmatn-arabic-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+600-6FF, U+750-77F, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
