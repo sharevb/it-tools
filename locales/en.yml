@@ -1806,6 +1806,93 @@ tools:
       label-language: 'Language:'
       label-curl-language-equivalent: 'Curl language equivalent:'
       label-warnings: 'Warnings:'
+  loan-calculator:
+    title: Loan calculator
+    description: >-
+      Calculate the payments, interest and full schedule of a loan, with extra payments, fees, interest-only
+      periods and Gregorian or Jalali dates. Also finds the amount, duration or rate from a payment
+    texts:
+      title-loan: Loan
+      title-more-options: More options
+      title-extra-payments: Extra payments
+      title-summary: Summary
+      title-schedule: Payment schedule
+      label-type: Type of loan
+      label-unknown: Value to calculate
+      label-amount: Loan amount
+      label-rate: Yearly interest rate
+      label-term: Duration
+      label-duration: '{payments} payments ({years} years, {months} months)'
+      label-regular-payment: Regular payment
+      label-first-payment: First payment
+      label-frequency: Payment frequency
+      label-currency: Currency
+      label-no-currency: None
+      label-calendar: Calendar
+      label-start-date: Start date
+      label-first-payment-date: First payment date
+      label-interest-only-payments: Interest-only payments at the start
+      label-day-count: Day count convention
+      label-upfront-fee: Fees at the start
+      label-payment-fee: Fees with each payment
+      label-end-of-month: Pay on the last day of the month
+      label-extra-amount: Amount
+      label-extra-date: Date
+      label-extra-first-date: First date
+      label-extra-frequency: Frequency
+      label-extra-count: How many times
+      label-last-payment-date: Last payment date
+      label-total-interest: Total interest
+      label-total-fees: Total fees
+      label-total-paid: Total paid
+      label-remaining-balance: Still due at the end
+      label-effective-rate: Effective yearly rate, with fees
+      label-interest-saved: Interest saved by extra payments
+      label-payments-saved: Fewer payments
+      placeholder-first-payment-date: One period after the start
+      placeholder-extra-count: Until the end
+      option-annuity: Equal payments (annuity)
+      option-linear: Equal principal (linear)
+      option-interest-only: Interest only
+      option-years: Years
+      option-months: Months
+      option-once: Once
+      option-monthly: Monthly
+      option-quarterly: Every 3 months
+      option-half-yearly: Every 6 months
+      option-yearly: Yearly
+      option-gregorian: Gregorian
+      option-jalali: Jalali (Persian)
+      option-30e-360-isda: 30-day months (30E/360 ISDA)
+      option-30e-360: 30-day months, actual February (30E/360)
+      option-actual-365: Actual days / 365
+      option-actual-360: Actual days / 360
+      option-actual-actual: Actual days / actual year
+      option-shorter-term: End the loan sooner
+      option-lower-payment: Lower the next payments
+      option-by-payment: By payment
+      option-by-year: By year
+      column-date: Date
+      column-year: Year
+      column-payment: Payment
+      column-interest: Interest
+      column-principal: Principal
+      column-extra: Extra payment
+      column-balance: Balance
+      button-add-extra-payment: Add an extra payment
+      button-remove: Remove
+      button-reset: Reset
+      button-download-csv: Download CSV
+      message-invalid-date: 'This date is not valid. Use a form like 2026-12-30 or 1405/10/09'
+      message-first-payment-before-start: The first payment has to come after the start of the loan
+      message-extra-before-start: The extra payment has to come after the start of the loan
+      message-invalid-amount: The loan amount has to be more than 0
+      message-invalid-rate: The interest rate has to be between 0 and 1000
+      message-invalid-payment: The regular payment has to be more than 0
+      message-invalid-term: The duration has to give between 1 and {max} payments
+      message-invalid-interest-only: There have to be fewer interest-only payments than payments
+      message-payment-too-low: This payment is too low to ever repay the loan
+      message-no-rate: These payments do not even add up to the loan amount
   currency-converter:
     title: Currency Converter
     description: Convert currency values using https://github.com/fawazahmed0/exchange-api

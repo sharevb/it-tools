@@ -1737,6 +1737,91 @@ tools:
       label-language: "Bahasa:"
       label-curl-language-equivalent: "Padanan bahasa Curl:"
       label-warnings: "Peringatan:"
+  loan-calculator:
+    title: Kalkulator pinjaman
+    description: Hitung angsuran, bunga, dan jadwal lengkap pinjaman, dengan pembayaran ekstra, biaya, masa pembayaran bunga saja, serta tanggal Gregorian atau Jalali. Juga dapat mencari jumlah pinjaman, jangka waktu, atau suku bunga dari besar angsuran
+    texts:
+      title-loan: Pinjaman
+      title-more-options: Opsi lainnya
+      title-extra-payments: Pembayaran ekstra
+      title-summary: Ringkasan
+      title-schedule: Jadwal angsuran
+      label-type: Jenis pinjaman
+      label-unknown: Nilai yang dihitung
+      label-amount: Jumlah pinjaman
+      label-rate: Suku bunga per tahun
+      label-term: Jangka waktu
+      label-duration: "{payments} angsuran ({years} tahun, {months} bulan)"
+      label-regular-payment: Angsuran rutin
+      label-first-payment: Angsuran pertama
+      label-frequency: Frekuensi angsuran
+      label-currency: Mata uang
+      label-no-currency: Tidak ada
+      label-calendar: Kalender
+      label-start-date: Tanggal mulai
+      label-first-payment-date: Tanggal angsuran pertama
+      label-interest-only-payments: Angsuran bunga saja di awal
+      label-day-count: Konvensi penghitungan hari
+      label-upfront-fee: Biaya di awal
+      label-payment-fee: Biaya pada setiap angsuran
+      label-end-of-month: Bayar pada hari terakhir setiap bulan
+      label-extra-amount: Jumlah
+      label-extra-date: Tanggal
+      label-extra-first-date: Tanggal pertama
+      label-extra-frequency: Frekuensi
+      label-extra-count: Berapa kali
+      label-last-payment-date: Tanggal angsuran terakhir
+      label-total-interest: Total bunga
+      label-total-fees: Total biaya
+      label-total-paid: Total dibayar
+      label-remaining-balance: Sisa utang di akhir
+      label-effective-rate: Suku bunga efektif per tahun, termasuk biaya
+      label-interest-saved: Bunga yang dihemat berkat pembayaran ekstra
+      label-payments-saved: Pengurangan jumlah angsuran
+      placeholder-first-payment-date: Satu periode setelah tanggal mulai
+      placeholder-extra-count: Sampai akhir
+      option-annuity: Angsuran tetap (anuitas)
+      option-linear: Pokok tetap (linear)
+      option-interest-only: Hanya bunga
+      option-years: Tahun
+      option-months: Bulan
+      option-once: Sekali
+      option-monthly: Bulanan
+      option-quarterly: Setiap 3 bulan
+      option-half-yearly: Setiap 6 bulan
+      option-yearly: Tahunan
+      option-gregorian: Gregorian (Masehi)
+      option-jalali: Jalali (Persia)
+      option-30e-360-isda: Bulan 30 hari (30E/360 ISDA)
+      option-30e-360: Bulan 30 hari, Februari sebenarnya (30E/360)
+      option-actual-365: Hari sebenarnya / 365
+      option-actual-360: Hari sebenarnya / 360
+      option-actual-actual: Hari sebenarnya / tahun sebenarnya
+      option-shorter-term: Lunasi pinjaman lebih cepat
+      option-lower-payment: Turunkan angsuran berikutnya
+      option-by-payment: Per angsuran
+      option-by-year: Per tahun
+      column-date: Tanggal
+      column-year: Tahun
+      column-payment: Angsuran
+      column-interest: Bunga
+      column-principal: Pokok
+      column-extra: Pembayaran ekstra
+      column-balance: Sisa pinjaman
+      button-add-extra-payment: Tambahkan pembayaran ekstra
+      button-remove: Hapus
+      button-reset: Atur ulang
+      button-download-csv: Unduh CSV
+      message-invalid-date: Tanggal ini tidak valid. Gunakan bentuk seperti 2026-12-30 atau 1405/10/09
+      message-first-payment-before-start: Angsuran pertama harus setelah tanggal mulai pinjaman
+      message-extra-before-start: Pembayaran ekstra harus setelah tanggal mulai pinjaman
+      message-invalid-amount: Jumlah pinjaman harus lebih dari 0
+      message-invalid-rate: Suku bunga harus antara 0 dan 1000
+      message-invalid-payment: Angsuran rutin harus lebih dari 0
+      message-invalid-term: Jangka waktu harus menghasilkan antara 1 dan {max} angsuran
+      message-invalid-interest-only: Jumlah angsuran bunga saja harus lebih sedikit daripada jumlah seluruh angsuran
+      message-payment-too-low: Angsuran ini terlalu kecil untuk dapat melunasi pinjaman
+      message-no-rate: Jumlah semua angsuran ini bahkan tidak mencapai jumlah pinjaman
   currency-converter:
     title: Konverter Mata Uang
     description: Konversikan nilai mata uang menggunakan

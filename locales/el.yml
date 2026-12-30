@@ -1745,6 +1745,91 @@ tools:
       label-language: "Γλώσσα:"
       label-curl-language-equivalent: "Ισοδύναμο γλώσσας Curl:"
       label-warnings: "Προειδοποιήσεις:"
+  loan-calculator:
+    title: Υπολογιστής δανείου
+    description: Υπολογίστε τις δόσεις, τους τόκους και το πλήρες πρόγραμμα αποπληρωμής ενός δανείου, με έκτακτες καταβολές, έξοδα, περιόδους πληρωμής μόνο τόκων και γρηγοριανές ή περσικές (Τζαλαλί) ημερομηνίες. Βρίσκει επίσης το ποσό, τη διάρκεια ή το επιτόκιο από μια δόση
+    texts:
+      title-loan: Δάνειο
+      title-more-options: Περισσότερες επιλογές
+      title-extra-payments: Έκτακτες καταβολές
+      title-summary: Σύνοψη
+      title-schedule: Πρόγραμμα πληρωμών
+      label-type: Τύπος δανείου
+      label-unknown: Τιμή προς υπολογισμό
+      label-amount: Ποσό δανείου
+      label-rate: Ετήσιο επιτόκιο
+      label-term: Διάρκεια
+      label-duration: "Δόσεις: {payments} (έτη: {years}, μήνες: {months})"
+      label-regular-payment: Τακτική δόση
+      label-first-payment: Πρώτη δόση
+      label-frequency: Συχνότητα δόσεων
+      label-currency: Νόμισμα
+      label-no-currency: Κανένα
+      label-calendar: Ημερολόγιο
+      label-start-date: Ημερομηνία έναρξης
+      label-first-payment-date: Ημερομηνία πρώτης δόσης
+      label-interest-only-payments: Αρχικές δόσεις μόνο με τόκους
+      label-day-count: Σύμβαση μέτρησης ημερών
+      label-upfront-fee: Έξοδα στην αρχή
+      label-payment-fee: Έξοδα με κάθε δόση
+      label-end-of-month: Πληρωμή την τελευταία ημέρα του μήνα
+      label-extra-amount: Ποσό
+      label-extra-date: Ημερομηνία
+      label-extra-first-date: Πρώτη ημερομηνία
+      label-extra-frequency: Συχνότητα
+      label-extra-count: Πόσες φορές
+      label-last-payment-date: Ημερομηνία τελευταίας δόσης
+      label-total-interest: Σύνολο τόκων
+      label-total-fees: Σύνολο εξόδων
+      label-total-paid: Σύνολο πληρωμών
+      label-remaining-balance: Υπόλοιπο οφειλής στο τέλος
+      label-effective-rate: Πραγματικό ετήσιο επιτόκιο, με έξοδα
+      label-interest-saved: Τόκοι που εξοικονομούνται με τις έκτακτες καταβολές
+      label-payments-saved: Λιγότερες δόσεις
+      placeholder-first-payment-date: Μία περίοδο μετά την έναρξη
+      placeholder-extra-count: Μέχρι το τέλος
+      option-annuity: Ίσες δόσεις (τοκοχρεολύσιο)
+      option-linear: Ίσο χρεολύσιο (γραμμική απόσβεση)
+      option-interest-only: Μόνο τόκοι
+      option-years: Έτη
+      option-months: Μήνες
+      option-once: Μία φορά
+      option-monthly: Κάθε μήνα
+      option-quarterly: Κάθε 3 μήνες
+      option-half-yearly: Κάθε 6 μήνες
+      option-yearly: Κάθε έτος
+      option-gregorian: Γρηγοριανό
+      option-jalali: Τζαλαλί (περσικό)
+      option-30e-360-isda: Μήνες 30 ημερών (30E/360 ISDA)
+      option-30e-360: Μήνες 30 ημερών, πραγματικός Φεβρουάριος (30E/360)
+      option-actual-365: Πραγματικές ημέρες / 365
+      option-actual-360: Πραγματικές ημέρες / 360
+      option-actual-actual: Πραγματικές ημέρες / πραγματικό έτος
+      option-shorter-term: Λήξη του δανείου νωρίτερα
+      option-lower-payment: Μείωση των επόμενων δόσεων
+      option-by-payment: Ανά δόση
+      option-by-year: Ανά έτος
+      column-date: Ημερομηνία
+      column-year: Έτος
+      column-payment: Δόση
+      column-interest: Τόκοι
+      column-principal: Κεφάλαιο
+      column-extra: Έκτακτη καταβολή
+      column-balance: Υπόλοιπο
+      button-add-extra-payment: Προσθήκη έκτακτης καταβολής
+      button-remove: Αφαίρεση
+      button-reset: Επαναφορά
+      button-download-csv: Λήψη CSV
+      message-invalid-date: Αυτή η ημερομηνία δεν είναι έγκυρη. Χρησιμοποιήστε μορφή όπως 2026-12-30 ή 1405/10/09
+      message-first-payment-before-start: Η πρώτη δόση πρέπει να είναι μετά την έναρξη του δανείου
+      message-extra-before-start: Η έκτακτη καταβολή πρέπει να είναι μετά την έναρξη του δανείου
+      message-invalid-amount: Το ποσό του δανείου πρέπει να είναι μεγαλύτερο από 0
+      message-invalid-rate: Το επιτόκιο πρέπει να είναι μεταξύ 0 και 1000
+      message-invalid-payment: Η τακτική δόση πρέπει να είναι μεγαλύτερη από 0
+      message-invalid-term: Από τη διάρκεια πρέπει να προκύπτουν από 1 έως {max} δόσεις
+      message-invalid-interest-only: Οι δόσεις μόνο με τόκους πρέπει να είναι λιγότερες από το σύνολο των δόσεων
+      message-payment-too-low: Αυτή η δόση είναι πολύ χαμηλή για να εξοφληθεί ποτέ το δάνειο
+      message-no-rate: Το άθροισμα αυτών των δόσεων δεν φτάνει ούτε το ποσό του δανείου
   currency-converter:
     title: Μετατροπέας νομισμάτων
     description: Μετατρέψτε τιμές νομισμάτων χρησιμοποιώντας

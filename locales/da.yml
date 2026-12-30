@@ -2176,6 +2176,91 @@ tools:
       label-language: "Sprog:"
       label-curl-language-equivalent: "Krøllesprogækvivalent:"
       label-warnings: "Advarsler:"
+  loan-calculator:
+    title: Låneberegner
+    description: Beregn ydelser, renter og den fulde afdragsplan for et lån, med ekstra afdrag, gebyrer, afdragsfri perioder og gregorianske eller jalali-datoer. Finder også beløbet, løbetiden eller renten ud fra en ydelse
+    texts:
+      title-loan: Lån
+      title-more-options: Flere indstillinger
+      title-extra-payments: Ekstra afdrag
+      title-summary: Oversigt
+      title-schedule: Betalingsplan
+      label-type: Lånetype
+      label-unknown: Værdi, der skal beregnes
+      label-amount: Lånebeløb
+      label-rate: Årlig rentesats
+      label-term: Løbetid
+      label-duration: "{payments} ydelser ({years} år, {months} måneder)"
+      label-regular-payment: Fast ydelse
+      label-first-payment: Første ydelse
+      label-frequency: Betalingshyppighed
+      label-currency: Valuta
+      label-no-currency: Ingen
+      label-calendar: Kalender
+      label-start-date: Startdato
+      label-first-payment-date: Dato for første ydelse
+      label-interest-only-payments: Afdragsfri ydelser i starten
+      label-day-count: Rentekonvention
+      label-upfront-fee: Gebyrer ved start
+      label-payment-fee: Gebyrer pr. ydelse
+      label-end-of-month: Betal den sidste dag i måneden
+      label-extra-amount: Beløb
+      label-extra-date: Dato
+      label-extra-first-date: Første dato
+      label-extra-frequency: Hyppighed
+      label-extra-count: Antal gange
+      label-last-payment-date: Dato for sidste ydelse
+      label-total-interest: Renter i alt
+      label-total-fees: Gebyrer i alt
+      label-total-paid: Betalt i alt
+      label-remaining-balance: Restgæld ved udløb
+      label-effective-rate: Effektiv årlig rente, inkl. gebyrer
+      label-interest-saved: Renter sparet ved ekstra afdrag
+      label-payments-saved: Færre ydelser
+      placeholder-first-payment-date: En periode efter starten
+      placeholder-extra-count: Indtil udløb
+      option-annuity: Lige store ydelser (annuitet)
+      option-linear: Lige store afdrag (serielån)
+      option-interest-only: Kun renter (afdragsfrit)
+      option-years: År
+      option-months: Måneder
+      option-once: Én gang
+      option-monthly: Månedligt
+      option-quarterly: Hver 3. måned
+      option-half-yearly: Hver 6. måned
+      option-yearly: Årligt
+      option-gregorian: Gregoriansk
+      option-jalali: Jalali (persisk)
+      option-30e-360-isda: Måneder på 30 dage (30E/360 ISDA)
+      option-30e-360: Måneder på 30 dage, faktisk februar (30E/360)
+      option-actual-365: Faktiske dage / 365
+      option-actual-360: Faktiske dage / 360
+      option-actual-actual: Faktiske dage / faktisk år
+      option-shorter-term: Afslut lånet tidligere
+      option-lower-payment: Sænk de næste ydelser
+      option-by-payment: Pr. ydelse
+      option-by-year: Pr. år
+      column-date: Dato
+      column-year: År
+      column-payment: Ydelse
+      column-interest: Rente
+      column-principal: Afdrag
+      column-extra: Ekstra afdrag
+      column-balance: Restgæld
+      button-add-extra-payment: Tilføj et ekstra afdrag
+      button-remove: Fjern
+      button-reset: Nulstil
+      button-download-csv: Download som CSV
+      message-invalid-date: Denne dato er ikke gyldig. Brug en form som 2026-12-30 eller 1405/10/09
+      message-first-payment-before-start: Den første ydelse skal ligge efter lånets start
+      message-extra-before-start: Det ekstra afdrag skal ligge efter lånets start
+      message-invalid-amount: Lånebeløbet skal være større end 0
+      message-invalid-rate: Rentesatsen skal være mellem 0 og 1000
+      message-invalid-payment: Den faste ydelse skal være større end 0
+      message-invalid-term: Løbetiden skal give mellem 1 og {max} ydelser
+      message-invalid-interest-only: Der skal være færre afdragsfri ydelser end ydelser i alt
+      message-payment-too-low: Denne ydelse er for lav til nogensinde at tilbagebetale lånet
+      message-no-rate: Disse ydelser løber ikke engang op i lånebeløbet
   currency-converter:
     title: Valutaomregner
     description: Konverter valutaværdier ved hjælp af

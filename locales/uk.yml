@@ -2396,6 +2396,91 @@ tools:
       label-language: "Мова:"
       label-curl-language-equivalent: "Еквівалент мови Curl:"
       label-warnings: "Попередження:"
+  loan-calculator:
+    title: Кредитний калькулятор
+    description: Розрахуйте платежі, відсотки та повний графік погашення кредиту з урахуванням додаткових платежів, комісій, періодів сплати лише відсотків і дат за григоріанським або перським календарем (джалалі). Також знаходить суму, термін або ставку за розміром платежу
+    texts:
+      title-loan: Кредит
+      title-more-options: Додаткові параметри
+      title-extra-payments: Додаткові платежі
+      title-summary: Підсумок
+      title-schedule: Графік платежів
+      label-type: Тип кредиту
+      label-unknown: Що розрахувати
+      label-amount: Сума кредиту
+      label-rate: Річна процентна ставка
+      label-term: Термін
+      label-duration: "Платежів: {payments} (років: {years}, місяців: {months})"
+      label-regular-payment: Регулярний платіж
+      label-first-payment: Перший платіж
+      label-frequency: Періодичність платежів
+      label-currency: Валюта
+      label-no-currency: Не вказано
+      label-calendar: Календар
+      label-start-date: Дата початку
+      label-first-payment-date: Дата першого платежу
+      label-interest-only-payments: Кількість перших платежів лише за відсотками
+      label-day-count: Метод підрахунку днів
+      label-upfront-fee: Комісії на початку
+      label-payment-fee: Комісії з кожним платежем
+      label-end-of-month: Платити в останній день місяця
+      label-extra-amount: Сума
+      label-extra-date: Дата
+      label-extra-first-date: Перша дата
+      label-extra-frequency: Періодичність
+      label-extra-count: Скільки разів
+      label-last-payment-date: Дата останнього платежу
+      label-total-interest: Усього відсотків
+      label-total-fees: Усього комісій
+      label-total-paid: Усього сплачено
+      label-remaining-balance: Залишок боргу наприкінці терміну
+      label-effective-rate: Ефективна річна ставка з урахуванням комісій
+      label-interest-saved: Економія на відсотках завдяки додатковим платежам
+      label-payments-saved: На скільки менше платежів
+      placeholder-first-payment-date: Через один період після початку
+      placeholder-extra-count: До кінця
+      option-annuity: Рівні платежі (ануїтет)
+      option-linear: Рівні частки основного боргу (диференційовані платежі)
+      option-interest-only: Лише відсотки
+      option-years: Роки
+      option-months: Місяці
+      option-once: Один раз
+      option-monthly: Щомісяця
+      option-quarterly: Кожні 3 місяці
+      option-half-yearly: Кожні 6 місяців
+      option-yearly: Щороку
+      option-gregorian: Григоріанський
+      option-jalali: Джалалі (перський)
+      option-30e-360-isda: Місяці по 30 днів (30E/360 ISDA)
+      option-30e-360: Місяці по 30 днів, фактичний лютий (30E/360)
+      option-actual-365: Фактичні дні / 365
+      option-actual-360: Фактичні дні / 360
+      option-actual-actual: Фактичні дні / фактичний рік
+      option-shorter-term: Погасити кредит раніше
+      option-lower-payment: Зменшити наступні платежі
+      option-by-payment: За платежами
+      option-by-year: За роками
+      column-date: Дата
+      column-year: Рік
+      column-payment: Платіж
+      column-interest: Відсотки
+      column-principal: Основний борг
+      column-extra: Додатковий платіж
+      column-balance: Залишок боргу
+      button-add-extra-payment: Додати додатковий платіж
+      button-remove: Видалити
+      button-reset: Скинути
+      button-download-csv: Завантажити CSV
+      message-invalid-date: Ця дата недійсна. Використовуйте формат на зразок 2026-12-30 або 1405/10/09
+      message-first-payment-before-start: Перший платіж має бути пізніше дати початку кредиту
+      message-extra-before-start: Додатковий платіж має бути пізніше дати початку кредиту
+      message-invalid-amount: Сума кредиту має бути більшою за 0
+      message-invalid-rate: Процентна ставка має бути від 0 до 1000
+      message-invalid-payment: Регулярний платіж має бути більшим за 0
+      message-invalid-term: Термін має давати від 1 до {max} платежів
+      message-invalid-interest-only: Платежів лише за відсотками має бути менше, ніж усього платежів
+      message-payment-too-low: Цей платіж замалий, щоб будь-коли погасити кредит
+      message-no-rate: Ці платежі в сумі навіть не досягають суми кредиту
   currency-converter:
     title: Конвертер валют
     description: Конвертуйте значення валют за допомогою

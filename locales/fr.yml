@@ -1276,6 +1276,91 @@ tools:
       title-json-body: "Corps JSON :"
       title-options: "Options :"
     title: Curl Generator
+  loan-calculator:
+    title: Calculateur de prêt
+    description: Calculez les échéances, les intérêts et le tableau d'amortissement complet d'un prêt, avec remboursements anticipés, frais, périodes d'intérêts seuls et dates grégoriennes ou jalali. Retrouve aussi le montant, la durée ou le taux à partir d'une échéance
+    texts:
+      title-loan: Prêt
+      title-more-options: Plus d'options
+      title-extra-payments: Remboursements anticipés
+      title-summary: Récapitulatif
+      title-schedule: Échéancier
+      label-type: Type de prêt
+      label-unknown: Valeur à calculer
+      label-amount: Montant du prêt
+      label-rate: Taux d'intérêt annuel
+      label-term: Durée
+      label-duration: "{payments} échéances ({years} ans, {months} mois)"
+      label-regular-payment: Montant de l'échéance
+      label-first-payment: Première échéance
+      label-frequency: Fréquence des échéances
+      label-currency: Devise
+      label-no-currency: Aucune
+      label-calendar: Calendrier
+      label-start-date: Date de début
+      label-first-payment-date: Date de la première échéance
+      label-interest-only-payments: Échéances d'intérêts seuls au début
+      label-day-count: Convention de décompte des jours
+      label-upfront-fee: Frais au départ
+      label-payment-fee: Frais à chaque échéance
+      label-end-of-month: Payer le dernier jour du mois
+      label-extra-amount: Montant
+      label-extra-date: Date
+      label-extra-first-date: Première date
+      label-extra-frequency: Fréquence
+      label-extra-count: Nombre de fois
+      label-last-payment-date: Date de la dernière échéance
+      label-total-interest: Total des intérêts
+      label-total-fees: Total des frais
+      label-total-paid: Total payé
+      label-remaining-balance: Restant dû à la fin
+      label-effective-rate: Taux annuel effectif, frais compris
+      label-interest-saved: Intérêts économisés grâce aux remboursements anticipés
+      label-payments-saved: Échéances en moins
+      placeholder-first-payment-date: Une période après le début
+      placeholder-extra-count: Jusqu'à la fin
+      option-annuity: Échéances constantes (annuités)
+      option-linear: Amortissement constant (linéaire)
+      option-interest-only: Intérêts seuls (in fine)
+      option-years: Années
+      option-months: Mois
+      option-once: Une fois
+      option-monthly: Mensuelle
+      option-quarterly: Tous les 3 mois
+      option-half-yearly: Tous les 6 mois
+      option-yearly: Annuelle
+      option-gregorian: Grégorien
+      option-jalali: Jalali (persan)
+      option-30e-360-isda: Mois de 30 jours (30E/360 ISDA)
+      option-30e-360: Mois de 30 jours, février réel (30E/360)
+      option-actual-365: Jours réels / 365
+      option-actual-360: Jours réels / 360
+      option-actual-actual: Jours réels / année réelle
+      option-shorter-term: Terminer le prêt plus tôt
+      option-lower-payment: Réduire les échéances suivantes
+      option-by-payment: Par échéance
+      option-by-year: Par année
+      column-date: Date
+      column-year: Année
+      column-payment: Échéance
+      column-interest: Intérêts
+      column-principal: Capital
+      column-extra: Remboursement anticipé
+      column-balance: Capital restant dû
+      button-add-extra-payment: Ajouter un remboursement anticipé
+      button-remove: Supprimer
+      button-reset: Réinitialiser
+      button-download-csv: Télécharger en CSV
+      message-invalid-date: Cette date n'est pas valide. Utilisez un format comme 2026-12-30 ou 1405/10/09
+      message-first-payment-before-start: La première échéance doit être postérieure au début du prêt
+      message-extra-before-start: Le remboursement anticipé doit être postérieur au début du prêt
+      message-invalid-amount: Le montant du prêt doit être supérieur à 0
+      message-invalid-rate: Le taux d'intérêt doit être compris entre 0 et 1000
+      message-invalid-payment: Le montant de l'échéance doit être supérieur à 0
+      message-invalid-term: La durée doit donner entre 1 et {max} échéances
+      message-invalid-interest-only: Le nombre d'échéances d'intérêts seuls doit être inférieur au nombre total d'échéances
+      message-payment-too-low: Cette échéance est trop faible pour que le prêt soit un jour remboursé
+      message-no-rate: Le total de ces échéances n'atteint même pas le montant du prêt
   currency-converter:
     description: Convertir les valeurs de devise à l'aide de
       https://github.com/fawazahmed0/exchange-api

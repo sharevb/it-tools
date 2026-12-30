@@ -1708,6 +1708,91 @@ tools:
       label-language: "Idioma:"
       label-curl-language-equivalent: "Equivalente del lenguaje curl:"
       label-warnings: "Advertencias:"
+  loan-calculator:
+    title: Calculadora de préstamos
+    description: Calcule las cuotas, los intereses y el calendario completo de un préstamo, con pagos adicionales, comisiones, períodos de solo intereses y fechas gregorianas o jalali. También calcula el monto, el plazo o la tasa a partir de una cuota
+    texts:
+      title-loan: Préstamo
+      title-more-options: Más opciones
+      title-extra-payments: Pagos adicionales
+      title-summary: Resumen
+      title-schedule: Calendario de pagos
+      label-type: Tipo de préstamo
+      label-unknown: Valor a calcular
+      label-amount: Monto del préstamo
+      label-rate: Tasa de interés anual
+      label-term: Plazo
+      label-duration: "{payments} cuotas ({years} años, {months} meses)"
+      label-regular-payment: Cuota periódica
+      label-first-payment: Primera cuota
+      label-frequency: Frecuencia de pago
+      label-currency: Moneda
+      label-no-currency: Ninguna
+      label-calendar: Calendario
+      label-start-date: Fecha de inicio
+      label-first-payment-date: Fecha de la primera cuota
+      label-interest-only-payments: Cuotas de solo intereses al inicio
+      label-day-count: Convención de cómputo de días
+      label-upfront-fee: Comisiones iniciales
+      label-payment-fee: Comisiones en cada cuota
+      label-end-of-month: Pagar el último día del mes
+      label-extra-amount: Monto
+      label-extra-date: Fecha
+      label-extra-first-date: Primera fecha
+      label-extra-frequency: Frecuencia
+      label-extra-count: Número de veces
+      label-last-payment-date: Fecha de la última cuota
+      label-total-interest: Total de intereses
+      label-total-fees: Total de comisiones
+      label-total-paid: Total pagado
+      label-remaining-balance: Saldo pendiente al final
+      label-effective-rate: Tasa anual efectiva, con comisiones
+      label-interest-saved: Intereses ahorrados con los pagos adicionales
+      label-payments-saved: Cuotas ahorradas
+      placeholder-first-payment-date: Un período después del inicio
+      placeholder-extra-count: Hasta el final
+      option-annuity: Cuotas iguales (anualidad)
+      option-linear: Amortización constante (lineal)
+      option-interest-only: Solo intereses
+      option-years: Años
+      option-months: Meses
+      option-once: Una vez
+      option-monthly: Mensual
+      option-quarterly: Cada 3 meses
+      option-half-yearly: Cada 6 meses
+      option-yearly: Anual
+      option-gregorian: Gregoriano
+      option-jalali: Jalali (persa)
+      option-30e-360-isda: Meses de 30 días (30E/360 ISDA)
+      option-30e-360: Meses de 30 días, febrero real (30E/360)
+      option-actual-365: Días reales / 365
+      option-actual-360: Días reales / 360
+      option-actual-actual: Días reales / año real
+      option-shorter-term: Terminar antes el préstamo
+      option-lower-payment: Reducir las cuotas siguientes
+      option-by-payment: Por cuota
+      option-by-year: Por año
+      column-date: Fecha
+      column-year: Año
+      column-payment: Cuota
+      column-interest: Intereses
+      column-principal: Principal
+      column-extra: Pago adicional
+      column-balance: Saldo pendiente
+      button-add-extra-payment: Añadir un pago adicional
+      button-remove: Eliminar
+      button-reset: Restablecer
+      button-download-csv: Descargar CSV
+      message-invalid-date: Esta fecha no es válida. Use un formato como 2026-12-30 o 1405/10/09
+      message-first-payment-before-start: La primera cuota debe ser posterior al inicio del préstamo
+      message-extra-before-start: El pago adicional debe ser posterior al inicio del préstamo
+      message-invalid-amount: El monto del préstamo debe ser mayor que 0
+      message-invalid-rate: La tasa de interés debe estar entre 0 y 1000
+      message-invalid-payment: La cuota periódica debe ser mayor que 0
+      message-invalid-term: El plazo debe dar entre 1 y {max} cuotas
+      message-invalid-interest-only: Debe haber menos cuotas de solo intereses que cuotas en total
+      message-payment-too-low: Esta cuota es demasiado baja para llegar a pagar el préstamo
+      message-no-rate: Estas cuotas ni siquiera suman el monto del préstamo
   currency-converter:
     title: Conversor de divisas
     description: Convierte valores de moneda usando

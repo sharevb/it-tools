@@ -1944,6 +1944,91 @@ tools:
       label-language: "Dil:"
       label-curl-language-equivalent: "Curl dil karşılığı:"
       label-warnings: "Uyarılar:"
+  loan-calculator:
+    title: Kredi hesaplayıcısı
+    description: Bir kredinin taksitlerini, faizini ve tüm ödeme planını; ek ödemeler, masraflar, yalnızca faiz ödenen dönemler ve Miladi veya Celali tarihlerle hesaplayın. Taksit tutarından kredi tutarını, vadeyi veya faiz oranını da bulur
+    texts:
+      title-loan: Kredi
+      title-more-options: Diğer seçenekler
+      title-extra-payments: Ek ödemeler
+      title-summary: Özet
+      title-schedule: Ödeme planı
+      label-type: Kredi türü
+      label-unknown: Hesaplanacak değer
+      label-amount: Kredi tutarı
+      label-rate: Yıllık faiz oranı
+      label-term: Vade
+      label-duration: "{payments} taksit ({years} yıl, {months} ay)"
+      label-regular-payment: Düzenli taksit
+      label-first-payment: İlk taksit
+      label-frequency: Ödeme sıklığı
+      label-currency: Para birimi
+      label-no-currency: Yok
+      label-calendar: Takvim
+      label-start-date: Başlangıç tarihi
+      label-first-payment-date: İlk taksit tarihi
+      label-interest-only-payments: Başlangıçta yalnızca faiz ödenen taksitler
+      label-day-count: Gün sayım yöntemi
+      label-upfront-fee: Başlangıçtaki masraflar
+      label-payment-fee: Her taksitteki masraflar
+      label-end-of-month: Ayın son günü öde
+      label-extra-amount: Tutar
+      label-extra-date: Tarih
+      label-extra-first-date: İlk tarih
+      label-extra-frequency: Sıklık
+      label-extra-count: Kaç kez
+      label-last-payment-date: Son taksit tarihi
+      label-total-interest: Toplam faiz
+      label-total-fees: Toplam masraf
+      label-total-paid: Toplam ödenen
+      label-remaining-balance: Vade sonunda kalan borç
+      label-effective-rate: Masraflar dahil efektif yıllık oran
+      label-interest-saved: Ek ödemelerle tasarruf edilen faiz
+      label-payments-saved: Azalan taksit sayısı
+      placeholder-first-payment-date: Başlangıçtan bir dönem sonra
+      placeholder-extra-count: Sonuna kadar
+      option-annuity: Eşit taksitler (anüite)
+      option-linear: Eşit anapara (doğrusal)
+      option-interest-only: Yalnızca faiz
+      option-years: Yıl
+      option-months: Ay
+      option-once: Bir kez
+      option-monthly: Aylık
+      option-quarterly: 3 ayda bir
+      option-half-yearly: 6 ayda bir
+      option-yearly: Yıllık
+      option-gregorian: Miladi
+      option-jalali: Celali (İran)
+      option-30e-360-isda: 30 günlük aylar (30E/360 ISDA)
+      option-30e-360: 30 günlük aylar, gerçek şubat (30E/360)
+      option-actual-365: Gerçek gün sayısı / 365
+      option-actual-360: Gerçek gün sayısı / 360
+      option-actual-actual: Gerçek gün sayısı / gerçek yıl
+      option-shorter-term: Krediyi daha erken bitir
+      option-lower-payment: Sonraki taksitleri düşür
+      option-by-payment: Taksite göre
+      option-by-year: Yıla göre
+      column-date: Tarih
+      column-year: Yıl
+      column-payment: Taksit
+      column-interest: Faiz
+      column-principal: Anapara
+      column-extra: Ek ödeme
+      column-balance: Kalan borç
+      button-add-extra-payment: Ek ödeme ekle
+      button-remove: Kaldır
+      button-reset: Sıfırla
+      button-download-csv: CSV indir
+      message-invalid-date: Bu tarih geçerli değil. 2026-12-30 veya 1405/10/09 gibi bir biçim kullanın
+      message-first-payment-before-start: İlk taksit, kredinin başlangıcından sonra olmalıdır
+      message-extra-before-start: Ek ödeme, kredinin başlangıcından sonra olmalıdır
+      message-invalid-amount: Kredi tutarı 0'dan büyük olmalıdır
+      message-invalid-rate: Faiz oranı 0 ile 1000 arasında olmalıdır
+      message-invalid-payment: Düzenli taksit 0'dan büyük olmalıdır
+      message-invalid-term: Vadeden 1 ile {max} arasında taksit çıkmalıdır
+      message-invalid-interest-only: Yalnızca faiz ödenen taksitler, toplam taksit sayısından az olmalıdır
+      message-payment-too-low: Bu taksit, krediyi geri ödemeye hiçbir zaman yetmeyecek kadar düşük
+      message-no-rate: Bu taksitlerin toplamı kredi tutarına bile ulaşmıyor
   currency-converter:
     title: Döviz Dönüştürücü
     description: https://github.com/fawazahmed0/exchange-api kullanarak para birimi

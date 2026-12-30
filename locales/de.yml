@@ -2462,6 +2462,91 @@ tools:
       label-language: "Sprache:"
       label-curl-language-equivalent: "Curl-Sprachäquivalent:"
       label-warnings: "Warnungen:"
+  loan-calculator:
+    title: Kreditrechner
+    description: Berechnen Sie die Raten, die Zinsen und den vollständigen Tilgungsplan eines Darlehens, mit Sondertilgungen, Gebühren, tilgungsfreien Zeiten und gregorianischen oder Dschalali-Daten. Ermittelt aus einer Rate auch den Betrag, die Laufzeit oder den Zinssatz
+    texts:
+      title-loan: Darlehen
+      title-more-options: Weitere Optionen
+      title-extra-payments: Sondertilgungen
+      title-summary: Zusammenfassung
+      title-schedule: Zahlungsplan
+      label-type: Art des Darlehens
+      label-unknown: Zu berechnender Wert
+      label-amount: Darlehensbetrag
+      label-rate: Jährlicher Zinssatz
+      label-term: Laufzeit
+      label-duration: "{payments} Raten ({years} Jahre, {months} Monate)"
+      label-regular-payment: Regelmäßige Rate
+      label-first-payment: Erste Rate
+      label-frequency: Zahlungsrhythmus
+      label-currency: Währung
+      label-no-currency: Keine
+      label-calendar: Kalender
+      label-start-date: Startdatum
+      label-first-payment-date: Datum der ersten Rate
+      label-interest-only-payments: Tilgungsfreie Raten am Anfang
+      label-day-count: Zinstagemethode
+      label-upfront-fee: Gebühren zu Beginn
+      label-payment-fee: Gebühren je Rate
+      label-end-of-month: Am letzten Tag des Monats zahlen
+      label-extra-amount: Betrag
+      label-extra-date: Datum
+      label-extra-first-date: Erstes Datum
+      label-extra-frequency: Häufigkeit
+      label-extra-count: Wie oft
+      label-last-payment-date: Datum der letzten Rate
+      label-total-interest: Zinsen insgesamt
+      label-total-fees: Gebühren insgesamt
+      label-total-paid: Insgesamt gezahlt
+      label-remaining-balance: Restschuld am Ende
+      label-effective-rate: Effektiver Jahreszins, mit Gebühren
+      label-interest-saved: Durch Sondertilgungen gesparte Zinsen
+      label-payments-saved: Eingesparte Raten
+      placeholder-first-payment-date: Eine Periode nach dem Start
+      placeholder-extra-count: Bis zum Ende
+      option-annuity: Gleiche Raten (Annuität)
+      option-linear: Gleiche Tilgung (linear)
+      option-interest-only: Nur Zinsen (endfällig)
+      option-years: Jahre
+      option-months: Monate
+      option-once: Einmalig
+      option-monthly: Monatlich
+      option-quarterly: Alle 3 Monate
+      option-half-yearly: Alle 6 Monate
+      option-yearly: Jährlich
+      option-gregorian: Gregorianisch
+      option-jalali: Dschalali (persisch)
+      option-30e-360-isda: Monate mit 30 Tagen (30E/360 ISDA)
+      option-30e-360: Monate mit 30 Tagen, tatsächlicher Februar (30E/360)
+      option-actual-365: Tatsächliche Tage / 365
+      option-actual-360: Tatsächliche Tage / 360
+      option-actual-actual: Tatsächliche Tage / tatsächliches Jahr
+      option-shorter-term: Darlehen früher beenden
+      option-lower-payment: Folgende Raten senken
+      option-by-payment: Nach Rate
+      option-by-year: Nach Jahr
+      column-date: Datum
+      column-year: Jahr
+      column-payment: Rate
+      column-interest: Zinsen
+      column-principal: Tilgung
+      column-extra: Sondertilgung
+      column-balance: Restschuld
+      button-add-extra-payment: Sondertilgung hinzufügen
+      button-remove: Entfernen
+      button-reset: Zurücksetzen
+      button-download-csv: CSV herunterladen
+      message-invalid-date: Dieses Datum ist ungültig. Verwenden Sie eine Form wie 2026-12-30 oder 1405/10/09
+      message-first-payment-before-start: Die erste Rate muss nach dem Beginn des Darlehens liegen
+      message-extra-before-start: Die Sondertilgung muss nach dem Beginn des Darlehens liegen
+      message-invalid-amount: Der Darlehensbetrag muss größer als 0 sein
+      message-invalid-rate: Der Zinssatz muss zwischen 0 und 1000 liegen
+      message-invalid-payment: Die regelmäßige Rate muss größer als 0 sein
+      message-invalid-term: Die Laufzeit muss zwischen 1 und {max} Raten ergeben
+      message-invalid-interest-only: Es muss weniger tilgungsfreie Raten als Raten insgesamt geben
+      message-payment-too-low: Diese Rate ist zu niedrig, um das Darlehen jemals zurückzuzahlen
+      message-no-rate: Diese Raten ergeben zusammen nicht einmal den Darlehensbetrag
   currency-converter:
     title: Währungsrechner
     description: Konvertieren Sie Währungswerte mit

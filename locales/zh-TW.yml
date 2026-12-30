@@ -1613,6 +1613,91 @@ tools:
       label-language: 語言：
       label-curl-language-equivalent: 等效程式碼：
       label-warnings: 警告：
+  loan-calculator:
+    title: 貸款試算工具
+    description: 計算貸款的每期還款金額、利息與完整還款計畫，支援額外還款、費用、只繳息的寬限期，以及西曆或波斯曆日期。也能從還款金額反推貸款金額、期限或利率
+    texts:
+      title-loan: 貸款
+      title-more-options: 更多選項
+      title-extra-payments: 額外還款
+      title-summary: 摘要
+      title-schedule: 還款計畫表
+      label-type: 貸款類型
+      label-unknown: 要計算的項目
+      label-amount: 貸款金額
+      label-rate: 年利率
+      label-term: 期限
+      label-duration: 共 {payments} 期（{years} 年 {months} 個月）
+      label-regular-payment: 每期還款金額
+      label-first-payment: 首期還款金額
+      label-frequency: 還款頻率
+      label-currency: 幣別
+      label-no-currency: 無
+      label-calendar: 曆法
+      label-start-date: 開始日期
+      label-first-payment-date: 首次還款日
+      label-interest-only-payments: 初期只繳息的期數（寬限期）
+      label-day-count: 計息天數慣例
+      label-upfront-fee: 期初費用
+      label-payment-fee: 每期費用
+      label-end-of-month: 在每月最後一天還款
+      label-extra-amount: 金額
+      label-extra-date: 日期
+      label-extra-first-date: 首次日期
+      label-extra-frequency: 頻率
+      label-extra-count: 次數
+      label-last-payment-date: 最後還款日
+      label-total-interest: 利息總額
+      label-total-fees: 費用總額
+      label-total-paid: 還款總額
+      label-remaining-balance: 期末尚欠金額
+      label-effective-rate: 實質年利率（含費用）
+      label-interest-saved: 額外還款節省的利息
+      label-payments-saved: 減少的期數
+      placeholder-first-payment-date: 開始日期後一期
+      placeholder-extra-count: 直到結束
+      option-annuity: 本息平均攤還
+      option-linear: 本金平均攤還
+      option-interest-only: 只繳利息
+      option-years: 年
+      option-months: 個月
+      option-once: 一次
+      option-monthly: 每月
+      option-quarterly: 每 3 個月
+      option-half-yearly: 每 6 個月
+      option-yearly: 每年
+      option-gregorian: 西曆
+      option-jalali: 賈拉里曆（波斯曆）
+      option-30e-360-isda: 每月以 30 天計（30E/360 ISDA）
+      option-30e-360: 每月以 30 天計，二月依實際天數（30E/360）
+      option-actual-365: 實際天數 / 365
+      option-actual-360: 實際天數 / 360
+      option-actual-actual: 實際天數 / 當年實際天數
+      option-shorter-term: 提早還清貸款
+      option-lower-payment: 降低後續還款金額
+      option-by-payment: 依期數
+      option-by-year: 依年度
+      column-date: 日期
+      column-year: 年度
+      column-payment: 還款金額
+      column-interest: 利息
+      column-principal: 本金
+      column-extra: 額外還款
+      column-balance: 貸款餘額
+      button-add-extra-payment: 新增額外還款
+      button-remove: 移除
+      button-reset: 重設
+      button-download-csv: 下載 CSV
+      message-invalid-date: 此日期無效。請使用類似 2026-12-30 或 1405/10/09 的格式
+      message-first-payment-before-start: 首次還款日必須晚於貸款開始日期
+      message-extra-before-start: 額外還款日期必須晚於貸款開始日期
+      message-invalid-amount: 貸款金額必須大於 0
+      message-invalid-rate: 利率必須介於 0 到 1000 之間
+      message-invalid-payment: 每期還款金額必須大於 0
+      message-invalid-term: 期限對應的還款期數必須介於 1 到 {max} 之間
+      message-invalid-interest-only: 只繳息的期數必須少於總期數
+      message-payment-too-low: 還款金額過低，永遠無法還清貸款
+      message-no-rate: 這些還款的總和甚至不到貸款金額
   currency-converter:
     title: 貨幣轉換器
     description: 使用 https://github.com/fawazahmed0/exchange-api 轉換貨幣值。
