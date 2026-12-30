@@ -1565,7 +1565,7 @@ tools:
       placeholder-start-ipv4-address: Start IPv4-adresse...
       placeholder-end-ipv4-address: Slut IPv4-adresse...
       title-invalid-combination-of-start-and-end-ipv4-address: Ugyldig kombination af start- og slut-IPv4-adresse
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: gammel værdi
       tag-new-value: ny værdi
       tag-switch-start-and-end-ipv4-address: Skift start- og slut-IPv4-adresse
@@ -1721,8 +1721,8 @@ tools:
     title: Tekst til Unicode
     description: Parse og konverter tekst til Unicode og omvendt
     texts:
-      label-html-decimal-amp-160: HTML-decimal (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Hexadecimal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML-decimal (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Hexadecimal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -6129,7 +6129,7 @@ tools:
       tag-u: i
       tag-unicode-sets: Unicode-sæt (
       tag-v: i
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Grupper
   email-parser:
     title: E-mail-parser
@@ -8826,7 +8826,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Dette er en vidunderlig havn
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Kalenderkonverter
       tag-by-john-walker: af John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Opdater andre kalendere
       tag-today: I dag
   bech32:
@@ -9219,7 +9219,7 @@ tools:
       label-cancel: Ophæve
       label-hibernate: Dvale
       title-generated-command: Genereret kommando
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: m
       tag-nbsp-s: s
   random-line-picker:
@@ -9875,7 +9875,7 @@ tools:
       at udføre ICMP-pings.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Mål (IP'er/CIDR'er/værtsnavne, én pr. linje eller , eller ;)):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Tælle:"
       label-timeout-seconds: "Timeout (sekunder):"
       tag-ping-all: Ping alle

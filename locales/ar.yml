@@ -339,13 +339,10 @@ tools:
     texts:
       title-this-emoji-might-not-display-correctly-on-your-system: قد لا يتم عرض هذا الرمز التعبيري بشكل صحيح على نظامك
       tag-️: ⚠️
-      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: ابحث عن الرموز
-        التعبيرية (مثل &quot;ابتسامة&quot;) أو الصق رمزًا تعبيريًا (مثل
-        &quot;😄&quot;)
+      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: 'ابحث عن الرموز التعبيرية (مثل "ابتسامة") أو الصق رمزًا تعبيريًا (مثل "😄")'
       label-max-results: "النتائج القصوى:"
       tag-no-results-found: لم يتم العثور على نتائج
-      tag-try-searching-for-something-else-like-smile-flag-or: حاول البحث عن شيء آخر
-        مثل &quot;ابتسامة&quot; أو &quot;علم&quot; أو &quot;😄&quot;
+      tag-try-searching-for-something-else-like-smile-flag-or: 'حاول البحث عن شيء آخر مثل "ابتسامة" أو "علم" أو "😄"'
       tag-search-results: نتائج البحث
     text:
       loading-more-groups: جاري تحميل المزيد من المجموعات...
@@ -541,8 +538,7 @@ tools:
           على الطلبات المستقبلية استخدام عنوان URI الأصلي.
         temporary-redirect: إعادة التوجيه المؤقت
         no-longer-used-originally-meant-subsequent-requests-should-use-the-specified-proxy:
-          لم يعد يُستخدم. كان المقصود في الأصل &quot;يجب على الطلبات اللاحقة
-          استخدام الوكيل المحدد&quot;.
+          'لم يعد يُستخدم. كان المقصود في الأصل "يجب على الطلبات اللاحقة استخدام الوكيل المحدد".'
         switch-proxy: تبديل الوكيل
         the-requested-resource-is-available-only-through-a-proxy-the-address-for-which-is-provided-in-the-response: المورد المطلوب متاح فقط من خلال وكيل، ويتم توفير عنوانه في الاستجابة.
         use-proxy: استخدم الوكيل
@@ -726,7 +722,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: تم نسخ الرقم العربي إلى الحافظة
       title-arabic-to-roman: العربية إلى الرومانية
       title-roman-to-arabic: الرومانية إلى العربية
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; القيمة
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && القيمة'
       tag-copy: ينسخ
   hmac-generator:
     title: مولد HMAC
@@ -757,7 +753,7 @@ tools:
     description: توليد عبارة مرور BIP39 من عبارة ذاكرة (mnemonic) موجودة أو عشوائية،
       أو الحصول على عبارة الذاكرة من عبارة المرور.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: يجب أن يكون طول الإنتروبيا &gt;= 16، &lt;= 32 وأن يكون مضاعفًا لـ 4
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'يجب أن يكون طول الإنتروبيا >= 16، <= 32 وأن يكون مضاعفًا لـ 4'
       message-entropy-should-be-an-hexadecimal-string: يجب أن تكون الإنتروبيا عبارة عن سلسلة سداسية عشرية
       message-invalid-mnemonic: وسيلة مساعدة غير صالحة
       text-entropy-copied-to-the-clipboard: تم نسخ الإنتروبيا إلى الحافظة
@@ -998,8 +994,8 @@ tools:
       "internationalization"، حيث يرمز الرقم 18 إلى عدد الحروف بين أول حرف i
       وآخر حرف n في الكلمة.
     texts:
-      placeholder-enter-a-word-e-g-internationalization: أدخل كلمة، على سبيل المثال &quot;التدويل&quot;
-      placeholder-your-numeronym-will-be-here-e-g-i18n: سيكون رقمك هنا، على سبيل المثال &#39;i18n&#39;
+      placeholder-enter-a-word-e-g-internationalization: 'أدخل كلمة، على سبيل المثال "التدويل"'
+      placeholder-your-numeronym-will-be-here-e-g-i18n: 'سيكون رقمك هنا، على سبيل المثال ''i18n'''
   case-converter:
     title: محول حالة الأحرف
     description: تحويل حالة الأحرف في سلسلة نصية مع إمكانية الاختيار من بين صيغ متعددة
@@ -1199,8 +1195,7 @@ tools:
       text:
         invalid-octal-permissions-must-be-3-or-4-octal-digits-octalpermissions: "أذونات ثماني غير صالحة (يجب أن تكون 3 أو 4 أرقام ثماني): {0}"
         invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions:
-          "أذونات السلسلة غير صالحة (يجب أن تكون في النموذج
-          &#39;rwxrwxrwx&#39;): {0}"
+          'أذونات السلسلة غير صالحة (يجب أن تكون في النموذج ''rwxrwxrwx''): {0}'
   rsa-key-pair-generator:
     title: مولد زوج مفاتيح RSA
     description: توليد زوج مفاتيح RSA عشوائي جديد بصيغة PEM (خاص/عام)
@@ -1211,7 +1206,7 @@ tools:
       label-openssh-standard: معيار OpenSSH
       label-openssh-new: OpenSSH جديد
       label-putty: المعجون
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: يجب أن تكون البتات 256 &lt;= بت &lt;= 16384 وأن تكون مضاعفًا لـ 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'يجب أن تكون البتات 256 <= بت <= 16384 وأن تكون مضاعفًا لـ 8'
       label-format: "شكل:"
       placeholder-select-a-key-format: حدد تنسيق المفتاح
       label-bits: "أجزاء :"
@@ -1219,7 +1214,7 @@ tools:
       placeholder-passphrase: عبارة المرور
       label-comment: "تعليق :"
       placeholder-comment: تعليق
-      tag-256-value: = 256 &amp;&amp; القيمة
+      tag-256-value: '= 256 && القيمة'
       tag-refresh-key-pair: تحديث زوج المفاتيح
       tag-public-key: المفتاح العام
       tag-private-key: مفتاح خاص
@@ -1584,7 +1579,7 @@ tools:
       input-label-your-yaml: ملف YAML الخاص بك
       input-placeholder-paste-your-yaml-here: قم بلصق yaml الخاص بك هنا...
       output-label-json-from-your-yaml: JSON من YAML الخاص بك
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; إلى الكائنات المتداخلة)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' إلى الكائنات المتداخلة)'
   uuid-generator:
     title: مولد معرفات UUIDs
     description: المعرف الفريد عالميًا (UUID) هو رقم يتكون من 128 بت يستخدم لتحديد
@@ -1695,8 +1690,8 @@ tools:
     title: نص إلى الترميز الموحد (Unicode)
     description: تحليل نص وتحويله إلى رمز موحد (Unicode) وبالعكس
     texts:
-      label-html-decimal-amp-160: HTML عشري (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML سداسي عشري (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML عشري (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML سداسي عشري (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1705,7 +1700,7 @@ tools:
       label-utf-16-with-surrogates: UTF 16 (مع البدائل)
       title-text-to-unicode: النص إلى Unicode
       label-unicode-encoding: ترميز يونيكود
-      placeholder-e-g-hello-avengers: على سبيل المثال &quot;مرحبا المنتقمون&quot;
+      placeholder-e-g-hello-avengers: 'على سبيل المثال "مرحبا المنتقمون"'
       label-enter-text-to-convert-to-unicode: أدخل النص لتحويله إلى Unicode
       label-unicode-from-your-text: Unicode من النص الخاص بك
       placeholder-the-unicode-representation-of-your-text-will-be-here: سيكون التمثيل الموحد للنص الخاص بك هنا
@@ -1729,7 +1724,7 @@ tools:
       placeholder-start-ipv4-address: بدء عنوان IPv4...
       placeholder-end-ipv4-address: نهاية عنوان IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: مزيج غير صالح من عنوان IPv4 البداية والنهاية
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: القيمة القديمة
       tag-new-value: قيمة جديدة
       tag-switch-start-and-end-ipv4-address: تبديل عنوان IPv4 للبدء والنهاية
@@ -1782,12 +1777,12 @@ tools:
       label-hexadecimal: سداسي عشري
       label-conversion-base: "قاعدة التحويل:"
       title-text-to-utf-8-binary: النص إلى ثنائي UTF-8
-      placeholder-e-g-hello-world: على سبيل المثال &quot;مرحبا بالعالم&quot;
+      placeholder-e-g-hello-world: 'على سبيل المثال "مرحبا بالعالم"'
       label-enter-text-to-convert-to-binary: أدخل النص لتحويله إلى ثنائي
       label-binary-from-your-text: ثنائي من النص الخاص بك
       placeholder-the-binary-representation-of-your-text-will-be-here: سيكون التمثيل الثنائي للنص الخاص بك هنا
       title-utf-8-binary-to-text: تحويل UTF-8 الثنائي إلى نص
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: على سبيل المثال &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'على سبيل المثال ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: أدخل الثنائي لتحويله إلى نص
       label-text-from-your-binary: نص من ملفك الثنائي
       placeholder-the-text-representation-of-your-binary-will-be-here: سيكون التمثيل النصي للثنائي الخاص بك هنا
@@ -2109,7 +2104,7 @@ tools:
       label-code-snippet-to-format: "مقتطف من التعليمات البرمجية للتنسيق:"
       placeholder-put-your-code-snippet-here: ضع مقتطف الكود الخاص بك هنا
       label-show-line-numbers: إظهار أرقام الأسطر
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: نسخ بتنسيق HTML
       tag-copy-code-text: نسخ نص الكود
       tag-copy-html-word: انسخ إلى HTML/نص منسق في برنامج Word
@@ -2775,16 +2770,16 @@ tools:
     title: مقدر رمز GPT
     description: مقدّر رمز OpenAI GPT
     texts:
-      message-invalid-messages-array: مجموعة &quot;الرسائل&quot; غير صالحة
-      message-invalid-tools-array: مجموعة &quot;أدوات&quot; غير صالحة
+      message-invalid-messages-array: 'مجموعة "الرسائل" غير صالحة'
+      message-invalid-tools-array: 'مجموعة "أدوات" غير صالحة'
       label-model: "نموذج:"
       placeholder-select-gpt-model: حدد نموذج GPT
       label-advanded-json-mode: وضع JSON المتقدم
       title-prompts: المطالبات
-      placeholder-your-messages-json-array: مجموعة JSON الخاصة بـ &quot;رسائلك&quot;
-      label-your-messages-json-array: "مجموعة JSON الخاصة بـ &quot;الرسائل&quot; الخاصة بك:"
-      placeholder-your-tools-json-array: مجموعة JSON &quot;أدواتك&quot;
-      label-your-tools-json-array: "مجموعة JSON الخاصة بـ &quot;أدواتك&quot;:"
+      placeholder-your-messages-json-array: 'مجموعة JSON الخاصة بـ "رسائلك"'
+      label-your-messages-json-array: 'مجموعة JSON الخاصة بـ "الرسائل" الخاصة بك:'
+      placeholder-your-tools-json-array: 'مجموعة JSON "أدواتك"'
+      label-your-tools-json-array: 'مجموعة JSON الخاصة بـ "أدواتك":'
       title-input-json-s: إدخال JSON(s)
       placeholder-your-system-prompt-content: محتوى موجه النظام الخاص بك...
       label-your-system-prompt-content: "محتوى موجه النظام الخاص بك:"
@@ -2869,7 +2864,7 @@ tools:
       label-separator: فاصل
       placeholder-separator: فاصل
       label-prefix: بادئة
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: أدخل البادئة (على سبيل المثال، 0x، &amp;H أو فارغة)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'أدخل البادئة (على سبيل المثال، 0x، &H أو فارغة)'
       label-file-in-hex: ملف بالتنسيق السداسي عشري
       placeholder-file-in-hex-will-be-here: الملف بالتنسيق السداسي سيكون هنا
       tag-download-file: تنزيل الملف
@@ -3138,7 +3133,7 @@ tools:
       tag-search-result: نتيجة البحث
       tag-iso2-iso3: ايزو2/ايزو3
       tag-name-and-info: الاسم والمعلومات
-      tag-gt-see-on-openstreetmap: "&gt; انظر على OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> انظر على OpenStreetMap'
       loading-more-results: جارٍ تحميل المزيد من النتائج...
   javascript-prettifier:
     title: مُحسِّن جافا سكريبت
@@ -3392,7 +3387,7 @@ tools:
       label-is-valid: هل هو صحيح ؟
       label-luhn-key: مفتاح لوهن
       label-value-with-luhn-key: القيمة مع مفتاح لوهن
-      placeholder-enter-a-luhn-validated-value: أدخل قيمة &#39;تم التحقق من صحة Luhn&#39;...
+      placeholder-enter-a-luhn-validated-value: 'أدخل قيمة ''تم التحقق من صحة Luhn''...'
       label-probably-correct: ربما صحيح
       title-infos: معلومات
       tag-invalid-luhn-key: مفتاح Luhn غير صالح.
@@ -3423,7 +3418,7 @@ tools:
     description: تحويل جميع أنواع الوحدات
     texts:
       label-units-expression: تعبير الوحدات
-      placeholder-please-enter-an-unit-expression-ie-1d-2m: الرجاء إدخال تعبير الوحدة، على سبيل المثال &#39;1د 2م&#39;
+      placeholder-please-enter-an-unit-expression-ie-1d-2m: 'الرجاء إدخال تعبير الوحدة، على سبيل المثال ''1د 2م'''
       label-target-unit: "الوحدة المستهدفة:"
       placeholder-select-the-target-unit: حدد الوحدة المستهدفة
       title-result: نتيجة
@@ -3818,7 +3813,7 @@ tools:
       label-your-text-decrypted: "تم فك تشفير النص الخاص بك:"
       placeholder-your-string-decrypted: تم فك تشفير سلسلتك
       tag-your-browser-is-not-in: متصفحك ليس في
-      tag-secure-context-https: "&quot;السياق الآمن&quot; (HTTPS)"
+      tag-secure-context-https: '"السياق الآمن" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: قد لا تعمل هذه الأداة بشكل صحيح وتتطلب HTTPS للعمل بشكل كامل.
       tag-signing-private-key-optional: توقيع المفتاح الخاص (اختياري)
       tag-signing-public-key-optional: توقيع المفتاح العام (اختياري)
@@ -4038,7 +4033,7 @@ tools:
       label-rune-type: "نوع الرونية:"
       placeholder-rune-type: "نوع الرونية:"
       title-text-to-runes: النص إلى الأحرف الرونية
-      placeholder-e-g-hello-avengers: على سبيل المثال &quot;مرحبا المنتقمون&quot;
+      placeholder-e-g-hello-avengers: 'على سبيل المثال "مرحبا المنتقمون"'
       label-enter-text-to-convert-to-runes: أدخل النص لتحويله إلى الأحرف الرونية
       label-runes-from-your-text: الأحرف الرونية من النص الخاص بك
       placeholder-the-runes-representation-of-your-text-will-be-here: سيكون تمثيل الأحرف الرونية للنص الخاص بك هنا
@@ -4091,9 +4086,9 @@ tools:
     title: محول SMART Raw
     description: تحويل قيم SMART Raw إلى قيم قابلة للقراءة من قبل البشر
     texts:
-      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: يجب أن تكون القيمة الخام الذكية عشرية أو &quot;0x&quot; سداسية عشرية.
+      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'يجب أن تكون القيمة الخام الذكية عشرية أو "0x" سداسية عشرية.'
       label-smart-raw-value: القيمة الخام الذكية
-      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: ضع قيمة Smart Raw الخاصة بك (عشرية أو سداسية عشرية &quot;0x&quot;)
+      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'ضع قيمة Smart Raw الخاصة بك (عشرية أو سداسية عشرية "0x")'
       title-decoded: فك الشفرة
   smart-text-replacer:
     title: مُستبدل النص الذكي وقاطع الأسطر
@@ -4225,8 +4220,7 @@ tools:
     description: البحث في أحرف Unicode
     texts:
       placeholder-search-unicode-by-name-e-g-zero-width-or-code-point:
-        ابحث عن Unicode حسب الاسم (على سبيل المثال &quot;عرض صفر&quot;) أو نقطة
-        الرمز...
+        'ابحث عن Unicode حسب الاسم (على سبيل المثال "عرض صفر") أو نقطة الرمز...'
       label-max-results: "النتائج القصوى:"
       tag-no-results: لا توجد نتائج
       tag-search-result: نتيجة البحث
@@ -4235,7 +4229,7 @@ tools:
       tag-category: فئة
       tag-html: HTML
       tag-name: اسم
-      tag-gt-more-info: "&gt; مزيد من المعلومات"
+      tag-gt-more-info: '> مزيد من المعلومات'
   url-cleaner:
     title: منظف عناوين URL
     description: متتبع الإعلانات النظيفة، وUTM، وفيسبوك، ومعلمات مزود الإعلانات
@@ -4640,7 +4634,7 @@ tools:
       label-title: "عنوان:"
       placeholder-e-g-introduction-to-vue-3: على سبيل المثال مقدمة إلى Vue 3
       label-publisher: "الناشر:"
-      placeholder-e-g-o-reilly-media: على سبيل المثال، O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'على سبيل المثال، O''Reilly Media'
       label-publication-year: "سنة النشر:"
       label-url-optional: "عنوان URL (اختياري):"
       placeholder-e-g-https-example-com: على سبيل المثال https://example.com
@@ -4702,7 +4696,7 @@ tools:
       label-paste-your-csv-content: "لصق محتوى CSV الخاص بك:"
       placeholder-your-csv: ملف CSV الخاص بك...
       label-typed-values: القيم المكتوبة
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; إلى الكائنات المتداخلة)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' إلى الكائنات المتداخلة)'
       label-select-output-format: "حدد تنسيق الإخراج:"
       placeholder-select-format: حدد التنسيق
       label-table-name: "اسم الجدول:"
@@ -4833,7 +4827,7 @@ tools:
       placeholder-select-sheet: حدد الورقة
       label-select-output-format: "حدد تنسيق الإخراج:"
       placeholder-select-format: حدد التنسيق
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; إلى الكائنات المتداخلة)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' إلى الكائنات المتداخلة)'
       label-table-name: "اسم الجدول:"
       title-converted-data: البيانات المحولة
       tag-convert: يتحول
@@ -4870,7 +4864,7 @@ tools:
       title-move-up: تحرك للأعلى
       title-move-down: تحرك للأسفل
       title-remove: يزيل
-      tag-0-recentindex: = 0 &amp;&amp; الفهرس الأخير
+      tag-0-recentindex: '= 0 && الفهرس الأخير'
       tag-add-new-option: إضافة خيار جديد
       tag-add-option: إضافة خيار
       tag-clear-all-options: مسح جميع الخيارات
@@ -4900,8 +4894,7 @@ tools:
         "افتراضيًا: خيارات التثبيت القياسية (rw، suid، dev، exec، auto، nouser،
         async)"
       label-dump-determines-whether-the-dump-utility-should-back-up-this-filesystem:
-        "تفريغ (يحدد ما إذا كان يجب على أداة &#39;التفريغ&#39; عمل نسخة احتياطية
-        لنظام الملفات هذا):"
+        'تفريغ (يحدد ما إذا كان يجب على أداة ''التفريغ'' عمل نسخة احتياطية لنظام الملفات هذا):'
       label-pass-controls-the-order-for-filesystem-checks-at-boot: "تمرير (يتحكم في ترتيب عمليات فحص نظام الملفات عند التمهيد):"
       placeholder-username: اسم المستخدم
       label-username: "اسم المستخدم:"
@@ -5009,7 +5002,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: حذف القاعدة الثانية في سلسلة INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: حذف القاعدة الثانية في جدول NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;عنوان IP&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<عنوان IP>" -j DROP'
       tag-block-a-specific-ip-address: حظر عنوان IP معين
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
@@ -5018,7 +5011,7 @@ tools:
         تحديد عدد الاتصالات إلى 25 في الدقيقة على المنفذ 80، بعد الوصول إلى 100
         اتصال
       tag-iptables-n-mychain: iptables -N MYCHAIN
-      tag-create-a-new-chain-called-mychain: إنشاء سلسلة جديدة تسمى &quot;MYCHAIN&quot;
+      tag-create-a-new-chain-called-mychain: 'إنشاء سلسلة جديدة تسمى "MYCHAIN"'
   json-query:
     title: استعلام Json
     description: تشغيل لغة استعلام JSON على محتوى JSON معين
@@ -5205,7 +5198,7 @@ tools:
     title: مولد مفاتيح PGP
     description: إنشاء مفاتيح PGP خاصة وعامة جديدة عشوائية (مع أو بدون عبارة مرور).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: يجب أن تكون البتات 256 &lt;= بت &lt;= 16384 وأن تكون مضاعفًا لـ 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'يجب أن تكون البتات 256 <= بت <= 16384 وأن تكون مضاعفًا لـ 8'
       label-format: "شكل:"
       placeholder-select-a-key-format: حدد تنسيق المفتاح
       label-rsa-bits: "بتات RSA:"
@@ -5215,9 +5208,9 @@ tools:
       placeholder-user-email: البريد الإلكتروني للمستخدم
       label-passphrase: "عبارة المرور :"
       placeholder-passphrase: عبارة المرور
-      tag-256-value: = 256 &amp;&amp; القيمة
+      tag-256-value: '= 256 && القيمة'
       tag-your-browser-is-not-in: متصفحك ليس في
-      tag-secure-context-https: "&quot;السياق الآمن&quot; (HTTPS)"
+      tag-secure-context-https: '"السياق الآمن" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: قد لا تعمل هذه الأداة بشكل صحيح وتتطلب HTTPS للعمل بشكل كامل.
       tag-refresh-key-pair: تحديث زوج المفاتيح
       tag-public-key: المفتاح العام
@@ -5365,10 +5358,7 @@ tools:
         إدخالاتك بفاصلة أو مسافة أو فاصلة منقوطة.
       tag-note-2: "ملاحظة 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        عند تحديد علامة المصدر (src) أو الوجهة (dst)، سيقوم tcpdump بالتصفية في
-        هذا الاتجاه فقط. إذا كنت ترغب في التقاط مصافحة TCP كاملة، فتأكد من
-        استخدام &quot;host&quot; بدلاً من &quot;src host&quot; أو &quot;dst
-        host&quot; لمشاهدة تدفق الطلب والاستجابة.
+        'عند تحديد علامة المصدر (src) أو الوجهة (dst)، سيقوم tcpdump بالتصفية في هذا الاتجاه فقط. إذا كنت ترغب في التقاط مصافحة TCP كاملة، فتأكد من استخدام "host" بدلاً من "src host" أو "dst host" لمشاهدة تدفق الطلب والاستجابة.'
       tag-the-network-interface-to-capture-packets-from: واجهة الشبكة لالتقاط الحزم منها.
       tag-capture-packets-originating-from-this-host: التقاط الحزم الصادرة من هذا المضيف.
       tag-capture-packets-destined-for-this-host: التقاط الحزم الموجهة إلى هذا المضيف.
@@ -5388,7 +5378,7 @@ tools:
     description: تحويل النص إلى رموز أحرفه السداسية عشرية وأسماء Unicode لكل حرف
     texts:
       title-text-to-unicode-names: تحويل النص إلى أسماء Unicode
-      placeholder-e-g-hello-world: على سبيل المثال &quot;مرحبا بالعالم&quot;
+      placeholder-e-g-hello-world: 'على سبيل المثال "مرحبا بالعالم"'
       label-enter-text-to-convert-to-unicode-names: أدخل النص لتحويله إلى أسماء Unicode
       label-unicode-names-from-your-text: أسماء Unicode من النص الخاص بك
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: سيتم عرض أسماء Unicode الخاصة بنصك هنا
@@ -5448,11 +5438,7 @@ tools:
       input-placeholder-paste-your-raw-html-here: قم بلصق HTML الخام هنا...
       output-label-text-from-your-html: النص من HTML الخاص بك
     title: استخراج النص من HTML
-    description: "ألصق نص HTML في نموذج الإدخال على اليسار، وستحصل على النص فورًا.
-      قد تحتاج أحيانًا إلى استخراج نص عادي من صفحة HTML حيث تمنع خصائص CSS (مثل
-      user-select: none;) تحديد النص. الحل البديل عادةً هو استخدام أدوات التطوير
-      (F12) لاختيار &quot;نسخ ← HTML خارجي&quot;. ستُبسط الأداة المقترحة هذه
-      العملية باستخراج &quot;النص الداخلي&quot; مباشرةً من HTML المنسوخ."
+    description: 'ألصق نص HTML في نموذج الإدخال على اليسار، وستحصل على النص فورًا. قد تحتاج أحيانًا إلى استخراج نص عادي من صفحة HTML حيث تمنع خصائص CSS (مثل user-select: none;) تحديد النص. الحل البديل عادةً هو استخدام أدوات التطوير (F12) لاختيار "نسخ ← HTML خارجي". ستُبسط الأداة المقترحة هذه العملية باستخراج "النص الداخلي" مباشرةً من HTML المنسوخ.'
   otp-code-generator-and-validator:
     texts:
       message-secret-should-be-a-base32-string: يجب أن يكون السر عبارة عن سلسلة base32
@@ -5478,7 +5464,7 @@ tools:
   unicode-characters-to-java-entities-converter:
     texts:
       title-unicode-characters-to-java-entities: تحويل أحرف Unicode إلى كيانات Java
-      placeholder-e-g-hello-avengers: على سبيل المثال &quot;مرحبا المنتقمون&quot;
+      placeholder-e-g-hello-avengers: 'على سبيل المثال "مرحبا المنتقمون"'
       label-enter-unicode-characters-to-convert-to-java-entities: أدخل أحرف Unicode لتحويلها إلى كيانات Java
       label-java-entities-from-your-text: كيانات جافا من النص الخاص بك
       placeholder-the-unicode-representation-of-your-text-will-be-here: سيكون التمثيل الموحد للنص الخاص بك هنا
@@ -5546,8 +5532,7 @@ tools:
       unable-to-get-private-key: غير قادر على الحصول على المفتاح الخاص.
   sharepoint-decoder:
     title: فك تشفير عنوان URL لمشاركة Sharepoint
-    description: فك تشفير عناوين URL لمشاركة Sharepoint.com إلى عنوان URL
-      &quot;العادي&quot; لـ Sharepoint
+    description: 'فك تشفير عناوين URL لمشاركة Sharepoint.com إلى عنوان URL "العادي" لـ Sharepoint'
     texts:
       placeholder-your-input-sharepoint-url: عنوان URL الخاص بإدخال SharePoint الخاص بك...
       label-your-input-sharepoint-url: "عنوان URL الخاص بإدخال SharePoint الخاص بك:"
@@ -5716,7 +5701,7 @@ tools:
     title: مؤقت بومودورو
     description: مؤقت بومودورو الأساسي
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: استيراد PomodoroApp من &#39;./app/PomodoroApp.vue&#39;؛
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'استيراد PomodoroApp من ''./app/PomodoroApp.vue''؛'
     SplashScreen:
       text:
         pomodoro-timer-0: مؤقت بومودورو
@@ -6086,7 +6071,7 @@ tools:
       tag-u: في
       tag-unicode-sets: مجموعات Unicode (
       tag-v: في
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
       tag-keep-empty-matches: الاحتفاظ بالمطابقات الفارغة
     groups: المجموعات
   email-parser:
@@ -6191,7 +6176,7 @@ tools:
       label-custom-size: مقاس مخصص
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: رقم غير صالح &quot;{0}&quot; للقاعدة {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'رقم غير صالح "{0}" للقاعدة {1}.'
     bit-fields:
       title: حقول البت
       hint: تبدأ المواضع من 0 (أقل بتة)، مفصولة بفواصل أو مسافات. الحقل عبارة عن بتة
@@ -6393,9 +6378,9 @@ tools:
       tag-can-prefix-integer-with-0x-or-0b-to-display-as-hex-and-binary: يمكن إضافة بادئة 0x أو 0b إلى عدد صحيح لعرضه بصيغة سداسية عشرية وثنائية
     service:
       text:
-        unexpected-key-obj-key: غير متوقع &#39;{0}&#39;=&#39;{1}&#39;
-        unexpected-array-size-key-value-expected-coderoption-size-elements: حجم المصفوفة غير المتوقع &#39;{0}&#39;=&#39;{1}&#39; المتوقع {2} عناصر
-        unexpected-non-array-key-value: غير متوقع غير مصفوفة &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'غير متوقع ''{0}''=''{1}'''
+        unexpected-array-size-key-value-expected-coderoption-size-elements: 'حجم المصفوفة غير المتوقع ''{0}''=''{1}'' المتوقع {2} عناصر'
+        unexpected-non-array-key-value: 'غير متوقع غير مصفوفة ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: قراءة طول المخزن المؤقت سيئة {0}({1}) عند الإزاحة {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           لا يمكن فك تشفير بنية ذات مصفوفة (key={0}). يجب التعبير عنها كسلسلة
@@ -6450,9 +6435,9 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: تم نسخ الرمز التعبيري {0} إلى الحافظة
-      code-points-completecodepoints-value-copied-to-clipboard: تم نسخ نقاط الكود &#39;{0}&#39; إلى الحافظة
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: تم نسخ Unicode &#39;{0}&#39; إلى الحافظة
-      name-emojiinfo-value-title-copied-to-clipboard: تم نسخ الاسم &#39;{0}&#39; إلى الحافظة
+      code-points-completecodepoints-value-copied-to-clipboard: 'تم نسخ نقاط الكود ''{0}'' إلى الحافظة'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'تم نسخ Unicode ''{0}'' إلى الحافظة'
+      name-emojiinfo-value-title-copied-to-clipboard: 'تم نسخ الاسم ''{0}'' إلى الحافظة'
       click-to-copy-emojiinfo-emoji: انقر هنا للنسخ {0}
       click-to-copy-name-emojiinfo-title: "انقر هنا لنسخ الاسم: {0}"
       click-to-copy-completecodepoints: "انقر للنسخ: {0}"
@@ -6474,7 +6459,7 @@ tools:
       label-viewer: مشاهد
     text:
       provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      try-again-with-repairjsonlabel: حاول مرة أخرى باستخدام &quot;{0}&quot;
+      try-again-with-repairjsonlabel: 'حاول مرة أخرى باستخدام "{0}"'
       repair-json: إصلاح JSON
   spf-dns-generator:
     title: مولد SPF DNS
@@ -6619,8 +6604,7 @@ tools:
       label-typical-storage-location: "موقع التخزين النموذجي:"
   json-flatten-nestify:
     title: مُسطّح/غير مُسطّح JSON
-    description: تسوية أو دمج/إلغاء تسوية محتوى JSON (على سبيل المثال،
-      {'{'}a:{'{'}b:1{'}'}{'}'} مقابل {'{'}&quot;ab&quot;:1{'}'}
+    description: 'تسوية أو دمج/إلغاء تسوية محتوى JSON (على سبيل المثال، {''{''}a:{''{''}b:1{''}''}{''}''} مقابل {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح
       label-mode: وضع
@@ -7266,15 +7250,13 @@ tools:
       title-sql-generator: مولد SQL
       label-parameterized-sql-statement: "عبارة SQL ذات المعلمات:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        على سبيل المثال SELECT * FROM users WHERE name = :name AND age &gt; ?
-        AND type = {'@'}type
+        'على سبيل المثال SELECT * FROM users WHERE name = :name AND age > ? AND type = {''@''}type'
       title-parameters: حدود
       placeholder-name-e-g-name-or-type: الاسم (على سبيل المثال الاسم أو النوع)
       placeholder-value-e-g-alice-or-42-or-1-3: القيمة (على سبيل المثال أليس أو 42 أو 1.3)
       label-generated-sql: "تم إنشاء SQL:"
       tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix:
-        بالنسبة للمعلمات الموضعية، اترك الاسم فارغًا. بالنسبة للمعلمات المسماة،
-        أدخل الاسم بدون بادئة ? أو &#39;{'@'}&#39;.
+        'بالنسبة للمعلمات الموضعية، اترك الاسم فارغًا. بالنسبة للمعلمات المسماة، أدخل الاسم بدون بادئة ? أو ''{''@''}''.'
       tag-generate-sql: إنشاء SQL
   toml-linter:
     title: تومل لينتر
@@ -7499,10 +7481,7 @@ tools:
       tag-reset: إعادة ضبط
       tag-see-zpool-openzfs-cheatsheet: انظر ورقة الغش الخاصة بـ Zpool/OpenZFS
       tag-click-on-the-section-titles-to-expand-collapse-and-view-calculated-data-hovering-over-a-table-cell-loads-the-relevant-data-into-the-calculation-values-section-below-you-can-click-table-cells-to-freeze-or-unfreeze-those-values:
-        انقر على عناوين الأقسام لتوسيع/طي وعرض البيانات المحسوبة. يؤدي تحريك
-        مؤشر الماوس فوق خلية الجدول إلى تحميل البيانات ذات الصلة إلى قسم
-        &quot;قيم الحساب&quot; أدناه. يمكنك النقر على خلايا الجدول لتجميد هذه
-        القيم أو إلغاء تجميدها.
+        'انقر على عناوين الأقسام لتوسيع/طي وعرض البيانات المحسوبة. يؤدي تحريك مؤشر الماوس فوق خلية الجدول إلى تحميل البيانات ذات الصلة إلى قسم "قيم الحساب" أدناه. يمكنك النقر على خلايا الجدول لتجميد هذه القيم أو إلغاء تجميدها.'
       tag-common-layouts: التخطيطات الشائعة
       tag-raw-stripes-mirrors: الخام، والخطوط، والمرايا
       tag-calculation-values: قيم الحساب
@@ -7571,7 +7550,7 @@ tools:
       label-ssl-enabled: تم تمكين SSL
       label-timeout-s: مهلة زمنية
       label-extra-params: المعلمات الإضافية
-      placeholder-e-g-charset-utf8-applicationname-myapp: على سبيل المثال charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'على سبيل المثال charset=utf8&applicationName=myapp'
       title-generate-connection-string: إنشاء سلسلة اتصال
       tag-options: خيارات
       tag-advanced-options: خيارات متقدمة
@@ -7818,8 +7797,7 @@ tools:
       label-arguments: الحجج
       title-structured-output-json: إخراج JSON منظم
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} or raw 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} or raw 0x....'
     service:
       texts:
         transaction-data-must-start-with-0x: يجب أن تبدأ بيانات المعاملة بـ 0x
@@ -8759,7 +8737,7 @@ tools:
       tag-this-is-a-port-of-wonderful: هذا ميناء رائع
       tag-fourmilab-ch-calendar-converter: محول التقويم من Fourmilab.ch
       tag-by-john-walker: بقلم جون ووكر
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: قم بتحديث التقاويم الأخرى
       tag-today: اليوم
   bech32:
@@ -9155,7 +9133,7 @@ tools:
       title-generated-command: الأمر المُنشأ
       tag-nbsp-h-nbsp: ح
       tag-nbsp-m-nbsp: م
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: محدد سطور عشوائية
     description: اختر سطورًا عشوائية من نص الإدخال
@@ -9806,7 +9784,7 @@ tools:
       لإجراء اختبارات ICMP ping.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "الأهداف (عناوين IP/CIDRs/أسماء المضيفين، واحد لكل سطر أو ، أو ؛):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "عدد:"
       label-timeout-seconds: "المهلة الزمنية (بالثواني):"
       tag-ping-all: إرسال إشارة للجميع

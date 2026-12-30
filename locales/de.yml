@@ -815,7 +815,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Arabische Zahl in die Zwischenablage kopiert
       title-arabic-to-roman: Arabisch nach Römisch
       title-roman-to-arabic: Römisch nach Arabisch
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; Wert
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && Wert'
       tag-copy: Kopie
   hmac-generator:
     title: HMAC-Generator
@@ -847,7 +847,7 @@ tools:
     description: Generiere BIP39-Passphrasen aus vorhandener oder zufälliger
       Mnemonik oder erhalte die Mnemonik aus der Passphrase.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Die Entropielänge sollte &gt;= 16, &lt;= 32 und ein Vielfaches von 4 sein
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Die Entropielänge sollte >= 16, <= 32 und ein Vielfaches von 4 sein'
       message-entropy-should-be-an-hexadecimal-string: Entropie sollte eine hexadezimale Zeichenfolge sein
       message-invalid-mnemonic: Ungültige Eselsbrücke
       text-entropy-copied-to-the-clipboard: Entropie in die Zwischenablage kopiert
@@ -1268,8 +1268,7 @@ tools:
       label-openssh-new: OpenSSH Neu
       label-putty: Kitt
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
-        Die Bits sollten 256 &lt;= Bits &lt;= 16384 sein und ein Vielfaches von
-        8 sein
+        'Die Bits sollten 256 <= Bits <= 16384 sein und ein Vielfaches von 8 sein'
       label-format: "Format:"
       placeholder-select-a-key-format: Wählen Sie ein Schlüsselformat
       label-bits: "Bits:"
@@ -1277,7 +1276,7 @@ tools:
       placeholder-passphrase: Passphrase
       label-comment: "Kommentar :"
       placeholder-comment: Kommentar
-      tag-256-value: = 256 &amp;&amp; Wert
+      tag-256-value: '= 256 && Wert'
       tag-refresh-key-pair: Schlüsselpaar aktualisieren
       tag-public-key: Öffentlicher Schlüssel
       tag-private-key: Privater Schlüssel
@@ -1624,7 +1623,7 @@ tools:
       input-label-your-yaml: Ihr YAML
       input-placeholder-paste-your-yaml-here: Fügen Sie Ihr YAML hier ein ...
       output-label-json-from-your-yaml: JSON aus Ihrem YAML
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; zu verschachtelten Objekten)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' zu verschachtelten Objekten)'
   uuid-generator:
     title: UUID-Generator
     description: Ein Universally Unique Identifier (UUID) ist eine 128-Bit-Nummer,
@@ -1721,8 +1720,8 @@ tools:
     title: Text zu Unicode
     description: Parse und konvertiere Text in Unicode und umgekehrt.
     texts:
-      label-html-decimal-amp-160: HTML-Dezimalzahl (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Hexadezimal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML-Dezimalzahl (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Hexadezimal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1756,7 +1755,7 @@ tools:
       placeholder-start-ipv4-address: IPv4-Adresse starten...
       placeholder-end-ipv4-address: IPv4-Adresse beenden...
       title-invalid-combination-of-start-and-end-ipv4-address: Ungültige Kombination aus Start- und End-IPv4-Adresse
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: alter Wert
       tag-new-value: neuer Wert
       tag-switch-start-and-end-ipv4-address: Start- und End-IPv4-Adresse wechseln
@@ -1814,7 +1813,7 @@ tools:
       label-binary-from-your-text: Binär aus Ihrem Text
       placeholder-the-binary-representation-of-your-text-will-be-here: Die binäre Darstellung Ihres Textes wird hier sein
       title-utf-8-binary-to-text: UTF-8-Binärdatei in Text
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: zB &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'zB ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Geben Sie Binärzahlen ein, um sie in Text umzuwandeln
       label-text-from-your-binary: Text aus Ihrer Binärdatei
       placeholder-the-text-representation-of-your-binary-will-be-here: Die Textdarstellung Ihrer Binärdatei wird hier sein
@@ -1933,7 +1932,7 @@ tools:
       tag-u: In
       tag-unicode-sets: Unicode-Sätze (
       tag-v: In
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
   csv-to-json:
     title: CSV zu JSON
     description: Konvertieren Sie CSV in JSON mit automatischer Header-Erkennung.
@@ -2312,7 +2311,7 @@ tools:
       label-code-snippet-to-format: "Codeausschnitt zum Formatieren:"
       placeholder-put-your-code-snippet-here: Fügen Sie hier Ihren Codeausschnitt ein
       label-show-line-numbers: Zeilennummern anzeigen
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: HTML-formatiert kopieren
       tag-copy-code-text: Codetext kopieren
       tag-copy-html-word: In Word als HTML/Rich-Text nach HTML kopieren
@@ -3091,7 +3090,7 @@ tools:
       label-separator: Separator
       placeholder-separator: Separator
       label-prefix: Präfix
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Geben Sie ein Präfix ein (z. B. 0x, &amp;H oder leer)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Geben Sie ein Präfix ein (z. B. 0x, &H oder leer)'
       label-file-in-hex: Datei im Hex-Format
       placeholder-file-in-hex-will-be-here: Datei im Hex-Format wird hier sein
       tag-download-file: Datei herunterladen
@@ -3167,8 +3166,7 @@ tools:
         auszuwählen
       tag-first-select-output-options: "Wählen Sie zunächst die Ausgabeoptionen aus:"
       tag-then-drag-and-drop-your-images-below-and-they-will-be-converted-and-downloaded-immediately:
-        "Ziehen Sie dann Ihre Bilder per Drag &amp; Drop nach unten und sie
-        werden sofort konvertiert und heruntergeladen:"
+        'Ziehen Sie dann Ihre Bilder per Drag & Drop nach unten und sie werden sofort konvertiert und heruntergeladen:'
       invalid-image-file: Ungültige Bilddatei!
       an-error-occured-processing: Bei der Verarbeitung ist ein Fehler aufgetreten.
   image-exif-reader:
@@ -3378,7 +3376,7 @@ tools:
       tag-search-result: Suchergebnis
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Name und Info
-      tag-gt-see-on-openstreetmap: "&gt; Siehe auf OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Siehe auf OpenStreetMap'
       loading-more-results: Weitere Ergebnisse werden geladen...
   javascript-prettifier:
     title: Javascript-Verschönerung
@@ -4517,7 +4515,7 @@ tools:
       tag-category: Kategorie
       tag-html: HTML
       tag-name: Name
-      tag-gt-more-info: "&gt; Mehr Infos"
+      tag-gt-more-info: '> Mehr Infos'
   url-cleaner:
     title: URL-Reiniger
     description: Bereinigen Sie Ads Tracker, UTM, Facebook und andere
@@ -4689,8 +4687,7 @@ tools:
       label-month: "Monat:"
   wpa-psk-generator:
     title: WPA PSK-Generator
-    description: WPA Pre-Shared Key Generator zum Konvertieren einer WPA-Passphrase
-      und SSID in den 256-Bit Pre-Shared (&quot;Raw&quot;)-Schlüssel
+    description: 'WPA Pre-Shared Key Generator zum Konvertieren einer WPA-Passphrase und SSID in den 256-Bit Pre-Shared ("Raw")-Schlüssel'
     texts:
       message-ssid-must-not-be-empty: Die SSID darf nicht leer sein.
       title-wifi-infos: WLAN-Infos
@@ -4859,7 +4856,7 @@ tools:
       label-title: "Titel:"
       placeholder-e-g-introduction-to-vue-3: zB Einführung in Vue 3
       label-publisher: "Herausgeber:"
-      placeholder-e-g-o-reilly-media: zB O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'zB O''Reilly Media'
       label-publication-year: "Erscheinungsjahr:"
       label-url-optional: "URL (optional):"
       placeholder-e-g-https-example-com: z. B. https://example.com
@@ -4925,7 +4922,7 @@ tools:
       label-paste-your-csv-content: "Fügen Sie Ihren CSV-Inhalt ein:"
       placeholder-your-csv: Ihre CSV...
       label-typed-values: Typisierte Werte
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; zu verschachtelten Objekten)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' zu verschachtelten Objekten)'
       label-select-output-format: "Ausgabeformat auswählen:"
       placeholder-select-format: Format auswählen
       label-table-name: "Tabellenname:"
@@ -5066,7 +5063,7 @@ tools:
       placeholder-select-sheet: Blatt auswählen
       label-select-output-format: "Ausgabeformat auswählen:"
       placeholder-select-format: Format auswählen
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; zu verschachtelten Objekten)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' zu verschachtelten Objekten)'
       label-table-name: "Tabellenname:"
       title-converted-data: Konvertierte Daten
       tag-convert: Konvertieren
@@ -5103,7 +5100,7 @@ tools:
       title-move-up: Nach oben
       title-move-down: Nach unten verschieben
       title-remove: Entfernen
-      tag-0-recentindex: = 0 &amp;&amp; aktuellerIndex
+      tag-0-recentindex: '= 0 && aktuellerIndex'
       tag-add-new-option: Neue Option hinzufügen
       tag-add-option: Option hinzufügen
       tag-clear-all-options: Alle Optionen löschen
@@ -5245,7 +5242,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Löschen Sie die zweite Regel in der INPUT-Kette
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Löschen Sie die zweite Regel in der NAT-Tabelle
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;IP-Adresse&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<IP-Adresse>" -j DROP'
       tag-block-a-specific-ip-address: Blockieren einer bestimmten IP-Adresse
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/Minute
@@ -5452,8 +5449,7 @@ tools:
       (mit oder ohne Passphrase).
     texts:
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
-        Die Bits sollten 256 &lt;= Bits &lt;= 16384 sein und ein Vielfaches von
-        8 sein
+        'Die Bits sollten 256 <= Bits <= 16384 sein und ein Vielfaches von 8 sein'
       label-format: "Format:"
       placeholder-select-a-key-format: Wählen Sie ein Schlüsselformat
       label-rsa-bits: "RSA-Bits:"
@@ -5463,7 +5459,7 @@ tools:
       placeholder-user-email: Benutzer-E-Mail
       label-passphrase: "Passphrase:"
       placeholder-passphrase: Passphrase
-      tag-256-value: = 256 &amp;&amp; Wert
+      tag-256-value: '= 256 && Wert'
       tag-your-browser-is-not-in: Ihr Browser ist nicht in
       tag-secure-context-https: „Sicherer Kontext“ (HTTPS)
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
@@ -5683,7 +5679,7 @@ tools:
       placeholder-enter-cert-resolver-name: Geben Sie den Namen des Zertifikatsauflösers ein
       label-postmaster-email: "E-Mail des Postmasters:"
       placeholder-enter-email: E-Mail eingeben
-      label-let-s-encrypt-test-mode: Let&#39;s Encrypt-Testmodus
+      label-let-s-encrypt-test-mode: 'Let''s Encrypt-Testmodus'
       label-enable-dashboard: Dashboard aktivieren
       label-log-level-debug: Protokollebene (DEBUG)
       label-traefik-dashboard-host-name: "Hostname des Traefik-Dashboards:"
@@ -6488,7 +6484,7 @@ tools:
       label-custom-size: Sondergröße
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: Ungültige Ziffer &quot;{0}&quot; für Basis {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'Ungültige Ziffer "{0}" für Basis {1}.'
     bit-fields:
       title: Bitfelder
       hint: Die Positionen beginnen bei 0 (LSB) und sind durch Kommas oder Leerzeichen
@@ -6700,8 +6696,7 @@ tools:
       text:
         unexpected-key-obj-key: Unerwartetes „{0}“=„{1}“
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Unerwartete Arraygröße &#39;{0}&#39;=&#39;{1}&#39; erwartet {2}
-          Elemente
+          'Unerwartete Arraygröße ''{0}''=''{1}'' erwartet {2} Elemente'
         unexpected-non-array-key-value: Unerwartetes Nicht-Array „{0}“ = „{1}“
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Falsche Pufferlängenlesung {0}({1}) bei Offset {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
@@ -6933,8 +6928,7 @@ tools:
       label-typical-storage-location: "Typischer Lagerort:"
   json-flatten-nestify:
     title: JSON-Flattener/Unflattener
-    description: JSON-Inhalte abflachen oder verschachteln/entflachen (z. B.
-      {'{'}a:{'{'}b:1{'}'}{'}'} vs. {'{'}&quot;ab&quot;:1{'}'}
+    description: "JSON-Inhalte abflachen oder verschachteln/entflachen (z.\u00A0B. {'{'}a:{'{'}b:1{'}'}{'}'} vs. {'{'}\"ab\":1{'}'}"
     texts:
       message-provided-json-is-not-valid: Vorausgesetzt, JSON ist nicht gültig
       label-mode: Modus
@@ -7598,8 +7592,7 @@ tools:
       title-sql-generator: SQL-Generator
       label-parameterized-sql-statement: "Parametrisierte SQL-Anweisung:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        zB SELECT * FROM Benutzer WHERE Name = :Name AND Alter &gt; ? AND Typ =
-        {'@'}Typ
+        'zB SELECT * FROM Benutzer WHERE Name = :Name AND Alter > ? AND Typ = {''@''}Typ'
       title-parameters: Parameter
       placeholder-name-e-g-name-or-type: Name (zB Name oder Typ)
       placeholder-value-e-g-alice-or-42-or-1-3: Wert (zB Alice oder 42 oder 1,3)
@@ -7905,7 +7898,7 @@ tools:
       label-ssl-enabled: SSL aktiviert
       label-timeout-s: Zeitüberschreitung (s)
       label-extra-params: Zusätzliche Parameter
-      placeholder-e-g-charset-utf8-applicationname-myapp: zB charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'zB charset=utf8&applicationName=myapp'
       title-generate-connection-string: Verbindungszeichenfolge generieren
       tag-options: Optionen
       tag-advanced-options: Erweiterte Optionen
@@ -8155,8 +8148,7 @@ tools:
       label-arguments: Argumente
       title-structured-output-json: Strukturierte Ausgabe im JSON-Format
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} oder Rohdaten 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} oder Rohdaten 0x....'
     service:
       texts:
         transaction-data-must-start-with-0x: Transaktionsdaten müssen mit 0x beginnen.
@@ -9132,7 +9124,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Dies ist ein wunderbarer Hafen.
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Kalenderkonverter
       tag-by-john-walker: von John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Andere Kalender aktualisieren
       tag-today: Heute
   bech32:
@@ -9536,7 +9528,7 @@ tools:
       title-generated-command: Generierter Befehl
       tag-nbsp-h-nbsp: h
       tag-nbsp-m-nbsp: m
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Zufällige Zeilenauswahl
     description: Wähle zufällige Zeilen aus einem Texteingabefeld
@@ -10201,7 +10193,7 @@ tools:
       um ICMP-Pings durchzuführen.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Ziele (IPs/CIDRs/Hostnamen, eines pro Zeile oder , oder ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Zählen:"
       label-timeout-seconds: "Zeitüberschreitung (Sekunden):"
       tag-ping-all: Ping All

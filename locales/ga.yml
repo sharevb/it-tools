@@ -368,13 +368,10 @@ tools:
     texts:
       title-this-emoji-might-not-display-correctly-on-your-system: B’fhéidir nach dtaispeánfar an emoji seo i gceart ar do chóras
       tag-️: ⚠️
-      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: Cuardaigh emojis
-        (m.sh. &#39;aoibh gháire&#39;) nó greamaigh emoji (m.sh. &#39;😄&#39;)
+      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: 'Cuardaigh emojis (m.sh. ''aoibh gháire'') nó greamaigh emoji (m.sh. ''😄'')'
       label-max-results: "Uasmhéid torthaí:"
       tag-no-results-found: Níor aimsíodh aon torthaí
-      tag-try-searching-for-something-else-like-smile-flag-or: Bain triail as rud
-        éigin eile a chuardach cosúil le &quot;aoibh gháire&quot;,
-        &quot;bratach&quot;, nó &quot;😄&quot;
+      tag-try-searching-for-something-else-like-smile-flag-or: 'Bain triail as rud éigin eile a chuardach cosúil le "aoibh gháire", "bratach", nó "😄"'
       tag-search-results: Torthaí Cuardaigh
     text:
       loading-more-groups: Ag lódáil níos mó grúpaí...
@@ -513,8 +510,7 @@ tools:
         the-client-should-switch-to-a-different-protocol-such-as-tls-1-0: Ba chóir don chliant aistriú chuig prótacal difriúil amhail TLS/1.0.
         upgrade-required: Uasghrádú Riachtanach
         indicates-that-the-server-is-unwilling-to-risk-processing-a-request-that-might-be-replayed:
-          Léiríonn sé seo nach bhfuil an freastalaí sásta riosca a ghlacadh agus
-          iarratas a phróiseáil a d&#39;fhéadfaí a athsheinm.
+          'Léiríonn sé seo nach bhfuil an freastalaí sásta riosca a ghlacadh agus iarratas a phróiseáil a d''fhéadfaí a athsheinm.'
         too-early: Ró-luath
         the-request-failed-due-to-failure-of-a-previous-request: Theip ar an iarratas mar gheall ar theip ar iarratas roimhe seo.
         failed-dependency: Spleáchas Theipthe
@@ -531,12 +527,10 @@ tools:
         the-server-refuses-the-attempt-to-brew-coffee-with-a-teapot: Diúltaíonn an freastalaí don iarracht caife a ghrúdadh le pota tae.
         i-m-a-teapot: Is pota tae mé
         the-server-cannot-meet-the-requirements-of-the-expect-request-header-field:
-          Ní féidir leis an bhfreastalaí riachtanais an réimse ceanntásc iarrata
-          &quot;Expect&quot;.
+          'Ní féidir leis an bhfreastalaí riachtanais an réimse ceanntásc iarrata "Expect".'
         expectation-failed: Theip ar an ionchas
         the-client-has-asked-for-a-portion-of-the-file-but-the-server-cannot-supply-that-portion:
-          D&#39;iarr an cliant cuid den chomhad, ach ní féidir leis an
-          bhfreastalaí an chuid sin a sholáthar.
+          'D''iarr an cliant cuid den chomhad, ach ní féidir leis an bhfreastalaí an chuid sin a sholáthar.'
         range-not-satisfiable: Raon Gan Sásamh
         the-request-entity-has-a-media-type-which-the-server-or-resource-does-not-support:
           Tá cineál meán ag an eintiteas iarrata nach dtacaíonn an freastalaí nó
@@ -577,8 +571,7 @@ tools:
         a-request-method-is-not-supported-for-the-requested-resource: Ní thacaítear le modh iarratais don acmhainn iarrtha.
         method-not-allowed: Ní cheadaítear an modh
         the-requested-resource-could-not-be-found-but-may-be-available-in-the-future:
-          Níorbh fhéidir an acmhainn iarrtha a aimsiú ach d&#39;fhéadfadh sí a
-          bheith ar fáil amach anseo.
+          'Níorbh fhéidir an acmhainn iarrtha a aimsiú ach d''fhéadfadh sí a bheith ar fáil amach anseo.'
         the-request-was-valid-but-the-server-is-refusing-action-the-user-might-not-have-the-necessary-permissions-for-a-resource:
           Bhí an iarratas bailí, ach tá an freastalaí ag diúltú gníomhú.
           B’fhéidir nach bhfuil na ceadanna riachtanacha ag an úsáideoir le
@@ -603,13 +596,10 @@ tools:
           baint úsáide as URI eile.
         permanent-redirect: Atreorú Buan
         in-this-case-the-request-should-be-repeated-with-another-uri-however-future-requests-should-still-use-the-original-uri:
-          Sa chás seo, ba cheart an t-iarratas a athdhéanamh le URI eile; áfach,
-          ba cheart d&#39;iarratais amach anseo an URI bunaidh a úsáid fós.
+          'Sa chás seo, ba cheart an t-iarratas a athdhéanamh le URI eile; áfach, ba cheart d''iarratais amach anseo an URI bunaidh a úsáid fós.'
         temporary-redirect: Atreorú Sealadach
         no-longer-used-originally-meant-subsequent-requests-should-use-the-specified-proxy:
-          Ní úsáidtear a thuilleadh. Ar dtús, ciallaíonn sé &quot;Ba chóir
-          d&#39;iarratais ina dhiaidh sin an seachfhreastalaí sonraithe a
-          úsáid.&quot;
+          'Ní úsáidtear a thuilleadh. Ar dtús, ciallaíonn sé "Ba chóir d''iarratais ina dhiaidh sin an seachfhreastalaí sonraithe a úsáid."'
         switch-proxy: Athraigh Seachfhreastalaí
         the-requested-resource-is-available-only-through-a-proxy-the-address-for-which-is-provided-in-the-response:
           Níl an acmhainn iarrtha ar fáil ach trí sheachvótálaí, agus tá a
@@ -722,7 +712,7 @@ tools:
       label-expressions-width: Leithead na n-abairtí
       label-your-sql-query: Do cheist SQL
       placeholder-put-your-sql-query-here: Cuir do cheist SQL anseo...
-      label-prettify-version-of-your-query: Déan leagan de d&#39;fhiosrúchán a mhaisiú
+      label-prettify-version-of-your-query: 'Déan leagan de d''fhiosrúchán a mhaisiú'
       title-parsing-error: Earráid parsála
   benchmark-builder:
     title: Tógálaí tagarmhairc
@@ -769,7 +759,7 @@ tools:
       label-hexadecimal-text: Téacs Heicseagánach
       label-your-text: "Do théacs:"
       placeholder-the-string-to-cypher: An teaghrán le criptiú
-      label-your-secret-key: "D&#39;eochair rúnda:"
+      label-your-secret-key: 'D''eochair rúnda:'
       label-key-encoding: Ionchódú eochrach
       placeholder-select-the-key-encoding: Roghnaigh an ionchódú eochrach...
       label-encryption-algorithm: "Algartam criptithe:"
@@ -820,7 +810,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Uimhir Arabach cóipeáilte chuig an ghearrthaisce
       title-arabic-to-roman: Araibis go Rómhánach
       title-roman-to-arabic: Rómhánach go hAraibis
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; luach
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && luach'
       tag-copy: Cóipeáil
   hmac-generator:
     title: Hmac gineadóir
@@ -852,7 +842,7 @@ tools:
     description: Gin pasfhrása BIP39 ó chomóradh atá ann cheana nó randamach,  nó
       faigh an cuimhneachán ón bpasfhrása.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Ba chóir go mbeadh fad an eintrópa &gt;= 16, &lt;= 32 agus iolraí de 4.
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Ba chóir go mbeadh fad an eintrópa >= 16, <= 32 agus iolraí de 4.'
       message-entropy-should-be-an-hexadecimal-string: Ba chóir go mbeadh eintreapacht ina teaghrán heicsidheachúlach
       message-invalid-mnemonic: Neamhfhocal neamhbhailí
       text-entropy-copied-to-the-clipboard: Eintreapacht cóipeáilte chuig an ghearrthaisce
@@ -1094,8 +1084,8 @@ tools:
       seasann 18 do líon na litreacha idir an chéad i agus an n deireanach sa
       fhocal.
     texts:
-      placeholder-enter-a-word-e-g-internationalization: Cuir isteach focal, m.sh. &#39;idirnáisiúnú&#39;
-      placeholder-your-numeronym-will-be-here-e-g-i18n: Beidh d&#39;uimhirainm anseo, m.sh. &#39;i18n&#39;
+      placeholder-enter-a-word-e-g-internationalization: 'Cuir isteach focal, m.sh. ''idirnáisiúnú'''
+      placeholder-your-numeronym-will-be-here-e-g-i18n: 'Beidh d''uimhirainm anseo, m.sh. ''i18n'''
   case-converter:
     title: Tiontaire cás
     description: Claochlaigh cás teaghráin agus roghnaigh idir formáidí éagsúla
@@ -1155,7 +1145,7 @@ tools:
       label-v2-2-x: L2 - 2.x
       label-v2-3-x: L2 - 3.x
       label-commonspec: CommonSpec
-      label-your-docker-run-command-s: "D&#39;ordú(í) rith docker:"
+      label-your-docker-run-command-s: 'D''ordú(í) rith docker:'
       placeholder-your-docker-run-command-s-to-convert: Do ord(anna) rith docker chun tiontú...
       label-eventually-paste-your-existing-docker-compose: "Faoi dheireadh, greamaigh do Docker Compose atá ann cheana féin:"
       label-docker-compose-format: "Formáid Docker Compose:"
@@ -1296,8 +1286,7 @@ tools:
           "Ceadanna ochtacha neamhbhailí (ní mór 3 nó 4 dhigit ochtacha a bheith
           iontu): {0}"
         invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions:
-          "Ceadanna teaghrán neamhbhailí (ní mór iad a bheith i bhfoirm
-          &#39;rwxrwxrwx&#39;): {0}"
+          'Ceadanna teaghrán neamhbhailí (ní mór iad a bheith i bhfoirm ''rwxrwxrwx''): {0}'
   rsa-key-pair-generator:
     title: RSA gineadóir eochair péire
     description: Gin eochairphéire deimhnithe nua randamach RSA príobháideach agus
@@ -1309,7 +1298,7 @@ tools:
       label-openssh-standard: Caighdeán OpenSSH
       label-openssh-new: OpenSSH Nua
       label-putty: PuTTY
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Ba chóir go mbeadh 256 giotán &lt;= giotán &lt;= 16384 agus iolraí de 8.
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Ba chóir go mbeadh 256 giotán <= giotán <= 16384 agus iolraí de 8.'
       label-format: "Formáid:"
       placeholder-select-a-key-format: Roghnaigh formáid eochrach
       label-bits: "Giotáin:"
@@ -1317,7 +1306,7 @@ tools:
       placeholder-passphrase: Pasfrása
       label-comment: "Trácht:"
       placeholder-comment: Trácht
-      tag-256-value: = 256 &amp;&amp; luach
+      tag-256-value: '= 256 && luach'
       tag-refresh-key-pair: Athnuachan péire eochracha
       tag-public-key: Eochair phoiblí
       tag-private-key: Eochair phríobháideach
@@ -1330,7 +1319,7 @@ tools:
     description: Eagarthóir HTML WYSIWYG ar líne, gné-saibhir a  ghineann cód foinse
       an ábhair láithreach.
     texts:
-      placeholder-your-html-content: D&#39;ábhar Html...
+      placeholder-your-html-content: 'D''ábhar Html...'
       label-your-html-to-convert-can-paste-from-clipboard: "Do HTML le tiontú (is féidir é a ghreamú ón ngearrthaisce):"
       label-minify: "Laghdaigh:"
       tag-hey: Haigh!
@@ -1584,7 +1573,7 @@ tools:
       input-label-your-yaml: Do YAML
       input-placeholder-paste-your-yaml-here: Greamaigh do yaml anseo...
       output-label-json-from-your-yaml: JSON ó do YAML
-      label-nestify-a-b-c-to-nested-objects: Neadaigh (&#39;abc&#39; chuig réada neadaithe)
+      label-nestify-a-b-c-to-nested-objects: 'Neadaigh (''abc'' chuig réada neadaithe)'
   uuid-generator:
     title: Gineadóir UUIDs
     description: Is uimhir 128-giotán é Aitheantóir Uathúil Uilíoch (UUID) a
@@ -1698,8 +1687,8 @@ tools:
     title: Téacs go Unicode
     description: Parsáil agus tiontaigh téacs go Unicode agus vice-versa
     texts:
-      label-html-decimal-amp-160: Deachúil HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Heicseagánach (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Deachúil HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Heicseagánach (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1708,7 +1697,7 @@ tools:
       label-utf-16-with-surrogates: UTF 16 (le hionadaithe)
       title-text-to-unicode: Téacs chuig Unicode
       label-unicode-encoding: Ionchódú Unicode
-      placeholder-e-g-hello-avengers: m.sh. &#39;Haigh, a Avengers&#39;
+      placeholder-e-g-hello-avengers: 'm.sh. ''Haigh, a Avengers'''
       label-enter-text-to-convert-to-unicode: Cuir isteach téacs le tiontú go Unicode
       label-unicode-from-your-text: Unicode ó do théacs
       placeholder-the-unicode-representation-of-your-text-will-be-here: Beidh léiriú unicode do théacs anseo
@@ -1733,7 +1722,7 @@ tools:
       placeholder-start-ipv4-address: Seoladh IPv4 tosaigh...
       placeholder-end-ipv4-address: Deireadh leis an seoladh IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Teaglaim neamhbhailí de sheoladh tosaigh agus deiridh IPv4
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: seanluach
       tag-new-value: luach nua
       tag-switch-start-and-end-ipv4-address: Athraigh seoladh IPv4 tosaigh agus deiridh
@@ -1786,12 +1775,12 @@ tools:
       label-hexadecimal: Heicseagánach
       label-conversion-base: "Bonn Comhshó:"
       title-text-to-utf-8-binary: Téacs go dénártha UTF-8
-      placeholder-e-g-hello-world: m.sh. &#39;Haigh a dhomhan&#39;
+      placeholder-e-g-hello-world: 'm.sh. ''Haigh a dhomhan'''
       label-enter-text-to-convert-to-binary: Cuir isteach téacs le tiontú go dénártha
       label-binary-from-your-text: Dénártha ó do théacs
       placeholder-the-binary-representation-of-your-text-will-be-here: Beidh léiriú dénártha do théacs anseo
       title-utf-8-binary-to-text: UTF-8 dénártha go téacs
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: m.sh. &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'm.sh. ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Cuir isteach dénártha le tiontú go téacs
       label-text-from-your-binary: Téacs ó do dhénártha
       placeholder-the-text-representation-of-your-binary-will-be-here: Beidh léiriú téacs do dhénártha anseo
@@ -2039,10 +2028,10 @@ tools:
       text-hex-array-copied-to-the-clipboard: Cóipeáladh an t-eagar heicsidheachúil chuig an ghearrthaisce
       message-invalid-base64-string: Teaghrán base64 neamhbhailí
       title-hex-array-to-base64: Eagar Heicseagánach go Bonn64
-      placeholder-put-your-hex-array-here: Cuir d&#39;Eagar Heics anseo...
+      placeholder-put-your-hex-array-here: 'Cuir d''Eagar Heics anseo...'
       label-hex-array-to-encode: Eagar Heics le hionchódú
-      label-base64-of-hex-array: Bonn64 d&#39;Eagar Heicseagánach
-      placeholder-the-base64-encoding-of-your-hex-array-will-be-here: Beidh ionchódú Base64 d&#39;Eagar Heics anseo
+      label-base64-of-hex-array: 'Bonn64 d''Eagar Heicseagánach'
+      placeholder-the-base64-encoding-of-your-hex-array-will-be-here: 'Beidh ionchódú Base64 d''Eagar Heics anseo'
       title-base64-to-hex-array: Base64 go Heicseagán
       label-uppercase: Cás Uachtarach
       label-group-by: Grúpáil de réir
@@ -2108,8 +2097,7 @@ tools:
         "Greamaigh d’Eochair Phoiblí / Eochair Phríobháideach / Síniú / Méarlorg
         / Teastas:"
       placeholder-your-public-key-private-key-signature-fingerprint-certificate:
-        D&#39;Eochair Phoiblí / Eochair Phríobháideach / Síniú / Méarlorg /
-        Teastas...
+        'D''Eochair Phoiblí / Eochair Phríobháideach / Síniú / Méarlorg / Teastas...'
       label-passphrase-for-encrypted-keys: "Pasfrása (le haghaidh eochracha criptithe):"
       placeholder-passphrase-for-encrypted-keys: Pasfrása (le haghaidh eochracha criptithe)...
       placeholder-not-set: Gan Socrú
@@ -2208,7 +2196,7 @@ tools:
       label-code-snippet-to-format: "Sliocht cóid le formáidiú:"
       placeholder-put-your-code-snippet-here: Cuir do shliocht cóid anseo
       label-show-line-numbers: Taispeáin uimhreacha líne
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Cóipeáil HTML Formáidithe
       tag-copy-code-text: Cóipeáil Téacs an Chóid
       tag-copy-html-word: Cóipeáil chuig HTML/Téacs Saibhir i Word
@@ -2351,7 +2339,7 @@ tools:
     description: Gin leagan de na teangacha códaithe coitianta den líne ordaithe
       curl a chuirtear ar fáil
     texts:
-      placeholder-your-curl-command: D&#39;ordú curl
+      placeholder-your-curl-command: 'D''ordú curl'
       label-language: "Teanga:"
       label-curl-language-equivalent: "Coibhéis teanga curl:"
       label-warnings: "Rabhaidh:"
@@ -2649,7 +2637,7 @@ tools:
     title: Rith Docker go Kubernetes
     description: Ordú(í) rith Docker chuig manifístí Kubernetes
     texts:
-      label-your-docker-run-command-s: "D&#39;ordú(í) rith docker:"
+      label-your-docker-run-command-s: 'D''ordú(í) rith docker:'
       placeholder-your-docker-run-command-s-to-convert: Do ord(anna) rith docker chun tiontú...
       title-the-following-errors-occured: Tharla na hearráidí seo a leanas
   duplicate-line-finder:
@@ -2921,16 +2909,16 @@ tools:
     title: Meastóir Comharthaí GPT
     description: Meastóir Comharthaí GPT OpenAI
     texts:
-      message-invalid-messages-array: Eagar &quot;teachtaireachtaí&quot; neamhbhailí
-      message-invalid-tools-array: Eagar &quot;uirlisí&quot; neamhbhailí
+      message-invalid-messages-array: 'Eagar "teachtaireachtaí" neamhbhailí'
+      message-invalid-tools-array: 'Eagar "uirlisí" neamhbhailí'
       label-model: "Samhail:"
       placeholder-select-gpt-model: Roghnaigh samhail GPT
       label-advanded-json-mode: Mód JSON Ardleibhéil
       title-prompts: Leideanna
-      placeholder-your-messages-json-array: Do shraith JSON &#39;teachtaireachtaí&#39;...
-      label-your-messages-json-array: "Do shraith JSON &#39;teachtaireachtaí&#39;:"
-      placeholder-your-tools-json-array: D&#39;eagar JSON &#39;uirlisí&#39;...
-      label-your-tools-json-array: "D&#39;eagar JSON &#39;uirlisí&#39;:"
+      placeholder-your-messages-json-array: 'Do shraith JSON ''teachtaireachtaí''...'
+      label-your-messages-json-array: 'Do shraith JSON ''teachtaireachtaí'':'
+      placeholder-your-tools-json-array: 'D''eagar JSON ''uirlisí''...'
+      label-your-tools-json-array: 'D''eagar JSON ''uirlisí'':'
       title-input-json-s: JSON(anna) ionchuir
       placeholder-your-system-prompt-content: Ábhar do Phríomh-Chórais...
       label-your-system-prompt-content: "Ábhar do Phríomh-Chórais:"
@@ -3019,9 +3007,9 @@ tools:
       label-hex-data-to-decode: Sonraí Heics le díchódú
       label-your-decoded-values: "Do luachanna díchódaithe:"
       title-hex-data-encoder: Ionchódóir Sonraí Heicseagánach
-      placeholder-put-your-numbers-array-here: Cuir d&#39;eagar Uimhreacha anseo...
+      placeholder-put-your-numbers-array-here: 'Cuir d''eagar Uimhreacha anseo...'
       label-numbers-array-to-encode: Eagar uimhreacha le hionchódú
-      label-your-encoded-numbers-array-as-hex: "D&#39;eagar uimhreacha ionchódaithe mar Heics:"
+      label-your-encoded-numbers-array-as-hex: 'D''eagar uimhreacha ionchódaithe mar Heics:'
       title-hex-utf8-string-encoder: Ionchódóir Teaghrán Heics UTF8
       placeholder-put-your-text-here: Cuir do théacs anseo...
       label-string-to-encode: Teaghrán le hionchódú
@@ -3052,11 +3040,10 @@ tools:
         heicsidheachúlach agus dénártha
     service:
       text:
-        unexpected-key-obj-key: Gan choinne &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Gan choinne ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Bhíothas ag súil le {2} eilimint i méid an eagar gan choinne
-          &#39;{0}&#39;=&#39;{1}&#39;
-        unexpected-non-array-key-value: Eagar neamh-gan choinne &#39;{0}&#39;=&#39;{1}&#39;
+          'Bhíothas ag súil le {2} eilimint i méid an eagar gan choinne ''{0}''=''{1}'''
+        unexpected-non-array-key-value: 'Eagar neamh-gan choinne ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Léamh lochtach fad maoláin {0}({1}) ag an bhfritháireamh {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Ní féidir struchtúr a dhíchódú le sraith (eochair={0}). Ní mór é a
@@ -3079,7 +3066,7 @@ tools:
       label-separator: Deighilteoir
       placeholder-separator: Deighilteoir
       label-prefix: Réimír
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Cuir isteach réimír (m.sh., 0x, &amp;H nó folamh)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Cuir isteach réimír (m.sh., 0x, &H nó folamh)'
       label-file-in-hex: Comhad i Heics
       placeholder-file-in-hex-will-be-here: Beidh comhad heicsidheachúlach anseo
       tag-download-file: Íoslódáil comhad
@@ -3102,7 +3089,7 @@ tools:
     title: HTML le marcáil síos
     description: Tiontaigh HTML (ón ghearrthaisce) go Markdown
     texts:
-      placeholder-your-html-content: D&#39;ábhar Html...
+      placeholder-your-html-content: 'D''ábhar Html...'
       label-your-html-to-convert-can-paste-from-clipboard: "Do HTML le tiontú (is féidir é a ghreamú ón ngearrthaisce):"
       label-output-markdown: "Laghdú ar aschur:"
       label-heading-style: "Stíl Ceannteidil:"
@@ -3123,7 +3110,7 @@ tools:
       label-sha256: SHA256
       label-sha512: SHA512
       label-username: Ainm úsáideora
-      placeholder-your-username: D&#39;ainm úsáideora...
+      placeholder-your-username: 'D''ainm úsáideora...'
       label-password: Pasfhocal
       placeholder-your-password: Do phasfhocal...
       label-hash-method: "Modh hash:"
@@ -3264,7 +3251,7 @@ tools:
       label-content: Ábhar
       title-drag-and-drop-an-image-here-or-click-to-select-a-file: Tarraing agus scaoil íomhá anseo, nó cliceáil chun comhad a roghnú
       label-svg-content: Ábhar SVG
-      placeholder-paste-your-svg-content-here: Greamaigh d&#39;ábhar SVG anseo
+      placeholder-paste-your-svg-content-here: 'Greamaigh d''ábhar SVG anseo'
       label-css-type: "Cineál CSS:"
       placeholder-select-css-type: Roghnaigh Cineál CSS
       tag-css-code: Cód CSS
@@ -3429,7 +3416,7 @@ tools:
       tag-search-result: Toradh cuardaigh
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Ainm agus Eolas
-      tag-gt-see-on-openstreetmap: "&gt; Féach ar OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Féach ar OpenStreetMap'
       loading-more-results: Tuilleadh torthaí á lódáil...
   javascript-prettifier:
     title: Áillitheoir Javascript
@@ -3789,7 +3776,7 @@ tools:
       label-is-valid: An bhfuil bailí?
       label-luhn-key: Eochair Luhn
       label-value-with-luhn-key: Luach le Eochair Luhn
-      placeholder-enter-a-luhn-validated-value: Cuir isteach luach &#39;bailíochtaithe ag Luhn&#39;...
+      placeholder-enter-a-luhn-validated-value: 'Cuir isteach luach ''bailíochtaithe ag Luhn''...'
       label-probably-correct: Is dócha go bhfuil sé ceart
       title-infos: Eolas
       tag-invalid-luhn-key: Eochair Luhn neamhbhailí.
@@ -3820,7 +3807,7 @@ tools:
     description: Tiontaigh gach cineál aonad
     texts:
       label-units-expression: Aonaid léirithe
-      placeholder-please-enter-an-unit-expression-ie-1d-2m: Cuir isteach abairt aonaid, m.sh. &#39;1d 2m&#39;
+      placeholder-please-enter-an-unit-expression-ie-1d-2m: 'Cuir isteach abairt aonaid, m.sh. ''1d 2m'''
       label-target-unit: "Aonad Spriocdhírithe:"
       placeholder-select-the-target-unit: Roghnaigh an t-aonad sprice
       title-result: Toradh
@@ -4205,7 +4192,7 @@ tools:
       placeholder-the-string-to-encrypt: An teaghrán le criptiú
       label-target-public-key: "Eochair phoiblí sprice:"
       placeholder-target-public-key: Eochair phoiblí spriocdhírithe
-      label-your-private-key: "D&#39;eochair phríobháideach:"
+      label-your-private-key: 'D''eochair phríobháideach:'
       placeholder-the-private-key-to-use-to-sign-message: An eochair phríobháideach le húsáid chun teachtaireacht a shíniú
       label-your-private-key-password: "Do phasfhocal eochrach príobháideach:"
       title-error-while-encrypting: Earráid agus criptiú á dhéanamh
@@ -4222,7 +4209,7 @@ tools:
       label-your-text-decrypted: "Do théacs díchriptithe:"
       placeholder-your-string-decrypted: Do shreangán díchriptithe
       tag-your-browser-is-not-in: Níl do bhrabhsálaí ann
-      tag-secure-context-https: "&quot;Comhthéacs Slán&quot; (HTTPS)"
+      tag-secure-context-https: '"Comhthéacs Slán" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         B’fhéidir nach n-oibreoidh an uirlis seo i gceart agus go mbeidh HTTPS
         ag teastáil chun go n-oibreoidh sí go hiomlán.
@@ -4254,7 +4241,7 @@ tools:
     title: Amaire Pomodoro
     description: Uaineadóir Pomodoro Bunúsach
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: allmhairigh PomodoroApp ó &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'allmhairigh PomodoroApp ó ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Amaire Pomodoro
@@ -4275,12 +4262,7 @@ tools:
           thasc agus an lasc ama a shocrú (is gnách go mbíonn 25 nóiméad ann).
         five-steps-of-the-pomodoro-technique: Cúig chéim den Teicníc Pomodoro
         the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student:
-          Is modh bainistíochta ama é Teicníc Pomodoro a d&#39;fhorbair
-          Francesco Cirillo sna 1980idí. Úsáideann sé lasc ama chun obair a
-          bhriseadh síos ina eatraimh, 25 nóiméad ar fhad de ghnáth, scartha le
-          sosanna gearra. Tugtar pomodoro ar gach eatramh, ón bhfocal Iodáilise
-          do thráta, i ndiaidh an lasc ama cistine tráta-chruthach a d&#39;úsáid
-          Cirillo mar mhac léinn ollscoile.
+          'Is modh bainistíochta ama é Teicníc Pomodoro a d''fhorbair Francesco Cirillo sna 1980idí. Úsáideann sé lasc ama chun obair a bhriseadh síos ina eatraimh, 25 nóiméad ar fhad de ghnáth, scartha le sosanna gearra. Tugtar pomodoro ar gach eatramh, ón bhfocal Iodáilise do thráta, i ndiaidh an lasc ama cistine tráta-chruthach a d''úsáid Cirillo mar mhac léinn ollscoile.'
         the-pomodoro-technique: An Teicníc Pomodoro
     Home:
       text:
@@ -4552,7 +4534,7 @@ tools:
       placeholder-the-string-to-sign: An teaghrán le síniú
       label-hash-type: "Cineál Hais:"
       placeholder-select-the-hashing-algorithm: Roghnaigh an algartam haiseála
-      label-your-private-key: "D&#39;eochair phríobháideach:"
+      label-your-private-key: 'D''eochair phríobháideach:'
       placeholder-the-private-key-to-use-to-sign-message: An eochair phríobháideach le húsáid chun teachtaireacht a shíniú
       label-your-private-key-password: "Do phasfhocal eochrach príobháideach:"
       title-error-while-signing: Earráid agus síniú á dhéanamh
@@ -4593,7 +4575,7 @@ tools:
       title-decrypt: Díchriptigh
       label-your-pgp-message-to-decrypt: "Do Theachtaireacht PGP le díchriptiú:"
       placeholder-the-string-to-decrypt: An teaghrán le díchriptiú
-      label-your-private-key: "D&#39;eochair phríobháideach:"
+      label-your-private-key: 'D''eochair phríobháideach:'
       placeholder-the-private-key-to-use-to-decrypt-message: An eochair phríobháideach le húsáid chun teachtaireacht a dhíchriptiú
       label-your-private-key-password: "Do phasfhocal eochrach príobháideach:"
       title-error-while-decrypting: Earráid agus díchriptiú á dhéanamh
@@ -4606,7 +4588,7 @@ tools:
       label-rune-type: "Cineál Rún:"
       placeholder-rune-type: "Cineál Rún:"
       title-text-to-runes: Téacs chuig Rúin
-      placeholder-e-g-hello-avengers: m.sh. &#39;Haigh, a Avengers&#39;
+      placeholder-e-g-hello-avengers: 'm.sh. ''Haigh, a Avengers'''
       label-enter-text-to-convert-to-runes: Cuir isteach téacs le tiontú go rúin
       label-runes-from-your-text: Rúin ó do théacs
       placeholder-the-runes-representation-of-your-text-will-be-here: Beidh léiriú rúin do théacs anseo
@@ -4632,7 +4614,7 @@ tools:
     description: Díchódaigh URLanna comhroinnte sharepoint.com go URL SharePoint "gnáth".
     texts:
       placeholder-your-input-sharepoint-url: Do URL SharePoint ionchuir...
-      label-your-input-sharepoint-url: "D&#39;ionchur URL SharePoint:"
+      label-your-input-sharepoint-url: 'D''ionchur URL SharePoint:'
       label-output-decoded-url: "URL díchódaithe aschuir:"
     text:
       invalid-sharepoint-url-provided: URL SharePoint neamhbhailí curtha ar fáil
@@ -4668,10 +4650,9 @@ tools:
     title: Tiontaire SMART Raw
     description: Tiontaigh luachanna SMART Raw go luachanna atá inléite ag an duine
     texts:
-      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Ní mór don Luach Amh
-        Cliste a bheith deachúil nó heicsidheachúlach &quot;0x&quot;.
+      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'Ní mór don Luach Amh Cliste a bheith deachúil nó heicsidheachúlach "0x".'
       label-smart-raw-value: Luach Amh Cliste
-      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Cuir do Luach Amh Cliste (deachúil nó heicseagánach &#39;0x&#39;)
+      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Cuir do Luach Amh Cliste (deachúil nó heicseagánach ''0x'')'
       title-decoded: Díchódaithe
   smart-text-replacer:
     title: Athsholáthar Téacs Cliste agus Briseadh Líne
@@ -4903,8 +4884,7 @@ tools:
     description: Cuardaigh i gCarachtair Unicode
     texts:
       placeholder-search-unicode-by-name-e-g-zero-width-or-code-point:
-        Cuardaigh Unicode de réir ainm (m.sh. &#39;leithead nialasach&#39;) nó
-        pointe cóid...
+        'Cuardaigh Unicode de réir ainm (m.sh. ''leithead nialasach'') nó pointe cóid...'
       label-max-results: "Uasmhéid torthaí:"
       tag-no-results: Gan aon torthaí
       tag-search-result: Toradh cuardaigh
@@ -4913,7 +4893,7 @@ tools:
       tag-category: Catagóir
       tag-html: Html
       tag-name: Ainm
-      tag-gt-more-info: "&gt; Tuilleadh eolais"
+      tag-gt-more-info: '> Tuilleadh eolais'
   url-cleaner:
     title: Glantóir URL
     description: Rianaitheoir Glan Fógraí, UTM, Facebook agus paraiméadair
@@ -5302,7 +5282,7 @@ tools:
       tag-u: i
       tag-unicode-sets: Tacair Unicode (
       tag-v: i
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
   age-crypto:
     title: Cripteagrafaíocht AOIS
     description: Soláthraíonn sé uirlis foinse oscailte simplí agus éasca le húsáid
@@ -5312,7 +5292,7 @@ tools:
       title-private-key: Eochair Phríobháideach
       placeholder-your-private-key-will-be-generated-here: Ginfear d’eochair phríobháideach anseo.
       title-public-key: Eochair Phoiblí
-      placeholder-your-public-key-will-be-generated-here: Ginfear d&#39;eochair phoiblí anseo.
+      placeholder-your-public-key-will-be-generated-here: 'Ginfear d''eochair phoiblí anseo.'
       title-public-keys: Eochracha Poiblí
       placeholder-recipient-key-or-keys-one-per-line: Eochair nó eochracha an fhaighteora, ceann amháin in aghaidh na líne
       title-message: Teachtaireacht
@@ -5408,7 +5388,7 @@ tools:
       label-title: "Teideal:"
       placeholder-e-g-introduction-to-vue-3: m.sh. Réamhrá le Vue 3
       label-publisher: "Foilsitheoir:"
-      placeholder-e-g-o-reilly-media: m.sh. O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'm.sh. O''Reilly Media'
       label-publication-year: "Bliain Foilseacháin:"
       label-url-optional: "URL (roghnach):"
       placeholder-e-g-https-example-com: m.sh. https://example.com
@@ -5471,7 +5451,7 @@ tools:
       label-paste-your-csv-content: "Greamaigh d’ábhar CSV:"
       placeholder-your-csv: Do CSV...
       label-typed-values: Luachanna Clóscríofa
-      label-nestify-a-b-c-to-nested-objects: Neadaigh (&#39;abc&#39; chuig réada neadaithe)
+      label-nestify-a-b-c-to-nested-objects: 'Neadaigh (''abc'' chuig réada neadaithe)'
       label-select-output-format: "Roghnaigh formáid aschuir:"
       placeholder-select-format: Roghnaigh formáid
       label-table-name: "Ainm an Tábla:"
@@ -5609,7 +5589,7 @@ tools:
       placeholder-select-sheet: Roghnaigh bileog
       label-select-output-format: "Roghnaigh formáid aschuir:"
       placeholder-select-format: Roghnaigh formáid
-      label-nestify-a-b-c-to-nested-objects: Neadaigh (&#39;abc&#39; chuig réada neadaithe)
+      label-nestify-a-b-c-to-nested-objects: 'Neadaigh (''abc'' chuig réada neadaithe)'
       label-table-name: "Ainm an Tábla:"
       title-converted-data: Sonraí tiontaithe
       tag-convert: Tiontaigh
@@ -5646,7 +5626,7 @@ tools:
       title-move-up: Bog suas
       title-move-down: Bog síos
       title-remove: Bain
-      tag-0-recentindex: = 0 &amp;&amp; Innéacs Le Déanaí
+      tag-0-recentindex: '= 0 && Innéacs Le Déanaí'
       tag-add-new-option: Cuir Rogha Nua leis
       tag-add-option: Cuir Rogha leis
       tag-clear-all-options: Glan Gach Rogha
@@ -5678,8 +5658,7 @@ tools:
         "De réir réamhshocraithe: Roghanna gléasta caighdeánacha (rw, suid, dev,
         exec, auto, nouser, async)"
       label-dump-determines-whether-the-dump-utility-should-back-up-this-filesystem:
-        "Dumpáil (Cinntear an gcaithfidh an fóntais &#39;dumpáil&#39; cúltaca
-        den chóras comhad seo a dhéanamh):"
+        'Dumpáil (Cinntear an gcaithfidh an fóntais ''dumpáil'' cúltaca den chóras comhad seo a dhéanamh):'
       label-pass-controls-the-order-for-filesystem-checks-at-boot: "Pas (Rialaíonn sé ord na seiceálacha córas comhad ag an tosaithe):"
       placeholder-username: Ainm úsáideora
       label-username: "Ainm úsáideora:"
@@ -5787,7 +5766,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Scrios an dara riail sa slabhra ionchuir
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D RÉAMH-RÓDÚ 2
       tag-delete-the-second-rule-in-the-nat-table: Scrios an dara riail sa tábla NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A IONCHUR -s &quot;&lt;seoladh IP&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A IONCHUR -s "<seoladh IP>" -j DROP'
       tag-block-a-specific-ip-address: Seoladh IP ar leith a bhac
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A IONCHUR -p tcp --dport 80 -m teorainn --teorainn 25/nóiméad
@@ -5796,7 +5775,7 @@ tools:
         Teorainn a chur le 25 nasc in aghaidh an nóiméid ar phort 80, tar éis
         100 nasc a bhaint amach
       tag-iptables-n-mychain: iptables -N MYCHAIN
-      tag-create-a-new-chain-called-mychain: Cruthaigh slabhra nua ar a dtugtar &quot;MYCHAIN&quot;
+      tag-create-a-new-chain-called-mychain: 'Cruthaigh slabhra nua ar a dtugtar "MYCHAIN"'
   json-query:
     title: Iarratas Json
     description: Rith teanga Iarratas JSON ar ábhar JSON ar leith
@@ -5986,7 +5965,7 @@ tools:
     description: Gin eochracha príobháideacha agus poiblí randamacha PGP  nua (le nó
       gan frása faire).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Ba chóir go mbeadh 256 giotán &lt;= giotán &lt;= 16384 agus iolraí de 8.
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Ba chóir go mbeadh 256 giotán <= giotán <= 16384 agus iolraí de 8.'
       label-format: "Formáid:"
       placeholder-select-a-key-format: Roghnaigh formáid eochrach
       label-rsa-bits: "Giotáin RSA:"
@@ -5996,9 +5975,9 @@ tools:
       placeholder-user-email: Ríomhphost Úsáideora
       label-passphrase: "Pasfhocal:"
       placeholder-passphrase: Pasfrása
-      tag-256-value: = 256 &amp;&amp; luach
+      tag-256-value: '= 256 && luach'
       tag-your-browser-is-not-in: Níl do bhrabhsálaí istigh
-      tag-secure-context-https: "&quot;Comhthéacs Slán&quot; (HTTPS)"
+      tag-secure-context-https: '"Comhthéacs Slán" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         B’fhéidir nach n-oibreoidh an uirlis seo i gceart agus go mbeidh HTTPS
         ag teastáil chun go n-oibreoidh sí go hiomlán.
@@ -6011,11 +5990,11 @@ tools:
     description: Tiontaigh comhad Java .properties ó/go YAML
     texts:
       title-properties-to-yaml: .properties chuig YAML
-      input-label-your-properties-content: "D&#39;ábhar .properties:"
+      input-label-your-properties-content: 'D''ábhar .properties:'
       input-placeholder-paste-your-properties-content-here: Greamaigh d’ábhar .properties anseo...
       output-label-yaml-version: "Leagan YAML:"
       title-yaml-to-properties: YAML go .properties
-      input-label-your-yaml-content: "D&#39;ábhar YAML:"
+      input-label-your-yaml-content: 'D''ábhar YAML:'
       input-placeholder-paste-your-yaml-content-here: Greamaigh d’ábhar YAML anseo...
       output-label-properties-version: "leagan .properties:"
   punycode-converter:
@@ -6025,8 +6004,7 @@ tools:
     texts:
       title-punycode-to-international: Punycode go hIdirnáisiúnta
       placeholder-put-your-punycode-domain-name-or-email-to-decode:
-        Cuir d&#39;ainm fearainn nó do sheoladh ríomhphoist punycode le
-        díchódú...
+        'Cuir d''ainm fearainn nó do sheoladh ríomhphoist punycode le díchódú...'
       label-punycode-domain-name-email: Ainm fearainn/ríomhphost Punycode
       label-decoded-domain-name-email: Ainm Fearainn/Ríomhphost Díchódaithe
       title-international-to-punycode: Idirnáisiúnta go Punycode
@@ -6199,11 +6177,7 @@ tools:
         leathstad.
       tag-note-2: "Nóta 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        Nuair a shonraíonn tú bratacha foinse (src) nó ceann scríbe (dst), ní
-        dhéanfaidh tcpdump scagadh ach sa treo sin. Más mian leat croitheadh
-        láimhe TCP iomlán a ghabháil, déan cinnte go n-úsáideann tú
-        &quot;host&quot; seachas &quot;src host&quot; nó &quot;dst host&quot;
-        chun sreabhadh an iarratais agus an fhreagartha araon a fheiceáil.
+        'Nuair a shonraíonn tú bratacha foinse (src) nó ceann scríbe (dst), ní dhéanfaidh tcpdump scagadh ach sa treo sin. Más mian leat croitheadh láimhe TCP iomlán a ghabháil, déan cinnte go n-úsáideann tú "host" seachas "src host" nó "dst host" chun sreabhadh an iarratais agus an fhreagartha araon a fheiceáil.'
       tag-the-network-interface-to-capture-packets-from: An comhéadan líonra chun paicéid a ghabháil uaidh.
       tag-capture-packets-originating-from-this-host: Gabh paicéid a thagann ón óstach seo.
       tag-capture-packets-destined-for-this-host: Gabh na paicéid atá ceaptha don óstach seo.
@@ -6224,7 +6198,7 @@ tools:
       agus  Ainmneacha Unicode do gach carachtar
     texts:
       title-text-to-unicode-names: Téacs chuig Ainmneacha Unicode
-      placeholder-e-g-hello-world: m.sh. &#39;Haigh a dhomhan&#39;
+      placeholder-e-g-hello-world: 'm.sh. ''Haigh a dhomhan'''
       label-enter-text-to-convert-to-unicode-names: Cuir isteach téacs le tiontú go hAinmneacha Unicode
       label-unicode-names-from-your-text: Ainmneacha Unicode ó do théacs
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: Beidh ionadaíocht Ainmneacha Unicode do théacs anseo
@@ -6297,7 +6271,7 @@ tools:
       title-download-format: Formáid Íoslódála
       tag-apply-to-current: Cuir i bhFeidhm ar Reatha
       tag-download-current: Íoslódáil Reatha
-      tag-apply-download-all: Cuir i bhFeidhm &amp; Íoslódáil Gach Rud
+      tag-apply-download-all: 'Cuir i bhFeidhm & Íoslódáil Gach Rud'
       tag-upload-logo: Uaslódáil Lógó
       tag-png: PNG
       tag-jpeg: JPEG
@@ -6316,14 +6290,7 @@ tools:
       input-placeholder-paste-your-raw-html-here: Greamaigh do HTML amh anseo...
       output-label-text-from-your-html: Téacs ó do HTML
     title: Bain téacs as HTML
-    description: "Greamaigh do HTML sa bhfoirm ionchuir ar chlé agus gheobhaidh tú
-      téacs láithreach. Ó am go ham, b’fhéidir go mbeadh ort téacs simplí a
-      bhaint as leathanach HTML ina gcoisceann airíonna CSS (cosúil le rogha
-      úsáideora: gan aon cheann;) roghnú téacs. Is é an gnáthréiteach ná úsáid a
-      bhaint as na DevTools (F12) chun &quot;Cóipeáil → HTML seachtrach&quot; a
-      roghnú. Dhéanfadh an uirlis atá beartaithe an próiseas seo a shimpliú tríd
-      an &quot;Téacs inmheánach&quot; a bhaint go díreach as an HTML
-      cóipeáilte."
+    description: 'Greamaigh do HTML sa bhfoirm ionchuir ar chlé agus gheobhaidh tú téacs láithreach. Ó am go ham, b’fhéidir go mbeadh ort téacs simplí a bhaint as leathanach HTML ina gcoisceann airíonna CSS (cosúil le rogha úsáideora: gan aon cheann;) roghnú téacs. Is é an gnáthréiteach ná úsáid a bhaint as na DevTools (F12) chun "Cóipeáil → HTML seachtrach" a roghnú. Dhéanfadh an uirlis atá beartaithe an próiseas seo a shimpliú tríd an "Téacs inmheánach" a bhaint go díreach as an HTML cóipeáilte.'
   otp-code-generator-and-validator:
     texts:
       message-secret-should-be-a-base32-string: Ba chóir go mbeadh an rún ina theaghrán base32
@@ -6349,14 +6316,14 @@ tools:
   unicode-characters-to-java-entities-converter:
     texts:
       title-unicode-characters-to-java-entities: Carachtair Unicode chuig eintitis Java
-      placeholder-e-g-hello-avengers: m.sh. &#39;Haigh, a Avengers&#39;
+      placeholder-e-g-hello-avengers: 'm.sh. ''Haigh, a Avengers'''
       label-enter-unicode-characters-to-convert-to-java-entities: Cuir isteach Carachtair Unicode le tiontú go heintitis Java
       label-java-entities-from-your-text: Eintitis Java ó do théacs
       placeholder-the-unicode-representation-of-your-text-will-be-here: Beidh léiriú unicode do théacs anseo
       title-java-entities-to-unicode-characters: Eintitis Java go Carachtair Unicode
       placeholder-input-java-entities: Ionchur eintiteas Java
       label-enter-java-entities-to-convert-to-unicode-characters: Cuir isteach eintitis Java le tiontú go Carachtair Unicode
-      label-text-from-your-java-entities: Téacs ó d&#39;eintitis Java
+      label-text-from-your-java-entities: 'Téacs ó d''eintitis Java'
       placeholder-the-text-representation-of-your-unicode-will-be-here: Beidh léiriú téacs do Unicode anseo
       tag-copy-java-entities-to-clipboard: Cóipeáil eintitis Java chuig an ghearrthaisce
       tag-copy-unicode-to-clipboard: Cóipeáil Unicode chuig an ghearrthaisce
@@ -6376,7 +6343,7 @@ tools:
       placeholder-your-wifi-password: Do phasfhocal WiFi...
       label-eap-method: Modh EAP
       label-identity: "Céannacht:"
-      placeholder-your-eap-identity: D&#39;aitheantas EAP...
+      placeholder-your-eap-identity: 'D''aitheantas EAP...'
       label-eap-phase-2-method: Modh Céim 2 den EAP
       label-foreground-color: "Dath an tulra:"
       label-background-color: "Dath an chúlra:"
@@ -6489,7 +6456,7 @@ tools:
         height: Airde
         width-in-px-of-your-website-social-image: Leithead i bpicteilí íomhá shóisialta do shuímh ghréasáin...
         width: Leithead
-        the-alternative-text-of-your-website-social-image: An téacs malartach d&#39;íomhá shóisialta do shuíomh Gréasáin...
+        the-alternative-text-of-your-website-social-image: 'An téacs malartach d''íomhá shóisialta do shuíomh Gréasáin...'
         image-alt: Íomháigh gach rud
         the-url-of-your-website-social-image: URL íomhá shóisialta do shuímh ghréasáin...
         image-url: URL íomhá
@@ -6634,7 +6601,7 @@ tools:
       label-custom-size: Méid saincheaptha
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: Digit neamhbhailí &quot;{0}&quot; don bhonn {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'Digit neamhbhailí "{0}" don bhonn {1}.'
     bit-fields:
       title: Réimsí giotán
       hint: Tosaíonn suíomhanna ag 0 (LSB), scartha le camóga nó spásanna. Is giotán
@@ -6771,9 +6738,9 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Emoji {0} cóipeáilte chuig an ghearrthaisce
-      code-points-completecodepoints-value-copied-to-clipboard: Cóipeadh pointí cóid &#39;{0}&#39; chuig an ghearrthaisce
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: Unicode &#39;{0}&#39; cóipeáilte chuig an ghearrthaisce
-      name-emojiinfo-value-title-copied-to-clipboard: Ainm &#39;{0}&#39; cóipeáilte chuig an ghearrthaisce
+      code-points-completecodepoints-value-copied-to-clipboard: 'Cóipeadh pointí cóid ''{0}'' chuig an ghearrthaisce'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'Unicode ''{0}'' cóipeáilte chuig an ghearrthaisce'
+      name-emojiinfo-value-title-copied-to-clipboard: 'Ainm ''{0}'' cóipeáilte chuig an ghearrthaisce'
       click-to-copy-emojiinfo-emoji: Cliceáil chun {0} a chóipeáil
       click-to-copy-name-emojiinfo-title: "Cliceáil chun an t-ainm a chóipeáil: {0}"
       click-to-copy-completecodepoints: "Cliceáil chun cóipeáil: {0}"
@@ -6795,7 +6762,7 @@ tools:
       label-viewer: Amharcóir
     text:
       provided-json-is-not-valid: Ar choinníoll nach bhfuil JSON bailí.
-      try-again-with-repairjsonlabel: Déan iarracht arís le &quot;{0}&quot;
+      try-again-with-repairjsonlabel: 'Déan iarracht arís le "{0}"'
       repair-json: Deisigh JSON
   docker-compose-to-quadlets:
     title: Docker Compose go Quadlets
@@ -6819,7 +6786,7 @@ tools:
       label-no: níl
       label-always: i gcónaí
       label-on-failure: ar theip
-      label-your-docker-run-command-s: "D&#39;ordú(í) rith docker:"
+      label-your-docker-run-command-s: 'D''ordú(í) rith docker:'
       placeholder-your-docker-run-command-s-to-convert: Do ord(anna) rith docker chun tiontú...
       title-options: Roghanna
       label-description: "Cur síos:"
@@ -6831,8 +6798,7 @@ tools:
       label-typical-storage-location: "Suíomh stórála tipiciúil:"
   json-flatten-nestify:
     title: JSON Leacaitheoir/Díleacaitheoir
-    description: Ábhar JSON a leacú nó a neadú/a dhíleácú (i.e.,
-      {'{'}a:{'{'}b:1{'}'}{'}'} vs {'{'}&quot;ab&quot;:1{'}'}
+    description: 'Ábhar JSON a leacú nó a neadú/a dhíleácú (i.e., {''{''}a:{''{''}b:1{''}''}{''}''} vs {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: Níl an JSON ar fáil bailí
       label-mode: Mód
@@ -6877,7 +6843,7 @@ tools:
     texts:
       message-provided-yaml-is-not-valid: Ar choinníoll nach bhfuil YAML bailí
       label-mode: Mód
-      input-label-your-yaml-content: "D&#39;ábhar YAML:"
+      input-label-your-yaml-content: 'D''ábhar YAML:'
       input-placeholder-paste-your-yaml-content-here: Greamaigh d’ábhar YAML anseo
       output-label-transformed-yaml: "YAML claochlaithe:"
       tag-flatten: Leacaigh
@@ -7110,7 +7076,7 @@ tools:
       label-inverted-image: Íomhá Inbhéartaithe
       tag-download-png: Íoslódáil PNG
       tag-copy-base64: Cóipeáil Base64
-      tag-clear-and-upload-new: Glan &amp; Uaslódáil Nua
+      tag-clear-and-upload-new: 'Glan & Uaslódáil Nua'
       error-file-must-be-an-image: Ní mór don chomhad a bheith ina íomhá
       error-image-file-size-must-be-less-than-10mb: Ní mór méid comhaid íomhá a bheith níos lú ná 10MB
       error-failed-to-get-canvas-context: Theip ar chomhthéacs an chanbháis a fháil
@@ -7121,7 +7087,7 @@ tools:
       text-inverted-image-base64-copied-to-clipboard: Íomhá inbhéartaithe base64 cóipeáilte chuig an ghearrthaisce
       tag-original-image: Íomhá Bhunaidh
       tag-inverted-image: Íomhá Inbhéartaithe
-      tag-clear-upload-new: Glan &amp; Uaslódáil Nua
+      tag-clear-upload-new: 'Glan & Uaslódáil Nua'
     service:
       texts:
         file-must-be-an-image: Ní mór don chomhad a bheith ina íomhá
@@ -7294,7 +7260,7 @@ tools:
       label-raid-z2: RAID-Z2
       label-raid-z3: RAID-Z3
       label-raid-50: RAID 50
-      title-mttdl-failure-probability-calculator: MTTDL &amp; Áireamhán Dóchúlachta Teipe
+      title-mttdl-failure-probability-calculator: 'MTTDL & Áireamhán Dóchúlachta Teipe'
       label-raid-level: "Leibhéal RAID:"
       placeholder-select-raid-level: Roghnaigh leibhéal RAID
       label-number-of-drives: "Líon na dTiomántán:"
@@ -7338,8 +7304,7 @@ tools:
         triarach. Deartha le haghaidh sláine sonraí.
       tag-raid-50: RAID 50
       tag-stripe-of-raid-5-arrays-combines-performance-of-raid-0-with-redundancy-of-raid-5:
-        Stripe d&#39;eagair RAID 5. Comhcheanglaíonn sé feidhmíocht RAID 0 le
-        hiomarcaíocht RAID 5.
+        'Stripe d''eagair RAID 5. Comhcheanglaíonn sé feidhmíocht RAID 0 le hiomarcaíocht RAID 5.'
       tag-️-mtbf-mean-time-between-failures: ⏱️ Meán-Am Idir Teipeanna (MTBF)
       tag-the-average-time-in-hours-a-drive-is-expected-to-operate-before-failing-higher-mtbf-means-more-reliable-hardware:
         An meán-am (in uaireanta) a bhfuiltear ag súil go n-oibreoidh tiomántán
@@ -7364,9 +7329,7 @@ tools:
         háirithe le tiomántáin mhóra.
       tag-unrecoverable-read-error-ure: 🧠 Earráid Léitheoireachta Neamh-aisghabhála (URE)
       tag-occurs-when-a-drive-fails-to-read-a-sector-during-rebuild-ber-contributes-to-ure-risk-which-can-compromise-raid-recovery:
-        Tarlaíonn sé seo nuair a theipeann ar thiomántán earnáil a léamh le linn
-        atógála. Cuireann BER le riosca URE, rud a d&#39;fhéadfadh cur isteach
-        ar aisghabháil RAID.
+        'Tarlaíonn sé seo nuair a theipeann ar thiomántán earnáil a léamh le linn atógála. Cuireann BER le riosca URE, rud a d''fhéadfadh cur isteach ar aisghabháil RAID.'
       tag-drive-capacity-tb: 📦 Cumas Tiomántáin (TB)
       tag-total-storage-per-drive-larger-drives-take-longer-to-rebuild-and-are-more-susceptible-to-ber-related-errors:
         Stóráil iomlán in aghaidh an tiomántáin. Tógann sé níos faide tiomántáin
@@ -7495,15 +7458,13 @@ tools:
       title-sql-generator: Gineadóir SQL
       label-parameterized-sql-statement: "Ráiteas SQL paraiméadairithe:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        m.sh. ROGHNAIGH * Ó úsáideoirí I gcás ina bhfuil ainm = :ainm AGUS aois
-        &gt; ? AGUS cineál = {'@'}cineál
+        'm.sh. ROGHNAIGH * Ó úsáideoirí I gcás ina bhfuil ainm = :ainm AGUS aois > ? AGUS cineál = {''@''}cineál'
       title-parameters: Paraiméadair
       placeholder-name-e-g-name-or-type: Ainm (m.sh. ainm nó cineál)
       placeholder-value-e-g-alice-or-42-or-1-3: Luach (m.sh. Alice nó 42 nó 1.3)
       label-generated-sql: "SQL ginte:"
       tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix:
-        I gcás paraiméadair shuíomhacha, fág Ainm folamh. I gcás paraiméadair
-        ainmnithe, cuir isteach ainm gan réimír &#39;?&#39; nó &#39;{'@'}&#39;
+        'I gcás paraiméadair shuíomhacha, fág Ainm folamh. I gcás paraiméadair ainmnithe, cuir isteach ainm gan réimír ''?'' nó ''{''@''}'''
       tag-generate-sql: Gin SQL
   toml-linter:
     title: TOML Linter
@@ -7647,7 +7608,7 @@ tools:
     title: Linter XML
     description: Ábhar XML Lint le haghaidh earráid chomhréire
     texts:
-      title-your-xml-content: "D&#39;ábhar XML:"
+      title-your-xml-content: 'D''ábhar XML:'
       title-linting-error: Earráid Línte
       title-valid-xml: XML bailí
       tag-no-errors-found-your-xml-is-valid: Níor aimsíodh aon earráidí. Tá do XML bailí!
@@ -7665,7 +7626,7 @@ tools:
       tag-100: "100"
       tag-12: "12"
       tag-24: "24"
-      tag-60: 60 bliain d&#39;aois
+      tag-60: '60 bliain d''aois'
       tag-102: "102"
       tag-add-disk: Cuir Diosca Leis
       tag-tb-gb: TB/GB
@@ -7734,7 +7695,7 @@ tools:
         na sonraí ábhartha isteach sa rannán Luachanna Ríomha thíos. Is féidir
         leat cliceáil ar chealla tábla chun na luachanna sin a reo nó a dhíreo.
       tag-common-layouts: Leagan Amach Coitianta
-      tag-raw-stripes-mirrors: Amh, Stríoca, &amp; Scátháin
+      tag-raw-stripes-mirrors: 'Amh, Stríoca, & Scátháin'
       tag-calculation-values: Luachanna Ríomha
       tag-click-table-cells-above-to-freeze-unfreeze: (Cliceáil cealla an tábla thuas le reo/díreo)
   zpool-memo:
@@ -7801,7 +7762,7 @@ tools:
       label-ssl-enabled: SSL Cumasaithe
       label-timeout-s: Am scoir (s)
       label-extra-params: Paraiméadair Bhreise
-      placeholder-e-g-charset-utf8-applicationname-myapp: m.sh. charset=utf8&amp;ainmiarratais=m&#39;aip
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'm.sh. charset=utf8&ainmiarratais=m''aip'
       title-generate-connection-string: Gin Teaghrán Ceangail
       tag-options: Roghanna
       tag-advanced-options: Roghanna Casta
@@ -9013,7 +8974,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Is port iontach é seo
       tag-fourmilab-ch-calendar-converter: Tiontaire féilire Fourmilab.ch
       tag-by-john-walker: le John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Nuashonraigh féilirí eile
       tag-today: Inniu
   bech32:
@@ -9407,9 +9368,9 @@ tools:
       label-cancel: Cealaigh
       label-hibernate: Geimhreadh
       title-generated-command: Ordú ginte
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: m
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Roghnóir Líní Rándamach
     description: Roghnaigh línte randamacha ó ionchur téacs

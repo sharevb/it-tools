@@ -1200,8 +1200,8 @@ tools:
     title: Konversi Teks ke Unicode
     description: Menguraikan dan mengkonversi teks ke Unicode dan sebaliknya.
     texts:
-      label-html-decimal-amp-160: Desimal HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Heksadesimal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Desimal HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Heksadesimal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1235,7 +1235,7 @@ tools:
       placeholder-start-ipv4-address: Mulai alamat IPv4...
       placeholder-end-ipv4-address: Akhiri alamat IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Kombinasi alamat IPv4 awal dan akhir tidak valid.
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: nilai lama
       tag-new-value: nilai baru
       tag-switch-start-and-end-ipv4-address: Alamat IPv4 awal dan akhir beralih
@@ -4885,10 +4885,7 @@ tools:
         jaringan; dengan opsi untuk menampilkan hasil melalui konsol, file, atau
         pcap Wireshark.
       tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp:
-        Utilitas ini bertujuan untuk membantu menghasilkan perintah tcpdump
-        menggunakan beberapa opsi/filter umum yang ditawarkan oleh tcpdump.
-        Utilitas ini tidak mencakup semua opsi yang ditawarkan tcpdump; daftar
-        lengkap opsi dapat ditemukan melalui manualnya:&nbsp;
+        "Utilitas ini bertujuan untuk membantu menghasilkan perintah tcpdump menggunakan beberapa opsi/filter umum yang ditawarkan oleh tcpdump. Utilitas ini tidak mencakup semua opsi yang ditawarkan tcpdump; daftar lengkap opsi dapat ditemukan melalui manualnya:\u00A0"
       tag-https-www-tcpdump-org-manpages-tcpdump-1-html: https://www.tcpdump.org/manpages/tcpdump.1.html
       tag-note: "Catatan:"
       tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon:
@@ -5970,7 +5967,7 @@ tools:
       tag-u: di dalam
       tag-unicode-sets: Himpunan Unicode (
       tag-v: di dalam
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Kelompok
   email-parser:
     title: Pengurai Email
@@ -8117,8 +8114,7 @@ tools:
       placeholder-paste-abi-json-here: Tempelkan JSON ABI di sini
       label-raw-transaction-0x-or-json-transaction: "Transaksi Mentah (0x...) atau Transaksi JSON:"
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;ke&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} atau mentah 0x...."
+        '{''{''}"ke":"0x...","data":"0x..."{''}''} atau mentah 0x....'
       title-decoded-transaction: Transaksi yang Didekode
       label-from: Dari
       label-to: Ke
@@ -9029,7 +9025,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Ini adalah pelabuhan yang menakjubkan.
       tag-fourmilab-ch-calendar-converter: Konverter kalender Fourmilab.ch
       tag-by-john-walker: oleh John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Perbarui kalender lainnya
       tag-today: Hari ini
   bech32:
@@ -9426,9 +9422,9 @@ tools:
       label-cancel: Membatalkan
       label-hibernate: Berhibernasi
       title-generated-command: Perintah yang dihasilkan
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
-      tag-nbsp-m-nbsp: "&nbsp;m&nbsp;"
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
+      tag-nbsp-m-nbsp: "\u00A0m\u00A0"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Pemilih Baris Acak
     description: Pilih baris secara acak dari input teks.
@@ -10059,7 +10055,7 @@ tools:
       Network Utilities Service) Anda untuk melakukan ping ICMP.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Target (IP/CIDR/Nama host, satu per baris atau , atau ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Menghitung:"
       label-timeout-seconds: "Batas waktu (detik):"
       tag-ping-all: Ping Semua

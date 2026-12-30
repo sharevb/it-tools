@@ -1074,7 +1074,7 @@ tools:
       label-string-to-obfuscate: "Stringa da oscurare:"
       tag-keep-first: "Mantieni i primi:"
       tag-keep-last: "Mantieni gli ultimi:"
-      tag-keep-nbsp-spaces: "Mantieni&nbsp;gli spazi:"
+      tag-keep-nbsp-spaces: "Mantieni\u00A0gli spazi:"
   base-converter:
     title: Convertitore di base intera
     description: Converti un numero tra diverse basi (decimale, esadecimale,
@@ -1191,8 +1191,8 @@ tools:
     title: Da testo a Unicode
     description: Analizza e converti testo in Unicode e viceversa
     texts:
-      label-html-decimal-amp-160: HTML Decimale (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Esadecimale (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML Decimale (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Esadecimale (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1226,7 +1226,7 @@ tools:
       placeholder-start-ipv4-address: Indirizzo IPv4 iniziale...
       placeholder-end-ipv4-address: Indirizzo IPv4 finale...
       title-invalid-combination-of-start-and-end-ipv4-address: Combinazione non valida di indirizzo IPv4 iniziale e finale
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: valore precedente
       tag-new-value: nuovo valore
       tag-switch-start-and-end-ipv4-address: Inverti indirizzo IPv4 iniziale e finale
@@ -2634,7 +2634,7 @@ tools:
       tag-search-result: Risultato della ricerca
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Nome e informazioni
-      tag-gt-see-on-openstreetmap: "&gt; Vedi su OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Vedi su OpenStreetMap'
       loading-more-results: Caricamento di altri risultati...
   javascript-prettifier:
     title: Prettifier Javascript
@@ -4524,7 +4524,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Elimina la seconda regola nella catena INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Elimina la seconda regola nella tabella NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;ip address&gt;" -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip address>" -j DROP'
       tag-block-a-specific-ip-address: Blocca un indirizzo IP specifico
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
@@ -4876,21 +4876,14 @@ tools:
         in modo granulare ciò che serve per il debug del traffico di rete; con
         opzioni per l'output su console, file o pcap di wireshark.
       tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp:
-        Questa utility aiuta a generare un comando tcpdump usando alcuni degli
-        switch/filtri più comuni offerti da tcpdump. L'utility non copre tutte
-        le opzioni di tcpdump; l'elenco completo delle opzioni è disponibile nel
-        suo manuale:&nbsp;
+        "Questa utility aiuta a generare un comando tcpdump usando alcuni degli switch/filtri più comuni offerti da tcpdump. L'utility non copre tutte le opzioni di tcpdump; l'elenco completo delle opzioni è disponibile nel suo manuale:\u00A0"
       tag-https-www-tcpdump-org-manpages-tcpdump-1-html: https://www.tcpdump.org/manpages/tcpdump.1.html
       tag-note: "Nota:"
       tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon:
-        "&nbsp;Host, Host sorgente e Host di destinazione possono contenere più
-        voci. Separa le voci con una virgola, uno spazio o un punto e virgola."
+        "\u00A0Host, Host sorgente e Host di destinazione possono contenere più voci. Separa le voci con una virgola, uno spazio o un punto e virgola."
       tag-note-2: "Nota 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        "&nbsp;Quando specifichi i flag sorgente (src) o destinazione (dst),
-        tcpdump filtrerà solo in quella direzione. Se vuoi catturare l'intero
-        handshake TCP, assicurati di usare \"host\" invece di \"src host\" o
-        \"dst host\" per vedere sia il flusso di richiesta che di risposta."
+        "\u00A0Quando specifichi i flag sorgente (src) o destinazione (dst), tcpdump filtrerà solo in quella direzione. Se vuoi catturare l'intero handshake TCP, assicurati di usare \"host\" invece di \"src host\" o \"dst host\" per vedere sia il flusso di richiesta che di risposta."
       tag-the-network-interface-to-capture-packets-from: L'interfaccia di rete da cui catturare i pacchetti.
       tag-capture-packets-originating-from-this-host: Cattura i pacchetti provenienti da questo host.
       tag-capture-packets-destined-for-this-host: Cattura i pacchetti destinati a questo host.
@@ -5931,7 +5924,7 @@ tools:
       tag-u: u
       tag-unicode-sets: Unicode Sets (
       tag-v: v
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Gruppi
   email-parser:
     title: Analizzatore email
@@ -8074,8 +8067,7 @@ tools:
       placeholder-paste-abi-json-here: Incolla qui l'ABI JSON
       label-raw-transaction-0x-or-json-transaction: "Transazione grezza (0x...) o transazione JSON:"
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} oppure 0x grezza...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} oppure 0x grezza....'
       title-decoded-transaction: Transazione decodificata
       label-from: Da
       label-to: A
@@ -8981,7 +8973,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Questo è un porting del meraviglioso
       tag-fourmilab-ch-calendar-converter: Convertitore di calendari Fourmilab.ch
       tag-by-john-walker: di John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Aggiorna gli altri calendari
       tag-today: Oggi
   bech32:
@@ -9375,9 +9367,9 @@ tools:
       label-cancel: Annulla
       label-hibernate: Ibernazione
       title-generated-command: Comando generato
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
-      tag-nbsp-m-nbsp: "&nbsp;m&nbsp;"
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
+      tag-nbsp-m-nbsp: "\u00A0m\u00A0"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Estrai righe casuali
     description: Estrai righe casuali da un input di testo
@@ -10007,7 +9999,7 @@ tools:
       self-hosted per eseguire i ping ICMP.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Destinazioni (IP/CIDR/Hostname, una per riga oppure , oppure ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Numero:"
       label-timeout-seconds: "Timeout (secondi):"
       tag-ping-all: Ping a tutto

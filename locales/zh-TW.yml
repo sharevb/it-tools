@@ -1091,8 +1091,8 @@ tools:
     title: 文字轉 Unicode
     description: 解析並轉換文字為 Unicode，或反向轉換。
     texts:
-      label-html-decimal-amp-160: HTML十進位制（&amp;#160;）
-      label-html-hexadecimal-amp-xa0: HTML十六進位制（&amp;#xA0;）
+      label-html-decimal-amp-160: 'HTML十進位制（&#160;）'
+      label-html-hexadecimal-amp-xa0: 'HTML十六進位制（&#xA0;）'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS（\\0000A0）
@@ -1125,7 +1125,7 @@ tools:
       placeholder-start-ipv4-address: 起始 IPv4 位址...
       placeholder-end-ipv4-address: 結束 IPv4 位址...
       title-invalid-combination-of-start-and-end-ipv4-address: 起始和結束 IPv4 位址組合無效
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: 舊值
       tag-new-value: 新值
       tag-switch-start-and-end-ipv4-address: 交換起始和結束 IPv4 位址
@@ -2484,7 +2484,7 @@ tools:
       tag-search-result: 搜尋結果
       tag-iso2-iso3: ISO2/ISO3
       tag-name-and-info: 名稱與資訊
-      tag-gt-see-on-openstreetmap: "&gt; 在 OpenStreetMap 上檢視"
+      tag-gt-see-on-openstreetmap: '> 在 OpenStreetMap 上檢視'
       loading-more-results: 正在載入更多結果……
   javascript-prettifier:
     title: JavaScript 美化器
@@ -4319,7 +4319,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: 刪除 INPUT 鏈中的第二條規則
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: 刪除 nat 表 PREROUTING 鏈中的第二條規則
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;IP 位址&gt;" -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<IP 位址>" -j DROP'
       tag-block-a-specific-ip-address: 遮蔽指定 IP 位址
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
@@ -4658,15 +4658,13 @@ tools:
         Wireshark。tcpdump 功能多樣，提供大量開關，可精細捕獲除錯網路流量所需的內容，並支援透過控制檯、檔案或 Wireshark
         pcap 輸出結果。
       tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp:
-        此工具可幫助您使用 tcpdump 提供的一些常用開關/過濾器生成 tcpdump 命令。此工具並未涵蓋 tcpdump
-        的所有選項，完整選項列表請參閱其手冊：&nbsp;
+        "此工具可幫助您使用 tcpdump 提供的一些常用開關/過濾器生成 tcpdump 命令。此工具並未涵蓋 tcpdump 的所有選項，完整選項列表請參閱其手冊：\u00A0"
       tag-https-www-tcpdump-org-manpages-tcpdump-1-html: https://www.tcpdump.org/manpages/tcpdump.1.html
       tag-note: 注意：
-      tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon: "&nbsp;主機、源主機和目標主機可接受多個條目，用逗號、空格或分號分隔。"
+      tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon: "\u00A0主機、源主機和目標主機可接受多個條目，用逗號、空格或分號分隔。"
       tag-note-2: 注意 2：
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        "&nbsp;指定源（src）或目標（dst）標誌時，tcpdump 僅會按該方向過濾。若要捕獲完整的 TCP
-        握手過程，請使用“host”而非“src host”或“dst host”，以同時檢視請求和回應流量。"
+        "\u00A0指定源（src）或目標（dst）標誌時，tcpdump 僅會按該方向過濾。若要捕獲完整的 TCP 握手過程，請使用“host”而非“src host”或“dst host”，以同時檢視請求和回應流量。"
       tag-the-network-interface-to-capture-packets-from: 要捕獲資料包的網路介面
       tag-capture-packets-originating-from-this-host: 捕獲源自此主機的資料包
       tag-capture-packets-destined-for-this-host: 捕獲發往此主機的資料包
@@ -5609,7 +5607,7 @@ tools:
       tag-u: u
       tag-unicode-sets: Unicode Sets（
       tag-v: v
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: 分組
   email-parser:
     title: 電子郵件解析器
@@ -7088,8 +7086,7 @@ tools:
       title-sql-generator: SQL 生成器
       label-parameterized-sql-statement: 引數化 SQL 語句：
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        例如 SELECT * FROM users WHERE name = :name AND age &gt; ? AND type =
-        {'@'}type
+        '例如 SELECT * FROM users WHERE name = :name AND age > ? AND type = {''@''}type'
       title-parameters: 引數
       placeholder-name-e-g-name-or-type: 名稱（例如 name 或 type）
       placeholder-value-e-g-alice-or-42-or-1-3: 值（例如 Alice、42 或 1.3）
@@ -7384,7 +7381,7 @@ tools:
       label-ssl-enabled: 啟用 SSL
       label-timeout-s: 逾時（秒）
       label-extra-params: 額外引數
-      placeholder-e-g-charset-utf8-applicationname-myapp: 例如 charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: '例如 charset=utf8&applicationName=myapp'
       title-generate-connection-string: 生成連線字串
       tag-options: 選項
       tag-advanced-options: 高階選項
@@ -7613,8 +7610,7 @@ tools:
     description: 支援智慧合約 ABI 的以太坊交易解碼器
     texts:
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} 或原始 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} 或原始 0x....'
       label-smart-contract-abi: 智慧合約 ABI：
       placeholder-paste-abi-json-here: 在此處貼上 ABI JSON
       label-raw-transaction-0x-or-json-transaction: 原始交易（0x...）或 JSON 交易：
@@ -8528,7 +8524,7 @@ tools:
       tag-this-is-a-port-of-wonderful: 本工具移植自出色的
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch 日曆轉換器
       tag-by-john-walker: 作者：John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: 更新其他日曆
       tag-today: 今天
   bech32:
@@ -9548,7 +9544,7 @@ tools:
     externalAccess: 該工具會呼叫您自託管的網路實用工具服務來執行 ICMP ping 操作。
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: 目標（IP/CIDR/主機名稱，每行一個，或用逗號、分號分隔）：
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: 次數：
       label-timeout-seconds: 逾時時間（秒）：
       tag-ping-all: 全部 Ping

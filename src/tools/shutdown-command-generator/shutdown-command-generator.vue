@@ -151,7 +151,7 @@ function buildMacCommand() {
 
 // Some translations keep `&nbsp;` entities for spacing around the unit label,
 // they would be displayed as plain text, so they are converted to real spaces.
-const unitLabel = (key: string) => t(`tools.shutdown-command-generator.texts.${key}`).replaceAll('&nbsp;', ' ').trim();
+const unitLabel = (key: string) => t(`tools.shutdown-command-generator.texts.${key}`).trim();
 
 // --- Final Command ----------------------------------------------------------
 

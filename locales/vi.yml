@@ -335,13 +335,10 @@ tools:
         Biểu tượng cảm xúc này có thể không hiển thị chính xác trên hệ thống của
         bạn
       tag-️: ⚠️
-      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: "Tìm kiếm biểu tượng
-        cảm xúc (ví dụ: &#39;cười&#39;) hoặc dán biểu tượng cảm xúc (ví dụ:
-        &#39;😄&#39;)"
+      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: 'Tìm kiếm biểu tượng cảm xúc (ví dụ: ''cười'') hoặc dán biểu tượng cảm xúc (ví dụ: ''😄'')'
       label-max-results: "Kết quả tối đa:"
       tag-no-results-found: Không tìm thấy kết quả
-      tag-try-searching-for-something-else-like-smile-flag-or: Hãy thử tìm kiếm thứ gì
-        đó khác như &quot;nụ cười&quot;, &quot;cờ&quot; hoặc &quot;😄&quot;
+      tag-try-searching-for-something-else-like-smile-flag-or: 'Hãy thử tìm kiếm thứ gì đó khác như "nụ cười", "cờ" hoặc "😄"'
       tag-search-results: Kết quả tìm kiếm
     text:
       loading-more-groups: Đang tải thêm nhóm...
@@ -560,8 +557,7 @@ tools:
           nhiên, các yêu cầu trong tương lai vẫn phải sử dụng URI ban đầu.
         temporary-redirect: Chuyển hướng tạm thời
         no-longer-used-originally-meant-subsequent-requests-should-use-the-specified-proxy:
-          Không còn sử dụng nữa. Nghĩa ban đầu là &quot;Các yêu cầu tiếp theo
-          nên sử dụng proxy đã chỉ định.&quot;
+          'Không còn sử dụng nữa. Nghĩa ban đầu là "Các yêu cầu tiếp theo nên sử dụng proxy đã chỉ định."'
         switch-proxy: Chuyển đổi Proxy
         the-requested-resource-is-available-only-through-a-proxy-the-address-for-which-is-provided-in-the-response:
           Tài nguyên được yêu cầu chỉ khả dụng thông qua proxy, địa chỉ của
@@ -763,7 +759,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Số Ả Rập đã được sao chép vào bảng tạm
       title-arabic-to-roman: Tiếng Ả Rập sang tiếng La Mã
       title-roman-to-arabic: La Mã sang tiếng Ả Rập
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; giá trị
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && giá trị'
       tag-copy: Sao chép
   hmac-generator:
     title: Máy tạo HMAC
@@ -794,7 +790,7 @@ tools:
     description: Tạo BIP39 passphrase từ mnemonic hiện có hoặc ngẫu nhiên, hoặc lấy
       mnemonic từ passphrase.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Độ dài entropy phải &gt;= 16, &lt;= 32 và là bội số của 4
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Độ dài entropy phải >= 16, <= 32 và là bội số của 4'
       message-entropy-should-be-an-hexadecimal-string: Entropy phải là một chuỗi thập lục phân
       message-invalid-mnemonic: Ghi nhớ không hợp lệ
       text-entropy-copied-to-the-clipboard: Entropy đã được sao chép vào bảng tạm
@@ -1014,8 +1010,8 @@ tools:
       18 đại diện cho số chữ cái giữa chữ i đầu tiên và chữ n cuối cùng trong
       từ.
     texts:
-      placeholder-enter-a-word-e-g-internationalization: Nhập một từ, ví dụ &#39;quốc tế hóa&#39;
-      placeholder-your-numeronym-will-be-here-e-g-i18n: Số của bạn sẽ ở đây, ví dụ &#39;i18n&#39;
+      placeholder-enter-a-word-e-g-internationalization: 'Nhập một từ, ví dụ ''quốc tế hóa'''
+      placeholder-your-numeronym-will-be-here-e-g-i18n: 'Số của bạn sẽ ở đây, ví dụ ''i18n'''
   case-converter:
     title: Chuyển đổi chữ hoa/chữ thường
     description: Thay đổi kiểu chữ của một chuỗi và chọn giữa các định dạng khác nhau
@@ -1198,7 +1194,7 @@ tools:
     service:
       text:
         invalid-octal-permissions-must-be-3-or-4-octal-digits-octalpermissions: "Quyền bát phân không hợp lệ (phải có 3 hoặc 4 chữ số bát phân): {0}"
-        invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions: "Quyền chuỗi không hợp lệ (phải ở dạng &#39;rwxrwxrwx&#39;): {0}"
+        invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions: 'Quyền chuỗi không hợp lệ (phải ở dạng ''rwxrwxrwx''): {0}'
   rsa-key-pair-generator:
     title: Trình tạo cặp khóa RSA
     description: Tạo các chứng chỉ pem khóa riêng tư và khóa công khai RSA ngẫu nhiên mới.
@@ -1209,7 +1205,7 @@ tools:
       label-openssh-standard: Tiêu chuẩn OpenSSH
       label-openssh-new: OpenSSH Mới
       label-putty: PuTTY
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Số bit phải là 256 &lt;= bit &lt;= 16384 và là bội số của 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Số bit phải là 256 <= bit <= 16384 và là bội số của 8'
       label-format: "Định dạng:"
       placeholder-select-a-key-format: Chọn định dạng khóa
       label-bits: "Bit:"
@@ -1217,7 +1213,7 @@ tools:
       placeholder-passphrase: Mật khẩu
       label-comment: "Bình luận :"
       placeholder-comment: Bình luận
-      tag-256-value: = 256 &amp;&amp; giá trị
+      tag-256-value: '= 256 && giá trị'
       tag-refresh-key-pair: Làm mới cặp khóa
       tag-public-key: Khóa công khai
       tag-private-key: Khóa riêng tư
@@ -1555,7 +1551,7 @@ tools:
       input-label-your-yaml: YAML của bạn
       input-placeholder-paste-your-yaml-here: Dán yaml của bạn vào đây...
       output-label-json-from-your-yaml: JSON từ YAML của bạn
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; thành các đối tượng lồng nhau)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' thành các đối tượng lồng nhau)'
   uuid-generator:
     title: Trình tạo UUID
     description: Một UUID (Universally Unique Identifier) là một số 128 bit được sử
@@ -1648,8 +1644,8 @@ tools:
     title: Chuyển đổi văn bản thành Unicode
     description: Phân tích và chuyển đổi văn bản thành Unicode và ngược lại
     texts:
-      label-html-decimal-amp-160: HTML thập phân (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML thập lục phân (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML thập phân (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML thập lục phân (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1658,7 +1654,7 @@ tools:
       label-utf-16-with-surrogates: UTF 16 (có mã thay thế)
       title-text-to-unicode: Văn bản sang Unicode
       label-unicode-encoding: Mã hóa Unicode
-      placeholder-e-g-hello-avengers: ví dụ &#39;Xin chào Avengers&#39;
+      placeholder-e-g-hello-avengers: 'ví dụ ''Xin chào Avengers'''
       label-enter-text-to-convert-to-unicode: Nhập văn bản để chuyển đổi sang unicode
       label-unicode-from-your-text: Unicode từ văn bản của bạn
       placeholder-the-unicode-representation-of-your-text-will-be-here: Biểu diễn unicode của văn bản của bạn sẽ ở đây
@@ -1683,7 +1679,7 @@ tools:
       placeholder-start-ipv4-address: Bắt đầu địa chỉ IPv4...
       placeholder-end-ipv4-address: Kết thúc địa chỉ IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Sự kết hợp không hợp lệ của địa chỉ IPv4 bắt đầu và kết thúc
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: giá trị cũ
       tag-new-value: giá trị mới
       tag-switch-start-and-end-ipv4-address: Chuyển đổi địa chỉ IPv4 bắt đầu và kết thúc
@@ -1734,12 +1730,12 @@ tools:
       label-hexadecimal: Hệ thập lục phân
       label-conversion-base: "Cơ sở chuyển đổi:"
       title-text-to-utf-8-binary: Văn bản sang nhị phân UTF-8
-      placeholder-e-g-hello-world: ví dụ &#39;Xin chào thế giới&#39;
+      placeholder-e-g-hello-world: 'ví dụ ''Xin chào thế giới'''
       label-enter-text-to-convert-to-binary: Nhập văn bản để chuyển đổi sang nhị phân
       label-binary-from-your-text: Nhị phân từ văn bản của bạn
       placeholder-the-binary-representation-of-your-text-will-be-here: Biểu diễn nhị phân của văn bản của bạn sẽ ở đây
       title-utf-8-binary-to-text: UTF-8 nhị phân thành văn bản
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: ví dụ &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'ví dụ ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Nhập nhị phân để chuyển đổi thành văn bản
       label-text-from-your-binary: Văn bản từ nhị phân của bạn
       placeholder-the-text-representation-of-your-binary-will-be-here: Văn bản đại diện cho nhị phân của bạn sẽ ở đây
@@ -2109,7 +2105,7 @@ tools:
       label-code-snippet-to-format: "Đoạn mã để định dạng:"
       placeholder-put-your-code-snippet-here: Đặt đoạn mã của bạn ở đây
       label-show-line-numbers: Hiển thị số dòng
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Sao chép định dạng HTML
       tag-copy-code-text: Sao chép mã văn bản
       tag-copy-html-word: Sao chép sang HTML/Văn bản đa dạng trong Word
@@ -2781,16 +2777,16 @@ tools:
     title: Công cụ ước tính mã thông báo GPT
     description: Trình ước tính mã thông báo GPT của OpenAI
     texts:
-      message-invalid-messages-array: Mảng &quot;messages&quot; không hợp lệ
-      message-invalid-tools-array: Mảng &quot;công cụ&quot; không hợp lệ
+      message-invalid-messages-array: 'Mảng "messages" không hợp lệ'
+      message-invalid-tools-array: 'Mảng "công cụ" không hợp lệ'
       label-model: "Người mẫu:"
       placeholder-select-gpt-model: Chọn mô hình GPT
       label-advanded-json-mode: Chế độ JSON nâng cao
       title-prompts: Lời nhắc
-      placeholder-your-messages-json-array: Mảng JSON &#39;messages&#39; của bạn...
-      label-your-messages-json-array: "Mảng JSON &#39;messages&#39; của bạn:"
-      placeholder-your-tools-json-array: Mảng JSON &#39;công cụ&#39; của bạn...
-      label-your-tools-json-array: "Mảng JSON &#39;công cụ&#39; của bạn:"
+      placeholder-your-messages-json-array: 'Mảng JSON ''messages'' của bạn...'
+      label-your-messages-json-array: 'Mảng JSON ''messages'' của bạn:'
+      placeholder-your-tools-json-array: 'Mảng JSON ''công cụ'' của bạn...'
+      label-your-tools-json-array: 'Mảng JSON ''công cụ'' của bạn:'
       title-input-json-s: Đầu vào JSON(s)
       placeholder-your-system-prompt-content: Nội dung nhắc nhở hệ thống của bạn...
       label-your-system-prompt-content: "Nội dung nhắc nhở hệ thống của bạn:"
@@ -2874,7 +2870,7 @@ tools:
       label-separator: Bộ tách
       placeholder-separator: Bộ tách
       label-prefix: Tiền tố
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: "Nhập tiền tố (ví dụ: 0x, &amp;H hoặc để trống)"
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Nhập tiền tố (ví dụ: 0x, &H hoặc để trống)'
       label-file-in-hex: Tệp trong Hex
       placeholder-file-in-hex-will-be-here: Tệp ở dạng hex sẽ ở đây
       tag-download-file: Tải xuống tập tin
@@ -3144,7 +3140,7 @@ tools:
       tag-search-result: Kết quả tìm kiếm
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Tên và thông tin
-      tag-gt-see-on-openstreetmap: "&gt; Xem trên OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Xem trên OpenStreetMap'
       loading-more-results: Đang tải thêm kết quả...
   javascript-prettifier:
     title: Trình làm đẹp Javascript
@@ -3397,7 +3393,7 @@ tools:
       label-is-valid: Có hợp lệ không?
       label-luhn-key: Luhn Key
       label-value-with-luhn-key: Giá trị với Luhn Key
-      placeholder-enter-a-luhn-validated-value: Nhập giá trị &#39;Luhn đã xác thực&#39;...
+      placeholder-enter-a-luhn-validated-value: 'Nhập giá trị ''Luhn đã xác thực''...'
       label-probably-correct: Có lẽ đúng
       title-infos: Thông tin
       tag-invalid-luhn-key: Khóa Luhn không hợp lệ.
@@ -3428,7 +3424,7 @@ tools:
     description: Chuyển đổi tất cả các loại đơn vị
     texts:
       label-units-expression: Biểu thức đơn vị
-      placeholder-please-enter-an-unit-expression-ie-1d-2m: "Vui lòng nhập biểu thức đơn vị, ví dụ: &#39;1d 2m&#39;"
+      placeholder-please-enter-an-unit-expression-ie-1d-2m: 'Vui lòng nhập biểu thức đơn vị, ví dụ: ''1d 2m'''
       label-target-unit: "Đơn vị mục tiêu:"
       placeholder-select-the-target-unit: Chọn đơn vị mục tiêu
       title-result: Kết quả
@@ -3825,7 +3821,7 @@ tools:
       label-your-text-decrypted: "Văn bản của bạn đã được giải mã:"
       placeholder-your-string-decrypted: Chuỗi của bạn đã được giải mã
       tag-your-browser-is-not-in: Trình duyệt của bạn không có trong
-      tag-secure-context-https: "&quot;Bối cảnh bảo mật&quot; (HTTPS)"
+      tag-secure-context-https: '"Bối cảnh bảo mật" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         . Công cụ này có thể không hoạt động chính xác và yêu cầu HTTPS phải
         hoạt động đầy đủ.
@@ -4050,7 +4046,7 @@ tools:
       label-rune-type: "Loại Rune:"
       placeholder-rune-type: "Loại Rune:"
       title-text-to-runes: Văn bản thành Runes
-      placeholder-e-g-hello-avengers: ví dụ &#39;Xin chào Avengers&#39;
+      placeholder-e-g-hello-avengers: 'ví dụ ''Xin chào Avengers'''
       label-enter-text-to-convert-to-runes: Nhập văn bản để chuyển đổi thành rune
       label-runes-from-your-text: Chữ rune từ văn bản của bạn
       placeholder-the-runes-representation-of-your-text-will-be-here: Biểu tượng rune của văn bản của bạn sẽ ở đây
@@ -4104,10 +4100,9 @@ tools:
     title: Bộ chuyển đổi SMART Raw
     description: Chuyển đổi giá trị SMART Raw thành giá trị con người có thể đọc được
     texts:
-      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Giá trị thô thông
-        minh phải ở dạng thập phân hoặc thập lục phân &quot;0x&quot;.
+      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'Giá trị thô thông minh phải ở dạng thập phân hoặc thập lục phân "0x".'
       label-smart-raw-value: Giá trị thô thông minh
-      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Đặt Giá trị thô thông minh của bạn (thập phân hoặc &#39;0x&#39; hexa)
+      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Đặt Giá trị thô thông minh của bạn (thập phân hoặc ''0x'' hexa)'
       title-decoded: Đã giải mã
   smart-text-replacer:
     title: Trình thay thế văn bản thông minh và ngắt dòng
@@ -4240,8 +4235,7 @@ tools:
     description: Tìm kiếm trong ký tự Unicode
     texts:
       placeholder-search-unicode-by-name-e-g-zero-width-or-code-point:
-        "Tìm kiếm Unicode theo tên (ví dụ: &#39;độ rộng bằng không&#39;) hoặc
-        điểm mã..."
+        'Tìm kiếm Unicode theo tên (ví dụ: ''độ rộng bằng không'') hoặc điểm mã...'
       label-max-results: "Kết quả tối đa:"
       tag-no-results: Không có kết quả
       tag-search-result: Kết quả tìm kiếm
@@ -4250,7 +4244,7 @@ tools:
       tag-category: Loại
       tag-html: HTML
       tag-name: Tên
-      tag-gt-more-info: "&gt; Thông tin thêm"
+      tag-gt-more-info: '> Thông tin thêm'
   url-cleaner:
     title: Trình dọn dẹp URL
     description: Dọn dẹp các thông số theo dõi quảng cáo, UTM, Facebook và các nhà
@@ -4420,8 +4414,7 @@ tools:
       label-month: "Tháng:"
   wpa-psk-generator:
     title: Máy phát WPA PSK
-    description: Trình tạo khóa chia sẻ trước WPA để chuyển đổi mật khẩu WPA và SSID
-      thành khóa chia sẻ trước 256-bit (&quot;thô&quot;)
+    description: 'Trình tạo khóa chia sẻ trước WPA để chuyển đổi mật khẩu WPA và SSID thành khóa chia sẻ trước 256-bit ("thô")'
     texts:
       message-ssid-must-not-be-empty: SSID không được để trống.
       title-wifi-infos: Thông tin Wifi
@@ -4651,7 +4644,7 @@ tools:
       label-title: "Tiêu đề:"
       placeholder-e-g-introduction-to-vue-3: ví dụ Giới thiệu về Vue 3
       label-publisher: "Nhà xuất bản:"
-      placeholder-e-g-o-reilly-media: "ví dụ: O&#39;Reilly Media"
+      placeholder-e-g-o-reilly-media: 'ví dụ: O''Reilly Media'
       label-publication-year: "Năm xuất bản:"
       label-url-optional: "URL (tùy chọn):"
       placeholder-e-g-https-example-com: "ví dụ: https://example.com"
@@ -4713,7 +4706,7 @@ tools:
       label-paste-your-csv-content: "Dán nội dung CSV của bạn:"
       placeholder-your-csv: CSV của bạn...
       label-typed-values: Giá trị đã nhập
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; thành các đối tượng lồng nhau)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' thành các đối tượng lồng nhau)'
       label-select-output-format: "Chọn định dạng đầu ra:"
       placeholder-select-format: Chọn định dạng
       label-table-name: "Tên bảng:"
@@ -4844,7 +4837,7 @@ tools:
       placeholder-select-sheet: Chọn tờ
       label-select-output-format: "Chọn định dạng đầu ra:"
       placeholder-select-format: Chọn định dạng
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; thành các đối tượng lồng nhau)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' thành các đối tượng lồng nhau)'
       label-table-name: "Tên bảng:"
       title-converted-data: Dữ liệu đã chuyển đổi
       tag-convert: Chuyển thành
@@ -4881,7 +4874,7 @@ tools:
       title-move-up: Di chuyển lên
       title-move-down: Di chuyển xuống
       title-remove: Di dời
-      tag-0-recentindex: = 0 &amp;&amp; chỉ số gần đây
+      tag-0-recentindex: '= 0 && chỉ số gần đây'
       tag-add-new-option: Thêm tùy chọn mới
       tag-add-option: Thêm tùy chọn
       tag-clear-all-options: Xóa tất cả tùy chọn
@@ -4913,8 +4906,7 @@ tools:
         "Theo mặc định: Tùy chọn gắn kết tiêu chuẩn (rw, suid, dev, exec, auto,
         nouser, async)"
       label-dump-determines-whether-the-dump-utility-should-back-up-this-filesystem:
-        "Dump (Xác định xem tiện ích &#39;dump&#39; có nên sao lưu hệ thống tệp
-        này không):"
+        'Dump (Xác định xem tiện ích ''dump'' có nên sao lưu hệ thống tệp này không):'
       label-pass-controls-the-order-for-filesystem-checks-at-boot: "Pass (Kiểm soát thứ tự kiểm tra hệ thống tập tin khi khởi động):"
       placeholder-username: Tên người dùng
       label-username: "Tên người dùng:"
@@ -5022,7 +5014,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Xóa quy tắc thứ hai trong chuỗi INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Xóa quy tắc thứ hai trong bảng NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;địa chỉ IP&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<địa chỉ IP>" -j DROP'
       tag-block-a-specific-ip-address: Chặn một địa chỉ IP cụ thể
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m giới hạn --limit 25/phút
@@ -5031,7 +5023,7 @@ tools:
         Giới hạn kết nối ở mức 25 kết nối mỗi phút trên cổng 80 sau khi đạt 100
         kết nối
       tag-iptables-n-mychain: iptables -N MYCHAIN
-      tag-create-a-new-chain-called-mychain: Tạo một chuỗi mới có tên là &quot;MYCHAIN&quot;
+      tag-create-a-new-chain-called-mychain: 'Tạo một chuỗi mới có tên là "MYCHAIN"'
   json-query:
     title: Truy vấn JSON
     description: Chạy JSON Query lang trên nội dung JSON đã cho
@@ -5219,7 +5211,7 @@ tools:
     description: Tạo khóa riêng tư và khóa công khai PGP ngẫu nhiên mới (có hoặc
       không có mật khẩu).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Số bit phải là 256 &lt;= bit &lt;= 16384 và là bội số của 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Số bit phải là 256 <= bit <= 16384 và là bội số của 8'
       label-format: "Định dạng:"
       placeholder-select-a-key-format: Chọn định dạng khóa
       label-rsa-bits: "Bit RSA:"
@@ -5229,9 +5221,9 @@ tools:
       placeholder-user-email: Email người dùng
       label-passphrase: "Mật khẩu:"
       placeholder-passphrase: Mật khẩu
-      tag-256-value: = 256 &amp;&amp; giá trị
+      tag-256-value: '= 256 && giá trị'
       tag-your-browser-is-not-in: Trình duyệt của bạn không có trong
-      tag-secure-context-https: "&quot;Bối cảnh bảo mật&quot; (HTTPS)"
+      tag-secure-context-https: '"Bối cảnh bảo mật" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         . Công cụ này có thể không hoạt động chính xác và yêu cầu HTTPS phải
         hoạt động đầy đủ.
@@ -5385,10 +5377,7 @@ tools:
         phân tách các mục nhập bằng dấu phẩy, dấu cách hoặc dấu chấm phẩy.
       tag-note-2: "Lưu ý 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        Khi bạn chỉ định cờ nguồn (src) hoặc đích (dst), tcpdump sẽ chỉ lọc theo
-        hướng đó. Nếu bạn muốn nắm bắt toàn bộ quá trình bắt tay TCP, hãy đảm
-        bảo sử dụng &quot;host&quot; thay vì &quot;src host&quot; hoặc &quot;dst
-        host&quot; để xem cả luồng yêu cầu và phản hồi.
+        'Khi bạn chỉ định cờ nguồn (src) hoặc đích (dst), tcpdump sẽ chỉ lọc theo hướng đó. Nếu bạn muốn nắm bắt toàn bộ quá trình bắt tay TCP, hãy đảm bảo sử dụng "host" thay vì "src host" hoặc "dst host" để xem cả luồng yêu cầu và phản hồi.'
       tag-the-network-interface-to-capture-packets-from: Giao diện mạng để thu thập các gói tin.
       tag-capture-packets-originating-from-this-host: Bắt các gói tin có nguồn gốc từ máy chủ này.
       tag-capture-packets-destined-for-this-host: Chụp các gói tin có đích đến là máy chủ này.
@@ -5409,7 +5398,7 @@ tools:
       từng ký tự
     texts:
       title-text-to-unicode-names: Văn bản thành tên Unicode
-      placeholder-e-g-hello-world: ví dụ &#39;Xin chào thế giới&#39;
+      placeholder-e-g-hello-world: 'ví dụ ''Xin chào thế giới'''
       label-enter-text-to-convert-to-unicode-names: Nhập văn bản để chuyển đổi sang Tên Unicode
       label-unicode-names-from-your-text: Tên Unicode từ văn bản của bạn
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: Tên Unicode đại diện cho văn bản của bạn sẽ ở đây
@@ -5445,7 +5434,7 @@ tools:
       placeholder-enter-cert-resolver-name: Nhập tên trình phân giải chứng chỉ
       label-postmaster-email: "Email của Bưu điện:"
       placeholder-enter-email: Nhập email
-      label-let-s-encrypt-test-mode: Chế độ kiểm tra Let&#39;s Encrypt
+      label-let-s-encrypt-test-mode: 'Chế độ kiểm tra Let''s Encrypt'
       label-enable-dashboard: Bật Bảng điều khiển
       label-log-level-debug: Mức nhật ký (DEBUG)
       label-traefik-dashboard-host-name: "Tên máy chủ bảng điều khiển Traefik:"
@@ -5470,13 +5459,7 @@ tools:
       input-placeholder-paste-your-raw-html-here: Dán mã HTML thô của bạn vào đây...
       output-label-text-from-your-html: Văn bản từ HTML của bạn
     title: Trích xuất văn bản từ HTML
-    description: "Dán mã HTML của bạn vào biểu mẫu nhập liệu bên trái và bạn sẽ nhận
-      được văn bản ngay lập tức. Đôi khi, bạn có thể cần trích xuất văn bản
-      thuần túy từ một trang HTML mà các thuộc tính CSS (như user-select: none;)
-      ngăn không cho chọn văn bản. Giải pháp thay thế thông thường là sử dụng
-      DevTools (F12) để chọn &quot;Sao chép → HTML bên ngoài&quot;. Công cụ được
-      đề xuất sẽ đơn giản hóa quy trình này bằng cách trích xuất &quot;Văn bản
-      bên trong&quot; trực tiếp từ HTML đã sao chép."
+    description: 'Dán mã HTML của bạn vào biểu mẫu nhập liệu bên trái và bạn sẽ nhận được văn bản ngay lập tức. Đôi khi, bạn có thể cần trích xuất văn bản thuần túy từ một trang HTML mà các thuộc tính CSS (như user-select: none;) ngăn không cho chọn văn bản. Giải pháp thay thế thông thường là sử dụng DevTools (F12) để chọn "Sao chép → HTML bên ngoài". Công cụ được đề xuất sẽ đơn giản hóa quy trình này bằng cách trích xuất "Văn bản bên trong" trực tiếp từ HTML đã sao chép.'
   otp-code-generator-and-validator:
     texts:
       message-secret-should-be-a-base32-string: Bí mật phải là một chuỗi base32
@@ -5502,7 +5485,7 @@ tools:
   unicode-characters-to-java-entities-converter:
     texts:
       title-unicode-characters-to-java-entities: Ký tự Unicode thành thực thể Java
-      placeholder-e-g-hello-avengers: ví dụ &#39;Xin chào Avengers&#39;
+      placeholder-e-g-hello-avengers: 'ví dụ ''Xin chào Avengers'''
       label-enter-unicode-characters-to-convert-to-java-entities: Nhập ký tự Unicode để chuyển đổi thành các thực thể Java
       label-java-entities-from-your-text: Các thực thể Java từ văn bản của bạn
       placeholder-the-unicode-representation-of-your-text-will-be-here: Biểu diễn unicode của văn bản của bạn sẽ ở đây
@@ -5584,8 +5567,7 @@ tools:
       not-found: Không tìm thấy
   sharepoint-decoder:
     title: Bộ giải mã URL chia sẻ Sharepoint
-    description: Giải mã URL chia sẻ sharepoint.com thành URL Sharepoint &quot;bình
-      thường&quot;
+    description: 'Giải mã URL chia sẻ sharepoint.com thành URL Sharepoint "bình thường"'
     texts:
       placeholder-your-input-sharepoint-url: URL SharePoint đầu vào của bạn...
       label-your-input-sharepoint-url: "URL SharePoint đầu vào của bạn:"
@@ -5747,7 +5729,7 @@ tools:
       title-download-format: Tải xuống định dạng
       tag-apply-to-current: Áp dụng cho hiện tại
       tag-download-current: Tải xuống hiện tại
-      tag-apply-download-all: Áp dụng &amp; Tải xuống tất cả
+      tag-apply-download-all: 'Áp dụng & Tải xuống tất cả'
       tag-upload-logo: Tải lên Logo
       tag-png: PNG
       tag-jpeg: JPEG
@@ -5756,7 +5738,7 @@ tools:
     title: Đồng hồ bấm giờ Pomodoro
     description: Bộ đếm thời gian Pomodoro cơ bản
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: nhập PomodoroApp từ &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'nhập PomodoroApp từ ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Đồng hồ bấm giờ Pomodoro
@@ -6174,7 +6156,7 @@ tools:
       tag-u: TRONG
       tag-unicode-sets: Bộ Unicode (
       tag-v: TRONG
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Nhóm
   email-parser:
     title: Trình phân tích email
@@ -6278,7 +6260,7 @@ tools:
       label-custom-size: Kích thước tùy chỉnh
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: Chữ số &quot;{0}&quot; không hợp lệ cho cơ số {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'Chữ số "{0}" không hợp lệ cho cơ số {1}.'
     bit-fields:
       title: Trường bit
       hint: Các vị trí bắt đầu từ 0 (LSB), được phân tách bằng dấu phẩy hoặc dấu cách.
@@ -6482,11 +6464,10 @@ tools:
         phân và nhị phân
     service:
       text:
-        unexpected-key-obj-key: Không mong đợi &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Không mong đợi ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Kích thước mảng không mong muốn &#39;{0}&#39;=&#39;{1}&#39; dự kiến
-          {2} phần tử
-        unexpected-non-array-key-value: Mảng không mong đợi &#39;{0}&#39;=&#39;{1}&#39;
+          'Kích thước mảng không mong muốn ''{0}''=''{1}'' dự kiến {2} phần tử'
+        unexpected-non-array-key-value: 'Mảng không mong đợi ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Đọc độ dài bộ đệm không đúng {0}({1}) tại vị trí bù {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Không thể giải mã một cấu trúc với mảng (key={0}). Phải được biểu thị
@@ -6543,9 +6524,9 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Biểu tượng cảm xúc {0} đã được sao chép vào bảng tạm
-      code-points-completecodepoints-value-copied-to-clipboard: Các điểm mã &#39;{0}&#39; đã được sao chép vào bảng tạm
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: Unicode &#39;{0}&#39; đã được sao chép vào bảng tạm
-      name-emojiinfo-value-title-copied-to-clipboard: Tên &#39;{0}&#39; đã được sao chép vào bảng tạm
+      code-points-completecodepoints-value-copied-to-clipboard: 'Các điểm mã ''{0}'' đã được sao chép vào bảng tạm'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'Unicode ''{0}'' đã được sao chép vào bảng tạm'
+      name-emojiinfo-value-title-copied-to-clipboard: 'Tên ''{0}'' đã được sao chép vào bảng tạm'
       click-to-copy-emojiinfo-emoji: Nhấp để sao chép {0}
       click-to-copy-name-emojiinfo-title: "Nhấp để sao chép tên: {0}"
       click-to-copy-completecodepoints: "Nhấp để sao chép: {0}"
@@ -6567,7 +6548,7 @@ tools:
       label-viewer: Người xem
     text:
       provided-json-is-not-valid: JSON được cung cấp không hợp lệ.
-      try-again-with-repairjsonlabel: Thử lại với &quot;{0}&quot;
+      try-again-with-repairjsonlabel: 'Thử lại với "{0}"'
       repair-json: Sửa chữa JSON
   spf-dns-generator:
     title: Trình tạo DNS SPF
@@ -6714,8 +6695,7 @@ tools:
       label-typical-storage-location: "Vị trí lưu trữ điển hình:"
   json-flatten-nestify:
     title: Trình làm phẳng/gỡ phẳng JSON
-    description: "Làm phẳng hoặc lồng ghép/làm phẳng nội dung JSON (ví dụ:
-      {'{'}a:{'{'}b:1{'}'}{'}'} so với {'{'}&quot;ab&quot;:1{'}'}"
+    description: 'Làm phẳng hoặc lồng ghép/làm phẳng nội dung JSON (ví dụ: {''{''}a:{''{''}b:1{''}''}{''}''} so với {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: JSON được cung cấp không hợp lệ
       label-mode: Cách thức
@@ -6993,7 +6973,7 @@ tools:
       label-inverted-image: Hình ảnh đảo ngược
       tag-download-png: Tải xuống PNG
       tag-copy-base64: Sao chép Base64
-      tag-clear-and-upload-new: Xóa &amp; Tải lên mới
+      tag-clear-and-upload-new: 'Xóa & Tải lên mới'
       error-file-must-be-an-image: Tệp phải là hình ảnh
       error-image-file-size-must-be-less-than-10mb: Kích thước tệp hình ảnh phải nhỏ hơn 10MB
       error-failed-to-get-canvas-context: Không lấy được ngữ cảnh canvas
@@ -7004,7 +6984,7 @@ tools:
       text-inverted-image-base64-copied-to-clipboard: Hình ảnh đảo ngược base64 đã được sao chép vào bảng tạm
       tag-original-image: Hình ảnh gốc
       tag-inverted-image: Hình ảnh đảo ngược
-      tag-clear-upload-new: Xóa &amp; Tải lên mới
+      tag-clear-upload-new: 'Xóa & Tải lên mới'
     service:
       texts:
         file-must-be-an-image: Tệp phải là hình ảnh
@@ -7367,16 +7347,13 @@ tools:
       title-sql-generator: Trình tạo SQL
       label-parameterized-sql-statement: "Câu lệnh SQL có tham số:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        ví dụ CHỌN * TỪ người dùng NƠI tên = :tên VÀ tuổi &gt; ? VÀ loại =
-        {'@'}loại
+        'ví dụ CHỌN * TỪ người dùng NƠI tên = :tên VÀ tuổi > ? VÀ loại = {''@''}loại'
       title-parameters: Các thông số
       placeholder-name-e-g-name-or-type: Tên (ví dụ tên hoặc loại)
       placeholder-value-e-g-alice-or-42-or-1-3: Giá trị (ví dụ Alice hoặc 42 hoặc 1,3)
       label-generated-sql: "SQL đã tạo:"
       tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix:
-        Đối với các tham số vị trí, hãy để trống Tên. Đối với các tham số được
-        đặt tên, hãy nhập tên mà không có tiền tố &#39;?&#39; hoặc
-        &#39;{'@'}&#39;
+        'Đối với các tham số vị trí, hãy để trống Tên. Đối với các tham số được đặt tên, hãy nhập tên mà không có tiền tố ''?'' hoặc ''{''@''}'''
       tag-generate-sql: Tạo SQL
   toml-linter:
     title: TOML Linter
@@ -7674,7 +7651,7 @@ tools:
       label-ssl-enabled: Đã bật SSL
       label-timeout-s: Thời gian chờ (giây)
       label-extra-params: Tham số bổ sung
-      placeholder-e-g-charset-utf8-applicationname-myapp: ví dụ charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'ví dụ charset=utf8&applicationName=myapp'
       title-generate-connection-string: Tạo chuỗi kết nối
       tag-options: Tùy chọn
       tag-advanced-options: Tùy chọn nâng cao
@@ -7921,8 +7898,7 @@ tools:
       label-arguments: Các đối số
       title-structured-output-json: JSON đầu ra có cấu trúc
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} hoặc 0x thô...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} hoặc 0x thô....'
     service:
       texts:
         transaction-data-must-start-with-0x: Dữ liệu giao dịch phải bắt đầu bằng 0x
@@ -8876,7 +8852,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Đây là một cảng tuyệt vời.
       tag-fourmilab-ch-calendar-converter: Công cụ chuyển đổi lịch Fourmilab.ch
       tag-by-john-walker: bởi John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Cập nhật các lịch khác
       tag-today: Hôm nay
   bech32:
@@ -9276,7 +9252,7 @@ tools:
       title-generated-command: Lệnh được tạo
       tag-nbsp-h-nbsp: h
       tag-nbsp-m-nbsp: m
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Trình chọn dòng ngẫu nhiên
     description: Chọn các dòng ngẫu nhiên từ ô nhập văn bản
@@ -9935,7 +9911,7 @@ tools:
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Các mục tiêu (Địa chỉ
         IP/CIDR/Tên máy chủ, mỗi dòng một mục hoặc , hoặc ;) :"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Đếm:"
       label-timeout-seconds: "Thời gian chờ (giây):"
       tag-ping-all: Thông báo cho tất cả

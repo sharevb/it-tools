@@ -1567,7 +1567,7 @@ tools:
       placeholder-start-ipv4-address: Start IPv4-adres...
       placeholder-end-ipv4-address: Eind IPv4-adres...
       title-invalid-combination-of-start-and-end-ipv4-address: Ongeldige combinatie van start- en eind-IPv4-adres
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: oude waarde
       tag-new-value: nieuwe waarde
       tag-switch-start-and-end-ipv4-address: Wissel begin- en eind-IPv4-adres
@@ -1748,8 +1748,8 @@ tools:
     title: Tekst naar Unicode
     description: Tekst parseren en converteren naar Unicode en vice versa
     texts:
-      label-html-decimal-amp-160: HTML Decimaal (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Hexadecimaal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML Decimaal (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Hexadecimaal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -3106,7 +3106,7 @@ tools:
       tag-search-result: Zoekresultaat
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Naam en info
-      tag-gt-see-on-openstreetmap: "&gt; Bekijk op OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Bekijk op OpenStreetMap'
       loading-more-results: Meer resultaten laden...
   javascript-prettifier:
     title: Javascript Prettifier
@@ -4225,7 +4225,7 @@ tools:
       tag-category: Categorie
       tag-html: HTML
       tag-name: Naam
-      tag-gt-more-info: "&gt; Meer info"
+      tag-gt-more-info: '> Meer info'
   url-cleaner:
     title: URL-reiniger
     description: Schone advertentietracker, UTM, Facebook en andere
@@ -5018,7 +5018,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Verwijder de tweede regel in de INPUT-keten
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Verwijder de tweede regel in de NAT-tabel
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;ip-adres&gt;" -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip-adres>" -j DROP'
       tag-block-a-specific-ip-address: Blokkeer een specifiek IP-adres
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minuut
@@ -6200,7 +6200,7 @@ tools:
       tag-u: in
       tag-unicode-sets: Unicode-sets (
       tag-v: in
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Groepen
   email-parser:
     title: E-mailparser
@@ -7953,8 +7953,7 @@ tools:
       label-arguments: Argumenten
       title-structured-output-json: Gestructureerde uitvoer JSON
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} of ruwe 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} of ruwe 0x....'
     service:
       texts:
         transaction-data-must-start-with-0x: Transactiegegevens moeten beginnen met 0x
@@ -9316,7 +9315,7 @@ tools:
       title-generated-command: Gegenereerde opdracht
       tag-nbsp-h-nbsp: h
       tag-nbsp-m-nbsp: m
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Willekeurige regelkiezer
     description: Kies willekeurige regels uit een tekstinvoer
@@ -9978,7 +9977,7 @@ tools:
       ICMP-pings uit te voeren.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Doelwitten (IP-adressen/CIDR's/hostnamen, één per regel of , of ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Graaf:"
       label-timeout-seconds: "Time-out (seconden):"
       tag-ping-all: Ping alles

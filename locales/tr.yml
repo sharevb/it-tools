@@ -1431,8 +1431,8 @@ tools:
     title: Metinden Unicode'a
     description: Metni unicode'a ve tam tersine ayrıştırın ve dönüştürün
     texts:
-      label-html-decimal-amp-160: HTML Ondalık (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Onaltılık (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML Ondalık (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Onaltılık (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1466,7 +1466,7 @@ tools:
       placeholder-start-ipv4-address: IPv4 adresini başlat...
       placeholder-end-ipv4-address: IPv4 adresi sonlandırıldı...
       title-invalid-combination-of-start-and-end-ipv4-address: Başlangıç ve bitiş IPv4 adresinin geçersiz birleşimi
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: eski değer
       tag-new-value: yeni değer
       tag-switch-start-and-end-ipv4-address: Başlangıç ve bitiş IPv4 adresini değiştirin
@@ -2851,7 +2851,7 @@ tools:
       tag-search-result: Arama sonucu
       tag-iso2-iso3: İzo2/İzo3
       tag-name-and-info: İsim ve Bilgi
-      tag-gt-see-on-openstreetmap: "&gt; OpenStreetMap'te görün"
+      tag-gt-see-on-openstreetmap: '> OpenStreetMap''te görün'
       loading-more-results: Daha fazla sonuç yükleniyor...
   javascript-prettifier:
     title: Javascript Güzelleştirici
@@ -4768,7 +4768,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: INPUT zincirindeki ikinci kuralı silin
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: NAT tablosundaki ikinci kuralı silin
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;ip adresi&gt;" -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip adresi>" -j DROP'
       tag-block-a-specific-ip-address: Belirli bir IP adresini engelle
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
@@ -5123,23 +5123,14 @@ tools:
         anahtarla oldukça çok yönlüdür; sonuçları konsol, dosya veya Wireshark
         Pcap aracılığıyla çıktı olarak alma seçenekleri sunar.
       tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp:
-        Bu yardımcı program, tcpdump tarafından sunulan en yaygın
-        anahtarlardan/filtrelerden bazılarını kullanarak bir tcpdump komutu
-        oluşturmanıza yardımcı olur. Bu yardımcı program, tcpdump'ın sunduğu tüm
-        seçenekleri kapsamaz; seçeneklerin tam listesine kullanım kılavuzundan
-        ulaşabilirsiniz:&nbsp;
+        "Bu yardımcı program, tcpdump tarafından sunulan en yaygın anahtarlardan/filtrelerden bazılarını kullanarak bir tcpdump komutu oluşturmanıza yardımcı olur. Bu yardımcı program, tcpdump'ın sunduğu tüm seçenekleri kapsamaz; seçeneklerin tam listesine kullanım kılavuzundan ulaşabilirsiniz:\u00A0"
       tag-https-www-tcpdump-org-manpages-tcpdump-1-html: https://www.tcpdump.org/manpages/tcpdump.1.html
       tag-note: "Not:"
       tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon:
-        "&nbsp;Ana Bilgisayar, Kaynak Ana Bilgisayar ve Hedef Ana Bilgisayar
-        birden fazla giriş alabilir. Girişlerinizi virgül, boşluk veya noktalı
-        virgülle ayırın."
+        "\u00A0Ana Bilgisayar, Kaynak Ana Bilgisayar ve Hedef Ana Bilgisayar birden fazla giriş alabilir. Girişlerinizi virgül, boşluk veya noktalı virgülle ayırın."
       tag-note-2: "Not 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        '&nbsp;Bir kaynak (src) veya hedef (dst) bayrağı belirttiğinizde,
-        tcpdump yalnızca o yönde filtreleme yapar. TCP el sıkışmasının tamamını
-        yakalamak istiyorsanız, hem istek hem de yanıt akışını görmek için
-        "host" yerine "src host" veya "dst host" kullandığınızdan emin olun.'
+        "\u00A0Bir kaynak (src) veya hedef (dst) bayrağı belirttiğinizde, tcpdump yalnızca o yönde filtreleme yapar. TCP el sıkışmasının tamamını yakalamak istiyorsanız, hem istek hem de yanıt akışını görmek için \"host\" yerine \"src host\" veya \"dst host\" kullandığınızdan emin olun."
       tag-the-network-interface-to-capture-packets-from: Paketlerin yakalanacağı ağ arayüzü.
       tag-capture-packets-originating-from-this-host: Bu ana bilgisayardan kaynaklanan paketleri yakala.
       tag-capture-packets-destined-for-this-host: Bu ana bilgisayara yönelik paketleri yakalayın.
@@ -6049,7 +6040,7 @@ tools:
       tag-u: içinde
       tag-unicode-sets: Unicode Kümeleri (
       tag-v: içinde
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Gruplar
   email-parser:
     title: E-posta Ayrıştırıcısı
@@ -8922,7 +8913,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Burası harika bir liman.
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Takvim dönüştürücü
       tag-by-john-walker: John Walker tarafından
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Diğer takvimleri güncelleyin
       tag-today: Bugün
   bech32:
@@ -9320,8 +9311,8 @@ tools:
       label-cancel: İptal etmek
       label-hibernate: Kış uykusuna yatmak
       title-generated-command: Oluşturulan komut
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
-      tag-nbsp-m-nbsp: "&nbsp;m&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
+      tag-nbsp-m-nbsp: "\u00A0m\u00A0"
       tag-nbsp-s: s
   random-line-picker:
     title: Rastgele Satır Seçici
@@ -9989,7 +9980,7 @@ tools:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Hedefler (IP
         adresleri/CIDR'ler/Ana bilgisayar adları, her satırda bir tane veya ,
         veya ;) ):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Saymak:"
       label-timeout-seconds: "Zaman aşımı (saniye):"
       tag-ping-all: Tümünü pingle
