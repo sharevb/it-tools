@@ -81,7 +81,7 @@ watch(value, (newValue) => {
   }
 });
 
-const { searchResult: filteredOptions } = useFlexSearch<CSelectOption<T>>({
+const { searchResult } = useFlexSearch<CSelectOption<T>>({
   search: searchQuery,
   data: options.value,
   options: {
@@ -89,6 +89,13 @@ const { searchResult: filteredOptions } = useFlexSearch<CSelectOption<T>>({
     shouldSort: false,
     filterEmpty: false,
   },
+});
+
+// The index merges double letters, so "mmk" also finds "mkd": what starts with the typed text comes first
+const filteredOptions = computed(() => {
+  const query = searchQuery.value.trim().toLowerCase();
+  const startsWithQuery = ({ label }: CSelectOption<T>) => String(label).toLowerCase().startsWith(query);
+  return [...searchResult.value].sort((a, b) => Number(startsWithQuery(b)) - Number(startsWithQuery(a)));
 });
 
 function close() {

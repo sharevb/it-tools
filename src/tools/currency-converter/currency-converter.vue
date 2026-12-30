@@ -1,14 +1,20 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
 import { code, countries, country } from 'currency-codes-ts';
-import { DEFAULT_CURRENCY_API_URL, convertWithRates, fetchCurrencyRates } from './currency-rates';
+import {
+  DEFAULT_CURRENCY_API_URL,
+  convertWithRates,
+  currencyOptions,
+  fetchCurrencyRates,
+  formatConverted,
+} from './currency-rates';
 import moneysData from './moneys.json';
 import { useQueryParam, useQueryParamOrStorage } from '@/composable/queryParams';
 import { getToolsSettingString, toolsSettings } from '@/tools-settings';
 
 const { t } = useI18n();
 
-const allCurrencies = Object.entries(moneysData).map(([k, v]) => ({ value: k, label: v || k }));
+const allCurrencies = currencyOptions(moneysData);
 const otherCurrencies = useQueryParamOrStorage<{ name: string }[]>({
   name: 'to',
   storageName: 'currency-conv:others',
@@ -25,18 +31,17 @@ const currentDatetime = ref(Date.now());
 // An intranet mirror of the currency-api files, configured in tools-settings.json
 const currencyApiUrl = getToolsSettingString(toolsSettings, 'currency-converter', 'url') || DEFAULT_CURRENCY_API_URL;
 
-const convertedCurrencies = computedAsync<Record<string, number>>(async () => {
+const convertedCurrencies = computedAsync<Record<string, string>>(async () => {
   const currentCurrencyValue = currentCurrency.value;
   const amountValue = amount.value;
-  const otherCurrenciesValues = otherCurrencies.value;
+  // Read before the first await: what is read later doesn't start a new conversion when it changes
+  const targetCurrencies = otherCurrencies.value.map(({ name }) => name);
 
   // Always the latest rates: currency-exchanger-js, used before, ignored the date too. One fetch covers all targets.
   const rates = await fetchCurrencyRates(currencyApiUrl, currentCurrencyValue);
-  let result = {};
-  for (const targetCurrency of otherCurrenciesValues) {
-    result = { ...result, [targetCurrency.name]: convertWithRates(rates, amountValue, targetCurrency.name) };
-  }
-  return result;
+  return Object.fromEntries(
+    targetCurrencies.map((currency) => [currency, formatConverted(convertWithRates(rates, amountValue, currency))]),
+  );
 });
 
 const countryToCurrenciesInput = ref('France');
@@ -69,10 +74,10 @@ const currencyToCountriesOutput = computed(() => code(currencyToCountriesInput.v
       <c-card :title="t('tools.currency-converter.texts.title-converted-currencies')">
         <n-dynamic-input v-model:value="otherCurrencies" show-sort-button :on-create="() => ({ name: 'eur' })">
           <template #default="{ value }">
-            <div flex flex-wrap items-center gap-1>
-              <n-select
+            <div max-w-350px w-full flex flex-wrap items-center gap-1>
+              <c-select
                 v-model:value="value.name"
-                filterable
+                searchable
                 :placeholder="t('tools.currency-converter.texts.placeholder-please-select-a-currency')"
                 :options="allCurrencies"
                 w-full

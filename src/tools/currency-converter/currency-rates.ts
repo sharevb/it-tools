@@ -1,3 +1,5 @@
+import { toPlainNumber } from '@/ui/n-input-number-i18n/n-input-number-i18n.utils';
+
 // Exchange rates from https://github.com/fawazahmed0/exchange-api, read the way currency-exchanger-js did, but from a
 // configurable base URL so an intranet mirror of the package's file layout can be used instead of jsDelivr.
 
@@ -23,4 +25,17 @@ export async function fetchCurrencyRates(
 /** `amount` of the base currency converted with `rates` (NaN when the target currency is unknown, like before) */
 export function convertWithRates(rates: Record<string, number>, amount: number, toCurrency: string) {
   return amount * rates[toCurrency.trim().toLowerCase()];
+}
+
+/** All digits, also for tiny results such as 1 IRR in USD, without the rounding noise of the multiplication */
+export function formatConverted(value: number) {
+  return toPlainNumber(Number(value.toPrecision(15)));
+}
+
+/** Options that show, and can be searched by, the currency code and the name */
+export function currencyOptions(names: Record<string, string>) {
+  return Object.entries(names).map(([currency, name]) => ({
+    value: currency,
+    label: name ? `${currency.toUpperCase()} - ${name}` : currency.toUpperCase(),
+  }));
 }

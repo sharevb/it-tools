@@ -20,6 +20,13 @@ describe('CInputNumberI18N', () => {
     expect(formatNumber(1.3)).to.equal('1.3');
   });
 
+  it('Format very small and very large values without exponent', () => {
+    expect(formatNumber(5e-7)).to.equal('0.0000005');
+    expect(formatNumber(-4.9200616e-7)).to.equal('-0.00000049200616');
+    expect(formatNumber(1.5e21)).to.equal('1500000000000000000000');
+    expect(parseNumber(formatNumber(5e-7))).to.equal(5e-7);
+  });
+
   it('Parse a dot value', () => {
     expect(parseNumber('1.3')).to.equal(1.3);
   });

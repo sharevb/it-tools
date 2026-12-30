@@ -29,5 +29,11 @@ export function formatNumber(n: number | null) {
   if (n === null) {
     return '';
   }
-  return n.toString();
+  return toPlainNumber(n);
+}
+
+/** All digits of a number: `toString` writes very small and very large ones like 4.9e-7, which can't be parsed back */
+export function toPlainNumber(n: number) {
+  const text = n.toString();
+  return text.includes('e') ? n.toLocaleString('en-US', { useGrouping: false, maximumSignificantDigits: 17 }) : text;
 }
