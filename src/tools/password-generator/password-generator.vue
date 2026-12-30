@@ -81,6 +81,9 @@ const [passwords, refreshPasswords] = computedRefreshable(() =>
 );
 
 const { copy } = useCopy({ source: passwords, text: t('tools.password-generator.copied') });
+
+// createPassword returns an empty string when the current settings cannot produce a password
+const hasEmptyPasswords = computed(() => passwords.value.split('\n').every((password) => password === ''));
 </script>
 
 <template>
@@ -156,7 +159,7 @@ const { copy } = useCopy({ source: passwords, text: t('tools.password-generator.
 
       <n-form-item :label="`${t('tools.password-generator.length')} (${length})`" label-placement="left">
         <n-slider v-model:value="length" :step="1" :min="4" :max="128" mr-2 />
-        <n-input-number-i18n v-model:value="length" :min="4" :max="128" size="small" />
+        <n-input-number-i18n v-model:value="length" :min="4" :max="128" size="small" data-test-id="password-length-input" />
       </n-form-item>
 
       <div v-if="minimumsExceedLength" mb-3>
@@ -169,6 +172,10 @@ const { copy } = useCopy({ source: passwords, text: t('tools.password-generator.
         <n-slider v-model:value="count" :step="1" :min="1" :max="50" mr-2 />
         <n-input-number-i18n v-model:value="count" :min="1" :max="50" size="small" />
       </n-form-item>
+
+      <n-alert v-if="hasEmptyPasswords" type="warning" mb-3>
+        {{ t('tools.password-generator.noPasswordGenerated') }}
+      </n-alert>
 
       <c-input-text
         v-model:value="passwords"

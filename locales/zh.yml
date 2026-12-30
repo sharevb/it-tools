@@ -169,6 +169,7 @@ tools:
     minNumbers: 最少数字数量
     minSymbols: 最少特殊符号数量
     minimumsExceedLength: 最小数量之和超过了密码长度
+    noPasswordGenerated: 当前设置无法生成密码。请至少启用一种字符类型，或调低最小数量。
     customCharacters: 自定义附加字符
     customCharactersPlaceholder: 添加要加入密码字符集的字符
     passwordPlaceholder: 您的密码...
