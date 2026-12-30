@@ -8343,11 +8343,13 @@ tools:
     title: SVG-forhåndsvisning
     description: Forhåndsvisning af SVG-filer
     texts:
+      message-no-svg: Ingen SVG indlæst endnu
       title-upload-a-svg-file: Upload en SVG-fil
       title-raw-svg-content: "Rå SVG-indhold:"
       placeholder-paste-raw-svg-content-here: Indsæt råt SVG-indhold her...
       label-select-background: "Vælg baggrund:"
       title-svg-preview: SVG-forhåndsvisning
+      tag-invalid-svg: Denne SVG er ikke gyldig, så den kan ikke vises.
       tag-const-svgcontent-ref: const svgIndhold = ref
   tmux-memo:
     title: Tmux-kommando-snydeark

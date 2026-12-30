@@ -8094,11 +8094,13 @@ tools:
     title: SVG 预览器
     description: 预览 SVG 文件
     texts:
+      message-no-svg: 尚未加载 SVG
       title-upload-a-svg-file: 上传 SVG 文件
       title-raw-svg-content: 原始 SVG 内容：
       placeholder-paste-raw-svg-content-here: 请在此处粘贴原始 SVG 内容……
       label-select-background: 选择背景：
       title-svg-preview: SVG 预览
+      tag-invalid-svg: 此 SVG 无效，因此无法显示。
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux 命令速查表

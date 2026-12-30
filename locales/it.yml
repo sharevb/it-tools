@@ -8529,11 +8529,13 @@ tools:
     title: Anteprima SVG
     description: Anteprima dei file SVG
     texts:
+      message-no-svg: Nessun SVG ancora caricato
       title-upload-a-svg-file: Carica un file SVG
       title-raw-svg-content: "Contenuto SVG grezzo:"
       placeholder-paste-raw-svg-content-here: Incolla qui il contenuto SVG grezzo...
       label-select-background: "Seleziona lo sfondo:"
       title-svg-preview: Anteprima SVG
+      tag-invalid-svg: Questo SVG non è valido, quindi non può essere visualizzato.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Cheatsheet del comando Tmux

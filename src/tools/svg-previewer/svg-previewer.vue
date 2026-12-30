@@ -1,8 +1,12 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
+import { svgToImageUrl } from './svg-previewer.service';
 
 const svgContent = ref<string | undefined>(undefined);
 const backgroundColor = ref<string>('#ffffff');
+const imageUrl = computed(() => svgToImageUrl(svgContent.value ?? ''));
+const invalid = ref(false);
+watch(imageUrl, () => (invalid.value = false));
 
 const { t } = useI18n();
 
@@ -55,9 +59,18 @@ async function onFileUploaded(uploadedFile: File) {
           height: '100%',
           overflow: 'auto',
         }"
-        v-html="svgContent"
-      />
-      <NEmpty v-else description="No SVG loaded yet" />
+      >
+        <n-alert v-if="invalid" type="error">{{ t('tools.svg-previewer.texts.tag-invalid-svg') }}</n-alert>
+        <img
+          v-else
+          :src="imageUrl"
+          :alt="t('tools.svg-previewer.texts.title-svg-preview')"
+          data-test-id="svg-preview"
+          style="max-width: 100%"
+          @error="invalid = true"
+        />
+      </div>
+      <NEmpty v-else :description="t('tools.svg-previewer.texts.message-no-svg')" />
     </NCard>
   </div>
 </template>

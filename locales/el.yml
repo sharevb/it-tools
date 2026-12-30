@@ -8688,11 +8688,13 @@ tools:
     title: Προεπισκόπηση SVG
     description: Προεπισκόπηση αρχείων SVG
     texts:
+      message-no-svg: Δεν έχει φορτωθεί ακόμη SVG
       title-upload-a-svg-file: Μεταφόρτωση αρχείου SVG
       title-raw-svg-content: "Ακατέργαστο περιεχόμενο SVG:"
       placeholder-paste-raw-svg-content-here: Επικολλήστε εδώ το ακατέργαστο περιεχόμενο SVG...
       label-select-background: "Επιλογή φόντου:"
       title-svg-preview: Προεπισκόπηση SVG
+      tag-invalid-svg: Αυτό το SVG δεν είναι έγκυρο, επομένως δεν μπορεί να εμφανιστεί.
       tag-const-svgcontent-ref: const svgContent = αναφ.
   tmux-memo:
     title: Φύλλο οδηγιών για τις εντολές Tmux

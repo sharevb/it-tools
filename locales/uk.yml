@@ -8425,11 +8425,13 @@ tools:
     title: Попередній перегляд SVG
     description: Попередній перегляд SVG-файлів
     texts:
+      message-no-svg: SVG ще не завантажено
       title-upload-a-svg-file: Завантажте SVG-файл
       title-raw-svg-content: "Необроблений SVG-контент:"
       placeholder-paste-raw-svg-content-here: Вставити сюди необроблений SVG-контент...
       label-select-background: "Виберіть фон:"
       title-svg-preview: Попередній перегляд SVG
+      tag-invalid-svg: Цей SVG недійсний, тому його неможливо показати.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Шпаргалка по команді Tmux

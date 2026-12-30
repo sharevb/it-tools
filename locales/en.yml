@@ -8654,11 +8654,13 @@ tools:
     title: SVG Previewer
     description: Preview SVG files
     texts:
+      message-no-svg: No SVG loaded yet
       title-upload-a-svg-file: Upload a SVG File
       title-raw-svg-content: 'Raw SVG Content:'
       placeholder-paste-raw-svg-content-here: Paste raw SVG content here...
       label-select-background: 'Select background:'
       title-svg-preview: SVG Preview
+      tag-invalid-svg: This SVG is not valid, so it cannot be displayed.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux Command Cheatsheet

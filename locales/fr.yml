@@ -8795,11 +8795,13 @@ tools:
     title: Aperçu SVG
     description: Aperçu des fichiers SVG
     texts:
+      message-no-svg: Aucun SVG chargé pour le moment
       title-upload-a-svg-file: Téléverser un fichier SVG
       title-raw-svg-content: "Contenu SVG brut :"
       placeholder-paste-raw-svg-content-here: Collez ici le contenu SVG brut...
       label-select-background: "Sélectionner l'arrière-plan :"
       title-svg-preview: Aperçu SVG
+      tag-invalid-svg: Ce SVG n'est pas valide, il ne peut donc pas être affiché.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Aide-mémoire des commandes Tmux

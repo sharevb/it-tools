@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import DomPurify from 'dompurify';
 import markdownit from 'markdown-it';
 import markdownitSanitizer from 'markdown-it-sanitizer';
 import markdownitSup from 'markdown-it-sup';
@@ -37,7 +38,8 @@ function printHtml() {
   if (w === null) {
     return;
   }
-  w.document.body.innerHTML = outputHtml.value;
+  // The print window belongs to this app, so a script in it could reach the app's data.
+  w.document.body.innerHTML = DomPurify.sanitize(outputHtml.value);
   w.print();
 }
 </script>

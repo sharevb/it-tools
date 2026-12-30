@@ -8429,11 +8429,13 @@ tools:
     title: SVG-voorbeeldweergave
     description: Bekijk SVG-bestanden
     texts:
+      message-no-svg: Nog geen SVG geladen
       title-upload-a-svg-file: Een SVG-bestand uploaden
       title-raw-svg-content: "Ruwe SVG-inhoud:"
       placeholder-paste-raw-svg-content-here: Plak hier de onbewerkte SVG-inhoud...
       label-select-background: "Selecteer achtergrond:"
       title-svg-preview: SVG-voorbeeld
+      tag-invalid-svg: Deze SVG is niet geldig en kan daarom niet worden weergegeven.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Spiekbriefje voor Tmux-opdrachten

@@ -8563,11 +8563,13 @@ tools:
     title: एसवीजी पूर्वावलोकनकर्ता
     description: SVG फ़ाइलों का पूर्वावलोकन करें
     texts:
+      message-no-svg: अभी तक कोई SVG लोड नहीं किया गया है
       title-upload-a-svg-file: एक SVG फ़ाइल अपलोड करें
       title-raw-svg-content: "कच्ची SVG सामग्री:"
       placeholder-paste-raw-svg-content-here: यहां मूल SVG सामग्री पेस्ट करें...
       label-select-background: "पृष्ठभूमि का चयन करें:"
       title-svg-preview: SVG पूर्वावलोकन
+      tag-invalid-svg: यह SVG मान्य नहीं है, इसलिए इसे दिखाया नहीं जा सकता।
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux कमांड चीटशीट

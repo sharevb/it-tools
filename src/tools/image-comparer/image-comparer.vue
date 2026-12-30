@@ -37,10 +37,15 @@ function renderViewer() {
   viewerContainer.value.innerHTML = '';
   const container = document.createElement('div');
   container.className = 'image-compare';
-  container.innerHTML = `
-    <img src="${leftImage.value}" alt="Left Image" />
-    <img src="${rightImage.value}" alt="Right Image" />
-  `;
+  for (const [src, alt] of [
+    [leftImage.value, 'Left Image'],
+    [rightImage.value, 'Right Image'],
+  ]) {
+    const image = document.createElement('img');
+    image.src = src;
+    image.alt = alt;
+    container.appendChild(image);
+  }
   viewerContainer.value.appendChild(container);
 
   viewerInstance = new ImageCompare(container, {

@@ -8579,11 +8579,13 @@ tools:
     title: Penampil Pratinjau SVG
     description: Pratinjau file SVG
     texts:
+      message-no-svg: Belum ada SVG yang dimuat
       title-upload-a-svg-file: Unggah File SVG
       title-raw-svg-content: "Konten SVG Mentah:"
       placeholder-paste-raw-svg-content-here: Tempelkan konten SVG mentah di sini...
       label-select-background: "Pilih latar belakang:"
       title-svg-preview: Pratinjau SVG
+      tag-invalid-svg: SVG ini tidak valid, sehingga tidak dapat ditampilkan.
       tag-const-svgcontent-ref: konstanta svgContent = ref
   tmux-memo:
     title: Lembar Panduan Perintah Tmux
