@@ -19,7 +19,8 @@ function serializeValue(value: unknown): string {
     return '';
   }
 
-  const valueAsString = String(value);
+  // flatten() opens nested objects, which leaves the arrays
+  const valueAsString = typeof value === 'object' ? JSON.stringify(value) : String(value);
 
   if (/[",\r\n]/.test(valueAsString)) {
     return `"${valueAsString.replace(/"/g, '""')}"`;

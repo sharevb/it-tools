@@ -1,4 +1,4 @@
-import { extension as getExtensionFromMimeType, extension as getMimeTypeFromExtension } from 'mime-types';
+import { lookup as getMimeTypeFromExtension, extension as lookupExtension } from 'mime-types';
 import type { MaybeRef, Ref } from 'vue';
 import * as _ from 'es-toolkit/compat';
 import { get } from '@vueuse/core';
@@ -17,7 +17,7 @@ const commonMimeTypesSignatures = {
   R0lGODdh: 'image/gif',
   R0lGODlh: 'image/gif',
   iVBORw0KGgo: 'image/png',
-  '/9j/': 'image/jpg',
+  '/9j/': 'image/jpeg',
 };
 
 function getMimeTypeFromBase64({ base64String }: { base64String: string }) {
@@ -38,6 +38,11 @@ function getMimeTypeFromBase64({ base64String }: { base64String: string }) {
   return { mimeType: undefined };
 }
 
+function getExtensionFromMimeType(mimeType: string) {
+  // image/jpg is not a registered mime type, but it is common in data URIs
+  return lookupExtension(mimeType === 'image/jpg' ? 'image/jpeg' : mimeType);
+}
+
 function getFileExtensionFromMimeType({
   mimeType,
   defaultExtension = 'txt',
@@ -46,7 +51,7 @@ function getFileExtensionFromMimeType({
   defaultExtension?: string;
 }) {
   if (mimeType) {
-    return getExtensionFromMimeType(mimeType) ?? defaultExtension;
+    return getExtensionFromMimeType(mimeType) || defaultExtension;
   }
 
   return defaultExtension;
@@ -71,7 +76,7 @@ function downloadFromBase64({
   const { mimeType } = getMimeTypeFromBase64({ base64String: sourceValue });
   let base64String = sourceValue;
   if (!mimeType) {
-    const targetMimeType = fileMimeType ?? getMimeTypeFromExtension(defaultExtension);
+    const targetMimeType = fileMimeType ?? (getMimeTypeFromExtension(defaultExtension) || 'application/octet-stream');
     base64String = `data:${targetMimeType};base64,${sourceValue}`;
   }
 
@@ -110,7 +115,8 @@ function previewImageFromBase64(base64String: string): HTMLImageElement {
 
   let dataUriBase64String = base64String;
   if (!base64String.startsWith('data:')) {
-    dataUriBase64String = `data:application/octet-stream;base64,${base64String}`;
+    const mimeType = getMimeTypeFromBase64({ base64String }).mimeType ?? 'application/octet-stream';
+    dataUriBase64String = `data:${mimeType};base64,${base64String}`;
   }
 
   const img = document.createElement('img');
