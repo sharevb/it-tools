@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { translate as t } from '@/plugins/i18n.plugin';
 type FoodEnergyScale = 'kcal' | 'cal' | 'kJ' | 'J';
 
 const units = reactive<
@@ -8,14 +9,14 @@ const units = reactive<
   >
 >({
   kcal: {
-    title: 'Calories (Nutritional, kcal)',
+    title: t('tools.food-energy-converter.texts.unit-calories-nutritional-kcal'),
     unit: 'kcal',
     ref: 0,
     toBase: (v: number) => v,
     fromBase: (v: number) => v,
   },
   cal: {
-    title: 'Calories (cal)',
+    title: t('tools.food-energy-converter.texts.unit-calories-cal'),
     unit: 'cal',
     ref: 0,
     toBase: (v: number) => v / 1000,

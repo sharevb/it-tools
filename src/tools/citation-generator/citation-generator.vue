@@ -24,7 +24,7 @@ const formattedCitation = computed(() => {
         return { first, last };
       });
     if (!citationData.value.title || !citationData.value.publisher || !citationData.value.year || !authors.length) {
-      return '### Please fill Title, Publisher, Year and authors';
+      return `### ${t('tools.citation-generator.texts.message-fill-fields')}`;
     }
 
     const citationInData = {

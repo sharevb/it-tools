@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { translate as t } from '@/plugins/i18n.plugin';
 import * as monaco from 'monaco-editor';
 import { useStyleStore } from '@/stores/style.store';
 
@@ -13,8 +14,8 @@ const props = withDefaults(
   }>(),
   {
     options: () => ({}),
-    original: 'original text',
-    modified: 'modified text',
+    original: () => t('ui.original-text'),
+    modified: () => t('ui.modified-text'),
     language: 'txt',
     height: '80vh',
     testId: undefined,

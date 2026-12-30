@@ -230,8 +230,8 @@ async function translateText() {
     </n-space>
 
     <n-space justify="center" mb-3 mt-3>
-      <NSpin v-if="loadingModel" size="large" description="Loading translation model..." />
-      <NSpin v-if="translating" size="large" description="Translating..." />
+      <NSpin v-if="loadingModel" size="large" :description="$t('tools.translator.texts.message-loading-model')" />
+      <NSpin v-if="translating" size="large" :description="$t('tools.translator.texts.message-translating')" />
     </n-space>
 
     <c-alert v-if="error" mb-2>

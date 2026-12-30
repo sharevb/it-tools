@@ -29,7 +29,7 @@ const objectIdUTCDate = computed(() => dateValue.value.toISOString());
 </script>
 
 <template>
-  <c-card :title="`ObjectId to Date (${currentTimeZone})`">
+  <c-card :title="t('tools.mongo-objectid-converter.texts.title-objectid-to-date', { timezone: currentTimeZone })">
     <c-input-text
       v-model:value="objectIdInput"
       :placeholder="t('tools.mongo-objectid-converter.texts.placeholder-put-your-objectid-here')"
@@ -46,7 +46,7 @@ const objectIdUTCDate = computed(() => dateValue.value.toISOString());
     <textarea-copyable :value="dateOutput instanceof Date ? dateOutput.toISOString() : dateOutput" />
   </c-card>
 
-  <c-card :title="`Date to ObjectId (${currentTimeZone})`">
+  <c-card :title="t('tools.mongo-objectid-converter.texts.title-date-to-objectid', { timezone: currentTimeZone })">
     <n-form-item
       :label="t('tools.mongo-objectid-converter.texts.label-date-and-time')"
       label-placement="left"

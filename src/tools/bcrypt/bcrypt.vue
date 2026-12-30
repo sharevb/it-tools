@@ -110,7 +110,7 @@ initWatcher(compare, [compareString, compareHash], compareState);
         hashState.timeTakenMs == null
           ? ''
           : t('tools.bcrypt.texts.hashed-in-elapsed-period', {
-              elapsedPeriod: new Intl.DurationFormat(locale, { style: 'long' }).format({
+              elapsedPeriod: new Intl.DurationFormat(`${locale}-u-nu-latn`, { style: 'long' }).format({
                 milliseconds: hashState.timeTakenMs,
               }),
             })
@@ -164,7 +164,7 @@ initWatcher(compare, [compareString, compareHash], compareState);
           compareState.timeTakenMs == null
             ? ''
             : t('tools.bcrypt.texts.compared-in-elapsed-period', {
-                elapsedPeriod: new Intl.DurationFormat(locale, { style: 'long' }).format({
+                elapsedPeriod: new Intl.DurationFormat(`${locale}-u-nu-latn`, { style: 'long' }).format({
                   milliseconds: compareState.timeTakenMs,
                 }),
               })

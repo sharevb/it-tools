@@ -10,62 +10,62 @@ const availableOptions = [
   {
     label: t('tools.rsync-generator.texts.label-dry-run'),
     value: '--dry-run',
-    description: 'Simulates the sync without making changes',
+    description: t('tools.rsync-generator.texts.option-simulates-the-sync-without-making-changes'),
   },
   {
     label: t('tools.rsync-generator.texts.label-archive-mode'),
     value: '-a',
-    description: 'Preserves permissions, timestamps, symbolic links, and metadata',
+    description: t('tools.rsync-generator.texts.option-preserves-permissions-timestamps-symbolic-and'),
   },
   {
     label: t('tools.rsync-generator.texts.label-compress'),
     value: '-z',
-    description: 'Compresses files during transfer to save bandwidth',
+    description: t('tools.rsync-generator.texts.option-compresses-files-during-transfer-to-save'),
   },
   {
     label: t('tools.rsync-generator.texts.label-show-progress'),
     value: '--progress',
-    description: 'Displays detailed progress information',
+    description: t('tools.rsync-generator.texts.option-displays-detailed-progress-information'),
   },
   {
     label: t('tools.rsync-generator.texts.label-partial'),
     value: '--partial',
-    description: 'Keeps partially transferred files in case of interruption',
+    description: t('tools.rsync-generator.texts.option-keeps-partially-transferred-files-in-case-of'),
   },
   {
     label: t('tools.rsync-generator.texts.label-verbose'),
     value: '-v',
-    description: 'Outputs more information about the transfer process',
+    description: t('tools.rsync-generator.texts.option-outputs-more-information-about-the-transfer'),
   },
   {
     label: t('tools.rsync-generator.texts.label-human-readable'),
     value: '-h',
-    description: 'Formats output in a more readable way',
+    description: t('tools.rsync-generator.texts.option-formats-output-in-a-more-readable-way'),
   },
   {
     label: t('tools.rsync-generator.texts.label-recursive'),
     value: '-r',
-    description: 'Copies directories recursively',
+    description: t('tools.rsync-generator.texts.option-copies-directories-recursively'),
   },
   {
     label: t('tools.rsync-generator.texts.label-copy-symlinks'),
     value: '-L',
-    description: 'Follows symbolic links and copies the target files',
+    description: t('tools.rsync-generator.texts.option-follows-symbolic-links-and-copies-the-target'),
   },
   {
     label: t('tools.rsync-generator.texts.label-remove-source'),
     value: '--remove-source-files',
-    description: 'Deletes source files after transfer',
+    description: t('tools.rsync-generator.texts.option-deletes-source-files-after-transfer'),
   },
   {
     label: t('tools.rsync-generator.texts.label-delete'),
     value: '--delete',
-    description: 'Removes files in destination that no longer exist in the source',
+    description: t('tools.rsync-generator.texts.option-removes-files-in-destination-that-no-longer-in'),
   },
   {
     label: t('tools.rsync-generator.texts.label-update'),
     value: '-u',
-    description: 'Copies files only if the source is newer than the destination',
+    description: t('tools.rsync-generator.texts.option-copies-files-only-if-the-source-is-newer-than'),
   },
 ];
 

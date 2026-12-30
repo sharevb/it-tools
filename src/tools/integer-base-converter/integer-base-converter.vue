@@ -220,7 +220,7 @@ const error = computed(() =>
           flex-1
           v-bind="inputProps"
           :value="formattedConvert({ value: input, fromBase: inputBase, toBase: outputBase })"
-          :placeholder="`Base ${outputBase} will be here...`"
+          :placeholder="t('tools.integer-base-converter.texts.placeholder-base-will-be-here', { base: outputBase })"
         />
       </div>
 

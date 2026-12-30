@@ -166,7 +166,7 @@ const isEnded = computed(() => status.value === 'ended');
       </c-button>
     </div>
 
-    <n-p align="center"> Alarm at: {{ deadlineDate }} </n-p>
+    <n-p align="center"> {{ $t('tools.countdown.texts.tag-alarm-at', { date: deadlineDate }) }} </n-p>
 
     <c-card v-if="history" :title="t('tools.countdown.texts.title-history')">
       <div flex justify-center gap-1>

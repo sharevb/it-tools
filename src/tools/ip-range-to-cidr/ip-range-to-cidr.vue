@@ -107,8 +107,7 @@ function onSwitchStartEndClicked() {
       type="error"
     >
       <div my-3 op-70>
-        The end IPv4/6 address is lower than the start IPv4/6 address. This is not valid and no result could be
-        calculated. In the most cases the solution to solve this problem is to change start and end address.
+        {{ $t('tools.ip-range-to-cidr.texts.text-end-lower-than-start') }}
       </div>
 
       <c-button @click="onSwitchStartEndClicked">

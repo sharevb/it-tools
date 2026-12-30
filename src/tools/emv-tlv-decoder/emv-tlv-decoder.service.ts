@@ -1,3 +1,4 @@
+import { translate as t } from '@/plugins/i18n.plugin';
 /* eslint-disable max-statements-per-line */
 import emv, { type EmvBitDescription, type EmvTag } from 'node-emv';
 
@@ -271,13 +272,13 @@ export function parse9F6E_FFI(hex: string): string[] {
   const code = bytes[0];
   let description = 'Reserved/Other';
   if (code === 0x01) {
-    description = 'Plastic card';
+    description = t('tools.emv-tlv-decoder.texts.form-factor-plastic-card');
   } else if (code === 0x02) {
-    description = 'Mobile device';
+    description = t('tools.emv-tlv-decoder.texts.form-factor-mobile-device');
   } else if (code === 0x03) {
     description = 'Wearable';
   } else if (code === 0x04) {
-    description = 'Tokenized device';
+    description = t('tools.emv-tlv-decoder.texts.form-factor-tokenized-device');
   }
 
   results.push(`Form Factor Code: ${code} (${description})`);

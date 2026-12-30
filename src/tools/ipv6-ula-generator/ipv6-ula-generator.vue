@@ -36,8 +36,7 @@ const addressValidation = macAddressValidation(macAddress);
 <template>
   <div>
     <n-alert :title="t('tools.ipv6-ula-generator.texts.title-info')" type="info">
-      This tool uses the first method suggested by IETF using the current timestamp plus the mac address, sha1 hashed,
-      and the lower 40 bits to generate your random ULA.
+      {{ $t('tools.ipv6-ula-generator.texts.text-method') }}
     </n-alert>
 
     <c-input-text

@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { translate as t } from '@/plugins/i18n.plugin';
 import * as _ from 'es-toolkit/compat';
 
 const props = withDefaults(
@@ -11,7 +12,7 @@ const props = withDefaults(
   {
     multiple: false,
     accept: undefined,
-    title: 'Drag and drop files here, or click to select files',
+    title: () => t('ui.drop-files'),
     pasteImage: false,
   },
 );
@@ -133,7 +134,7 @@ async function handleUpload(files: FileList | null | undefined) {
         <div class="h-1px max-w-100px flex-1 bg-gray-300 op-50" />
       </div>
 
-      <c-button> Browse files </c-button>
+      <c-button>{{ $t('ui.browse-files') }}</c-button>
 
       <div v-if="pasteImage">
         <!-- separator -->
@@ -143,7 +144,7 @@ async function handleUpload(files: FileList | null | undefined) {
           <div class="h-1px max-w-100px flex-1 bg-gray-300 op-50" />
         </div>
 
-        <p>Paste an image from clipboard</p>
+        <p>{{ $t('ui.paste-image') }}</p>
       </div>
     </slot>
     <div mt-2>

@@ -164,7 +164,7 @@ function onSearchInput() {
               ref="searchInputRef"
               v-model="searchQuery"
               type="text"
-              placeholder="Search..."
+              :placeholder="$t('ui.search')"
               class="search-input"
               w-full
               lh-normal
@@ -197,7 +197,7 @@ function onSearchInput() {
         >
           <template v-if="!filteredOptions.length">
             <slot name="empty">
-              <div px-4 py-1 opacity-70>No results found</div>
+              <div px-4 py-1 opacity-70>{{ $t('ui.no-results') }}</div>
             </slot>
           </template>
           <template v-else>

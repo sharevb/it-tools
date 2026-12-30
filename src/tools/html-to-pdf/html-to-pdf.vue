@@ -276,7 +276,9 @@ async function generateBatch() {
             indicator-placement="inside"
             processing
           />
-          <n-space justify="center"> {{ batchProgress }} / {{ batchTotal }} processed </n-space>
+          <n-space justify="center">
+            {{ $t('tools.html-to-pdf.texts.tag-processed', { done: batchProgress, total: batchTotal }) }}
+          </n-space>
         </div>
 
         <!-- Results -->

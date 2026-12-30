@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { translate as t } from '@/plugins/i18n.plugin';
 import * as _ from 'es-toolkit/compat';
 import type { HeaderConfiguration } from './c-table.types';
 
@@ -9,7 +10,7 @@ const props = withDefaults(
     hideHeaders?: boolean;
     description?: string;
   }>(),
-  { data: () => [], headers: undefined, hideHeaders: false, description: 'Data table' },
+  { data: () => [], headers: undefined, hideHeaders: false, description: t('ui.data-table') },
 );
 const { data, headers: rawHeaders, hideHeaders } = toRefs(props);
 

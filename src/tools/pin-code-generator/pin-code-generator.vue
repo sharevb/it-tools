@@ -26,7 +26,10 @@ const { copy } = useCopy({ source: pins, text: t('tools.pin-code-generator.texts
 <template>
   <div>
     <c-card>
-      <n-form-item :label="`Number of digits (${length})`" label-placement="left">
+      <n-form-item
+        :label="t('tools.pin-code-generator.texts.label-number-of-digits', { count: length })"
+        label-placement="left"
+      >
         <n-slider v-model:value="length" :step="1" :min="1" :max="512" mr-2 />
         <n-input-number-i18n v-model:value="length" size="small" />
       </n-form-item>

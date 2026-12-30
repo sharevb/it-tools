@@ -319,7 +319,9 @@ function processSourceCode(content: string, extension: string, options: ProcessO
     </n-space>
 
     <n-space justify="center">
-      <n-button mb-1 @click="generateOutput"> Generate {{ outputFormat.toUpperCase() }} </n-button>
+      <n-button mb-1 @click="generateOutput">
+        {{ $t('tools.pack-files-for-ai.texts.button-generate', { format: outputFormat.toUpperCase() }) }}
+      </n-button>
     </n-space>
 
     <textarea-copyable

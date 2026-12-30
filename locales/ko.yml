@@ -162,6 +162,38 @@ tools:
         hour: 시간
         minute: 분
         second: 두번째
+  landscape-portrait:
+    title: 가로 ↔ 세로
+    description: 사진을 반대 방향으로 변환하고 새로 생긴 공간을 흐림 효과, 색상 또는 늘린 가장자리로 채웁니다.
+    texts:
+      drag-drop: 사진을 여기에 끌어다 놓거나 클릭하여 선택하세요
+      change-image: 사진 변경
+      size: 크기
+      size-swap: 가로세로 바꾸기
+      size-post: 게시물 ({width} × {height})
+      size-wide: 스토리 / 와이드 ({width} × {height})
+      size-custom: 사용자 정의
+      width: 너비 (px)
+      height: 높이 (px)
+      already-square: 이 사진은 이미 정사각형이므로 바꿀 반대 방향이 없습니다
+      fill: 새 공간 채우기
+      fill-blur: 흐린 사진
+      fill-color: 단색
+      fill-stretch: 늘린 가장자리
+      fill-crop: 없음 (잘라서 채우기)
+      blur-radius: 흐림 반경
+      top-color: 위쪽 색상
+      bottom-color: 아래쪽 색상
+      left-color: 왼쪽 색상
+      right-color: 오른쪽 색상
+      stretch-depth: 늘림 깊이
+      photo-position: 사진 위치
+      part-to-keep: 남길 부분
+      format: 형식
+      quality: 품질
+      download: 다운로드
+      error-open: 이 파일을 열 수 없습니다. JPEG, PNG 또는 WebP 이미지를 사용해 보세요.
+      error-export: 사진을 만들 수 없습니다. 더 작은 크기로 시도해 보세요.
   chronometer:
     title: 크로노미터
     description: 작업 소요 시간을 측정하는 기본형 스톱워치입니다.
@@ -183,7 +215,7 @@ tools:
       copy: 복사
       refresh: 새로고침
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 거부된 문자(즉, 시각적으로 유사한 { oO01lI } 또는 구두점)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 거부된 문자(즉, 시각적으로 유사한 oO01lI 또는 구두점)
       placeholder-put-characters-to-deny-from-token: 토큰에서 거부할 문자를 넣으세요
       label-number-of-token-to-generate: 생성할 토큰의 수
       label-allow-ambiguous-characters: 시각적으로 모호한 문자를 허용합니다
@@ -239,6 +271,7 @@ tools:
     title: 카메라 레코더
     description: 웹캠/카메라로 사진 촬영 또는 동영상 녹화를 합니다.
     texts:
+      message-permission-blocked: 브라우저가 권한 요청을 차단했거나 지원하지 않습니다. 브라우저 설정에서 직접 권한을 허용해야 합니다(보통 주소 표시줄의 자물쇠 아이콘).
       label-video: "동영상:"
       placeholder-select-camera: 카메라 선택
       label-audio: "오디오:"
@@ -257,6 +290,9 @@ tools:
     title: 키코드 정보
     description: 눌린 키의 keycode·code·location·modifier 값을 확인합니다.
     texts:
+      placeholder-key-name: 키 이름...
+      label-keyboard-layout: "키보드 레이아웃:"
+      placeholder-keyboard-layout: 키보드 레이아웃 선택
       label-key: "열쇠 :"
       label-keycode: "키코드 :"
       label-code: "코드 :"
@@ -329,6 +365,30 @@ tools:
     title: Crontab 생성기
     description: 크론탭을 검증·생성하고 스케줄을 사람이 읽기 쉬운 설명으로 제공합니다.
     texts:
+      meaning-any-value: 모든 값
+      meaning-range-of-values: 값의 범위
+      meaning-list-of-values: 값 목록
+      meaning-step-values: 단계 값
+      meaning-once-every-year-at-midnight-of-1-january: 매년 1월 1일 자정에 한 번
+      meaning-same-as: "{name}와 동일"
+      meaning-once-a-month-at-midnight-on-the-first-day: 매월 1일 자정에 한 번
+      meaning-once-a-week-at-midnight-on-sunday-morning: 매주 일요일 0시에 한 번
+      meaning-once-a-day-at-midnight: 매일 자정에 한 번
+      meaning-once-an-hour-at-the-beginning-of-the-hour: 매시 정각에 한 번
+      meaning-run-at-startup: 시작 시 실행
+      meaning-one-or-another-in-the-day-of-month-field-you-7: 둘 중 하나. 일 필드에 7을 입력하고 7일이 무슨 요일인지 상관없다면 요일 필드에 ?를 입력할 수 있습니다
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: 일 또는 요일 필드의 L 와일드카드는 해당 월 또는 주의 마지막 날을 지정합니다.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: 일 필드의 W 와일드카드는 평일을 지정합니다. 일 필드에서 3W는 해당 월의 3일에 가장 가까운 평일을 지정합니다.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "요일 필드의 # 와일드카드는 해당 월의 n번째 요일을 지정합니다. 3#5는 해당 월의 다섯 번째 수요일을 지정합니다"
+      equivalent-every-minute: 매분
+      equivalent-minutes-1-through-10: 1분부터 10분까지
+      equivalent-at-minutes-1-and-10: 1분과 10분에
+      equivalent-every-10-minutes: 10분마다
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 매시 9분, 매월 7일, 9일, 11일, 5월에만, 2021년에만
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 매시 9분, 매월 마지막 날, 5월에만, 2019년과 2020년에만
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: 오전 04:19, 매월 3일에 가장 가까운 평일, 9월에만, 2019년과 2020년에만
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 매시 9분, 오전 08:00부터 오후 08:59 사이, 매월 다섯 번째 수요일, 12월에만, 2019년과 2020년에만
+      text-next-execution-times: "다음 5회 실행 시각:"
       message-this-cron-is-invalid: 이 크론은 유효하지 않습니다
       placeholder-: "* * * * *"
       label-unix-standard: 유닉스 표준
@@ -346,6 +406,7 @@ tools:
     title: HTTP 상태 코드
     description: 모든 HTTP 상태 코드와 의미를 확인합니다.
     texts:
+      title-search-results: 검색 결과
       placeholder-search-http-status: http 상태 검색...
       title-view-mdn-documentation: MDN 문서 보기
     constants:
@@ -523,6 +584,7 @@ tools:
     title: 벤치마크 빌더
     description: 간단한 벤치마크로 작업 실행 시간을 비교합니다.
     texts:
+      tooltip-delete-value: 이 값 삭제
       label-suite-name: 스위트 이름
       placeholder-suite-name: 스위트 이름...
       label-suite-values: 스위트 값
@@ -587,6 +649,7 @@ tools:
     title: ETA 계산기
     description: 작업 예상 종료 시각과 소요 시간을 계산합니다.
     texts:
+      text-example: 구체적인 예로, 3분에 접시 5개를 씻고 씻어야 할 접시가 500개라면 모두 씻는 데 5시간이 걸립니다.
       label-milliseconds: 밀리초
       label-seconds: 초
       label-minutes: 분
@@ -602,6 +665,7 @@ tools:
     title: 로마 숫자 변환기
     description: 로마 숫자와 아라비아 숫자를 상호 변환합니다.
     texts:
+      message-out-of-range: "{min}에서 {max} 사이의 숫자만 변환할 수 있습니다"
       message-the-input-you-entered-is-not-a-valid-roman-number: 입력하신 문자는 유효한 로마 숫자가 아닙니다.
       text-roman-number-copied-to-the-clipboard: 로마 숫자가 클립보드에 복사되었습니다.
       text-arabic-number-copied-to-the-clipboard: 클립보드에 복사된 아라비아 숫자
@@ -927,6 +991,7 @@ tools:
     title: MIME 유형 변환기
     description: MIME 유형과 파일 확장자를 상호 변환합니다.
     texts:
+      tag-file-extension: "파일 확장자:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "여기서 MIME 유형을 선택하세요... (예: application/pdf)"
       tag-mime-type-to-extension: MIME 유형을 확장자로
       tag-know-which-file-extensions-are-associated-to-a-mime-type: MIME 유형과 연결된 파일 확장자를 알아보세요
@@ -985,6 +1050,7 @@ tools:
       output-label-formatted-xml-from-your-xml: XML에서 포맷된 XML
       tag-foo: 푸
       tag-bar: 술집
+      label-auto-repair: 자동 복구?
   temperature-converter:
     title: 온도 변환기
     description: 켈빈·섭씨·화씨 등 여러 온도 단위를 상호 변환합니다.
@@ -992,6 +1058,7 @@ tools:
     title: chmod 계산기
     description: chmod 권한과 명령을 계산합니다.
     texts:
+      link-cheatsheet: chmod 명령 치트시트를 참고하세요.
       message-invalid-octal-permission-string: 잘못된 8진수 권한 문자열
       message-invalid-symbolic-permission-string: 잘못된 심볼릭 권한 문자열
       placeholder-put-your-octal-permissions-here: 8진수 권한을 여기에 입력하세요...
@@ -1055,6 +1122,7 @@ tools:
       input-label-your-yaml: 귀하의 YAML
       input-placeholder-paste-your-yaml-here: YAML을 여기에 붙여넣으세요...
       output-label-toml-from-your-yaml: YAML에서 TOML
+      message-provided-yaml-is-not-valid: 제공된 YAML이 유효하지 않습니다.
   mac-address-generator:
     title: MAC 주소 생성기
     description: 개수·접두사를 지정해 MAC 주소를 생성합니다.
@@ -1075,6 +1143,8 @@ tools:
     title: JSON 비교
     description: 두 JSON 객체의 차이를 확인합니다.
     texts:
+      label-only-differences: 차이점만 표시
+      message-same: 제공된 JSON이 서로 동일합니다
       message-invalid-json-format: 잘못된 JSON 형식
       label-your-first-json: 첫 번째 JSON
       placeholder-paste-your-first-json-here: 첫 번째 JSON을 여기에 붙여넣으세요...
@@ -1084,6 +1154,8 @@ tools:
     title: JWT 파서
     description: JSON Web Token(jwt)을 파싱·디코딩하여 내용을 표시합니다.
     texts:
+      message-no-key: 비밀 키 또는 공개 키가 제공되지 않았습니다
+      message-no-token: JWT 토큰이 제공되지 않았습니다
       message-invalid-jwt: 잘못된 JWT
       label-jwt-to-decode: 디코딩할 JWT
       placeholder-put-your-token-here: 여기에 토큰을 넣으세요...
@@ -1253,6 +1325,7 @@ tools:
     title: IPv6 ULA 생성기
     description: RFC4193에 따라 로컬 전용 IPv6 주소를 생성합니다.
     texts:
+      text-method: 이 도구는 IETF가 제안한 첫 번째 방법을 사용합니다. 현재 타임스탬프와 MAC 주소를 합쳐 sha1로 해시한 다음 하위 40비트를 사용하여 무작위 ULA를 생성합니다.
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "첫 번째 라우팅 가능 블록:"
       label-last-routable-block: "마지막으로 라우팅 가능한 블록:"
@@ -1286,6 +1359,7 @@ tools:
     title: 디바이스 정보
     description: 화면 크기·픽셀 비율·user-agent 등을 확인합니다.
     texts:
+      label-time-zone: 시간대
       label-screen-size: 화면 크기
       label-orientation: 정위
       label-orientation-angle: 방향각
@@ -1411,6 +1485,7 @@ tools:
     title: NATO 음성 알파벳 변환
     description: 텍스트를 NATO 음성 알파벳으로 변환합니다.
     texts:
+      tag-result: NATO 음성 알파벳으로 변환된 텍스트 ({lang})
       text-nato-alphabet-string-copied: NATO 알파벳 문자열이 복사되었습니다.
       label-use-digits-pronunciation: 숫자 발음을 사용하세요
       label-use-punctuations-pronunciation: 구두점 발음을 사용하세요
@@ -1459,6 +1534,7 @@ tools:
     title: IPv4 범위 계산기
     description: 시작·끝 주소로부터 유효한 IPv4 서브넷과 CIDR을 계산합니다.
     texts:
+      text-end-lower-than-start: 끝 IPv4 주소가 시작 IPv4 주소보다 낮습니다. 이는 유효하지 않으므로 결과를 계산할 수 없습니다. 대부분의 경우 시작 주소와 끝 주소를 서로 바꾸면 해결됩니다.
       label-start-address: 시작 주소
       label-end-address: 끝 주소
       label-addresses-in-range: 범위 내 주소
@@ -1615,6 +1691,10 @@ tools:
     title: 이미지 크기 조절
     description: 이미지의 너비와 높이를 변경하고, 원하는 형식으로 미리 보고 다운로드하세요.
     texts:
+      tag-original-dimensions: "원본 이미지 크기: {width}x{height}px"
+      message-canvas-too-large: "캔버스 크기가 브라우저 제한을 초과합니다 (한 변 최대: {side}px, 최대 면적: {area}M 픽셀)"
+      tag-preview-dimensions: "미리보기: {width}x{height}px"
+      message-preview-too-large: 미리보기가 표시되지 않음 - 크기가 너무 큽니다 ({width}x{height}px)
       label-custom: 관습
       label-original: 원래의
       label-21-9-ultrawide: 21:9(울트라와이드)
@@ -1719,6 +1799,7 @@ tools:
     title: API 테스트
     description: HTTP API 테스터
     texts:
+      tag-status-code: 상태 코드 = {code}
       title-api-calling: API 호출
       label-base-api-url: 기본 API URL
       placeholder-base-api-url: 기본 API URL
@@ -1946,6 +2027,7 @@ tools:
     title: 카운트다운
     description: 경과 시간 카운트다운 및 알람
     texts:
+      tag-alarm-at: "알람 시각: {date}"
       title-countdown-time: 카운트다운 시간
       title-timer-finished: 타이머가 완료되었습니다
       title-history: 역사
@@ -2124,6 +2206,8 @@ tools:
     title: 환율 변환기
     description: https://github.com/fawazahmed0/exchange-api를 사용하여 통화 값을 변환합니다.
     texts:
+      tag-digits-also-in: "소수 {digits}자리] (다른 사용 국가: {countries})"
+      tag-digits: 소수 {digits}자리]
       title-currency-converter: 환율 변환기
       label-from: 에서
       label-amount: "양:"
@@ -2530,6 +2614,7 @@ tools:
     title: 파일 해셔
     description: 파일 해시 계산
     texts:
+      message-error-hashing: "'{file}' 파일을 해시하는 중 오류가 발생했습니다."
       label-binary-base-2: 이진법(2진법)
       label-hexadecimal-base-16: 16진법(16진법)
       label-base64-base-64: Base64(기수 64)
@@ -2674,6 +2759,7 @@ tools:
     title: HAS 살균제
     description: HAR 파일 살균제
     texts:
+      tag-all: 모든 {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: HAR 파일을 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요.
       title-error: 오류
       tag-sanitize-and-download: 정리하고 다운로드하세요
@@ -2794,6 +2880,12 @@ tools:
     title: 이미지 EXIF/메타데이터/GPS/JPEG 품질 리더
     description: 이미지 파일에서 EXIF, IPTC, XMP, GPS 및 기타 메타데이터, JPEG 품질 및 기타 정보를 읽습니다.
     texts:
+      title-file-tags: 파일 태그
+      title-png-file-tags: PNG 파일 태그
+      title-png-text-tags: PNG 텍스트 태그
+      title-thumbnail-tags: 썸네일 태그
+      title-tags: "{format} 태그"
+      message-error-parsing: "이미지 파일 분석 오류: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 여기에 이미지 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
       title-jpeg-quality: JPEG 품질
       label-jpeg-quality: JPEG 품질(%)
@@ -2867,6 +2959,14 @@ tools:
     title: IP 지리적 위치
     description: IPv4/6 주소 또는 도메인 위치에 대한 정보 검색
     texts:
+      field-host-name: 호스트 이름
+      field-country-code: 국가 코드
+      field-region-state-code: 지역/주 코드
+      field-city: 도시
+      field-postal-code: 우편번호
+      field-latitude-longitude: 위도/경도
+      field-timezone: 시간대
+      field-organization-name: 조직 이름
       placeholder-enter-an-ipv4-6: IPv4/6을 입력하세요
       placeholder-optional-ipinfo-io-token: 선택적인 ipinfo.io 토큰
       title-errors-occured: 오류가 발생했습니다
@@ -2890,6 +2990,7 @@ tools:
     title: IPv4/6 범위 대 CIDR 계산기
     description: IP 범위(IPv4/6)에서 CIDR 계산
     texts:
+      text-end-lower-than-start: 끝 IPv4/6 주소가 시작 IPv4/6 주소보다 낮습니다. 이는 유효하지 않으므로 결과를 계산할 수 없습니다. 대부분의 경우 시작 주소와 끝 주소를 서로 바꾸면 해결됩니다.
       message-invalid-ipv4-6-address: 잘못된 IPv4/6 주소입니다
       label-start-address: 시작 주소
       placeholder-start-ipv4-6-address: IPv4/6 주소 시작...
@@ -3402,6 +3503,8 @@ tools:
     title: MongoDB ObjectId 변환기
     description: MongoDB ObjectId와 내부 타임스탬프 간 변환
     texts:
+      title-objectid-to-date: ObjectId → 날짜 ({timezone})
+      title-date-to-objectid: 날짜 → ObjectId ({timezone})
       placeholder-put-your-objectid-here: 여기에 ObjectId를 입력하세요...
       label-objectid-to-encode: 인코딩할 ObjectId
       label-date-and-time: 날짜와 시간
@@ -3426,6 +3529,7 @@ tools:
     title: 내 IP 주소
     description: https://www.ipify.org/를 사용하여 클라이언트 IP 주소(IPv4/6)를 가져옵니다.
     texts:
+      message-not-detected: 감지되지 않음 ({error})
       title-your-ipv4-6-address-details: IPv4/6 주소 세부 정보
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: 귀하의 IPv4
@@ -3474,6 +3578,7 @@ tools:
     title: Option43 생성기
     description: Option43 Wifi DHCP 구성 생성
     texts:
+      text-raw-values: "원시 값:"
       label-native: 토종의
       label-cisco-ios-device: Cisco IOS 장치
       label-juniper-ex-device: 주니퍼 EX 장치
@@ -3668,6 +3773,7 @@ tools:
     title: 핀코드 생성기
     description: 고유 PIN(숫자) 코드 생성
     texts:
+      label-number-of-digits: 자릿수 ({count})
       text-pin-code-copied-to-clipboard: 핀코드가 클립보드에 복사되었습니다!
       label-allow-repeated-digits: 반복되는 숫자 허용
       label-number-of-pin-codes-to-generate: 생성할 PIN 코드의 수
@@ -3794,6 +3900,7 @@ tools:
     title: EXIF 제거
     description: JPEG 파일에서 Exif 제거
     texts:
+      message-error-processing: "{file} 처리 중 오류가 발생했습니다"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 여기에 이미지 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
   rmb-numbers:
     title: RMB 대문자 변환기
@@ -3918,6 +4025,7 @@ tools:
     title: SMART 원시 변환기
     description: SMART 원시 값을 사람이 읽을 수 있는 값으로 변환
     texts:
+      tag-in-operations: 연산 {count}회
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 스마트 원시 값은 10진수 또는 "0x" 16진수여야 합니다.
       label-smart-raw-value: 스마트 원시 가치
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Smart Raw Value(10진수 또는 '0x' 16진수)를 입력하세요.
@@ -3962,6 +4070,24 @@ tools:
     title: 소프트웨어 라이선스 호환성
     description: 소프트웨어 라이선스 호환성 검사기 및 정보
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: 이 소프트웨어와 파생물은 상업적 목적으로 사용할 수 있습니다.
+      rule-this-software-may-be-modified: 이 소프트웨어는 수정할 수 있습니다.
+      rule-this-software-may-be-distributed: 이 소프트웨어는 배포할 수 있습니다.
+      rule-this-software-may-be-used-and-modified-in: 이 소프트웨어는 비공개로 사용하고 수정할 수 있습니다.
+      rule-this-license-provides-an-express-grant-of-from: 이 라이선스는 기여자의 특허권을 명시적으로 부여합니다.
+      rule-a-copy-of-the-license-and-copyright-notice-be: 소프트웨어에 라이선스 사본과 저작권 고지를 포함해야 합니다.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: 소스 형태의 소프트웨어에는 라이선스 사본과 저작권 고지를 포함해야 하지만 바이너리에는 필요하지 않습니다.
+      rule-changes-made-to-the-code-must-be-documented: 코드에 대한 변경 사항을 문서화해야 합니다.
+      rule-source-code-must-be-made-available-when-the-is: 소프트웨어를 배포할 때 소스 코드를 제공해야 합니다.
+      rule-users-who-interact-with-the-software-via-are-a: 네트워크를 통해 소프트웨어와 상호 작용하는 사용자에게는 소스 코드 사본을 받을 권리가 부여됩니다.
+      rule-modifications-must-be-released-under-the-same: 소프트웨어를 배포할 때 수정 사항은 동일한 라이선스로 공개해야 합니다. 경우에 따라 유사하거나 관련된 라이선스를 사용할 수 있습니다.
+      rule-modifications-of-existing-files-must-be-under: 소프트웨어를 배포할 때 기존 파일의 수정 사항은 동일한 라이선스로 공개해야 합니다. 경우에 따라 유사하거나 관련된 라이선스를 사용할 수 있습니다.
+      rule-modifications-must-be-released-under-the-same-2: 소프트웨어를 배포할 때 수정 사항은 동일한 라이선스로 공개해야 합니다. 경우에 따라 유사하거나 관련된 라이선스를 사용할 수 있으며, 소프트웨어를 라이브러리로 사용하는 저작물에는 이 조건이 적용되지 않을 수도 있습니다.
+      rule-this-license-explicitly-states-that-it-does-a: 이 라이선스는 상표권을 부여하지 않는다고 명시합니다. 다만 이러한 문구가 없는 라이선스도 묵시적인 상표권을 부여하지 않을 가능성이 높습니다.
+      rule-this-license-includes-a-limitation-of: 이 라이선스에는 책임 제한이 포함되어 있습니다.
+      rule-this-license-explicitly-states-that-it-does-in: 이 라이선스는 기여자의 특허에 대한 어떠한 권리도 부여하지 않는다고 명시합니다.
+      rule-the-license-explicitly-states-that-it-does-not: 이 라이선스는 어떠한 보증도 제공하지 않는다고 명시합니다.
+      tag-applicable-licences: "적용 가능한 라이선스: {count}"
       title-software-licences-compatibility: 소프트웨어 라이선스 호환성
       label-first-license-spdx: "첫 번째 라이센스(SPDX):"
       placeholder-put-your-first-licence-spdx-licence: 첫 번째 라이센스인 SPDX 라이센스를 입력하세요...
@@ -4323,6 +4449,7 @@ tools:
     input-placeholder: XML 콘텐츠를 여기에 붙여넣으세요...
     output: 변환된 JSON
     error: 제공된 XML이 유효하지 않습니다.
+    label-auto-repair: 자동 복구?
   email-normalizer:
     title: 이메일 정규화
     description: 더 쉬운 비교를 위해 이메일 주소를 표준 형식으로 정규화합니다. 중복 제거 및 데이터 정리에 유용합니다.
@@ -4446,6 +4573,7 @@ tools:
     title: 인용 생성기
     description: MLA 또는 APA 형식으로 논문/도서 인용 생성
     texts:
+      message-fill-fields: 제목, 출판사, 연도, 저자를 입력하세요
       label-apa: 무엇
       label-mla: 국회의원
       title-citation-generator: 인용 생성기
@@ -4479,6 +4607,8 @@ tools:
     title: Cron/주중 알람
     description: 시간 및 요일 표현 기반 알람
     texts:
+      tag-next-alarm-at: "다음 알람: {date}"
+      tag-at-days: "시각: {at} ; 요일: {days}"
       title-alarm: 경보
       label-alarm-at: "알람 시간:"
       label-monday: 월요일
@@ -4525,6 +4655,25 @@ tools:
     title: 컬 명령 생성기
     description: CURL 명령줄 생성
     texts:
+      option-request-compressed-response: 압축된 응답 요청
+      option-enable-ssh-compression: SSH 압축 사용
+      option-fail-silently-on-http-errors: HTTP 오류 시 메시지 없이 실패
+      option-fail-on-first-transfer-error-do-not-continue: 첫 번째 전송 오류에서 실패하고 계속하지 않음
+      option-show-document-info-only: 문서 정보만 표시
+      option-include-protocol-response-headers-in-output: 출력에 프로토콜 응답 헤더 포함
+      option-allow-insecure-server-connections-when-using: SSL 사용 시 안전하지 않은 서버 연결 허용
+      option-resolve-names-to-ipv4-addresses: 이름을 IPv4 주소로 확인
+      option-resolve-names-to-ipv6-addresses: 이름을 IPv6 주소로 확인
+      option-list-only-mode: 목록만 표시 모드
+      option-follow-redirects: 리디렉션 따르기
+      option-follow-redirects-and-send-auth-to-other-hosts: 리디렉션을 따르고 다른 호스트에도 인증 정보 전송
+      option-disable-tcp-keepalive-on-connection: 연결의 TCP keepalive 비활성화
+      option-show-error-even-when-silent-mode-is-used: silent 모드에서도 오류 표시
+      option-suppress-output: 출력 숨기기
+      option-try-ssl-tls-connection: SSL/TLS 연결 시도
+      option-use-sslv2: SSLv2 사용
+      option-use-sslv3: SSLv3 사용
+      option-increase-output-verbosity: 출력을 더 자세히 표시
       message-invalid-json-string: 잘못된 JSON 문자열
       label-url: "URL:"
       placeholder-enter-url: URL을 입력하세요
@@ -5007,6 +5156,7 @@ tools:
     title: PGP 키젠
     description: 새로운 무작위 PGP 개인 및 공개 키(암호 문구 포함 또는 미포함)를 생성합니다.
     texts:
+      message-invalid-bits: 비트 수는 256 <= bits <= 16384 이고 8의 배수여야 합니다
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 비트는 256 <= 비트 <= 16384이어야 하며 8의 배수여야 합니다.
       label-format: "체재:"
       placeholder-select-a-key-format: 키 형식을 선택하세요
@@ -5050,7 +5200,7 @@ tools:
       label-domain-name-or-email-to-encode: 인코딩할 도메인 이름 또는 이메일
   quote-converter:
     title: 견적 변환기
-    description: 따옴표로 묶인 문자열을 \로 변환합니다.
+    description: '문자열의 따옴표를 다른 종류의 따옴표로 변환합니다'
     texts:
       title-single-quotes-to-double-quotes: 작은따옴표를 큰따옴표로
       input-label-single-quoted-string: 작은따옴표로 묶인 문자열
@@ -5064,6 +5214,18 @@ tools:
     title: Rsync 생성기
     description: Rsync 명령 생성기
     texts:
+      option-simulates-the-sync-without-making-changes: 변경 없이 동기화를 시뮬레이션합니다
+      option-preserves-permissions-timestamps-symbolic-and: 권한, 타임스탬프, 심볼릭 링크 및 메타데이터를 유지합니다
+      option-compresses-files-during-transfer-to-save: 대역폭을 절약하기 위해 전송 중 파일을 압축합니다
+      option-displays-detailed-progress-information: 자세한 진행 정보를 표시합니다
+      option-keeps-partially-transferred-files-in-case-of: 중단된 경우 일부만 전송된 파일을 유지합니다
+      option-outputs-more-information-about-the-transfer: 전송 과정에 대한 더 많은 정보를 출력합니다
+      option-formats-output-in-a-more-readable-way: 출력을 더 읽기 쉬운 형식으로 표시합니다
+      option-copies-directories-recursively: 디렉터리를 재귀적으로 복사합니다
+      option-follows-symbolic-links-and-copies-the-target: 심볼릭 링크를 따라가 대상 파일을 복사합니다
+      option-deletes-source-files-after-transfer: 전송 후 원본 파일을 삭제합니다
+      option-removes-files-in-destination-that-no-longer-in: 원본에 더 이상 없는 파일을 대상에서 제거합니다
+      option-copies-files-only-if-the-source-is-newer-than: 원본이 대상보다 최신인 경우에만 파일을 복사합니다
       label-dry-run: 드라이런
       label-archive-mode: 보관 모드
       label-compress: 압박 붕대
@@ -5115,6 +5277,9 @@ tools:
     title: TCPDump 생성기
     description: tcpdump 명령줄 생성
     texts:
+      option-basic-packet-information: 기본 패킷 정보.
+      option-more-packet-details: 더 자세한 패킷 정보.
+      option-full-packet-decoding: 전체 패킷 디코딩.
       label-normal: 정상
       label-minimal-verbosity-v: 최소한의 장황함(-v)
       label-increased-verbosity-vv: 더 자세한 설명(-vv)
@@ -5190,6 +5355,7 @@ tools:
     title: 시간 알람
     description: 특정 날짜와 시간에 알람이 울립니다
     texts:
+      tag-alarm-at: "알람 시각: {date}"
       title-alarm: 경보
       label-alarm-at: "알람 시간:"
       title-timer-finished: 타이머가 완료되었습니다
@@ -5230,6 +5396,17 @@ tools:
     description: Vim 텍스트 편집기 명령어
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS 로케일 날짜 문자열
+      format-unix-timestamp: Unix 타임스탬프
+      format-timestamp: 타임스탬프
+      format-utc-format: UTC 형식
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel 날짜/시간
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: LDAP YMD 타임스탬프
+      format-julian-date-yyyy-ddd: 율리우스일 (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/LDAP 18자리 타임스탬프
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: 이 날짜는 이 형식에 유효하지 않습니다.
       placeholder-put-your-date-string-here: 여기에 날짜를 입력하세요...
       format-jalali: 잘랄리력
@@ -5249,6 +5426,8 @@ tools:
       추출하여 이 과정을 간소화합니다.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: 새 무작위 비밀 키 생성
+      tag-next-in: "{seconds}초 후 다음 코드"
       message-secret-should-be-a-base32-string: 비밀은 base32 문자열이어야 합니다.
       message-please-set-a-secret: 비밀을 설정해주세요
       label-secret: 비밀
@@ -5694,6 +5873,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: "마이크 접근이 거부되었습니다(오류는 콘솔에도 있습니다):"
   qr-code-generator:
     texts:
+      button-download-as: 다운로드 ({format})
       label-text: "텍스트:"
       placeholder-your-link-or-text: 귀하의 링크나 텍스트...
       label-foreground-color: "전경색:"
@@ -5918,6 +6098,7 @@ tools:
       tag-unicode-sets: 유니코드 세트(
       tag-v: ~에
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: 빈 매치 유지
     groups: 여러 떼
   email-parser:
     title: 이메일 파서
@@ -5957,6 +6138,7 @@ tools:
     title: Htpasswd/htaccess 생성기
     description: htpassword/htaccess 사용자/비밀번호 생성기
     texts:
+      message-empty: 사용자 이름과 비밀번호는 비워 둘 수 없습니다
       label-bcrypt: 비크립트
       label-md5: MD5
       label-apache-md5-apr1: 아파치 MD5(apr1)
@@ -6008,6 +6190,7 @@ tools:
       label-styled-numbers: 위 첨자, 아래 첨자 및 원문자 숫자 (x² → x2, ① → 1)
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: "{base}진수 값이 여기에 표시됩니다..."
       label-input-number: 입력 번호
       placeholder-put-your-number-here-ex-42: "여기에 번호를 입력하세요 (예: 42)"
       label-input-base: 입력 기반
@@ -6182,6 +6365,8 @@ tools:
     title: 16진수 인코더/디코더
     description: 16진수 버퍼를 숫자(비트, 엔디안, 부호 또는 부동 소수점 또는 문자) 및 구조로 인코딩 및 디코딩합니다.
     texts:
+      tag-types-syntax: "타입 구문:"
+      tag-types-legend: 여기서 "u"는 "unsigned"(부호 없음) ; "be"는 "Big Endian" ; {size}는 비트 수 ; {arraySize}는 배열의 고정 크기를 의미합니다
       message-struct-definition-is-not-a-valid-json: 구조체 정의가 유효한 JSON이 아닙니다.
       label-decimal: 소수
       label-binary: 이진법
@@ -6419,6 +6604,7 @@ tools:
     title: Docker Compose를 Quadlet으로
     description: Docker Compose 파일 콘텐츠를 Podman Quadlet으로 변환
     texts:
+      title-quadlet-file: "Quadlet 파일: {file}"
       label-no: 아니요
       label-always: 언제나
       label-on-failure: 실패 시
@@ -6564,6 +6750,47 @@ tools:
     title: DNSBL 검사기
     description: 주어진 IP가 알려진 DNS 블랙리스트 서버(스팸 차단)에 있는지 확인하세요.
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: 스팸 및 익스플로잇에 대한 Spamhaus SBL, XBL, PBL 통합 목록
+      list-spamcops-dynamic-spam-reporting-list: SpamCop의 동적 스팸 신고 목록
+      list-barracudas-reputation-based-spam-blacklist: Barracuda의 평판 기반 스팸 블랙리스트
+      list-sorbs-aggregate-list-for-spam-and-relays: 스팸 및 릴레이에 대한 SORBS 통합 목록
+      list-passive-spam-block-list-based-on-reports: 신고 기반 수동형 스팸 차단 목록
+      list-botnet-and-malware-source-blacklist: 봇넷 및 악성코드 출처 블랙리스트
+      list-user-based-spam-and-unsubscribe-abuse-list: 사용자 기반 스팸 및 수신 거부 악용 목록
+      list-open-proxies-and-spam-bots-used-by-spamhaus: 개방형 프록시 및 스팸 봇 (Spamhaus에서 사용)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT 레벨 1: 직접적인 스팸 출처"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT 레벨 2: 스팸이 많은 네트워크"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT 레벨 3: ISP 전체 대역"
+      list-spamlabs-real-time-spam-blacklist: Spamlab의 실시간 스팸 블랙리스트
+      list-german-based-spam-dnsbl: 독일 기반 스팸 DNSBL
+      list-manitus-spam-and-abuse-blacklist: Manitu의 스팸 및 악용 블랙리스트
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: 화이트리스트와 블랙리스트 항목이 있는 다단계 DNSBL
+      list-real-time-blacklist-for-spam-and-abuse: 스팸 및 악용에 대한 실시간 블랙리스트
+      list-swiss-based-spam-dnsbl: 스위스 기반 스팸 DNSBL
+      list-justspams-spam-and-phishing-list: JustSpam의 스팸 및 피싱 목록
+      list-weighted-private-blacklist-for-spam-sources: 스팸 출처에 대한 Weighted Private Blacklist
+      list-kempts-spam-dnsbl: Kempt의 스팸 DNSBL
+      list-efnets-irc-abuse-and-spam-blacklist: EFNet의 IRC 악용 및 스팸 블랙리스트
+      list-tor-exit-node-blacklist: TOR 출구 노드 블랙리스트
+      list-japanese-short-url-spam-blacklist: 일본의 단축 URL 스팸 블랙리스트
+      list-megarbl-for-spam-and-malware-sources: 스팸 및 악성코드 출처에 대한 MegaRBL
+      list-rats-spam-and-dynamic-ip-blacklists: RATS 스팸 및 동적 IP 블랙리스트
+      list-blocklist-des-abuse-based-blacklist: Blocklist.de의 악용 기반 블랙리스트
+      list-cyberlogics-spam-dnsbl: Cyberlogic의 스팸 DNSBL
+      list-sorbs-spam-specific-list: SORBS 스팸 전용 목록
+      list-sorbs-smtp-open-relay-list: SORBS SMTP 오픈 릴레이 목록
+      list-sorbs-web-server-spam-list: SORBS 웹 서버 스팸 목록
+      list-sorbs-zombie-host-list: SORBS 좀비 호스트 목록
+      list-sorbs-http-spam-list: SORBS HTTP 스팸 목록
+      list-sorbs-miscellaneous-spam-sources: SORBS 기타 스팸 출처
+      list-spfbls-spam-and-phishing-blacklist: SPFBL의 스팸 및 피싱 블랙리스트
+      list-finnish-spam-dnsbl: 핀란드 스팸 DNSBL
+      list-nordspams-spam-blacklist: Nordspam의 스팸 블랙리스트
+      list-fabelsources-spam-dnsbl: Fabelsources 스팸 DNSBL
+      list-romanian-abuse-dnsbl: 루마니아 악용 DNSBL
+      list-indonesian-anti-spam-blacklist: 인도네시아 스팸 방지 블랙리스트
+      tag-error: 오류
+      message-invalid-domain: 잘못된 도메인이거나 A 레코드를 찾을 수 없습니다
       title-dnsbl-multi-checker: DNSBL 멀티 체커
       placeholder-enter-ip-or-domain: IP 또는 도메인을 입력하세요
       label-show-listed-only: 나열된 항목만 표시
@@ -6958,6 +7185,7 @@ tools:
     title: AI용 팩 파일
     description: 코드 소스 파일 디렉토리를 단일 AI 구문 분석 가능 형식(repomix 등)으로 압축합니다.
     texts:
+      button-generate: "{format} 생성"
       title-repomix-like-ai-pack-generator: AI 팩 생성기와 같은 Repomix
       label-directory-structure: "디렉토리 구조:"
       label-include-files-regexp: "포함 파일(정규식):"
@@ -6981,6 +7209,7 @@ tools:
     title: 저항기 계산기
     description: 밴드 색상에서 저항기 값 계산
     texts:
+      tag-valid-colors: "유효한 색상: {colors}"
       label-4-band: 4밴드
       label-5-band: 5밴드
       label-6-band: 6밴드
@@ -7065,6 +7294,8 @@ tools:
     title: SQL 매개변수 생성기
     description: 주어진 매개변수화된 SQL 쿼리와 매개변수로부터 SQL 문을 준비합니다.
     texts:
+      message-missing-named: 이름 있는 매개변수 "{name}"의 값이 없습니다
+      message-missing-positional: 인덱스 {index}의 위치 매개변수 값이 없습니다
       title-sql-generator: SQL 생성기
       label-parameterized-sql-statement: "매개변수화된 SQL 문:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7088,6 +7319,8 @@ tools:
     title: 텍스트 번역기
     description: 한 언어에서 다른 언어로 텍스트 번역(opus-mt 사용)
     texts:
+      message-loading-model: 번역 모델을 불러오는 중...
+      message-translating: 번역 중...
       label-afrikaans: 아프리카 사람
       label-amharic: 암하라어
       label-arabic: 아라비아 말
@@ -7551,6 +7784,8 @@ tools:
     title: CSS 단위 변환기
     description: 일반적인 CSS 단위(em, rem, px, vw, vh, %)에서 값을 변환합니다.
     texts:
+      tag-for-base-font-size: (기본 글꼴 크기 {size}px 기준)
+      tag-for-viewport: (뷰포트 {width}x{height} 기준)
       label-pixels-px: 픽셀(px)
       label-ems-em: 엠스(em)
       label-rems-rem: 렘(rem)
@@ -7578,6 +7813,9 @@ tools:
     description: "EMV TLV(태그 길이 값) 데이터와 확장된 의미를 갖는 개별 태그(예: TVR(태그 95), 터미널 기능(태그
       9F33) 등)를 디코딩합니다."
     texts:
+      form-factor-plastic-card: 플라스틱 카드
+      form-factor-mobile-device: 모바일 기기
+      form-factor-tokenized-device: 토큰화된 기기
       tag-: —
       tag-tag: 꼬리표
       tag-length: 길이
@@ -7617,6 +7855,7 @@ tools:
     title: 파일 분할기
     description: 노드 그룹 또는 줄 그룹별로 JSON, XML 또는 텍스트 파일을 분할합니다.
     texts:
+      tag-chunk: 청크 {number}
       placeholder-strategy-value: 전략적 가치...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: TXT, JSON 또는 XML 파일을 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요.
       tag-split-by-lines: 줄별로 분할
@@ -7765,7 +8004,7 @@ tools:
       tag-send: 보내다
   shamirs-secret-sharing:
     title: 샤미르의 비밀 공유
-    description: Shamir를 사용하여 비밀을 공유하고 재구성할 수 있습니다.
+    description: 'Shamir를 사용하여 비밀을 공유하고 재구성할 수 있습니다.'
     texts:
       label-text: 텍스트
       label-hexadecimal: 16진수
@@ -8121,6 +8360,8 @@ tools:
     description: Docker 레지스트리, 아키텍처 및 이미지 이름을 사용하여 Docker 이미지를 다운로드합니다.
     externalAccess: 이 도구는 사용자가 제공하는 사용자 이름, 비밀번호 또는 토큰을 사용하여 레지스트리에서 Docker 이미지를 다운로드합니다.
     texts:
+      title-download-started: 다운로드가 시작되었습니다
+      text-downloading: "{file} 다운로드 중"
       label-linux-amd64: 리눅스/amd64
       label-linux-arm64: 리눅스/arm64
       label-linux-arm-v7: 리눅스/arm/v7
@@ -8655,6 +8896,9 @@ tools:
       tag-male: 남성
       tag-female: 여성
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: 칼로리 (영양, kcal)
+      unit-calories-cal: 칼로리 (cal)
     title: 식품 에너지 변환기
     description: 에너지(줄)와 칼로리(칼로리) 간 변환
     externalAccess: 널
@@ -8877,6 +9121,7 @@ tools:
     description: HTML 콘텐츠 또는 URL에서 PDF를 생성하고, 형식 선택 및 쿠키 배너 자동 숨기기 기능을 제공합니다.
     externalAccess: 이 도구는 구성된 *자체 호스팅* Puppeteer 웹 서비스로 URL과 HTML 콘텐츠를 전송합니다.
     texts:
+      tag-processed: "{done} / {total} 처리됨"
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9113,6 +9358,7 @@ tools:
     description: Cloudflare DNS/RDAP.org를 사용하여 온라인으로 모든 도메인 이름의 DNS 레코드 및 RDAP를 조회할 수 있습니다.
     externalAccess: 널
     texts:
+      message-query-failed: DNS 쿼리에 실패했습니다
       message-please-enter-a-valid-domain-name: 유효한 도메인 이름을 입력하세요.
       text-dns-records-copied-to-the-clipboard: DNS 레코드가 클립보드에 복사되었습니다.
       label-domain-name: 도메인 이름
@@ -9406,6 +9652,7 @@ tools:
     description: Nmap 스캔 명령어를 생성하는 간단한 명령어 생성 도구입니다.
     externalAccess: 널
     texts:
+      message-no-target: "오류: 대상이 없습니다"
       label-default-scan: 기본 스캔
       label-quick-scan: 빠른 스캔
       label-intense-scan: 집중 스캔
@@ -9452,6 +9699,7 @@ tools:
     description: glob 패턴 매칭에 사용되는 picomatch 라이브러리의 간단한 테스트 도구입니다.
     externalAccess: 널
     texts:
+      tag-no-extglob: "Extglob 사용 안 함 (예: {example})"
       label-pattern: "무늬:"
       placeholder-enter-a-glob-pattern-like-js: "*.js와 같은 글로브 패턴을 입력하세요."
       label-options: "옵션:"
@@ -9473,6 +9721,7 @@ tools:
     description: 달리기 속도를 계산하고, 인기 경주의 예상 완주 시간을 예측하고, 구간별 기록을 분석하고, 훈련 구역을 찾아보세요.
     externalAccess: 널
     texts:
+      label-presets: "프리셋:"
       label-length: "길이:"
       placeholder-e-g-10km-or-100m: "예: 10km 또는 100m"
       label-time: "시간:"
@@ -9611,6 +9860,7 @@ tools:
     title: 형식 변환기
     description: 표준 Markdown, Obsidian, Logseq, Slack, Jira 및 기타 형식 간 변환.
     texts:
+      message-nothing-to-preview: 미리 볼 내용이 없습니다
       label-source-format: 소스 형식
       label-target-format: 대상 형식
       placeholder-input-markdown: 여기에 표준 마크다운, 옵시디언 마크다운 또는 로그시퀘 마크다운 코드를 붙여넣거나 입력하세요...
@@ -9912,6 +10162,8 @@ tools:
       preset-16-bits: 16비트(0~65535)
   paste-image:
     texts:
+      label-format: "형식:"
+      label-quality: "품질:"
       copy-image: 이미지 복사
       copy-as-base64: base64 형식으로 복사
       getoutputextension-image: .{0}
@@ -10067,10 +10319,15 @@ tools:
     uppercase: 대문자 (ABC...)
     lowercase: 소문자(abc...)
     numbers: 숫자 (123...)
-    symbols: 기호(!,
+    symbols: "기호(!, #, $...)"
     length: 비밀번호 길이
     count: 생성할 비밀번호 개수
     excludeSimilar: 유사한 문자(Il1O0o)를 제외합니다.
+    minLetters: "최소 문자 수"
+    minNumbers: "최소 숫자 수"
+    minSymbols: "최소 기호 수"
+    minimumsExceedLength: "최솟값의 합이 비밀번호 길이보다 큽니다"
+    noPasswordGenerated: "현재 설정으로는 비밀번호를 생성할 수 없습니다. 문자 유형을 하나 이상 활성화하거나 최솟값을 낮추세요."
     customCharacters: 추가 문자
     customCharactersPlaceholder: 비밀번호 알파벳에 원하는 문자를 추가하세요
     passwordPlaceholder: 비밀번호...
@@ -10078,6 +10335,30 @@ tools:
     refresh: 새 비밀번호 생성
     copied: 비밀번호가 클립보드에 복사되었습니다
     linkToPassphraseGenerator: 기억하기 쉬운 비밀번호를 선호하시나요? 암호 생성기를 사용해 보세요.
+  nano-address:
+    title: Nano (XNO) 주소 및 단위 변환기
+    description: Nano (XNO) 계정 주소를 검증하고 공개 키로 디코딩하거나, 공개 키를 주소로 인코딩하고, raw와 XNO 간에 변환합니다. 오프라인으로 작동하며 어떤 데이터도 전송되지 않습니다.
+    texts:
+      title-decode: 주소 디코딩 및 검증
+      label-address: Nano 주소
+      label-valid: 유효함
+      yes: 예
+      label-public-key: 공개 키 (16진수)
+      label-checksum: 체크섬 (16진수)
+      label-prefix: 접두사
+      label-normalized-address: 주소 (nano_ 접두사)
+      title-encode: 공개 키를 주소로 변환
+      label-public-key-hex: 공개 키 (16진수 64자)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: raw / XNO 변환기
+      label-raw: raw 단위 금액
+      label-xno: XNO 단위 금액
+      hint-units: 1 XNO = 10^30 raw이며, raw는 프로토콜의 최소 단위입니다. 변환 결과는 정확합니다.
+      error-invalid-format: Nano 주소가 아닙니다 (nano_ 또는 xrb_ 뒤에 Nano 알파벳 60자가 와야 합니다)
+      error-invalid-checksum: 잘못된 체크섬 - 주소에 오타가 있습니다
+      error-invalid-public-key: 공개 키는 32바이트이며 16진수 64자로 표기합니다
+      error-invalid-raw: raw는 음수가 아닌 정수여야 합니다
+      error-invalid-xno: XNO 금액은 소수점 이하 최대 30자리의 음수가 아닌 숫자여야 합니다
   matter-qr-code-decoder:
     title: 매터 QR 코드 디코더
     description: Matter 온보딩 페이로드(MT:... QR 코드 텍스트)를 구성 요소로 해독합니다. 구성 요소에는 수동 페어링 코드,
@@ -10151,7 +10432,7 @@ tools:
       enter-a-valid-http-or-https-url-or-hostname: 유효한 HTTP 또는 HTTPS URL 또는 호스트 이름을 입력하십시오.
       multiple-unicode-scripts: 여러 유니코드 스크립트
       detected-scripts-scripts-join-mixed-scripts-can-indicate-a-spoofing-attempt-although-legitimate-multilingual-text-may-also-use-them: "감지된 스크립트: {0}. 혼합 스크립트는 스푸핑 시도를 나타낼 수 있지만, 정상적인 다국어 텍스트에서도 사용될 수 있습니다."
-      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: 보이지 않거나 서식을 지정하는 문자(0개)가 감지되었습니다.
+      invisiblecharacters-length-invisible-or-formatting-character-s-were-detected: 보이지 않거나 서식을 지정하는 문자({0}개)가 감지되었습니다.
       confusablecharacters-length-potentially-confusing-unicode-character-s-were-detected: 혼동을 일으킬 수 있는 유니코드 문자 {0}개가 감지되었습니다.
       text-to-analyze: "분석할 텍스트:"
       text-to-analyze-placeholder: 유니코드 문자가 포함된 텍스트를 입력하세요
@@ -10273,3 +10554,16 @@ analogSignalConverter:
     formula-value: 값
     formula-signal: 신호
     column-percent: 범위
+ui:
+  invalid-mac-address: 잘못된 MAC 주소
+  invalid-partial-mac-address: 잘못된 부분 MAC 주소
+  browser-timezone: 브라우저 시간대
+  original-text: 원본 텍스트
+  modified-text: 수정된 텍스트
+  input-text: 입력 텍스트
+  data-table: 데이터 표
+  drop-files: 파일을 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요
+  search: 검색...
+  no-results: 검색 결과가 없습니다
+  browse-files: 파일 찾아보기
+  paste-image: 클립보드에서 이미지 붙여넣기

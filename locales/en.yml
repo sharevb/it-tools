@@ -244,7 +244,7 @@ tools:
       copy: Copy
       refresh: Refresh
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Denied Characters (ie, visually similar { oO01lI } or punctuations)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Denied Characters (ie, visually similar oO01lI or punctuations)
       placeholder-put-characters-to-deny-from-token: Put characters to deny from token
       label-number-of-token-to-generate: Number of token to generate
       label-allow-ambiguous-characters: Allows Visually Ambigous Characters
@@ -329,6 +329,7 @@ tools:
     title: Camera recorder
     description: Take a picture or record a video from your webcam or camera.
     texts:
+      message-permission-blocked: Your browser has blocked permission request or does not support it. You need to grant permission manually in your browser settings (usually the lock icon in the address bar).
       label-video: 'Video:'
       placeholder-select-camera: Select camera
       label-audio: 'Audio:'
@@ -349,6 +350,9 @@ tools:
       Find the javascript keycode, code, location and modifiers of any pressed
       key.
     texts:
+      placeholder-key-name: Key name...
+      label-keyboard-layout: 'Keyboard layout:'
+      placeholder-keyboard-layout: Select keyboard layout
       label-key: 'Key :'
       label-keycode: 'Keycode :'
       label-code: 'Code :'
@@ -387,6 +391,30 @@ tools:
       Validate and generate crontab and get the human-readable description of
       the cron schedule.
     texts:
+      meaning-any-value: Any value
+      meaning-range-of-values: Range of values
+      meaning-list-of-values: List of values
+      meaning-step-values: Step values
+      meaning-once-every-year-at-midnight-of-1-january: Once every year at midnight of 1 January
+      meaning-same-as: Same as {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Once a month at midnight on the first day
+      meaning-once-a-week-at-midnight-on-sunday-morning: Once a week at midnight on Sunday morning
+      meaning-once-a-day-at-midnight: Once a day at midnight
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Once an hour at the beginning of the hour
+      meaning-run-at-startup: Run at startup
+      meaning-one-or-another-in-the-day-of-month-field-you-7: 'One or another. In the Day-of-month field you could enter 7, and if you didn''t care what day of the week the seventh was, you could enter ? in the Day-of-week field'
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: The L wildcard in the Day-of-month or Day-of-week fields specifies the last day of the month or week.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: The W wildcard in the Day-of-month field specifies a weekday. In the Day-of-month field, 3W specifies the weekday closest to day 3 of the month.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: 'The # wildcard in the Day-of-week field specifies the nth weekday of the month. 3#5 specifies the fifth Wednesday of the month'
+      equivalent-every-minute: Every minute
+      equivalent-minutes-1-through-10: Minutes 1 through 10
+      equivalent-at-minutes-1-and-10: At minutes 1 and 10
+      equivalent-every-10-minutes: Every 10 minutes
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: At 9 minutes past the hour, every hour, on day 7, 9, and 11 of the month, only in May, only in 2021
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: At 9 minutes past the hour, every hour, on the last day of the month, only in May, only in 2019 and 2020
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: 'At 04:19 AM, on the weekday nearest day 3 of the month, only in September, only in 2019 and 2020'
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 'At 9 minutes past the hour, between 08:00 AM and 08:59 PM, on the fifth Wednesday of the month, only in December, only in 2019 and 2020'
+      text-next-execution-times: 'Next 5 execution times:'
       message-this-cron-is-invalid: This cron is invalid
       placeholder-: '* * * * *'
       label-unix-standard: Unix standard
@@ -447,6 +475,7 @@ tools:
       Easily compare execution time of tasks with this very simple online
       benchmark builder.
     texts:
+      tooltip-delete-value: Delete this value
       label-suite-name: Suite name
       placeholder-suite-name: Suite name...
       label-suite-values: Suite values
@@ -522,6 +551,7 @@ tools:
       end time of a task, for example, the end time and duration of a file
       download.
     texts:
+      text-example: With a concrete example, if you wash 5 plates in 3 minutes and you have 500 plates to wash, it will take you 5 hours to wash them all.
       label-milliseconds: milliseconds
       label-seconds: seconds
       label-minutes: minutes
@@ -537,6 +567,7 @@ tools:
     title: Roman numeral converter
     description: Convert Roman numerals to numbers and convert numbers to Roman numerals.
     texts:
+      message-out-of-range: 'We can only convert numbers between {min} and {max}'
       message-the-input-you-entered-is-not-a-valid-roman-number: The input you entered is not a valid roman number
       text-roman-number-copied-to-the-clipboard: Roman number copied to the clipboard
       text-arabic-number-copied-to-the-clipboard: Arabic number copied to the clipboard
@@ -858,6 +889,7 @@ tools:
     title: MIME types
     description: Convert MIME types to file extensions and vice-versa.
     texts:
+      tag-file-extension: 'file extension:'
       placeholder-select-your-mimetype-here-ex-application-pdf: 'Select your mimetype here... (ex: application/pdf)'
       tag-mime-type-to-extension: Mime type to extension
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Know which file extensions are associated to a mime-type
@@ -978,6 +1010,8 @@ tools:
     title: JSON diff
     description: Compare two JSON objects and get the differences between them.
     texts:
+      label-only-differences: Only show differences
+      message-same: The provided JSONs are the same
       message-invalid-json-format: Invalid JSON format
       label-your-first-json: Your first JSON
       placeholder-paste-your-first-json-here: Paste your first JSON here...
@@ -1024,6 +1058,7 @@ tools:
       Generate your own local, non-routable IP addresses for your network
       according to RFC4193.
     texts:
+      text-method: This tool uses the first method suggested by IETF using the current timestamp plus the mac address, sha1 hashed, and the lower 40 bits to generate your random ULA.
       label-ipv6-ula: 'IPv6 ULA:'
       label-first-routable-block: 'First routable block:'
       label-last-routable-block: 'Last routable block:'
@@ -1069,6 +1104,7 @@ tools:
       Get information about your current device (screen size, pixel-ratio, user
       agent, ...)
     texts:
+      label-time-zone: Time zone
       label-screen-size: Screen size
       label-orientation: Orientation
       label-orientation-angle: Orientation angle
@@ -1260,6 +1296,7 @@ tools:
     title: Text to NATO alphabet
     description: Transform text into the NATO phonetic alphabet for oral transmission.
     texts:
+      tag-result: 'Your text in NATO phonetic alphabet ({lang})'
       text-nato-alphabet-string-copied: NATO alphabet string copied.
       label-use-digits-pronunciation: Use digits pronunciation
       label-use-punctuations-pronunciation: Use punctuations pronunciation
@@ -1298,6 +1335,7 @@ tools:
       Given a start and an end IPv4 address, this tool calculates a valid IPv4
       subnet along with its CIDR notation.
     texts:
+      text-end-lower-than-start: The end IPv4 address is lower than the start IPv4 address. This is not valid and no result could be calculated. In most cases, the solution is to change start and end address.
       label-start-address: Start address
       label-end-address: End address
       label-addresses-in-range: Addresses in range
@@ -1354,6 +1392,10 @@ tools:
       Change the width and height of the image, preview and download it in the
       desired format.
     texts:
+      tag-original-dimensions: 'Original image dimensions: {width}x{height}px'
+      message-canvas-too-large: 'Canvas size exceeds browser limits (max: {side}px per side, max area: {area}M pixels)'
+      tag-preview-dimensions: 'Preview: {width}x{height}px'
+      message-preview-too-large: 'Preview not shown - dimensions too large ({width}x{height}px)'
       label-custom: Custom
       label-original: Original
       label-21-9-ultrawide: 21:9 (Ultrawide)
@@ -1486,6 +1528,7 @@ tools:
     title: API Tester
     description: HTTP API Tester
     texts:
+      tag-status-code: 'Status code = {code}'
       title-api-calling: API Calling
       label-base-api-url: Base API Url
       placeholder-base-api-url: Base API Url
@@ -1716,6 +1759,7 @@ tools:
     title: Countdown
     description: Countdown and alarm at ellapsed duration
     texts:
+      tag-alarm-at: 'Alarm at: {date}'
       title-countdown-time: Countdown time
       title-timer-finished: Timer finished
       title-history: History
@@ -1744,7 +1788,7 @@ tools:
       label-your-text-to-crc: 'Your text to CRC:'
       label-digest-encoding: Digest encoding
       tag-or: OR
-      tag-an-error-occured-hashing-file: An error occured hashing file.
+      tag-an-error-occured-hashing-file: An error occurred hashing file.
   csr-generator:
     title: CSR Generator
     description: Certificate Signing Request generator (PEM format)
@@ -1897,6 +1941,8 @@ tools:
     title: Currency Converter
     description: Convert currency values using https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: '{digits} digits] (also in: {countries})'
+      tag-digits: '{digits} digits]'
       title-currency-converter: Currency Converter
       label-from: From
       label-amount: 'Amount:'
@@ -2314,6 +2360,7 @@ tools:
     title: File Hasher
     description: Compute Hash of files
     texts:
+      message-error-hashing: 'An error occurred while hashing file ''{file}''.'
       label-binary-base-2: Binary (base 2)
       label-hexadecimal-base-16: Hexadecimal (base 16)
       label-base64-base-64: Base64 (base 64)
@@ -2353,7 +2400,7 @@ tools:
       label-file-name: 'File name:'
       label-extension: 'Extension:'
       label-mime-type: 'MIME Type:'
-      an-error-occured-processing: An error occured processing
+      an-error-occured-processing: An error occurred processing
   folder-structure-diagram:
     title: Folder Structure Diagram
     description: tree-like utility for generating ASCII folder structure diagrams
@@ -2439,7 +2486,7 @@ tools:
       label-prompt-tokens: 'Prompt Tokens:'
       label-completion-tokens: 'Completion Tokens:'
       label-used-usd: 'Used USD:'
-      tag-see-openapi-pricings: See OpenAPI Pricings
+      tag-see-openapi-pricings: See OpenAI Pricings
   gzip-converter:
     title: GZip/Deflate converter
     description: Convert text from/to gzip/deflate
@@ -2462,6 +2509,7 @@ tools:
     title: HAR Sanitizer
     description: HAR Files Sanitizer
     texts:
+      tag-all: 'All {title}'
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: Drag and drop a HAR file here, or click to select a file
       title-error: Error
       tag-sanitize-and-download: Sanitize and download
@@ -2495,7 +2543,7 @@ tools:
       label-png: PNG
       label-output-format: Output format
       title-drag-and-drop-a-heic-file-here-or-click-to-select-a-file: Drag and drop a HEIC file here, or click to select a file
-      an-error-occured-processing-heic-heif-is-invalid: 'An error occured processing: HEIC/HEIF is invalid.'
+      an-error-occured-processing-heic-heif-is-invalid: 'An error occurred processing: HEIC/HEIF is invalid.'
   hex-file-converter:
     title: HEX File Converter
     description: Convert between file and hexadecimal representation
@@ -2553,6 +2601,7 @@ tools:
       Convert between standard Markdown, Obsidian, Logseq, Slack, Jira, and
       other formats.
     texts:
+      message-nothing-to-preview: Nothing to preview
       label-source-format: Source Format
       label-target-format: Target Format
       placeholder-input-markdown: Paste or type your standard, Obsidian, or Logseq Markdown here...
@@ -2575,7 +2624,7 @@ tools:
     description: Convert from PNG/JPEG to/from ICO
     texts:
       title-drag-and-drop-an-ico-or-png-jpeg-file-here-or-click-to-select-a-file: Drag and drop an ICO or PNG/JPEG file here, or click to select a file
-      an-error-occured-processing: An error occured processing
+      an-error-occured-processing: An error occurred processing
       invalid-ico-file: Invalid ICO file!
       invalid-png-file: Invalid PNG file!
   illuminance-converter:
@@ -2595,13 +2644,19 @@ tools:
         Then, drag and drop your images below and they will be converted and
         downloaded immediately:
       invalid-image-file: Invalid Image file!
-      an-error-occured-processing: An error occured processing
+      an-error-occured-processing: An error occurred processing
   image-exif-reader:
     title: Image EXIF/Metadata/GPS/JPEG Quality reader
     description: >-
       Read EXIF, IPTC, XMP, GPS and other metadata, JPEG Quality, and other
       infos from images files
     texts:
+      title-file-tags: File tags
+      title-png-file-tags: PNG file tags
+      title-png-text-tags: PNG text tags
+      title-thumbnail-tags: Thumbnail tags
+      title-tags: '{format} tags'
+      message-error-parsing: 'Error parsing image file: {error}'
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Drag and drop a Image file here, or click to select a file
       title-jpeg-quality: JPEG Quality
       label-jpeg-quality: JPEG Quality (%)
@@ -2675,6 +2730,14 @@ tools:
     title: IP Geo Location
     description: Retrieve information about an IPv4/6 address or domain location
     texts:
+      field-host-name: Host Name
+      field-country-code: Country Code
+      field-region-state-code: Region/state Code
+      field-city: City
+      field-postal-code: Postal Code
+      field-latitude-longitude: Latitude/Longitude
+      field-timezone: Timezone
+      field-organization-name: Organization Name
       placeholder-enter-an-ipv4-6: Enter an IPv4/6
       placeholder-optional-ipinfo-io-token: Optional ipinfo.io token
       title-errors-occured: Errors occured
@@ -2702,6 +2765,7 @@ tools:
     title: IPv4/6 Range to CIDR(s) Calculator
     description: Calculate CIDR(s) from an IP Range (IPv4/6)
     texts:
+      text-end-lower-than-start: The end IPv4/6 address is lower than the start IPv4/6 address. This is not valid and no result could be calculated. In most cases, the solution is to change start and end address.
       message-invalid-ipv4-6-address: Invalid ipv4/6 address
       label-start-address: Start address
       placeholder-start-ipv4-6-address: Start IPv4/6 address...
@@ -3233,6 +3297,8 @@ tools:
     title: MongoDB ObjectId Converter
     description: Convert between MongoDB ObjectId and internal timestamp
     texts:
+      title-objectid-to-date: 'ObjectId to Date ({timezone})'
+      title-date-to-objectid: 'Date to ObjectId ({timezone})'
       placeholder-put-your-objectid-here: Put your ObjectId here...
       label-objectid-to-encode: ObjectId to encode
       label-date-and-time: Date and time
@@ -3257,6 +3323,7 @@ tools:
     title: My IP Address
     description: Get your client IP Address (IPv4/6) using https://www.ipify.org/
     texts:
+      message-not-detected: 'Not detected ({error})'
       title-your-ipv4-6-address-details: Your IPv4/6 address details
       label-ipv4: 'IPv4:'
       placeholder-your-ipv4: Your IPv4
@@ -3308,6 +3375,7 @@ tools:
     title: Option43 generator
     description: Generate Option43 Wifi DHCP configuration
     texts:
+      text-raw-values: 'Raw values:'
       label-native: Native
       label-cisco-ios-device: Cisco IOS device
       label-juniper-ex-device: Juniper EX device
@@ -3508,6 +3576,7 @@ tools:
     title: Pin Code Generator
     description: Generate Unique PIN (digits) codes
     texts:
+      label-number-of-digits: 'Number of digits ({count})'
       text-pin-code-copied-to-clipboard: Pin code copied to clipboard!
       label-allow-repeated-digits: Allow repeated digits
       label-number-of-pin-codes-to-generate: Number of PIN codes to generate
@@ -3640,6 +3709,7 @@ tools:
     title: Remove EXIF
     description: Remove Exif from JPEG Files
     texts:
+      message-error-processing: 'An error occurred while processing {file}'
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Drag and drop a Image file here, or click to select a file
   rmb-numbers:
     title: RMB Uppercase Converter
@@ -3664,7 +3734,7 @@ tools:
       label-asn1-signature: 'ASN1 Signature:'
       placeholder-asn1-signature: ASN1 Signature
       label-ssh-signature: 'SSH Signature:'
-      placeholder-ssg-signature: SSG Signature
+      placeholder-ssg-signature: SSH Signature
       title-verify: Verify
       label-your-text-to-verify: 'Your text to verify:'
       placeholder-the-string-to-verify: The string to verify
@@ -3764,6 +3834,7 @@ tools:
     title: SMART Raw Converter
     description: Convert SMART Raw values to human readable
     texts:
+      tag-in-operations: 'in {count} operations'
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Smart Raw Value must be decimal or "0x" hexadecimal.
       label-smart-raw-value: Smart Raw Value
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Put your Smart Raw Value (decimal or '0x' hexa)
@@ -3810,6 +3881,24 @@ tools:
     title: Software licence compatibility
     description: Software Licence compatibility checker and information
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: This software and derivatives may be used for commercial purposes.
+      rule-this-software-may-be-modified: This software may be modified.
+      rule-this-software-may-be-distributed: This software may be distributed.
+      rule-this-software-may-be-used-and-modified-in: This software may be used and modified in private.
+      rule-this-license-provides-an-express-grant-of-from: This license provides an express grant of patent rights from contributors.
+      rule-a-copy-of-the-license-and-copyright-notice-be: A copy of the license and copyright notice must be included with the software.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: A copy of the license and copyright notice must be included with the software in source form, but is not required for binaries.
+      rule-changes-made-to-the-code-must-be-documented: Changes made to the code must be documented.
+      rule-source-code-must-be-made-available-when-the-is: Source code must be made available when the software is distributed.
+      rule-users-who-interact-with-the-software-via-are-a: Users who interact with the software via network are given the right to receive a copy of the source code.
+      rule-modifications-must-be-released-under-the-same: Modifications must be released under the same license when distributing the software. In some cases a similar or related license may be used.
+      rule-modifications-of-existing-files-must-be-under: Modifications of existing files must be released under the same license when distributing the software. In some cases a similar or related license may be used.
+      rule-modifications-must-be-released-under-the-same-2: Modifications must be released under the same license when distributing the software. In some cases a similar or related license may be used, or this condition may not apply to works that use the software as a library.
+      rule-this-license-explicitly-states-that-it-does-a: This license explicitly states that it does NOT grant trademark rights, even though licenses without such a statement probably do not grant any implicit trademark rights.
+      rule-this-license-includes-a-limitation-of: This license includes a limitation of liability.
+      rule-this-license-explicitly-states-that-it-does-in: This license explicitly states that it does NOT grant any rights in the patents of contributors.
+      rule-the-license-explicitly-states-that-it-does-not: The license explicitly states that it does NOT provide any warranty.
+      tag-applicable-licences: 'Applicable licences: {count}'
       title-software-licences-compatibility: Software licences compatibility
       label-first-license-spdx: 'First License (SPDX):'
       placeholder-put-your-first-licence-spdx-licence: Put your first licence SPDX licence...
@@ -4315,6 +4404,7 @@ tools:
     title: Citation Generator
     description: Generate citation of papers/books in MLA or APA format
     texts:
+      message-fill-fields: Please fill Title, Publisher, Year and Authors
       label-apa: APA
       label-mla: MLA
       title-citation-generator: Citation Generator
@@ -4349,6 +4439,8 @@ tools:
     title: Cron/Weekday Alarm
     description: Alarm based on time and weekdays expression
     texts:
+      tag-next-alarm-at: 'Next alarm at: {date}'
+      tag-at-days: 'At: {at} ; Days: {days}'
       title-alarm: Alarm
       label-alarm-at: 'Alarm at:'
       label-monday: Monday
@@ -4395,6 +4487,25 @@ tools:
     title: Curl Command Generator
     description: Generate CURL command lines
     texts:
+      option-request-compressed-response: Request compressed response
+      option-enable-ssh-compression: Enable SSH compression
+      option-fail-silently-on-http-errors: Fail silently on HTTP errors
+      option-fail-on-first-transfer-error-do-not-continue: Fail on first transfer error, do not continue
+      option-show-document-info-only: Show document info only
+      option-include-protocol-response-headers-in-output: Include protocol response headers in output
+      option-allow-insecure-server-connections-when-using: Allow insecure server connections when using SSL
+      option-resolve-names-to-ipv4-addresses: Resolve names to IPv4 addresses
+      option-resolve-names-to-ipv6-addresses: Resolve names to IPv6 addresses
+      option-list-only-mode: List only mode
+      option-follow-redirects: Follow redirects
+      option-follow-redirects-and-send-auth-to-other-hosts: Follow redirects and send auth to other hosts
+      option-disable-tcp-keepalive-on-connection: Disable TCP keepalive on connection
+      option-show-error-even-when-silent-mode-is-used: Show error even when silent mode is used
+      option-suppress-output: Suppress output
+      option-try-ssl-tls-connection: Try SSL/TLS connection
+      option-use-sslv2: Use SSLv2
+      option-use-sslv3: Use SSLv3
+      option-increase-output-verbosity: Increase output verbosity
       message-invalid-json-string: Invalid JSON string
       label-url: 'Url:'
       placeholder-enter-url: Enter URL
@@ -4889,6 +5000,7 @@ tools:
       Generate new random PGP private and public keys (with or without
       passphrase).
     texts:
+      message-invalid-bits: Bits should be 256 <= bits <= 16384 and be a multiple of 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bits should be 256 <= bits <= 16384 and be a multiple of 8
       label-format: 'Format:'
       placeholder-select-a-key-format: Select a key format
@@ -4934,7 +5046,7 @@ tools:
       label-domain-name-or-email-to-encode: Domain name or email to encode
   quote-converter:
     title: Quote Converter
-    description: Convert quoted string from/to \
+    description: 'Convert quoted strings from one kind of quotes to another'
     texts:
       title-single-quotes-to-double-quotes: Single quotes to double quotes
       input-label-single-quoted-string: Single quoted string
@@ -4948,6 +5060,18 @@ tools:
     title: Rsync Generator
     description: Rsync command generator
     texts:
+      option-simulates-the-sync-without-making-changes: Simulates the sync without making changes
+      option-preserves-permissions-timestamps-symbolic-and: Preserves permissions, timestamps, symbolic links, and metadata
+      option-compresses-files-during-transfer-to-save: Compresses files during transfer to save bandwidth
+      option-displays-detailed-progress-information: Displays detailed progress information
+      option-keeps-partially-transferred-files-in-case-of: Keeps partially transferred files in case of interruption
+      option-outputs-more-information-about-the-transfer: Outputs more information about the transfer process
+      option-formats-output-in-a-more-readable-way: Formats output in a more readable way
+      option-copies-directories-recursively: Copies directories recursively
+      option-follows-symbolic-links-and-copies-the-target: Follows symbolic links and copies the target files
+      option-deletes-source-files-after-transfer: Deletes source files after transfer
+      option-removes-files-in-destination-that-no-longer-in: Removes files in destination that no longer exist in the source
+      option-copies-files-only-if-the-source-is-newer-than: Copies files only if the source is newer than the destination
       label-dry-run: Dry Run
       label-archive-mode: Archive mode
       label-compress: Compress
@@ -4999,6 +5123,9 @@ tools:
     title: TCPDump Generator
     description: Generate tcpdump command line
     texts:
+      option-basic-packet-information: Basic packet information.
+      option-more-packet-details: More packet details.
+      option-full-packet-decoding: Full packet decoding.
       label-normal: Normal
       label-minimal-verbosity-v: Minimal verbosity (-v)
       label-increased-verbosity-vv: Increased verbosity (-vv)
@@ -5073,6 +5200,7 @@ tools:
     title: Time Alarm
     description: Alarm at a specific date and time
     texts:
+      tag-alarm-at: 'Alarm at: {date}'
       title-alarm: Alarm
       label-alarm-at: 'Alarm at:'
       title-timer-finished: Timer finished
@@ -5115,6 +5243,17 @@ tools:
     description: Vim text editor commands
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS locale date string
+      format-unix-timestamp: Unix timestamp
+      format-timestamp: Timestamp
+      format-utc-format: UTC format
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel date/time
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: LDAP YMD Timestamp
+      format-julian-date-yyyy-ddd: Julian Date (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/LDAP 18 digits Timestamp
+      format-net-ticks: '.Net ticks'
       message-this-date-is-invalid-for-this-format: This date is invalid for this format
       placeholder-put-your-date-string-here: Put your date string here...
       format-jalali: Jalali
@@ -5137,6 +5276,8 @@ tools:
       by extracting the "inner Text" directly from the copied HTML.
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Generate a new random secret
+      tag-next-in: 'Next in {seconds}s'
       message-secret-should-be-a-base32-string: Secret should be a base32 string
       message-please-set-a-secret: Please set a secret
       label-secret: Secret
@@ -5685,7 +5826,7 @@ tools:
       message-provided-xslt-is-not-valid: Provided XSLT is not valid.
       message-provided-xml-is-not-valid: Provided XML is not valid.
       title-input: Input
-      label-xlst: XLST
+      label-xlst: XSLT
       placeholder-put-your-xslt-here: Put your XSLT here...
       label-xml: XML
       placeholder-put-your-xml-here: Put your XML here...
@@ -5777,6 +5918,7 @@ tools:
       Compute your chmod permissions and commands with this online chmod
       calculator.
     texts:
+      link-cheatsheet: See chmod command cheatsheet.
       message-invalid-octal-permission-string: Invalid octal permission string
       message-invalid-symbolic-permission-string: Invalid symbolic permission string
       placeholder-put-your-octal-permissions-here: Put your octal permissions here...
@@ -5887,6 +6029,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: 'Microphone access denied (the error is also in the console):'
   qr-code-generator:
     texts:
+      button-download-as: 'Download ({format})'
       label-text: 'Text:'
       placeholder-your-link-or-text: Your link or text...
       label-foreground-color: 'Foreground color:'
@@ -6185,6 +6328,8 @@ tools:
     title: JWT parser
     description: Parse and decode your JSON Web Token (jwt) and display its content.
     texts:
+      message-no-key: No secret or key provided
+      message-no-token: No JWT token provided
       message-invalid-jwt: Invalid JWT
       label-jwt-to-decode: JWT to decode
       placeholder-put-your-token-here: Put your token here...
@@ -6285,6 +6430,7 @@ tools:
     title: Htpasswd/htaccess generator
     description: htpassword/htaccess user/password generator
     texts:
+      message-empty: username and password must not be empty
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (apr1)
@@ -6368,6 +6514,7 @@ tools:
       label-styled-numbers: 'Superscript, subscript and circled numbers (x² to x2, ① to 1)'
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: 'Base {base} will be here...'
       label-input-number: Input number
       placeholder-put-your-number-here-ex-42: 'Put your number here (ex: 42)'
       label-input-base: Input base
@@ -6550,6 +6697,8 @@ tools:
       Encode and decode Hex buffers to number (bits, endianess, sign or floating
       point or chars) and structures
     texts:
+      tag-types-syntax: 'Types syntax:'
+      tag-types-legend: 'where "u" means "unsigned" ; "be" means "Big Endian" ; {size} is number of bits ; {arraySize} fixed size for arrays'
       message-struct-definition-is-not-a-valid-json: Struct definition is not a valid JSON
       label-decimal: Decimal
       label-binary: Binary
@@ -6816,6 +6965,7 @@ tools:
     title: HTTP status codes
     description: The list of all HTTP status codes, their name, and their meaning.
     texts:
+      title-search-results: Search results
       placeholder-search-http-status: Search http status...
       title-view-mdn-documentation: View MDN documentation
     constants:
@@ -7045,6 +7195,7 @@ tools:
     title: Docker Compose to Quadlets
     description: Convert Docker compose file content to Podman Quadlets
     texts:
+      title-quadlet-file: 'Quadlet file: {file}'
       label-no: 'no'
       label-always: always
       label-on-failure: on-failure
@@ -7195,6 +7346,47 @@ tools:
     title: DNSBL Checker
     description: Check if a given IP is in any of known DNS Blacklist servers (spam block)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Combines Spamhaus SBL, XBL, and PBL for spam and exploits
+      list-spamcops-dynamic-spam-reporting-list: SpamCop’s dynamic spam reporting list
+      list-barracudas-reputation-based-spam-blacklist: Barracuda’s reputation-based spam blacklist
+      list-sorbs-aggregate-list-for-spam-and-relays: SORBS aggregate list for spam and relays
+      list-passive-spam-block-list-based-on-reports: Passive spam block list based on reports
+      list-botnet-and-malware-source-blacklist: Botnet and malware source blacklist
+      list-user-based-spam-and-unsubscribe-abuse-list: User-based spam and unsubscribe abuse list
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Open proxies and spam bots (used by Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: 'UCEPROTECT Level 1: direct spam sources'
+      list-uceprotect-level-2-spammy-networks: 'UCEPROTECT Level 2: spammy networks'
+      list-uceprotect-level-3-entire-isp-blocks: 'UCEPROTECT Level 3: entire ISP blocks'
+      list-spamlabs-real-time-spam-blacklist: Spamlab’s real-time spam blacklist
+      list-german-based-spam-dnsbl: German-based spam DNSBL
+      list-manitus-spam-and-abuse-blacklist: Manitu’s spam and abuse blacklist
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: Multi-level DNSBL with whitelist and blacklist entries
+      list-real-time-blacklist-for-spam-and-abuse: Real-time blacklist for spam and abuse
+      list-swiss-based-spam-dnsbl: Swiss-based spam DNSBL
+      list-justspams-spam-and-phishing-list: JustSpam’s spam and phishing list
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist for spam sources
+      list-kempts-spam-dnsbl: Kempt’s spam DNSBL
+      list-efnets-irc-abuse-and-spam-blacklist: EFNet’s IRC abuse and spam blacklist
+      list-tor-exit-node-blacklist: TOR exit node blacklist
+      list-japanese-short-url-spam-blacklist: Japanese short URL spam blacklist
+      list-megarbl-for-spam-and-malware-sources: MegaRBL for spam and malware sources
+      list-rats-spam-and-dynamic-ip-blacklists: RATS spam and dynamic IP blacklists
+      list-blocklist-des-abuse-based-blacklist: Blocklist.de’s abuse-based blacklist
+      list-cyberlogics-spam-dnsbl: Cyberlogic’s spam DNSBL
+      list-sorbs-spam-specific-list: SORBS spam-specific list
+      list-sorbs-smtp-open-relay-list: SORBS SMTP open relay list
+      list-sorbs-web-server-spam-list: SORBS web server spam list
+      list-sorbs-zombie-host-list: SORBS zombie host list
+      list-sorbs-http-spam-list: SORBS HTTP spam list
+      list-sorbs-miscellaneous-spam-sources: SORBS miscellaneous spam sources
+      list-spfbls-spam-and-phishing-blacklist: SPFBL’s spam and phishing blacklist
+      list-finnish-spam-dnsbl: Finnish spam DNSBL
+      list-nordspams-spam-blacklist: Nordspam’s spam blacklist
+      list-fabelsources-spam-dnsbl: Fabelsources spam DNSBL
+      list-romanian-abuse-dnsbl: Romanian abuse DNSBL
+      list-indonesian-anti-spam-blacklist: Indonesian anti-spam blacklist
+      tag-error: Error
+      message-invalid-domain: Invalid domain or no A record found
       title-dnsbl-multi-checker: DNSBL Multi-Checker
       placeholder-enter-ip-or-domain: Enter IP or domain
       label-show-listed-only: Show Listed Only
@@ -7619,6 +7811,7 @@ tools:
       Pack a directory of code source files to a single AI parsable form (like
       repomix)
     texts:
+      button-generate: 'Generate {format}'
       title-repomix-like-ai-pack-generator: Repomix like AI Pack Generator
       label-directory-structure: 'Directory Structure:'
       label-include-files-regexp: 'Include Files (RegExp):'
@@ -7642,6 +7835,7 @@ tools:
     title: Resistor Calculator
     description: Compute Resistor values from/to band colors
     texts:
+      tag-valid-colors: 'Valid colors: {colors}'
       label-4-band: 4-band
       label-5-band: 5-band
       label-6-band: 6-band
@@ -7726,6 +7920,8 @@ tools:
     title: SQL Parameters Generator
     description: Prepare SQL statement from a given parametrized SQL query and parameters
     texts:
+      message-missing-named: 'Missing value for named parameter "{name}"'
+      message-missing-positional: 'Missing value for positional parameter at index {index}'
       title-sql-generator: SQL Generator
       label-parameterized-sql-statement: 'Parameterized SQL statement:'
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
@@ -7751,6 +7947,8 @@ tools:
     title: Text Translator
     description: Translate text from one language to another (using opus-mt)
     texts:
+      message-loading-model: Loading translation model...
+      message-translating: Translating...
       label-afrikaans: Afrikaans
       label-amharic: Amharic
       label-arabic: Arabic
@@ -8231,6 +8429,8 @@ tools:
     title: CSS Units Converter
     description: Convert values from common CSS units (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: '(for base font size of {size}px)'
+      tag-for-viewport: '(for viewport of {width}x{height})'
       label-pixels-px: Pixels (px)
       label-ems-em: Ems (em)
       label-rems-rem: Rems (rem)
@@ -8260,6 +8460,9 @@ tools:
       extended meaning (such as TVR (Tag 95), Terminal Capabilities (Tag 9F33),
       etc.)
     texts:
+      form-factor-plastic-card: Plastic card
+      form-factor-mobile-device: Mobile device
+      form-factor-tokenized-device: Tokenized device
       tag-: —
       tag-tag: Tag
       tag-length: Length
@@ -8299,6 +8502,7 @@ tools:
     title: File Splitter
     description: Split JSON, XML or text file either by group of nodes or by group of lines
     texts:
+      tag-chunk: 'Chunk {number}'
       placeholder-strategy-value: Strategy value...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: Drag and drop a TXT, JSON or XML file here, or click to select a file
       tag-split-by-lines: Split by Lines
@@ -8426,7 +8630,7 @@ tools:
       title-logs: Logs
       label-ghostscript: Ghostscript
       process-run-failed: Process run failed
-      an-error-occured-processing: An error occured processing
+      an-error-occured-processing: An error occurred processing
   serial-console:
     title: Serial Port Console
     description: Connect, read and send message to Serial Port
@@ -8449,7 +8653,7 @@ tools:
       tag-send: Send
   shamirs-secret-sharing:
     title: Shamirs Secret Sharing
-    description: Allow to share and recompose a secret using Shamir\
+    description: 'Allow to share and recompose a secret using Shamir''s Secret Sharing'
     texts:
       label-text: Text
       label-hexadecimal: Hexadecimal
@@ -8791,6 +8995,8 @@ tools:
       This tool downloads Docker Images from registry (and with username,
       password or token you provide)
     texts:
+      title-download-started: Download started
+      text-downloading: 'Downloading {file}'
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9308,6 +9514,9 @@ tools:
       tag-male: Male
       tag-female: Female
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Calories (Nutritional, kcal)
+      unit-calories-cal: Calories (cal)
     title: Food Energy Converter
     description: Convert between food (joule, calories)
     externalAccess: 'null'
@@ -9519,7 +9728,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Must set one of messages | function
+        must-set-one-of-messages-or-function: Must set one of messages {'|'} function
         function-must-set-messages: Function must set messages
   dead-pixel-tester:
     title: Dead Pixel Tester
@@ -9540,6 +9749,7 @@ tools:
       This tool sends URLs and HTML content to the *self hosted* Puppeteer
       webservice configured.
     texts:
+      tag-processed: '{done} / {total} processed'
       label-a2: A2
       label-a3: A3
       label-a4: A4
@@ -9752,6 +9962,7 @@ tools:
       DNS/RDAP.org.
     externalAccess: 'null'
     texts:
+      message-query-failed: DNS query failed
       message-please-enter-a-valid-domain-name: Please enter a valid domain name
       text-dns-records-copied-to-the-clipboard: DNS records copied to the clipboard
       label-domain-name: Domain name
@@ -10051,6 +10262,7 @@ tools:
     description: A simple command builder for generating Nmap scan commands.
     externalAccess: 'null'
     texts:
+      message-no-target: 'ERROR: Target is missing'
       label-default-scan: Default Scan
       label-quick-scan: Quick Scan
       label-intense-scan: Intense Scan
@@ -10099,6 +10311,7 @@ tools:
       matching.
     externalAccess: 'null'
     texts:
+      tag-no-extglob: 'No Extglob (like {example})'
       label-pattern: 'Pattern:'
       placeholder-enter-a-glob-pattern-like-js: Enter a glob pattern like *.js
       label-options: 'Options:'
@@ -10125,6 +10338,7 @@ tools:
       break down splits, and find your training zones.
     externalAccess: 'null'
     texts:
+      label-presets: 'Presets:'
       label-length: 'Length:'
       placeholder-e-g-10km-or-100m: e.g. 10km or 100m
       label-time: 'Time:'
@@ -10557,6 +10771,8 @@ tools:
     externalAccess: 'null'
   paste-image:
     texts:
+      label-format: 'Format:'
+      label-quality: 'Quality:'
       copy-image: Copy image
       copy-as-base64: Copy as base64
       getoutputextension-image: .{0}
@@ -10896,3 +11112,16 @@ collapsibleToolMenu:
     collapsing: Collapsing...
     collapse-all-tools: Collapse All Tools
     expand-all-tools: Expand All Tools
+ui:
+  invalid-mac-address: Invalid MAC address
+  invalid-partial-mac-address: Invalid partial MAC address
+  browser-timezone: Browser TZ
+  original-text: original text
+  modified-text: modified text
+  input-text: Input text
+  data-table: Data table
+  drop-files: Drag and drop files here, or click to select files
+  search: Search...
+  no-results: No results found
+  browse-files: Browse files
+  paste-image: Paste an image from clipboard

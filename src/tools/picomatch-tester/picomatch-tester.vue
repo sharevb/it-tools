@@ -87,7 +87,9 @@ const batchResults = computed(() =>
           <NCheckbox v-model:checked="options.dot">{{
             t('tools.picomatch-tester.texts.tag-match-dotfiles')
           }}</NCheckbox>
-          <NCheckbox v-model:checked="options.noext"> No Extglob (like +(a|b)) </NCheckbox>
+          <NCheckbox v-model:checked="options.noext">
+            {{ $t('tools.picomatch-tester.texts.tag-no-extglob', { example: '+(a|b)' }) }}
+          </NCheckbox>
           <NCheckbox v-model:checked="options.noglobstar">{{
             t('tools.picomatch-tester.texts.tag-no-nested-directories-with-globstars')
           }}</NCheckbox>

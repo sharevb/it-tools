@@ -102,8 +102,12 @@ const convertedValue = computed(() => {
       <c-card :title="t('tools.css-units-converter.texts.title-conversion')">
         <n-p>
           {{ inputValue }}{{ fromUnit }} = {{ convertedValue }}{{ toUnit }}
-          <span v-if="usesRelativeUnits">(for base font size of {{ baseFontSize }}px)</span>
-          <span v-if="usesViewportUnits">(for viewport of {{ viewportWidth }}x{{ viewportHeight }})</span>
+          <span v-if="usesRelativeUnits">{{
+            $t('tools.css-units-converter.texts.tag-for-base-font-size', { size: baseFontSize })
+          }}</span>
+          <span v-if="usesViewportUnits">{{
+            $t('tools.css-units-converter.texts.tag-for-viewport', { width: viewportWidth, height: viewportHeight })
+          }}</span>
         </n-p>
         <input-copyable
           :label="t('tools.css-units-converter.texts.label-converted-value')"

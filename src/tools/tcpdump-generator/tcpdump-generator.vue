@@ -21,21 +21,25 @@ const writeFile = ref('');
 const expression = ref('');
 
 const verbosityLevels = [
-  { label: t('tools.tcpdump-generator.texts.label-normal'), value: '', description: 'Basic packet information.' },
+  {
+    label: t('tools.tcpdump-generator.texts.label-normal'),
+    value: '',
+    description: t('tools.tcpdump-generator.texts.option-basic-packet-information'),
+  },
   {
     label: t('tools.tcpdump-generator.texts.label-minimal-verbosity-v'),
     value: '-v',
-    description: 'Basic packet information.',
+    description: t('tools.tcpdump-generator.texts.option-basic-packet-information'),
   },
   {
     label: t('tools.tcpdump-generator.texts.label-increased-verbosity-vv'),
     value: '-vv',
-    description: 'More packet details.',
+    description: t('tools.tcpdump-generator.texts.option-more-packet-details'),
   },
   {
     label: t('tools.tcpdump-generator.texts.label-maximum-verbosity-vvv'),
     value: '-vvv',
-    description: 'Full packet decoding.',
+    description: t('tools.tcpdump-generator.texts.option-full-packet-decoding'),
   },
 ];
 

@@ -171,6 +171,38 @@ tools:
       label-png: PNG
       label-jpeg: JPEG
       label-webp: WebP
+  landscape-portrait:
+    title: Οριζόντια ↔ κατακόρυφη
+    description: Μετατρέψτε μια φωτογραφία στον αντίθετο προσανατολισμό και γεμίστε τον νέο χώρο με θόλωμα, χρώματα ή τεντωμένες άκρες.
+    texts:
+      drag-drop: Σύρετε και αποθέστε τη φωτογραφία σας εδώ ή κάντε κλικ για επιλογή
+      change-image: Αλλαγή φωτογραφίας
+      size: Μέγεθος
+      size-swap: Εναλλαγή πλευρών
+      size-post: Δημοσίευση ({width} × {height})
+      size-wide: Ιστορία / πλατύ ({width} × {height})
+      size-custom: Προσαρμοσμένο
+      width: Πλάτος (px)
+      height: Ύψος (px)
+      already-square: Αυτή η φωτογραφία είναι ήδη τετράγωνη – δεν υπάρχει αντίθετος προσανατολισμός
+      fill: Γέμισμα με
+      fill-blur: Θολή φωτογραφία
+      fill-color: Συμπαγή χρώματα
+      fill-stretch: Τεντωμένες άκρες
+      fill-crop: Τίποτα (περικοπή για γέμισμα)
+      blur-radius: Ακτίνα θολώματος
+      top-color: Χρώμα πάνω
+      bottom-color: Χρώμα κάτω
+      left-color: Χρώμα αριστερά
+      right-color: Χρώμα δεξιά
+      stretch-depth: Βάθος τεντώματος
+      photo-position: Θέση φωτογραφίας
+      part-to-keep: Τμήμα που θα μείνει
+      format: Μορφή
+      quality: Ποιότητα
+      download: Λήψη
+      error-open: Δεν ήταν δυνατό το άνοιγμα αυτού του αρχείου. Δοκιμάστε μια εικόνα JPEG, PNG ή WebP.
+      error-export: Δεν ήταν δυνατή η δημιουργία της φωτογραφίας. Δοκιμάστε μικρότερο μέγεθος.
   chronometer:
     title: Χρονόμετρο
     description: Παρακολουθήστε τη διάρκεια ενός πράγματος. Ουσιαστικά, ένα
@@ -263,6 +295,7 @@ tools:
     description: Τραβήξτε μια φωτογραφία ή εγγράψτε ένα βίντεο από την κάμερα web ή
       την κάμερά σας.
     texts:
+      message-permission-blocked: Το πρόγραμμα περιήγησής σας έχει αποκλείσει το αίτημα άδειας ή δεν το υποστηρίζει. Πρέπει να παραχωρήσετε την άδεια χειροκίνητα στις ρυθμίσεις του προγράμματος περιήγησης (συνήθως από το εικονίδιο κλειδαριάς στη γραμμή διευθύνσεων).
       label-video: "Βίντεο:"
       placeholder-select-camera: Επιλογή κάμερας
       label-audio: "Ήχος:"
@@ -284,6 +317,9 @@ tools:
     description: Βρείτε τον κωδικό κλειδιού javascript, τον κώδικα, την τοποθεσία
       και τους τροποποιητές οποιουδήποτε πατημένου πλήκτρου.
     texts:
+      placeholder-key-name: Όνομα πλήκτρου...
+      label-keyboard-layout: "Διάταξη πληκτρολογίου:"
+      placeholder-keyboard-layout: Επιλέξτε διάταξη πληκτρολογίου
       label-key: "Κλειδί:"
       label-keycode: "Κωδικός κλειδιού:"
       label-code: "Κωδικός:"
@@ -323,6 +359,30 @@ tools:
     description: Επικυρώστε και δημιουργήστε το crontab και λάβετε την αναγνώσιμη
       από τον άνθρωπο περιγραφή του χρονοδιαγράμματος cron.
     texts:
+      meaning-any-value: Οποιαδήποτε τιμή
+      meaning-range-of-values: Εύρος τιμών
+      meaning-list-of-values: Λίστα τιμών
+      meaning-step-values: Τιμές με βήμα
+      meaning-once-every-year-at-midnight-of-1-january: Μία φορά τον χρόνο, τα μεσάνυχτα της 1ης Ιανουαρίου
+      meaning-same-as: Ίδιο με {name}
+      meaning-once-a-month-at-midnight-on-the-first-day: Μία φορά τον μήνα, τα μεσάνυχτα της πρώτης ημέρας
+      meaning-once-a-week-at-midnight-on-sunday-morning: Μία φορά την εβδομάδα, τα μεσάνυχτα Σαββάτου προς Κυριακή
+      meaning-once-a-day-at-midnight: Μία φορά την ημέρα, τα μεσάνυχτα
+      meaning-once-an-hour-at-the-beginning-of-the-hour: Μία φορά την ώρα, στην αρχή της ώρας
+      meaning-run-at-startup: Εκτέλεση κατά την εκκίνηση
+      meaning-one-or-another-in-the-day-of-month-field-you-7: Το ένα ή το άλλο. Στο πεδίο ημέρας του μήνα μπορείτε να βάλετε 7 και, αν δεν σας ενδιαφέρει ποια ημέρα της εβδομάδας πέφτει η έβδομη, μπορείτε να βάλετε ? στο πεδίο ημέρας της εβδομάδας
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: Ο χαρακτήρας μπαλαντέρ L στα πεδία ημέρας του μήνα ή ημέρας της εβδομάδας ορίζει την τελευταία ημέρα του μήνα ή της εβδομάδας.
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: Ο χαρακτήρας μπαλαντέρ W στο πεδίο ημέρας του μήνα ορίζει μια εργάσιμη ημέρα. Στο πεδίο ημέρας του μήνα, το 3W ορίζει την εργάσιμη ημέρα που είναι πιο κοντά στην 3η ημέρα του μήνα.
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "Ο χαρακτήρας μπαλαντέρ # στο πεδίο ημέρας της εβδομάδας ορίζει τη νιοστή εμφάνιση μιας ημέρας της εβδομάδας στον μήνα. Το 3#5 ορίζει την πέμπτη Τετάρτη του μήνα"
+      equivalent-every-minute: Κάθε λεπτό
+      equivalent-minutes-1-through-10: Λεπτά 1 έως 10
+      equivalent-at-minutes-1-and-10: Στα λεπτά 1 και 10
+      equivalent-every-10-minutes: Κάθε 10 λεπτά
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: 9 λεπτά μετά την ώρα, κάθε ώρα, την 7η, 9η και 11η ημέρα του μήνα, μόνο τον Μάιο, μόνο το 2021
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: 9 λεπτά μετά την ώρα, κάθε ώρα, την τελευταία ημέρα του μήνα, μόνο τον Μάιο, μόνο το 2019 και το 2020
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: Στις 04:19 π.μ., την εργάσιμη ημέρα που είναι πιο κοντά στην 3η ημέρα του μήνα, μόνο τον Σεπτέμβριο, μόνο το 2019 και το 2020
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: 9 λεπτά μετά την ώρα, μεταξύ 08:00 π.μ. και 08:59 μ.μ., την πέμπτη Τετάρτη του μήνα, μόνο τον Δεκέμβριο, μόνο το 2019 και το 2020
+      text-next-execution-times: "Οι επόμενες 5 εκτελέσεις:"
       message-this-cron-is-invalid: Αυτό το cron δεν είναι έγκυρο
       placeholder-: "* * * * *"
       label-unix-standard: Πρότυπο Unix
@@ -381,6 +441,7 @@ tools:
     description: Συγκρίνετε εύκολα τον χρόνο εκτέλεσης των εργασιών με αυτό το πολύ
       απλό online εργαλείο δημιουργίας σημείων αναφοράς.
     texts:
+      tooltip-delete-value: Διαγραφή αυτής της τιμής
       label-suite-name: Όνομα σουίτας
       placeholder-suite-name: Όνομα σουίτας...
       label-suite-values: Τιμές σουίτας
@@ -454,6 +515,7 @@ tools:
       της κατά προσέγγιση ώρας λήξης μιας εργασίας, για παράδειγμα, της ώρας
       λήξης και της διάρκειας μιας λήψης αρχείου.
     texts:
+      text-example: "Ένα συγκεκριμένο παράδειγμα: αν πλένετε 5 πιάτα σε 3 λεπτά και έχετε 500 πιάτα για πλύσιμο, θα χρειαστείτε 5 ώρες για να τα πλύνετε όλα."
       label-milliseconds: χιλιοστά του δευτερολέπτου
       label-seconds: δευτερόλεπτα
       label-minutes: πρακτικά
@@ -470,6 +532,7 @@ tools:
     description: Μετατρέψτε τους λατινικούς αριθμούς σε αριθμούς και μετατρέψτε τους
       αριθμούς σε λατινικούς αριθμούς.
     texts:
+      message-out-of-range: Μπορούμε να μετατρέψουμε μόνο αριθμούς μεταξύ {min} και {max}
       message-the-input-you-entered-is-not-a-valid-roman-number: Η εισαγωγή που εισάγατε δεν είναι έγκυρος λατινικός αριθμός
       text-roman-number-copied-to-the-clipboard: Ο ρωμαϊκός αριθμός αντιγράφηκε στο πρόχειρο
       text-arabic-number-copied-to-the-clipboard: Ο αραβικός αριθμός αντιγράφηκε στο πρόχειρο
@@ -786,6 +849,7 @@ tools:
     title: Τύποι MIME
     description: Μετατρέψτε τύπους MIME σε επεκτάσεις αρχείων και αντίστροφα.
     texts:
+      tag-file-extension: "επέκταση αρχείου:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "Επιλέξτε τον τύπο mime σας εδώ... (π.χ.: εφαρμογή/pdf)"
       tag-mime-type-to-extension: Τύπος Mime σε επέκταση
       tag-know-which-file-extensions-are-associated-to-a-mime-type: Μάθετε ποιες επεκτάσεις αρχείων σχετίζονται με έναν τύπο mime
@@ -850,6 +914,7 @@ tools:
       output-label-formatted-xml-from-your-xml: Μορφοποιημένη XML από την XML σας
       tag-foo: φαγητό
       tag-bar: μπαρ
+      label-auto-repair: Αυτόματη επιδιόρθωση;
   temperature-converter:
     title: Μετατροπέας θερμοκρασίας
     description: Μετατροπές θερμοκρασίας σε βαθμούς Κέλβιν, Κελσίου, Φαρενάιτ,
@@ -905,10 +970,13 @@ tools:
       input-label-your-yaml: Το YAML σας
       input-placeholder-paste-your-yaml-here: Επικολλήστε το YAML σας εδώ...
       output-label-toml-from-your-yaml: TOML από το YAML σας
+      message-provided-yaml-is-not-valid: Το παρεχόμενο YAML δεν είναι έγκυρο.
   json-diff:
     title: Διαφορά JSON
     description: Συγκρίνετε δύο αντικείμενα JSON και βρείτε τις διαφορές μεταξύ τους.
     texts:
+      label-only-differences: Εμφάνιση μόνο των διαφορών
+      message-same: Τα JSON που δόθηκαν είναι ίδια
       message-invalid-json-format: Μη έγκυρη μορφή JSON
       label-your-first-json: Το πρώτο σας JSON
       placeholder-paste-your-first-json-here: Επικολλήστε εδώ το πρώτο σας JSON...
@@ -954,6 +1022,7 @@ tools:
     description: Δημιουργήστε τις δικές σας τοπικές, μη δρομολογήσιμες διευθύνσεις
       IP για το δίκτυό σας σύμφωνα με το πρότυπο RFC4193.
     texts:
+      text-method: "Αυτό το εργαλείο χρησιμοποιεί την πρώτη μέθοδο που προτείνει η IETF: η τρέχουσα χρονική σήμανση και η διεύθυνση MAC κατακερματίζονται με SHA1 και τα 40 χαμηλότερα bit χρησιμοποιούνται για τη δημιουργία του τυχαίου ULA σας."
       label-ipv6-ula: "IPv6 ULA:"
       label-first-routable-block: "Πρώτο μπλοκ δρομολόγησης:"
       label-last-routable-block: "Τελευταίο μπλοκ δρομολόγησης:"
@@ -998,6 +1067,7 @@ tools:
     description: Λάβετε πληροφορίες σχετικά με την τρέχουσα συσκευή σας (μέγεθος
       οθόνης, αναλογία pixel, παράγοντας χρήστη, ...)
     texts:
+      label-time-zone: Ζώνη ώρας
       label-screen-size: Μέγεθος οθόνης
       label-orientation: Προσανατολισμός
       label-orientation-angle: Γωνία προσανατολισμού
@@ -1189,6 +1259,7 @@ tools:
     title: Κείμενο στο αλφάβητο του ΝΑΤΟ
     description: Μετατροπή κειμένου στο φωνητικό αλφάβητο του ΝΑΤΟ για προφορική μετάδοση.
     texts:
+      tag-result: Το κείμενό σας στο φωνητικό αλφάβητο του ΝΑΤΟ ({lang})
       text-nato-alphabet-string-copied: Η αλφαβητική σειρά του ΝΑΤΟ αντιγράφηκε.
       label-use-digits-pronunciation: Χρησιμοποιήστε την προφορά των ψηφίων
       label-use-punctuations-pronunciation: Χρησιμοποιήστε την προφορά των σημείων στίξης
@@ -1227,6 +1298,7 @@ tools:
       εργαλείο υπολογίζει ένα έγκυρο υποδίκτυο IPv4 μαζί με τη σημειογραφία CIDR
       του.
     texts:
+      text-end-lower-than-start: Η τελική διεύθυνση IPv4 είναι μικρότερη από την αρχική διεύθυνση IPv4. Αυτό δεν είναι έγκυρο και δεν ήταν δυνατός ο υπολογισμός αποτελέσματος. Στις περισσότερες περιπτώσεις, η λύση είναι να αντιμεταθέσετε την αρχική και την τελική διεύθυνση.
       label-start-address: Διεύθυνση έναρξης
       label-end-address: Διεύθυνση λήξης
       label-addresses-in-range: Διευθύνσεις εντός εύρους
@@ -1280,6 +1352,10 @@ tools:
     description: Αλλάξτε το πλάτος και το ύψος της εικόνας, κάντε προεπισκόπηση και
       κατεβάστε την στην επιθυμητή μορφή.
     texts:
+      tag-original-dimensions: "Αρχικές διαστάσεις εικόνας: {width}x{height}px"
+      message-canvas-too-large: "Το μέγεθος του καμβά υπερβαίνει τα όρια του προγράμματος περιήγησης (μέγιστο: {side}px ανά πλευρά, μέγιστο εμβαδόν: {area} εκατ. pixel)"
+      tag-preview-dimensions: "Προεπισκόπηση: {width}x{height}px"
+      message-preview-too-large: Η προεπισκόπηση δεν εμφανίζεται – πολύ μεγάλες διαστάσεις ({width}x{height}px)
       label-custom: Εθιμο
       label-original: Πρωτότυπο
       label-21-9-ultrawide: 21:9 (Υπερευρυγώνιος)
@@ -1414,6 +1490,7 @@ tools:
     title: Δοκιμές API
     description: Δοκιμαστής HTTP API
     texts:
+      tag-status-code: Κωδικός κατάστασης = {code}
       title-api-calling: Κλήση API
       label-base-api-url: URL βασικού API
       placeholder-base-api-url: URL βασικού API
@@ -1652,6 +1729,7 @@ tools:
     title: Αντίστροφη μέτρηση
     description: Αντίστροφη μέτρηση και συναγερμός στο χρονικό διάστημα που έχει παρέλθει
     texts:
+      tag-alarm-at: "Ξυπνητήρι στις: {date}"
       title-countdown-time: Χρόνος αντίστροφης μέτρησης
       title-timer-finished: Ο χρονοδιακόπτης ολοκληρώθηκε
       title-history: Ιστορία
@@ -1835,6 +1913,8 @@ tools:
     description: Μετατρέψτε τιμές νομισμάτων χρησιμοποιώντας
       https://github.com/fawazahmed0/exchange-api
     texts:
+      tag-digits-also-in: "{digits} δεκαδικά ψηφία] (επίσης σε: {countries})"
+      tag-digits: "{digits} δεκαδικά ψηφία]"
       title-currency-converter: Μετατροπέας νομισμάτων
       label-from: Από
       label-amount: "Ποσό:"
@@ -2253,6 +2333,7 @@ tools:
     title: Αρχείο Hasher
     description: Υπολογισμός κατακερματισμού αρχείων
     texts:
+      message-error-hashing: Παρουσιάστηκε σφάλμα κατά τον κατακερματισμό του αρχείου «{file}».
       label-binary-base-2: Δυαδικό (βάση 2)
       label-hexadecimal-base-16: Δεκαεξαδικό (βάση 16)
       label-base64-base-64: Βάση64 (βάση64)
@@ -2403,6 +2484,7 @@ tools:
     title: Απολυμαντικό HAS
     description: Απολυμαντικό αρχείων HAR
     texts:
+      tag-all: "Όλα: {title}"
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file:
         Σύρετε και αποθέστε ένα αρχείο HAR εδώ ή κάντε κλικ για να επιλέξετε ένα
         αρχείο
@@ -2541,6 +2623,12 @@ tools:
     description: Διαβάστε EXIF, IPTC, XMP, GPS και άλλα μεταδεδομένα, ποιότητα JPEG
       και άλλες πληροφορίες από αρχεία εικόνων
     texts:
+      title-file-tags: Ετικέτες αρχείου
+      title-png-file-tags: Ετικέτες αρχείου PNG
+      title-png-text-tags: Ετικέτες κειμένου PNG
+      title-thumbnail-tags: Ετικέτες μικρογραφίας
+      title-tags: Ετικέτες {format}
+      message-error-parsing: "Σφάλμα κατά την ανάλυση του αρχείου εικόνας: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         Σύρετε και αποθέστε ένα αρχείο εικόνας εδώ ή κάντε κλικ για να επιλέξετε
         ένα αρχείο
@@ -2620,6 +2708,14 @@ tools:
     title: Γεωγραφική τοποθεσία IP
     description: Ανάκτηση πληροφοριών σχετικά με μια διεύθυνση IPv4/6 ή μια τοποθεσία τομέα
     texts:
+      field-host-name: Όνομα κεντρικού υπολογιστή
+      field-country-code: Κωδικός χώρας
+      field-region-state-code: Κωδικός περιφέρειας/πολιτείας
+      field-city: Πόλη
+      field-postal-code: Ταχυδρομικός κώδικας
+      field-latitude-longitude: Γεωγραφικό πλάτος/μήκος
+      field-timezone: Ζώνη ώρας
+      field-organization-name: Όνομα οργανισμού
       placeholder-enter-an-ipv4-6: Εισαγάγετε ένα IPv4/6
       placeholder-optional-ipinfo-io-token: Προαιρετικό διακριτικό ipinfo.io
       title-errors-occured: Παρουσιάστηκαν σφάλματα
@@ -2646,6 +2742,7 @@ tools:
     title: Υπολογιστής εύρους IPv4/6 έως CIDR(s)
     description: Υπολογισμός CIDR(s) από ένα εύρος IP (IPv4/6)
     texts:
+      text-end-lower-than-start: Η τελική διεύθυνση IPv4/6 είναι μικρότερη από την αρχική διεύθυνση IPv4/6. Αυτό δεν είναι έγκυρο και δεν ήταν δυνατός ο υπολογισμός αποτελέσματος. Στις περισσότερες περιπτώσεις, η λύση είναι να αντιμεταθέσετε την αρχική και την τελική διεύθυνση.
       message-invalid-ipv4-6-address: Μη έγκυρη διεύθυνση ipv4/6
       label-start-address: Διεύθυνση έναρξης
       placeholder-start-ipv4-6-address: Έναρξη διεύθυνσης IPv4/6...
@@ -3181,6 +3278,8 @@ tools:
     title: Μετατροπέας ObjectId MongoDB
     description: Μετατροπή μεταξύ MongoDB ObjectId και εσωτερικής χρονικής σήμανσης
     texts:
+      title-objectid-to-date: ObjectId σε ημερομηνία ({timezone})
+      title-date-to-objectid: Ημερομηνία σε ObjectId ({timezone})
       placeholder-put-your-objectid-here: Βάλτε το ObjectId σας εδώ...
       label-objectid-to-encode: Αναγνωριστικό αντικειμένου για κωδικοποίηση
       label-date-and-time: Ημερομηνία και ώρα
@@ -3206,6 +3305,7 @@ tools:
     description: Λάβετε τη διεύθυνση IP του πελάτη σας (IPv4/6) χρησιμοποιώντας τη
       διεύθυνση https://www.ipify.org/
     texts:
+      message-not-detected: Δεν εντοπίστηκε ({error})
       title-your-ipv4-6-address-details: Στοιχεία διεύθυνσης IPv4/6
       label-ipv4: "IPv4:"
       placeholder-your-ipv4: Το IPv4 σας
@@ -3257,6 +3357,7 @@ tools:
     title: Γεννήτρια Option43
     description: Δημιουργία διαμόρφωσης Option43 Wifi DHCP
     texts:
+      text-raw-values: "Ακατέργαστες τιμές:"
       label-native: Ντόπιος
       label-cisco-ios-device: Συσκευή Cisco IOS
       label-juniper-ex-device: Συσκευή Juniper EX
@@ -3479,6 +3580,7 @@ tools:
     title: Γεννήτρια Ταχυδρομικού Κώδικα
     description: Δημιουργήστε μοναδικούς κωδικούς PIN (ψηφία)
     texts:
+      label-number-of-digits: Αριθμός ψηφίων ({count})
       text-pin-code-copied-to-clipboard: Ο ταχυδρομικός κώδικας αντιγράφηκε στο πρόχειρο!
       label-allow-repeated-digits: Επιτρέπονται επαναλαμβανόμενα ψηφία
       label-number-of-pin-codes-to-generate: Αριθμός κωδικών PIN προς δημιουργία
@@ -3613,6 +3715,7 @@ tools:
     title: Αφαίρεση EXIF
     description: Αφαίρεση Exif από αρχεία JPEG
     texts:
+      message-error-processing: Παρουσιάστηκε σφάλμα κατά την επεξεργασία του {file}
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         Σύρετε και αποθέστε ένα αρχείο εικόνας εδώ ή κάντε κλικ για να επιλέξετε
         ένα αρχείο
@@ -3744,6 +3847,7 @@ tools:
     title: Μετατροπέας SMART Raw
     description: Μετατρέψτε τιμές SMART Raw σε αναγνώσιμες από τον άνθρωπο
     texts:
+      tag-in-operations: σε {count} λειτουργίες
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Η τιμή Smart Raw πρέπει να είναι δεκαδική ή δεκαεξαδική "0x".
       label-smart-raw-value: Έξυπνη Ακατέργαστη Αξία
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Εισάγετε την Έξυπνη Ακατέργαστη Τιμή σας (δεκαδικό ή '0x' δεκαεξαδικό)
@@ -3792,6 +3896,24 @@ tools:
     title: Συμβατότητα με άδειες χρήσης λογισμικού
     description: Έλεγχος συμβατότητας άδειας χρήσης λογισμικού και πληροφορίες
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: Αυτό το λογισμικό και τα παράγωγά του μπορούν να χρησιμοποιηθούν για εμπορικούς σκοπούς.
+      rule-this-software-may-be-modified: Αυτό το λογισμικό μπορεί να τροποποιηθεί.
+      rule-this-software-may-be-distributed: Αυτό το λογισμικό μπορεί να διανεμηθεί.
+      rule-this-software-may-be-used-and-modified-in: Αυτό το λογισμικό μπορεί να χρησιμοποιηθεί και να τροποποιηθεί ιδιωτικά.
+      rule-this-license-provides-an-express-grant-of-from: Αυτή η άδεια παρέχει ρητή παραχώρηση δικαιωμάτων ευρεσιτεχνίας από τους συνεισφέροντες.
+      rule-a-copy-of-the-license-and-copyright-notice-be: Αντίγραφο της άδειας και της σημείωσης πνευματικών δικαιωμάτων πρέπει να συνοδεύει το λογισμικό.
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: Αντίγραφο της άδειας και της σημείωσης πνευματικών δικαιωμάτων πρέπει να συνοδεύει το λογισμικό σε μορφή πηγαίου κώδικα, αλλά δεν απαιτείται για τα δυαδικά αρχεία.
+      rule-changes-made-to-the-code-must-be-documented: Οι αλλαγές που γίνονται στον κώδικα πρέπει να τεκμηριώνονται.
+      rule-source-code-must-be-made-available-when-the-is: Ο πηγαίος κώδικας πρέπει να διατίθεται όταν διανέμεται το λογισμικό.
+      rule-users-who-interact-with-the-software-via-are-a: Οι χρήστες που αλληλεπιδρούν με το λογισμικό μέσω δικτύου έχουν το δικαίωμα να λάβουν αντίγραφο του πηγαίου κώδικα.
+      rule-modifications-must-be-released-under-the-same: Οι τροποποιήσεις πρέπει να εκδίδονται με την ίδια άδεια κατά τη διανομή του λογισμικού. Σε ορισμένες περιπτώσεις μπορεί να χρησιμοποιηθεί παρόμοια ή σχετική άδεια.
+      rule-modifications-of-existing-files-must-be-under: Οι τροποποιήσεις υπαρχόντων αρχείων πρέπει να εκδίδονται με την ίδια άδεια κατά τη διανομή του λογισμικού. Σε ορισμένες περιπτώσεις μπορεί να χρησιμοποιηθεί παρόμοια ή σχετική άδεια.
+      rule-modifications-must-be-released-under-the-same-2: Οι τροποποιήσεις πρέπει να εκδίδονται με την ίδια άδεια κατά τη διανομή του λογισμικού. Σε ορισμένες περιπτώσεις μπορεί να χρησιμοποιηθεί παρόμοια ή σχετική άδεια, ή αυτός ο όρος μπορεί να μην ισχύει για έργα που χρησιμοποιούν το λογισμικό ως βιβλιοθήκη.
+      rule-this-license-explicitly-states-that-it-does-a: Αυτή η άδεια δηλώνει ρητά ότι ΔΕΝ παραχωρεί δικαιώματα εμπορικών σημάτων, παρόλο που και οι άδειες χωρίς τέτοια δήλωση πιθανότατα δεν παραχωρούν σιωπηρά δικαιώματα εμπορικών σημάτων.
+      rule-this-license-includes-a-limitation-of: Αυτή η άδεια περιλαμβάνει περιορισμό ευθύνης.
+      rule-this-license-explicitly-states-that-it-does-in: Αυτή η άδεια δηλώνει ρητά ότι ΔΕΝ παραχωρεί δικαιώματα στις ευρεσιτεχνίες των συνεισφερόντων.
+      rule-the-license-explicitly-states-that-it-does-not: Η άδεια δηλώνει ρητά ότι ΔΕΝ παρέχει καμία εγγύηση.
+      tag-applicable-licences: "Κατάλληλες άδειες χρήσης: {count}"
       title-software-licences-compatibility: Συμβατότητα αδειών χρήσης λογισμικού
       label-first-license-spdx: "Πρώτη Άδεια (SPDX):"
       placeholder-put-your-first-licence-spdx-licence: Βάλτε την πρώτη σας άδεια SPDX...
@@ -4167,6 +4289,7 @@ tools:
     input-placeholder: Επικολλήστε εδώ το περιεχόμενο XML σας...
     output: Μετατρεπόμενο JSON
     error: Η παρεχόμενη XML δεν είναι έγκυρη.
+    label-auto-repair: Αυτόματη επιδιόρθωση;
   email-normalizer:
     title: Κανονικοποιητής ηλεκτρονικού ταχυδρομείου
     description: Κανονικοποιήστε τις διευθύνσεις email σε μια τυπική μορφή για
@@ -4298,6 +4421,7 @@ tools:
     title: Γεννήτρια παραπομπών
     description: Δημιουργήστε παραπομπές σε άρθρα/βιβλία σε μορφή MLA ή APA
     texts:
+      message-fill-fields: Συμπληρώστε τίτλο, εκδότη, έτος και συγγραφείς
       label-apa: ΤΙ
       label-mla: Βουλευτής
       title-citation-generator: Γεννήτρια παραπομπών
@@ -4334,6 +4458,8 @@ tools:
     title: Συναγερμός Cron/Εβδομαδιαίας Ημέρας
     description: Ξυπνητήρι με βάση την ώρα και την έκφραση των εργάσιμων ημερών
     texts:
+      tag-next-alarm-at: "Επόμενο ξυπνητήρι στις: {date}"
+      tag-at-days: "Ώρα: {at} ; Ημέρες: {days}"
       title-alarm: Τρομάζω
       label-alarm-at: "Συναγερμός στις:"
       label-monday: Δευτέρα
@@ -4382,6 +4508,25 @@ tools:
     title: Γεννήτρια εντολών Curl
     description: Δημιουργία γραμμών εντολών CURL
     texts:
+      option-request-compressed-response: Αίτημα για συμπιεσμένη απόκριση
+      option-enable-ssh-compression: Ενεργοποίηση συμπίεσης SSH
+      option-fail-silently-on-http-errors: Αθόρυβη αποτυχία σε σφάλματα HTTP
+      option-fail-on-first-transfer-error-do-not-continue: Αποτυχία στο πρώτο σφάλμα μεταφοράς, χωρίς συνέχεια
+      option-show-document-info-only: Εμφάνιση μόνο των πληροφοριών του εγγράφου
+      option-include-protocol-response-headers-in-output: Συμπερίληψη των κεφαλίδων απόκρισης του πρωτοκόλλου στην έξοδο
+      option-allow-insecure-server-connections-when-using: Να επιτρέπονται μη ασφαλείς συνδέσεις διακομιστή κατά τη χρήση SSL
+      option-resolve-names-to-ipv4-addresses: Επίλυση ονομάτων σε διευθύνσεις IPv4
+      option-resolve-names-to-ipv6-addresses: Επίλυση ονομάτων σε διευθύνσεις IPv6
+      option-list-only-mode: Λειτουργία μόνο λίστας
+      option-follow-redirects: Παρακολούθηση ανακατευθύνσεων
+      option-follow-redirects-and-send-auth-to-other-hosts: Παρακολούθηση ανακατευθύνσεων και αποστολή στοιχείων ταυτοποίησης σε άλλους κεντρικούς υπολογιστές
+      option-disable-tcp-keepalive-on-connection: Απενεργοποίηση του TCP keepalive στη σύνδεση
+      option-show-error-even-when-silent-mode-is-used: Εμφάνιση σφαλμάτων ακόμη και σε αθόρυβη λειτουργία
+      option-suppress-output: Απόκρυψη εξόδου
+      option-try-ssl-tls-connection: Δοκιμή σύνδεσης SSL/TLS
+      option-use-sslv2: Χρήση SSLv2
+      option-use-sslv3: Χρήση SSLv3
+      option-increase-output-verbosity: Πιο αναλυτική έξοδος
       message-invalid-json-string: Μη έγκυρη συμβολοσειρά JSON
       label-url: "URL:"
       placeholder-enter-url: Εισαγάγετε διεύθυνση URL
@@ -4896,6 +5041,7 @@ tools:
     description: Δημιουργήστε νέα τυχαία ιδιωτικά και δημόσια κλειδιά PGP (με ή
       χωρίς φράση πρόσβασης).
     texts:
+      message-invalid-bits: Τα bits πρέπει να είναι 256 <= bits <= 16384 και να είναι πολλαπλάσιο του 8
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
         Τα bits πρέπει να είναι 256 <= bits <= 16384 και να είναι πολλαπλάσιο
         του 8
@@ -4944,7 +5090,7 @@ tools:
       label-domain-name-or-email-to-encode: Όνομα τομέα ή email για κωδικοποίηση
   quote-converter:
     title: Μετατροπέας Προσφορών
-    description: Μετατροπή συμβολοσειράς σε εισαγωγικά από/σε \
+    description: 'Μετατροπή συμβολοσειρών από ένα είδος εισαγωγικών σε άλλο'
     texts:
       title-single-quotes-to-double-quotes: Μονά εισαγωγικά σε διπλά εισαγωγικά
       input-label-single-quoted-string: Συμβολοσειρά με μονά εισαγωγικά
@@ -4958,6 +5104,18 @@ tools:
     title: Γεννήτρια Rsync
     description: Γεννήτρια εντολών Rsync
     texts:
+      option-simulates-the-sync-without-making-changes: Προσομοιώνει τον συγχρονισμό χωρίς να κάνει αλλαγές
+      option-preserves-permissions-timestamps-symbolic-and: Διατηρεί δικαιώματα, χρονικές σημάνσεις, συμβολικούς συνδέσμους και μεταδεδομένα
+      option-compresses-files-during-transfer-to-save: Συμπιέζει τα αρχεία κατά τη μεταφορά για εξοικονόμηση εύρους ζώνης
+      option-displays-detailed-progress-information: Εμφανίζει λεπτομερείς πληροφορίες προόδου
+      option-keeps-partially-transferred-files-in-case-of: Διατηρεί τα μερικώς μεταφερμένα αρχεία σε περίπτωση διακοπής
+      option-outputs-more-information-about-the-transfer: Εμφανίζει περισσότερες πληροφορίες για τη διαδικασία μεταφοράς
+      option-formats-output-in-a-more-readable-way: Μορφοποιεί την έξοδο με πιο ευανάγνωστο τρόπο
+      option-copies-directories-recursively: Αντιγράφει καταλόγους αναδρομικά
+      option-follows-symbolic-links-and-copies-the-target: Ακολουθεί τους συμβολικούς συνδέσμους και αντιγράφει τα αρχεία προορισμού τους
+      option-deletes-source-files-after-transfer: Διαγράφει τα αρχεία προέλευσης μετά τη μεταφορά
+      option-removes-files-in-destination-that-no-longer-in: Αφαιρεί από τον προορισμό τα αρχεία που δεν υπάρχουν πλέον στην προέλευση
+      option-copies-files-only-if-the-source-is-newer-than: Αντιγράφει αρχεία μόνο αν η προέλευση είναι νεότερη από τον προορισμό
       label-dry-run: Ξηρή λειτουργία
       label-archive-mode: Λειτουργία αρχειοθέτησης
       label-compress: Κομπρέσα
@@ -5009,6 +5167,9 @@ tools:
     title: Γεννήτρια TCPDump
     description: Δημιουργία γραμμής εντολών tcpdump
     texts:
+      option-basic-packet-information: Βασικές πληροφορίες πακέτων.
+      option-more-packet-details: Περισσότερες λεπτομέρειες πακέτων.
+      option-full-packet-decoding: Πλήρης αποκωδικοποίηση πακέτων.
       label-normal: Κανονικός
       label-minimal-verbosity-v: Ελάχιστη λεπτομερής περιγραφή (-v)
       label-increased-verbosity-vv: Αυξημένη πολυλογία (-vv)
@@ -5102,6 +5263,7 @@ tools:
     title: Ξυπνητήρι ώρας
     description: Ξυπνητήρι σε συγκεκριμένη ημερομηνία και ώρα
     texts:
+      tag-alarm-at: "Ξυπνητήρι στις: {date}"
       title-alarm: Τρομάζω
       label-alarm-at: "Συναγερμός στις:"
       title-timer-finished: Ο χρονοδιακόπτης ολοκληρώθηκε
@@ -5143,6 +5305,17 @@ tools:
     description: Εντολές επεξεργασίας κειμένου Vim
   date-time-converter:
     texts:
+      format-js-locale-date-string: Συμβολοσειρά ημερομηνίας JS σε τοπική μορφή
+      format-unix-timestamp: Χρονική σήμανση Unix
+      format-timestamp: Χρονική σήμανση
+      format-utc-format: Μορφή UTC
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Ημερομηνία/ώρα Excel
+      format-js-date: Ημερομηνία JS
+      format-ldap-ymd-timestamp: Χρονική σήμανση LDAP YMD
+      format-julian-date-yyyy-ddd: Ιουλιανή ημερομηνία (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime / Χρονική σήμανση LDAP 18 ψηφίων
+      format-net-ticks: Χτύποι (ticks) .Net
       message-this-date-is-invalid-for-this-format: Αυτή η ημερομηνία δεν είναι έγκυρη για αυτήν τη μορφή
       placeholder-put-your-date-string-here: Βάλτε εδώ την ημερομηνία που θέλετε...
       format-jalali: Τζαλαλί
@@ -5165,6 +5338,8 @@ tools:
       "εσωτερικό κείμενο" απευθείας από το αντιγραμμένο HTML.'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: Δημιουργία νέου τυχαίου μυστικού
+      tag-next-in: Επόμενο σε {seconds} δευτ.
       message-secret-should-be-a-base32-string: Το μυστικό θα πρέπει να είναι μια συμβολοσειρά base32
       message-please-set-a-secret: Παρακαλώ ορίστε ένα μυστικό
       label-secret: Μυστικό
@@ -5754,6 +5929,7 @@ tools:
     description: Υπολογίστε τα δικαιώματα και τις εντολές chmod με αυτήν την
       ηλεκτρονική αριθμομηχανή chmod.
     texts:
+      link-cheatsheet: Δείτε τον συνοπτικό οδηγό της εντολής chmod.
       message-invalid-octal-permission-string: Μη έγκυρη οκταδική συμβολοσειρά δικαιωμάτων
       message-invalid-symbolic-permission-string: Μη έγκυρη συμβολική συμβολοσειρά δικαιωμάτων
       placeholder-put-your-octal-permissions-here: Βάλτε τα οκταδικά σας δικαιώματα εδώ...
@@ -5869,6 +6045,7 @@ tools:
           μικρόφωνο απαγορεύτηκε (το σφάλμα βρίσκεται επίσης στην κονσόλα):"
   qr-code-generator:
     texts:
+      button-download-as: Λήψη ({format})
       label-text: "Κείμενο:"
       placeholder-your-link-or-text: Ο σύνδεσμος ή το κείμενό σας...
       label-foreground-color: "Χρώμα προσκηνίου:"
@@ -6117,6 +6294,7 @@ tools:
       tag-unicode-sets: Σύνολα Unicode (
       tag-v: σε
       tag-xa0: 🔥
+      tag-keep-empty-matches: Διατήρηση κενών αντιστοιχίσεων
     groups: Ομάδες
   email-parser:
     title: Αναλυτής ηλεκτρονικού ταχυδρομείου
@@ -6173,6 +6351,8 @@ tools:
     description: Αναλύστε και αποκωδικοποιήστε το JSON Web Token (jwt) σας και
       εμφανίστε το περιεχόμενό του.
     texts:
+      message-no-key: Δεν δόθηκε μυστικό ή κλειδί
+      message-no-token: Δεν δόθηκε διακριτικό JWT
       message-invalid-jwt: Μη έγκυρο JWT
       label-jwt-to-decode: JWT για αποκωδικοποίηση
       placeholder-put-your-token-here: Βάλε το κουπόνι σου εδώ...
@@ -6284,6 +6464,7 @@ tools:
     title: Γεννήτρια Htpasswd/htaccess
     description: γεννήτρια χρήστη/κωδικού πρόσβασης htpassword/htaccess
     texts:
+      message-empty: το όνομα χρήστη και ο κωδικός πρόσβασης δεν πρέπει να είναι κενά
       label-bcrypt: Bcrypt
       label-md5: MD5
       label-apache-md5-apr1: Apache MD5 (απρ1)
@@ -6367,6 +6548,7 @@ tools:
       label-styled-numbers: Αριθμοί σε εκθέτη, δείκτη και κύκλο (x² → x2, ① → 1)
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: Η βάση {base} θα εμφανιστεί εδώ...
       label-input-number: Εισαγωγή αριθμού
       placeholder-put-your-number-here-ex-42: "Βάλτε τον αριθμό σας εδώ (π.χ.: 42)"
       label-input-base: Βάση εισόδου
@@ -6548,6 +6730,8 @@ tools:
     description: Κωδικοποίηση και αποκωδικοποίηση δεκαεξαδικών buffer σε αριθμούς
       (bits, endianess, πρόσημα ή κινητή υποδιαστολή ή χαρακτήρες) και δομές
     texts:
+      tag-types-syntax: "Σύνταξη τύπων:"
+      tag-types-legend: όπου "u" σημαίνει "unsigned" (χωρίς πρόσημο) ; "be" σημαίνει "Big Endian" ; {size} είναι ο αριθμός των bit ; {arraySize} είναι το σταθερό μέγεθος για πίνακες
       message-struct-definition-is-not-a-valid-json: Ο ορισμός δομής δεν είναι έγκυρο JSON
       label-decimal: Δεκαδικός
       label-binary: Δυάδικος
@@ -6820,6 +7004,7 @@ tools:
     title: Κωδικοί κατάστασης HTTP
     description: Η λίστα όλων των κωδικών κατάστασης HTTP, το όνομά τους και η σημασία τους.
     texts:
+      title-search-results: Αποτελέσματα αναζήτησης
       placeholder-search-http-status: Αναζήτηση κατάστασης http...
       title-view-mdn-documentation: Δείτε την τεκμηρίωση του MDN
     constants:
@@ -7068,6 +7253,7 @@ tools:
     title: Docker Compose σε Quadlets
     description: Μετατροπή περιεχομένου αρχείου σύνθεσης Docker σε Podman Quadlets
     texts:
+      title-quadlet-file: "Αρχείο quadlet: {file}"
       label-no: Όχι
       label-always: πάντοτε
       label-on-failure: σε περίπτωση βλάβης
@@ -7222,6 +7408,47 @@ tools:
     description: Ελέγξτε εάν μια δεδομένη IP βρίσκεται σε κάποιον από τους γνωστούς
       διακομιστές μαύρης λίστας DNS (μπλοκάρισμα ανεπιθύμητης αλληλογραφίας)
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: Συνδυάζει τα Spamhaus SBL, XBL και PBL για spam και exploits
+      list-spamcops-dynamic-spam-reporting-list: Δυναμική λίστα αναφορών spam του SpamCop
+      list-barracudas-reputation-based-spam-blacklist: Μαύρη λίστα spam της Barracuda με βάση τη φήμη
+      list-sorbs-aggregate-list-for-spam-and-relays: Συγκεντρωτική λίστα του SORBS για spam και αναμεταδότες
+      list-passive-spam-block-list-based-on-reports: Παθητική λίστα αποκλεισμού spam με βάση αναφορές
+      list-botnet-and-malware-source-blacklist: Μαύρη λίστα πηγών botnet και κακόβουλου λογισμικού
+      list-user-based-spam-and-unsubscribe-abuse-list: Λίστα spam και κατάχρησης απεγγραφών με βάση τους χρήστες
+      list-open-proxies-and-spam-bots-used-by-spamhaus: Ανοιχτοί διακομιστές μεσολάβησης και bot για spam (χρησιμοποιείται από το Spamhaus)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT Level 1: άμεσες πηγές spam"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT Level 2: δίκτυα που στέλνουν spam"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT Level 3: ολόκληρα μπλοκ παρόχων internet"
+      list-spamlabs-real-time-spam-blacklist: Μαύρη λίστα spam σε πραγματικό χρόνο του Spamlab
+      list-german-based-spam-dnsbl: DNSBL για spam με έδρα τη Γερμανία
+      list-manitus-spam-and-abuse-blacklist: Μαύρη λίστα του Manitu για spam και καταχρήσεις
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: DNSBL πολλών επιπέδων με καταχωρίσεις λευκής και μαύρης λίστας
+      list-real-time-blacklist-for-spam-and-abuse: Μαύρη λίστα σε πραγματικό χρόνο για spam και καταχρήσεις
+      list-swiss-based-spam-dnsbl: DNSBL για spam με έδρα την Ελβετία
+      list-justspams-spam-and-phishing-list: Λίστα του JustSpam για spam και ηλεκτρονικό ψάρεμα
+      list-weighted-private-blacklist-for-spam-sources: Weighted Private Blacklist (σταθμισμένη ιδιωτική μαύρη λίστα) για πηγές spam
+      list-kempts-spam-dnsbl: DNSBL του Kempt για spam
+      list-efnets-irc-abuse-and-spam-blacklist: Μαύρη λίστα του EFNet για καταχρήσεις IRC και spam
+      list-tor-exit-node-blacklist: Μαύρη λίστα κόμβων εξόδου TOR
+      list-japanese-short-url-spam-blacklist: Ιαπωνική μαύρη λίστα σύντομων διευθύνσεων URL από spam
+      list-megarbl-for-spam-and-malware-sources: MegaRBL για πηγές spam και κακόβουλου λογισμικού
+      list-rats-spam-and-dynamic-ip-blacklists: Μαύρες λίστες RATS για spam και δυναμικές διευθύνσεις IP
+      list-blocklist-des-abuse-based-blacklist: Μαύρη λίστα του Blocklist.de με βάση τις καταχρήσεις
+      list-cyberlogics-spam-dnsbl: DNSBL της Cyberlogic για spam
+      list-sorbs-spam-specific-list: Λίστα του SORBS ειδικά για spam
+      list-sorbs-smtp-open-relay-list: Λίστα ανοιχτών αναμεταδοτών SMTP του SORBS
+      list-sorbs-web-server-spam-list: Λίστα του SORBS για διακομιστές ιστού που στέλνουν spam
+      list-sorbs-zombie-host-list: Λίστα του SORBS για υπολογιστές ζόμπι
+      list-sorbs-http-spam-list: Λίστα HTTP spam του SORBS
+      list-sorbs-miscellaneous-spam-sources: Διάφορες πηγές spam του SORBS
+      list-spfbls-spam-and-phishing-blacklist: Μαύρη λίστα του SPFBL για spam και ηλεκτρονικό ψάρεμα
+      list-finnish-spam-dnsbl: Φινλανδικό DNSBL για spam
+      list-nordspams-spam-blacklist: Μαύρη λίστα spam του Nordspam
+      list-fabelsources-spam-dnsbl: DNSBL του Fabelsources για spam
+      list-romanian-abuse-dnsbl: Ρουμανικό DNSBL για καταχρήσεις
+      list-indonesian-anti-spam-blacklist: Ινδονησιακή μαύρη λίστα κατά του spam
+      tag-error: Σφάλμα
+      message-invalid-domain: Μη έγκυρος τομέας ή δεν βρέθηκε εγγραφή A
       title-dnsbl-multi-checker: DNSBL Πολλαπλός Έλεγχος
       placeholder-enter-ip-or-domain: Εισαγάγετε IP ή τομέα
       label-show-listed-only: Εμφάνιση μόνο καταχωρημένων
@@ -7655,6 +7882,7 @@ tools:
     description: Συσκευάστε έναν κατάλογο αρχείων πηγαίου κώδικα σε μία μόνο μορφή
       με δυνατότητα ανάλυσης AI (όπως repomix)
     texts:
+      button-generate: Δημιουργία {format}
       title-repomix-like-ai-pack-generator: Repomix όπως η γεννήτρια πακέτων AI
       label-directory-structure: "Δομή καταλόγου:"
       label-include-files-regexp: "Συμπερίληψη αρχείων (RegExp):"
@@ -7680,6 +7908,7 @@ tools:
     title: Υπολογιστής αντίστασης
     description: Υπολογισμός τιμών αντίστασης από/προς χρώματα ζώνης
     texts:
+      tag-valid-colors: "Έγκυρα χρώματα: {colors}"
       label-4-band: 4-ζώνη
       label-5-band: 5-ζώνη
       label-6-band: 6-ζώνη
@@ -7765,6 +7994,8 @@ tools:
     description: Προετοιμασία πρότασης SQL από ένα δεδομένο παραμετροποιημένο
       ερώτημα SQL και παραμέτρους
     texts:
+      message-missing-named: Λείπει τιμή για την ονομασμένη παράμετρο "{name}"
+      message-missing-positional: Λείπει τιμή για την παράμετρο θέσης στον δείκτη {index}
       title-sql-generator: Γεννήτρια SQL
       label-parameterized-sql-statement: "Παραμετροποιημένη πρόταση SQL:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7790,6 +8021,8 @@ tools:
     title: Μεταφραστής κειμένου
     description: Μετάφραση κειμένου από τη μία γλώσσα στην άλλη (χρησιμοποιώντας το opus-mt)
     texts:
+      message-loading-model: Φόρτωση μοντέλου μετάφρασης...
+      message-translating: Μετάφραση...
       label-afrikaans: αφρικανός
       label-amharic: Αμχαρικά
       label-arabic: αραβικός
@@ -8267,6 +8500,8 @@ tools:
     title: Μετατροπέας μονάδων CSS
     description: Μετατροπή τιμών από κοινές μονάδες CSS (em, rem, px, vw, vh, %)
     texts:
+      tag-for-base-font-size: (για βασικό μέγεθος γραμματοσειράς {size}px)
+      tag-for-viewport: (για παράθυρο προβολής {width}x{height})
       label-pixels-px: Εικονοστοιχεία (px)
       label-ems-em: Εμ (εμ)
       label-rems-rem: Ρεμς (rem)
@@ -8295,6 +8530,9 @@ tools:
       μεμονωμένες ετικέτες τους που έχουν εκτεταμένη σημασία (όπως TVR (Ετικέτα
       95), Δυνατότητες τερματικού (Ετικέτα 9F33) κ.λπ.)
     texts:
+      form-factor-plastic-card: Πλαστική κάρτα
+      form-factor-mobile-device: Κινητή συσκευή
+      form-factor-tokenized-device: Συσκευή με διακριτικό (tokenized)
       tag-: —
       tag-tag: Ετικέτα
       tag-length: Μήκος
@@ -8337,6 +8575,7 @@ tools:
     description: Διαχωρισμός αρχείου JSON, XML ή κειμένου είτε ανά ομάδα κόμβων είτε
       ανά ομάδα γραμμών
     texts:
+      tag-chunk: Τμήμα {number}
       placeholder-strategy-value: Στρατηγική αξία...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         Σύρετε και αποθέστε εδώ ένα αρχείο TXT, JSON ή XML ή κάντε κλικ για να
@@ -8492,8 +8731,7 @@ tools:
       tag-send: Στέλνω
   shamirs-secret-sharing:
     title: Μυστική Κοινοποίηση του Shamir
-    description: Επιτρέψτε την κοινοποίηση και την ανασύνθεση ενός μυστικού
-      χρησιμοποιώντας το Shamir\
+    description: 'Επιτρέψτε την κοινοποίηση και την ανασύνθεση ενός μυστικού χρησιμοποιώντας το Shamir'
     texts:
       label-text: Κείμενο
       label-hexadecimal: Δεκαεξαδικό
@@ -8833,6 +9071,8 @@ tools:
     externalAccess: Αυτό το εργαλείο κατεβάζει εικόνες Docker από το μητρώο (και με
       το όνομα χρήστη, τον κωδικό πρόσβασης ή το διακριτικό που παρέχετε)
     texts:
+      title-download-started: Η λήψη ξεκίνησε
+      text-downloading: Λήψη του {file}
       label-linux-amd64: linux/amd64
       label-linux-arm64: linux/arm64
       label-linux-arm-v7: linux/arm/v7
@@ -9387,6 +9627,9 @@ tools:
       tag-male: Αρσενικός
       tag-female: Θηλυκός
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: Θερμίδες (διατροφικές, kcal)
+      unit-calories-cal: Θερμίδες (cal)
     title: Μετατροπέας Ενέργειας Τροφίμων
     description: Μετατροπή μεταξύ τροφίμων (τζάουλ, θερμίδες)
     externalAccess: άκυρος
@@ -9599,7 +9842,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: Πρέπει να οριστεί ένα από τα μηνύματα | συνάρτηση
+        must-set-one-of-messages-or-function: Πρέπει να οριστεί ένα από τα μηνύματα {'|'} συνάρτηση
         function-must-set-messages: Η συνάρτηση πρέπει να ορίζει μηνύματα
   dead-pixel-tester:
     title: Δοκιμαστής νεκρών εικονοστοιχείων
@@ -9618,6 +9861,7 @@ tools:
     externalAccess: Αυτό το εργαλείο αποστέλλει URL και περιεχόμενο HTML στην
       *αυτοφιλοξενούμενη* διαδικτυακή υπηρεσία Puppeteer που έχει ρυθμιστεί.
     texts:
+      tag-processed: Επεξεργάστηκαν {done} / {total}
       label-a2: Α2
       label-a3: Α3
       label-a4: Α4
@@ -9862,6 +10106,7 @@ tools:
       τομέα στο διαδίκτυο χρησιμοποιώντας το Cloudflare DNS/RDAP.org.
     externalAccess: άκυρος
     texts:
+      message-query-failed: Το ερώτημα DNS απέτυχε
       message-please-enter-a-valid-domain-name: Παρακαλώ εισάγετε ένα έγκυρο όνομα τομέα
       text-dns-records-copied-to-the-clipboard: Οι εγγραφές DNS αντιγράφηκαν στο πρόχειρο
       label-domain-name: Όνομα τομέα
@@ -10161,6 +10406,7 @@ tools:
       σάρωσης Nmap.
     externalAccess: άκυρος
     texts:
+      message-no-target: "ΣΦΑΛΜΑ: Λείπει ο στόχος"
       label-default-scan: Προεπιλεγμένη σάρωση
       label-quick-scan: Γρήγορη σάρωση
       label-intense-scan: Έντονη σάρωση
@@ -10208,6 +10454,7 @@ tools:
       χρησιμοποιείται για αντιστοίχιση μοτίβων glob.
     externalAccess: άκυρος
     texts:
+      tag-no-extglob: Χωρίς Extglob (όπως {example})
       label-pattern: "Πρότυπο:"
       placeholder-enter-a-glob-pattern-like-js: Εισαγάγετε ένα μοτίβο globe όπως *.js
       label-options: "Επιλογές:"
@@ -10236,6 +10483,7 @@ tools:
       προπόνησής σας.
     externalAccess: άκυρος
     texts:
+      label-presets: "Προεπιλογές:"
       label-length: "Μήκος:"
       placeholder-e-g-10km-or-100m: π.χ. 10 χλμ. ή 100 μέτρα
       label-time: "Φορά:"
@@ -10385,6 +10633,7 @@ tools:
     description: Μετατρέψτε μεταξύ τυπικών μορφών Markdown, Obsidian, Logseq, Slack,
       Jira και άλλων.
     texts:
+      message-nothing-to-preview: Δεν υπάρχει τίποτα για προεπισκόπηση
       label-source-format: Μορφή πηγής
       label-target-format: Μορφή στόχου
       placeholder-input-markdown: Επικολλήστε ή πληκτρολογήστε εδώ το πρότυπο, το
@@ -10712,6 +10961,8 @@ tools:
       preset-16-bits: 16 bit (0 έως 65535)
   paste-image:
     texts:
+      label-format: "Μορφή:"
+      label-quality: "Ποιότητα:"
       copy-image: Αντιγραφή εικόνας
       copy-as-base64: Αντιγραφή ως base64
       getoutputextension-image: "{0}"
@@ -10885,10 +11136,15 @@ tools:
     uppercase: Κεφαλαία γράμματα (ABC...)
     lowercase: Πεζά γράμματα (abc...)
     numbers: Αριθμοί (123...)
-    symbols: Σύμβολα (!,
+    symbols: "Σύμβολα (!, #, $...)"
     length: Μήκος κωδικού πρόσβασης
     count: Αριθμός κωδικών πρόσβασης προς δημιουργία
     excludeSimilar: Εξαίρεση παρόμοιων χαρακτήρων (Il1O0o)
+    minLetters: "Ελάχιστα γράμματα"
+    minNumbers: "Ελάχιστοι αριθμοί"
+    minSymbols: "Ελάχιστα σύμβολα"
+    minimumsExceedLength: "Το άθροισμα των ελάχιστων τιμών ξεπερνά το μήκος του κωδικού πρόσβασης"
+    noPasswordGenerated: "Δεν ήταν δυνατή η δημιουργία κωδικού πρόσβασης με τις τρέχουσες ρυθμίσεις. Ενεργοποιήστε τουλάχιστον έναν τύπο χαρακτήρων ή μειώστε τις ελάχιστες τιμές."
     customCharacters: Επιπλέον χαρακτήρες
     customCharactersPlaceholder: Προσθέστε τους δικούς σας χαρακτήρες στο αλφάβητο των κωδικών πρόσβασης
     passwordPlaceholder: Ο κωδικός πρόσβασής σας...
@@ -10898,6 +11154,30 @@ tools:
     linkToPassphraseGenerator: Προτιμάτε αξιομνημόνευτους κωδικούς πρόσβασης;
       Δοκιμάστε τη γεννήτρια κωδικών πρόσβασης που σας επιτρέπει να θυμάστε
       εύκολα; Δοκιμάστε τη γεννήτρια κωδικών πρόσβασης.
+  nano-address:
+    title: Μετατροπέας διευθύνσεων και μονάδων Nano (XNO)
+    description: Επικυρώστε μια διεύθυνση λογαριασμού Nano (XNO) και αποκωδικοποιήστε την στο δημόσιο κλειδί της, κωδικοποιήστε ένα δημόσιο κλειδί ως διεύθυνση και κάντε μετατροπές μεταξύ raw και XNO. Λειτουργεί εκτός σύνδεσης· τίποτα δεν αποστέλλεται πουθενά.
+    texts:
+      title-decode: Αποκωδικοποίηση και επικύρωση διεύθυνσης
+      label-address: Διεύθυνση Nano
+      label-valid: Έγκυρη
+      yes: Ναι
+      label-public-key: Δημόσιο κλειδί (hex)
+      label-checksum: Άθροισμα ελέγχου (hex)
+      label-prefix: Πρόθεμα
+      label-normalized-address: Διεύθυνση (πρόθεμα nano_)
+      title-encode: Δημόσιο κλειδί σε διεύθυνση
+      label-public-key-hex: Δημόσιο κλειδί (64 δεκαεξαδικοί χαρακτήρες)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: Μετατροπέας raw / XNO
+      label-raw: Ποσό σε raw
+      label-xno: Ποσό σε XNO
+      hint-units: 1 XNO = 10^30 raw, η μικρότερη μονάδα του πρωτοκόλλου. Οι μετατροπές είναι ακριβείς.
+      error-invalid-format: Δεν είναι διεύθυνση Nano (αναμενόταν nano_ ή xrb_ ακολουθούμενο από 60 χαρακτήρες του αλφαβήτου Nano)
+      error-invalid-checksum: Μη έγκυρο άθροισμα ελέγχου – η διεύθυνση έχει τυπογραφικό λάθος
+      error-invalid-public-key: Ένα δημόσιο κλειδί έχει μέγεθος 32 byte και γράφεται με 64 δεκαεξαδικούς χαρακτήρες
+      error-invalid-raw: Το raw πρέπει να είναι μη αρνητικός ακέραιος
+      error-invalid-xno: Το ποσό XNO πρέπει να είναι μη αρνητικός αριθμός με έως 30 δεκαδικά ψηφία
   matter-qr-code-decoder:
     title: Αποκωδικοποιητής κωδικών QR Matter
     description: "Αποκωδικοποιήστε ένα φορτίο ενσωμάτωσης Matter (MT:... κείμενο
@@ -11055,3 +11335,16 @@ analogSignalConverter:
     formula-value: αξία
     formula-signal: σύνθημα
     column-percent: Σειρά
+ui:
+  invalid-mac-address: Μη έγκυρη διεύθυνση MAC
+  invalid-partial-mac-address: Μη έγκυρη μερική διεύθυνση MAC
+  browser-timezone: Ζώνη ώρας προγράμματος περιήγησης
+  original-text: αρχικό κείμενο
+  modified-text: τροποποιημένο κείμενο
+  input-text: Κείμενο εισόδου
+  data-table: Πίνακας δεδομένων
+  drop-files: Σύρετε και αποθέστε αρχεία εδώ ή κάντε κλικ για να επιλέξετε αρχεία
+  search: Αναζήτηση...
+  no-results: Δεν βρέθηκαν αποτελέσματα
+  browse-files: Αναζήτηση αρχείων
+  paste-image: Επικόλληση εικόνας από το πρόχειρο

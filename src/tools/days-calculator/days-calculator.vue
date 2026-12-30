@@ -20,7 +20,7 @@ const inputDateRange = ref<[number, number]>([now, now + 86400]);
 const browserTimezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
 const allTimezones = Object.values(ctz.getAllTimezones()).map((tz) => ({
   value: tz.name,
-  label: `${tz.name === browserTimezone ? 'Browser TZ - ' : ''}${tz.name} (${tz.utcOffset === tz.dstOffset ? tz.utcOffsetStr : `${tz.utcOffsetStr}/${tz.dstOffsetStr}`})`,
+  label: `${tz.name === browserTimezone ? `${t('ui.browser-timezone')} - ` : ''}${tz.name} (${tz.utcOffset === tz.dstOffset ? tz.utcOffsetStr : `${tz.utcOffsetStr}/${tz.dstOffsetStr}`})`,
 }));
 const allCountries = ref(getSupportedCountries());
 const country = useQueryParamOrStorage({ name: 'country', storageName: 'days-calc:ctr', defaultValue: 'FR' });

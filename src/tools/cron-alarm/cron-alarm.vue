@@ -138,7 +138,7 @@ const isEnded = computed(() => status.value === 'ended');
       </c-button>
     </div>
 
-    <n-p align="center"> Next alarm at: {{ alarmAtDate }} </n-p>
+    <n-p align="center"> {{ $t('tools.cron-alarm.texts.tag-next-alarm-at', { date: alarmAtDate }) }} </n-p>
 
     <n-modal v-model:show="isEnded" :mask-closable="false">
       <n-card
@@ -162,7 +162,9 @@ const isEnded = computed(() => status.value === 'ended');
       <div flex justify-center gap-1>
         <template v-for="(entry, index) in history" :key="index">
           {{ index > 0 ? ' / ' : '' }}
-          <n-a :href="getTimeHref(entry.at, entry.days)"> At: {{ entry.at }} ; Days: {{ entry.days || '*' }} </n-a>
+          <n-a :href="getTimeHref(entry.at, entry.days)">
+            {{ $t('tools.cron-alarm.texts.tag-at-days', { at: entry.at, days: entry.days || '*' }) }}
+          </n-a>
         </template>
       </div>
     </c-card>

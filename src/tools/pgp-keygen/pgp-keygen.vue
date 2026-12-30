@@ -42,7 +42,7 @@ const { attrs: bitsValidationAttrs } = useValidation({
   source: bits,
   rules: [
     {
-      message: 'Bits should be 256 <= bits <= 16384 and be a multiple of 8',
+      message: t('tools.pgp-keygen.texts.message-invalid-bits'),
       validator: (value) => value >= 256 && value <= 16384 && value % 8 === 0,
     },
   ],

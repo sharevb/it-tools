@@ -89,7 +89,7 @@ const secretValidationRules = [
       :validation-rules="secretValidationRules"
     >
       <template #suffix>
-        <c-tooltip tooltip="Generate a new random secret">
+        <c-tooltip :tooltip="$t('tools.otp-code-generator-and-validator.texts.tooltip-new-secret')">
           <c-button circle variant="text" size="small" @click="refreshSecret">
             <icon-mdi-refresh />
           </c-button>
@@ -173,7 +173,13 @@ const secretValidationRules = [
       <TokenDisplay :tokens="tokens" mt-5 />
 
       <n-progress :percentage="(100 * interval) / 30" :color="theme.primaryColor" :show-indicator="false" />
-      <div style="text-align: center">Next in {{ String(Math.floor(30 - interval)).padStart(2, '0') }}s</div>
+      <div style="text-align: center">
+        {{
+          $t('tools.otp-code-generator-and-validator.texts.tag-next-in', {
+            seconds: String(Math.floor(30 - interval)).padStart(2, '0'),
+          })
+        }}
+      </div>
     </div>
   </div>
 </template>

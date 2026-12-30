@@ -172,6 +172,38 @@ tools:
       label-png: पीएनजी
       label-jpeg: जेपीईजी
       label-webp: वेबपी
+  landscape-portrait:
+    title: लैंडस्केप ↔ पोर्ट्रेट
+    description: फ़ोटो को विपरीत ओरिएंटेशन में बदलें और नई जगह को धुंधलेपन, रंगों या खिंचे हुए किनारों से भरें।
+    texts:
+      drag-drop: अपनी फ़ोटो को यहां खींचकर छोड़ें, या चुनने के लिए क्लिक करें
+      change-image: फ़ोटो बदलें
+      size: आकार
+      size-swap: चौड़ाई और ऊंचाई की अदला-बदली करें
+      size-post: पोस्ट ({width} × {height})
+      size-wide: स्टोरी / वाइड ({width} × {height})
+      size-custom: कस्टम
+      width: चौड़ाई (पिक्सेल)
+      height: ऊंचाई (पिक्सेल)
+      already-square: यह फ़ोटो पहले से ही वर्गाकार है — बदलने के लिए कोई विपरीत ओरिएंटेशन नहीं है
+      fill: नई जगह को इससे भरें
+      fill-blur: धुंधली फ़ोटो
+      fill-color: ठोस रंग
+      fill-stretch: खिंचे हुए किनारे
+      fill-crop: कुछ नहीं (भरने के लिए क्रॉप करें)
+      blur-radius: धुंधलेपन की त्रिज्या
+      top-color: ऊपर का रंग
+      bottom-color: नीचे का रंग
+      left-color: बाईं ओर का रंग
+      right-color: दाईं ओर का रंग
+      stretch-depth: खिंचाव की गहराई
+      photo-position: फ़ोटो की स्थिति
+      part-to-keep: रखा जाने वाला भाग
+      format: प्रारूप
+      quality: गुणवत्ता
+      download: डाउनलोड करें
+      error-open: यह फ़ाइल खोली नहीं जा सकी। JPEG, PNG या WebP छवि आज़माएं।
+      error-export: फ़ोटो बनाई नहीं जा सकी। छोटा आकार आज़माएं।
   chronometer:
     title: ठीक घड़ी
     description: किसी वस्तु की अवधि पर नज़र रखना। मूलतः एक क्रोनोमीटर जिसमें सरल
@@ -195,7 +227,7 @@ tools:
       copy: प्रतिलिपि
       refresh: ताज़ा करना
     texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: अस्वीकृत वर्ण (अर्थात, दिखने में समान { oO01lI } या विराम चिह्न)
+      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: अस्वीकृत वर्ण (अर्थात, दिखने में समान oO01lI या विराम चिह्न)
       placeholder-put-characters-to-deny-from-token: टोकन से अस्वीकार किए जाने वाले वर्ण डालें
       label-number-of-token-to-generate: उत्पन्न किए जाने वाले टोकन की संख्या
       label-allow-ambiguous-characters: दृष्टिगत रूप से अस्पष्ट वर्णों की अनुमति देता है
@@ -280,6 +312,7 @@ tools:
     title: कैमरा रिकॉर्डर
     description: अपने वेबकैम या कैमरे से तस्वीर लें या वीडियो रिकॉर्ड करें।
     texts:
+      message-permission-blocked: आपके ब्राउज़र ने अनुमति के अनुरोध को रोक दिया है या वह इसका समर्थन नहीं करता। आपको अपने ब्राउज़र की सेटिंग में मैन्युअल रूप से अनुमति देनी होगी (आमतौर पर एड्रेस बार में लॉक आइकन)।
       label-video: "वीडियो:"
       placeholder-select-camera: कैमरा चुनें
       label-audio: "ऑडियो:"
@@ -299,6 +332,9 @@ tools:
     description: दबाए गए किसी भी बटन का जावास्क्रिप्ट कीकोड, कोड, स्थान और मॉडिफायर
       ज्ञात करें।
     texts:
+      placeholder-key-name: कुंजी का नाम...
+      label-keyboard-layout: "कीबोर्ड लेआउट:"
+      placeholder-keyboard-layout: कीबोर्ड लेआउट चुनें
       label-key: "चाबी :"
       label-keycode: "कुंजी कोड :"
       label-code: "कोड :"
@@ -337,6 +373,30 @@ tools:
     description: क्रॉनटैब को मान्य करें और उत्पन्न करें तथा क्रॉन शेड्यूल का
       मानव-पठनीय विवरण प्राप्त करें।
     texts:
+      meaning-any-value: कोई भी मान
+      meaning-range-of-values: मानों की सीमा
+      meaning-list-of-values: मानों की सूची
+      meaning-step-values: चरण मान
+      meaning-once-every-year-at-midnight-of-1-january: वर्ष में एक बार, 1 जनवरी की मध्यरात्रि को
+      meaning-same-as: "{name} के समान"
+      meaning-once-a-month-at-midnight-on-the-first-day: महीने में एक बार, पहले दिन की मध्यरात्रि को
+      meaning-once-a-week-at-midnight-on-sunday-morning: सप्ताह में एक बार, रविवार शुरू होते ही मध्यरात्रि को
+      meaning-once-a-day-at-midnight: दिन में एक बार, मध्यरात्रि को
+      meaning-once-an-hour-at-the-beginning-of-the-hour: घंटे में एक बार, घंटे की शुरुआत में
+      meaning-run-at-startup: स्टार्टअप पर चलाएं
+      meaning-one-or-another-in-the-day-of-month-field-you-7: एक या दूसरा। महीने का दिन फ़ील्ड में आप 7 दर्ज कर सकते हैं, और यदि आपको इससे फ़र्क नहीं पड़ता कि सातवीं तारीख सप्ताह के किस दिन थी, तो आप सप्ताह का दिन फ़ील्ड में ? दर्ज कर सकते हैं
+      meaning-the-l-wildcard-in-the-day-of-month-or-day-of: महीने का दिन या सप्ताह का दिन फ़ील्ड में L वाइल्डकार्ड महीने या सप्ताह के अंतिम दिन को दर्शाता है।
+      meaning-the-w-wildcard-in-the-day-of-month-field-a-in: महीने का दिन फ़ील्ड में W वाइल्डकार्ड एक कार्यदिवस को दर्शाता है। महीने का दिन फ़ील्ड में 3W महीने की तीसरी तारीख के सबसे नज़दीकी कार्यदिवस को दर्शाता है।
+      meaning-the-wildcard-in-the-day-of-week-field-the-of-3: "सप्ताह का दिन फ़ील्ड में # वाइल्डकार्ड महीने में उस दिन की nवीं आवृत्ति को दर्शाता है। 3#5 महीने के पांचवें बुधवार को दर्शाता है"
+      equivalent-every-minute: हर मिनट
+      equivalent-minutes-1-through-10: मिनट 1 से 10 तक
+      equivalent-at-minutes-1-and-10: मिनट 1 और 10 पर
+      equivalent-every-10-minutes: हर 10 मिनट में
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-day-7: हर घंटे के 9 मिनट पर, महीने की 7, 9 और 11 तारीख को, केवल मई में, केवल 2021 में
+      equivalent-at-9-minutes-past-the-hour-every-hour-on-the: हर घंटे के 9 मिनट पर, महीने के अंतिम दिन, केवल मई में, केवल 2019 और 2020 में
+      equivalent-at-04-19-am-on-the-weekday-nearest-day-3-of-in: सुबह 04:19 बजे, महीने की 3 तारीख के सबसे नज़दीकी कार्यदिवस को, केवल सितंबर में, केवल 2019 और 2020 में
+      equivalent-at-9-minutes-past-the-hour-between-08-00-am-08: घंटे के 9 मिनट पर, सुबह 08:00 बजे और रात 08:59 बजे के बीच, महीने के पांचवें बुधवार को, केवल दिसंबर में, केवल 2019 और 2020 में
+      text-next-execution-times: "अगले 5 निष्पादन समय:"
       message-this-cron-is-invalid: यह क्रॉन अमान्य है
       placeholder-: "* * * * *"
       label-unix-standard: यूनिक्स मानक
@@ -395,6 +455,7 @@ tools:
     description: इस बेहद सरल ऑनलाइन बेंचमार्क बिल्डर की मदद से कार्यों के निष्पादन
       समय की आसानी से तुलना करें।
     texts:
+      tooltip-delete-value: यह मान हटाएं
       label-suite-name: सुइट का नाम
       placeholder-suite-name: सुइट का नाम...
       label-suite-values: सुइट मूल्य
@@ -464,6 +525,7 @@ tools:
     description: किसी कार्य के अनुमानित समापन समय (ईटीए) का पता लगाने के लिए एक
       कैलकुलेटर, उदाहरण के लिए, फ़ाइल डाउनलोड का समापन समय और अवधि।
     texts:
+      text-example: "एक ठोस उदाहरण: यदि आप 3 मिनट में 5 प्लेटें धोते हैं और आपके पास धोने के लिए 500 प्लेटें हैं, तो उन सभी को धोने में आपको 5 घंटे लगेंगे।"
       label-milliseconds: मिलीसेकंड
       label-seconds: सेकंड
       label-minutes: मिनट
@@ -479,6 +541,7 @@ tools:
     title: रोमन अंक परिवर्तक
     description: रोमन अंकों को संख्याओं में और संख्याओं को रोमन अंकों में परिवर्तित करें।
     texts:
+      message-out-of-range: हम केवल {min} और {max} के बीच की संख्याओं को बदल सकते हैं
       message-the-input-you-entered-is-not-a-valid-roman-number: आपके द्वारा दर्ज किया गया मान एक वैध रोमन संख्या नहीं है।
       text-roman-number-copied-to-the-clipboard: रोमन अंक क्लिपबोर्ड पर कॉपी हो गया
       text-arabic-number-copied-to-the-clipboard: अरबी संख्या क्लिपबोर्ड पर कॉपी हो गई
@@ -796,6 +859,7 @@ tools:
     title: एमआईएम प्रकार
     description: MIME प्रकारों को फ़ाइल एक्सटेंशन में और इसके विपरीत रूपांतरित करें।
     texts:
+      tag-file-extension: "फ़ाइल एक्सटेंशन:"
       placeholder-select-your-mimetype-here-ex-application-pdf: "यहां अपना माइमटाइप चुनें... (उदाहरण: application/pdf)"
       tag-mime-type-to-extension: माइम प्रकार से एक्सटेंशन
       tag-know-which-file-extensions-are-associated-to-a-mime-type: जानें कि कौन से फ़ाइल एक्सटेंशन किस MIME प्रकार से जुड़े हैं।
@@ -858,6 +922,7 @@ tools:
       output-label-formatted-xml-from-your-xml: आपके XML से स्वरूपित XML
       tag-foo: फू
       tag-bar: छड़
+      label-auto-repair: स्वतः सुधार?
   temperature-converter:
     title: तापमान परिवर्तक
     description: केल्विन, सेल्सियस, फारेनहाइट, रैंकिन, डेलिसल, न्यूटन, रेउमर और रोमर
@@ -912,10 +977,13 @@ tools:
       input-label-your-yaml: आपका YAML
       input-placeholder-paste-your-yaml-here: अपनी YAML फ़ाइल यहाँ पेस्ट करें...
       output-label-toml-from-your-yaml: आपके YAML से TOML
+      message-provided-yaml-is-not-valid: प्रदान किया गया YAML मान्य नहीं है।
   json-diff:
     title: JSON अंतर
     description: दो JSON ऑब्जेक्ट की तुलना करें और उनके बीच का अंतर ज्ञात करें।
     texts:
+      label-only-differences: केवल अंतर दिखाएं
+      message-same: दिए गए दोनों JSON एक समान हैं
       message-invalid-json-format: अमान्य JSON प्रारूप
       label-your-first-json: आपका पहला JSON
       placeholder-paste-your-first-json-here: अपना पहला JSON यहां पेस्ट करें...
@@ -962,6 +1030,7 @@ tools:
     description: RFC4193 के अनुसार अपने नेटवर्क के लिए अपने स्वयं के स्थानीय,
       गैर-राउटेबल आईपी पते जनरेट करें।
     texts:
+      text-method: "यह टूल IETF द्वारा सुझाई गई पहली विधि का उपयोग करता है: वर्तमान टाइमस्टैम्प और मैक पते को मिलाकर उनका sha1 हैश बनाया जाता है, और उसके निचले 40 बिट से आपका यादृच्छिक ULA बनाया जाता है।"
       label-ipv6-ula: "आईपीवी6 यूएलए:"
       label-first-routable-block: "पहला रूट करने योग्य ब्लॉक:"
       label-last-routable-block: "अंतिम रूट करने योग्य ब्लॉक:"
@@ -1006,6 +1075,7 @@ tools:
     description: अपने वर्तमान डिवाइस के बारे में जानकारी प्राप्त करें (स्क्रीन का
       आकार, पिक्सेल अनुपात, उपयोगकर्ता एजेंट, ...)।
     texts:
+      label-time-zone: समय क्षेत्र
       label-screen-size: स्क्रीन का साईज़
       label-orientation: अभिविन्यास
       label-orientation-angle: अभिविन्यास कोण
@@ -1193,6 +1263,7 @@ tools:
     title: नाटो वर्णमाला में पाठ
     description: मौखिक प्रसारण के लिए पाठ को नाटो ध्वन्यात्मक वर्णमाला में रूपांतरित करें।
     texts:
+      tag-result: नाटो ध्वन्यात्मक वर्णमाला में आपका पाठ ({lang})
       text-nato-alphabet-string-copied: नाटो वर्णमाला स्ट्रिंग कॉपी हो गई।
       label-use-digits-pronunciation: अंकों के उच्चारण का प्रयोग करें
       label-use-punctuations-pronunciation: विराम चिह्नों और उच्चारण का प्रयोग करें
@@ -1230,6 +1301,7 @@ tools:
     description: एक प्रारंभ और एक अंत IPv4 पते दिए जाने पर, यह टूल एक वैध IPv4 सबनेट
       और उसके CIDR नोटेशन की गणना करता है।
     texts:
+      text-end-lower-than-start: अंतिम IPv4 पता प्रारंभ IPv4 पते से छोटा है। यह मान्य नहीं है और कोई परिणाम नहीं निकाला जा सका। अधिकतर मामलों में, समाधान प्रारंभ और अंतिम पते को आपस में बदलना है।
       label-start-address: प्रारंभ पता
       label-end-address: अंतिम पता
       label-addresses-in-range: सीमा में पते
@@ -1283,6 +1355,10 @@ tools:
     description: छवि की चौड़ाई और ऊंचाई बदलें, उसका पूर्वावलोकन करें और उसे इच्छित
       प्रारूप में डाउनलोड करें।
     texts:
+      tag-original-dimensions: "मूल छवि के आयाम: {width}x{height}px"
+      message-canvas-too-large: "कैनवास का आकार ब्राउज़र की सीमा से अधिक है (अधिकतम: {side}px प्रति भुजा, अधिकतम क्षेत्रफल: {area}M पिक्सेल)"
+      tag-preview-dimensions: "पूर्वावलोकन: {width}x{height}px"
+      message-preview-too-large: पूर्वावलोकन नहीं दिखाया गया - आयाम बहुत बड़े हैं ({width}x{height}px)
       label-custom: रिवाज़
       label-original: मूल
       label-21-9-ultrawide: 21:9 (अल्ट्रावाइड)
@@ -1415,6 +1491,7 @@ tools:
     title: एपीआई परीक्षण
     description: HTTP API परीक्षक
     texts:
+      tag-status-code: स्टेटस कोड = {code}
       title-api-calling: एपीआई कॉलिंग
       label-base-api-url: बेस एपीआई यूआरएल
       placeholder-base-api-url: बेस एपीआई यूआरएल
@@ -1649,6 +1726,7 @@ tools:
     title: उलटी गिनती
     description: उलटी गिनती और समय बीतने पर अलार्म बजना
     texts:
+      tag-alarm-at: "अलार्म का समय: {date}"
       title-countdown-time: उलटी गिनती का समय
       title-timer-finished: टाइमर समाप्त हो गया
       title-history: इतिहास
@@ -1832,6 +1910,8 @@ tools:
     description: https://github.com/fawazahmed0/exchange-api का उपयोग करके मुद्रा
       मूल्यों को परिवर्तित करें।
     texts:
+      tag-digits-also-in: "{digits} दशमलव अंक] (इनमें भी: {countries})"
+      tag-digits: "{digits} दशमलव अंक]"
       title-currency-converter: मुद्रा परिवर्तक
       label-from: से
       label-amount: "मात्रा:"
@@ -2256,6 +2336,7 @@ tools:
     title: फ़ाइल हैशर
     description: फ़ाइलों का हैश ज्ञात करें
     texts:
+      message-error-hashing: फ़ाइल '{file}' को हैश करते समय त्रुटि हुई।
       label-binary-base-2: बाइनरी (आधार 2)
       label-hexadecimal-base-16: हेक्साडेसिमल (आधार 16)
       label-base64-base-64: बेस64 (बेस 64)
@@ -2403,6 +2484,7 @@ tools:
     title: एचएएस सैनिटाइजर
     description: एचएआर फाइल्स सैनिटाइजर
     texts:
+      tag-all: सभी {title}
       title-drag-and-drop-a-har-file-here-or-click-to-select-a-file: यहां एक HAR फ़ाइल को खींचकर छोड़ें, या फ़ाइल चुनने के लिए क्लिक करें।
       title-error: गलती
       tag-sanitize-and-download: सैनिटाइज करें और डाउनलोड करें
@@ -2532,6 +2614,12 @@ tools:
     description: इमेज फाइलों से EXIF, IPTC, XMP, GPS और अन्य मेटाडेटा, JPEG क्वालिटी
       और अन्य जानकारी पढ़ें।
     texts:
+      title-file-tags: फ़ाइल टैग
+      title-png-file-tags: PNG फ़ाइल टैग
+      title-png-text-tags: PNG टेक्स्ट टैग
+      title-thumbnail-tags: थंबनेल टैग
+      title-tags: "{format} टैग"
+      message-error-parsing: "छवि फ़ाइल को पार्स करने में त्रुटि: {error}"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         यहां एक इमेज फ़ाइल को ड्रैग और ड्रॉप करें, या फ़ाइल चुनने के लिए क्लिक
         करें।
@@ -2609,6 +2697,14 @@ tools:
     title: आईपी जियो लोकेशन
     description: किसी IPv4/6 पते या डोमेन स्थान के बारे में जानकारी प्राप्त करें
     texts:
+      field-host-name: होस्ट नाम
+      field-country-code: देश कोड
+      field-region-state-code: क्षेत्र/राज्य कोड
+      field-city: शहर
+      field-postal-code: डाक कोड
+      field-latitude-longitude: अक्षांश/देशांतर
+      field-timezone: समय क्षेत्र
+      field-organization-name: संगठन का नाम
       placeholder-enter-an-ipv4-6: एक IPv4/6 दर्ज करें
       placeholder-optional-ipinfo-io-token: वैकल्पिक ipinfo.io टोकन
       title-errors-occured: त्रुटियाँ उत्पन्न हुईं
@@ -2634,6 +2730,7 @@ tools:
     title: IPv4/6 रेंज को CIDR में बदलने वाला कैलकुलेटर
     description: आईपी रेंज (IPv4/6) से CIDR की गणना करें
     texts:
+      text-end-lower-than-start: अंतिम IPv4/6 पता प्रारंभ IPv4/6 पते से छोटा है। यह मान्य नहीं है और कोई परिणाम नहीं निकाला जा सका। अधिकतर मामलों में, समाधान प्रारंभ और अंतिम पते को आपस में बदलना है।
       message-invalid-ipv4-6-address: अमान्य ipv4/6 पता
       label-start-address: प्रारंभ पता
       placeholder-start-ipv4-6-address: IPv4/6 पता प्रारंभ करें...
@@ -3161,6 +3258,8 @@ tools:
     title: MongoDB ऑब्जेक्ट आईडी कनवर्टर
     description: MongoDB ऑब्जेक्ट आईडी और आंतरिक टाइमस्टैम्प के बीच रूपांतरण करें
     texts:
+      title-objectid-to-date: ObjectId से दिनांक ({timezone})
+      title-date-to-objectid: दिनांक से ObjectId ({timezone})
       placeholder-put-your-objectid-here: यहां अपना ऑब्जेक्ट आईडी डालें...
       label-objectid-to-encode: एन्कोड करने के लिए ऑब्जेक्ट आईडी
       label-date-and-time: तिथि और समय
@@ -3186,6 +3285,7 @@ tools:
     description: https://www.ipify.org/ का उपयोग करके अपना क्लाइंट आईपी एड्रेस
       (IPv4/6) प्राप्त करें।
     texts:
+      message-not-detected: पता नहीं चला ({error})
       title-your-ipv4-6-address-details: आपके IPv4/6 पते का विवरण
       label-ipv4: "आईपीवी4:"
       placeholder-your-ipv4: आपका IPv4
@@ -3237,6 +3337,7 @@ tools:
     title: विकल्प 43 जनरेटर
     description: Option43 वाईफाई DHCP कॉन्फ़िगरेशन जनरेट करें
     texts:
+      text-raw-values: "मूल (रॉ) मान:"
       label-native: देशी
       label-cisco-ios-device: सिस्को आईओएस डिवाइस
       label-juniper-ex-device: जूनिपर EX डिवाइस
@@ -3444,6 +3545,7 @@ tools:
     title: पिन कोड जनरेटर
     description: अद्वितीय पिन (अंकों) कोड जनरेट करें
     texts:
+      label-number-of-digits: अंकों की संख्या ({count})
       text-pin-code-copied-to-clipboard: पिन कोड क्लिपबोर्ड पर कॉपी हो गया!
       label-allow-repeated-digits: अंकों की पुनरावृत्ति की अनुमति दें
       label-number-of-pin-codes-to-generate: जनरेट किए जाने वाले पिन कोड की संख्या
@@ -3576,6 +3678,7 @@ tools:
     title: EXIF हटाएं
     description: जेपीईजी फ़ाइलों से एक्सिफ़ हटाएं
     texts:
+      message-error-processing: "{file} को संसाधित करते समय त्रुटि हुई"
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file:
         यहां एक इमेज फ़ाइल को ड्रैग और ड्रॉप करें, या फ़ाइल चुनने के लिए क्लिक
         करें।
@@ -3703,6 +3806,7 @@ tools:
     title: स्मार्ट रॉ कनवर्टर
     description: स्मार्ट रॉ मानों को मानव पठनीय प्रारूप में परिवर्तित करें।
     texts:
+      tag-in-operations: "{count} ऑपरेशन में"
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: स्मार्ट रॉ वैल्यू दशमलव या "0x" हेक्साडेसिमल होनी चाहिए।
       label-smart-raw-value: स्मार्ट रॉ वैल्यू
       placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: अपना स्मार्ट रॉ वैल्यू (दशमलव या '0x' हेक्सा) डालें
@@ -3748,6 +3852,24 @@ tools:
     title: सॉफ़्टवेयर लाइसेंस संगतता
     description: सॉफ्टवेयर लाइसेंस संगतता जांचकर्ता और जानकारी
     texts:
+      rule-this-software-and-derivatives-may-be-used-for: इस सॉफ़्टवेयर और इसके व्युत्पन्नों का व्यावसायिक उद्देश्यों के लिए उपयोग किया जा सकता है।
+      rule-this-software-may-be-modified: इस सॉफ़्टवेयर को संशोधित किया जा सकता है।
+      rule-this-software-may-be-distributed: इस सॉफ़्टवेयर को वितरित किया जा सकता है।
+      rule-this-software-may-be-used-and-modified-in: इस सॉफ़्टवेयर का निजी तौर पर उपयोग और संशोधन किया जा सकता है।
+      rule-this-license-provides-an-express-grant-of-from: यह लाइसेंस योगदानकर्ताओं की ओर से पेटेंट अधिकार स्पष्ट रूप से प्रदान करता है।
+      rule-a-copy-of-the-license-and-copyright-notice-be: सॉफ़्टवेयर के साथ लाइसेंस और कॉपीराइट सूचना की एक प्रति शामिल होनी चाहिए।
+      rule-a-copy-of-the-license-and-copyright-notice-be-2: सोर्स रूप में सॉफ़्टवेयर के साथ लाइसेंस और कॉपीराइट सूचना की एक प्रति शामिल होनी चाहिए, लेकिन बाइनरी के लिए यह आवश्यक नहीं है।
+      rule-changes-made-to-the-code-must-be-documented: कोड में किए गए बदलावों का दस्तावेज़ीकरण होना चाहिए।
+      rule-source-code-must-be-made-available-when-the-is: सॉफ़्टवेयर वितरित किए जाने पर सोर्स कोड उपलब्ध कराया जाना चाहिए।
+      rule-users-who-interact-with-the-software-via-are-a: नेटवर्क के माध्यम से सॉफ़्टवेयर का उपयोग करने वाले उपयोगकर्ताओं को सोर्स कोड की एक प्रति पाने का अधिकार दिया जाता है।
+      rule-modifications-must-be-released-under-the-same: सॉफ़्टवेयर वितरित करते समय संशोधनों को उसी लाइसेंस के अंतर्गत जारी किया जाना चाहिए। कुछ मामलों में समान या संबंधित लाइसेंस का उपयोग किया जा सकता है।
+      rule-modifications-of-existing-files-must-be-under: सॉफ़्टवेयर वितरित करते समय मौजूदा फ़ाइलों के संशोधनों को उसी लाइसेंस के अंतर्गत जारी किया जाना चाहिए। कुछ मामलों में समान या संबंधित लाइसेंस का उपयोग किया जा सकता है।
+      rule-modifications-must-be-released-under-the-same-2: सॉफ़्टवेयर वितरित करते समय संशोधनों को उसी लाइसेंस के अंतर्गत जारी किया जाना चाहिए। कुछ मामलों में समान या संबंधित लाइसेंस का उपयोग किया जा सकता है, या यह शर्त उन कार्यों पर लागू नहीं हो सकती जो सॉफ़्टवेयर का उपयोग लाइब्रेरी के रूप में करते हैं।
+      rule-this-license-explicitly-states-that-it-does-a: यह लाइसेंस स्पष्ट रूप से कहता है कि यह ट्रेडमार्क अधिकार प्रदान नहीं करता, हालांकि ऐसे कथन के बिना वाले लाइसेंस भी संभवतः कोई निहित ट्रेडमार्क अधिकार प्रदान नहीं करते।
+      rule-this-license-includes-a-limitation-of: इस लाइसेंस में दायित्व की सीमा शामिल है।
+      rule-this-license-explicitly-states-that-it-does-in: यह लाइसेंस स्पष्ट रूप से कहता है कि यह योगदानकर्ताओं के पेटेंट में कोई अधिकार प्रदान नहीं करता।
+      rule-the-license-explicitly-states-that-it-does-not: लाइसेंस स्पष्ट रूप से कहता है कि यह कोई वारंटी प्रदान नहीं करता।
+      tag-applicable-licences: "लागू होने वाले लाइसेंस: {count}"
       title-software-licences-compatibility: सॉफ़्टवेयर लाइसेंस अनुकूलता
       label-first-license-spdx: "पहला लाइसेंस (एसपीडीएक्स):"
       placeholder-put-your-first-licence-spdx-licence: अपना पहला लाइसेंस SPDX लाइसेंस डालें...
@@ -4121,6 +4243,7 @@ tools:
     input-placeholder: अपनी XML सामग्री यहाँ पेस्ट करें...
     output: परिवर्तित JSON
     error: प्रदान किया गया XML मान्य नहीं है।
+    label-auto-repair: स्वतः सुधार?
   email-normalizer:
     title: ईमेल नॉर्मलाइज़र
     description: आसान तुलना के लिए ईमेल पतों को एक मानक प्रारूप में बदलें। यह
@@ -4250,6 +4373,7 @@ tools:
     title: उद्धरण जनरेटर
     description: MLA या APA प्रारूप में शोधपत्रों/पुस्तकों के उद्धरण तैयार करें
     texts:
+      message-fill-fields: कृपया शीर्षक, प्रकाशक, वर्ष और लेखक भरें
       label-apa: क्या
       label-mla: विधायक
       title-citation-generator: उद्धरण जनरेटर
@@ -4284,6 +4408,8 @@ tools:
     title: क्रॉन/सप्ताह के दिन का अलार्म
     description: समय और कार्यदिवस के आधार पर अलार्म
     texts:
+      tag-next-alarm-at: "अगला अलार्म: {date}"
+      tag-at-days: "समय: {at} ; दिन: {days}"
       title-alarm: खतरे की घंटी
       label-alarm-at: "अलार्म बजने का समय:"
       label-monday: सोमवार
@@ -4331,6 +4457,25 @@ tools:
     title: कर्ल कमांड जनरेटर
     description: CURL कमांड लाइन जनरेट करें
     texts:
+      option-request-compressed-response: संपीड़ित प्रतिक्रिया का अनुरोध करें
+      option-enable-ssh-compression: SSH संपीड़न सक्षम करें
+      option-fail-silently-on-http-errors: HTTP त्रुटियों पर चुपचाप विफल हों
+      option-fail-on-first-transfer-error-do-not-continue: पहली स्थानांतरण त्रुटि पर विफल हों, आगे न बढ़ें
+      option-show-document-info-only: केवल दस्तावेज़ की जानकारी दिखाएं
+      option-include-protocol-response-headers-in-output: आउटपुट में प्रोटोकॉल प्रतिक्रिया हेडर शामिल करें
+      option-allow-insecure-server-connections-when-using: SSL का उपयोग करते समय असुरक्षित सर्वर कनेक्शन की अनुमति दें
+      option-resolve-names-to-ipv4-addresses: नामों को IPv4 पतों में बदलें
+      option-resolve-names-to-ipv6-addresses: नामों को IPv6 पतों में बदलें
+      option-list-only-mode: केवल सूची मोड
+      option-follow-redirects: रीडायरेक्ट का अनुसरण करें
+      option-follow-redirects-and-send-auth-to-other-hosts: रीडायरेक्ट का अनुसरण करें और अन्य होस्ट को प्रमाणीकरण भेजें
+      option-disable-tcp-keepalive-on-connection: कनेक्शन पर TCP keepalive अक्षम करें
+      option-show-error-even-when-silent-mode-is-used: साइलेंट मोड में भी त्रुटि दिखाएं
+      option-suppress-output: आउटपुट छिपाएं
+      option-try-ssl-tls-connection: SSL/TLS कनेक्शन का प्रयास करें
+      option-use-sslv2: SSLv2 का उपयोग करें
+      option-use-sslv3: SSLv3 का उपयोग करें
+      option-increase-output-verbosity: आउटपुट का विवरण बढ़ाएं
       message-invalid-json-string: अमान्य JSON स्ट्रिंग
       label-url: "यूआरएल:"
       placeholder-enter-url: यूआरएल दर्ज करें
@@ -4830,6 +4975,7 @@ tools:
     description: नए रैंडम पीजीपी प्राइवेट और पब्लिक कीज़ जनरेट करें (पासफ़्रेज़ के
       साथ या उसके बिना)।
     texts:
+      message-invalid-bits: बिट्स 256 <= bits <= 16384 होने चाहिए और 8 के गुणज होने चाहिए
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
         बिट्स की संख्या 256 <= बिट्स <= 16384 होनी चाहिए और यह 8 का गुणक होना
         चाहिए।
@@ -4878,7 +5024,7 @@ tools:
       label-domain-name-or-email-to-encode: डोमेन नाम या ईमेल को एन्कोड करना है
   quote-converter:
     title: उद्धरण कनवर्टर
-    description: उद्धृत स्ट्रिंग को \ से / में परिवर्तित करें
+    description: 'स्ट्रिंग को एक प्रकार के उद्धरण चिह्नों से दूसरे प्रकार में बदलें'
     texts:
       title-single-quotes-to-double-quotes: एकल उद्धरण चिह्नों से दोहरे उद्धरण चिह्नों तक
       input-label-single-quoted-string: एकल उद्धृत स्ट्रिंग
@@ -4892,6 +5038,18 @@ tools:
     title: Rsync जनरेटर
     description: Rsync कमांड जनरेटर
     texts:
+      option-simulates-the-sync-without-making-changes: बदलाव किए बिना सिंक का अनुकरण करता है
+      option-preserves-permissions-timestamps-symbolic-and: अनुमतियों, टाइमस्टैम्प, सिंबॉलिक लिंक और मेटाडेटा को बनाए रखता है
+      option-compresses-files-during-transfer-to-save: बैंडविड्थ बचाने के लिए स्थानांतरण के दौरान फ़ाइलों को संपीड़ित करता है
+      option-displays-detailed-progress-information: प्रगति की विस्तृत जानकारी दिखाता है
+      option-keeps-partially-transferred-files-in-case-of: रुकावट होने पर आंशिक रूप से स्थानांतरित फ़ाइलों को रखता है
+      option-outputs-more-information-about-the-transfer: स्थानांतरण प्रक्रिया के बारे में अधिक जानकारी दिखाता है
+      option-formats-output-in-a-more-readable-way: आउटपुट को अधिक पठनीय रूप में दिखाता है
+      option-copies-directories-recursively: डायरेक्टरियों को रिकर्सिव रूप से कॉपी करता है
+      option-follows-symbolic-links-and-copies-the-target: सिंबॉलिक लिंक का अनुसरण करता है और लक्ष्य फ़ाइलों को कॉपी करता है
+      option-deletes-source-files-after-transfer: स्थानांतरण के बाद स्रोत फ़ाइलों को हटाता है
+      option-removes-files-in-destination-that-no-longer-in: गंतव्य से उन फ़ाइलों को हटाता है जो अब स्रोत में मौजूद नहीं हैं
+      option-copies-files-only-if-the-source-is-newer-than: फ़ाइलों को केवल तभी कॉपी करता है जब स्रोत गंतव्य से नया हो
       label-dry-run: पूर्वाभ्यास
       label-archive-mode: संग्रह मोड
       label-compress: संकुचित करें
@@ -4943,6 +5101,9 @@ tools:
     title: टीसीपीडींप जनरेटर
     description: tcpdump कमांड लाइन जनरेट करें
     texts:
+      option-basic-packet-information: पैकेट की बुनियादी जानकारी।
+      option-more-packet-details: पैकेट का अधिक विवरण।
+      option-full-packet-decoding: पैकेट की पूर्ण डिकोडिंग।
       label-normal: सामान्य
       label-minimal-verbosity-v: न्यूनतम शब्दजाल (-v)
       label-increased-verbosity-vv: बढ़ी हुई वाचालता (-vv)
@@ -5029,6 +5190,7 @@ tools:
     title: समय अलार्म
     description: किसी विशिष्ट तिथि और समय पर अलार्म बजना
     texts:
+      tag-alarm-at: "अलार्म का समय: {date}"
       title-alarm: खतरे की घंटी
       label-alarm-at: "अलार्म बजने का समय:"
       title-timer-finished: टाइमर समाप्त हो गया
@@ -5070,6 +5232,17 @@ tools:
     description: Vim टेक्स्ट एडिटर कमांड
   date-time-converter:
     texts:
+      format-js-locale-date-string: JS लोकेल दिनांक स्ट्रिंग
+      format-unix-timestamp: यूनिक्स टाइमस्टैम्प
+      format-timestamp: टाइमस्टैम्प
+      format-utc-format: UTC प्रारूप
+      format-mongo-objectid: Mongo ObjectID
+      format-excel-date-time: Excel दिनांक/समय
+      format-js-date: JS Date
+      format-ldap-ymd-timestamp: LDAP YMD टाइमस्टैम्प
+      format-julian-date-yyyy-ddd: जूलियन दिनांक (YYYY/DDD)
+      format-win32-filetime-ldap-18-digits-timestamp: Win32 FileTime/LDAP 18 अंकों का टाइमस्टैम्प
+      format-net-ticks: .Net ticks
       message-this-date-is-invalid-for-this-format: यह तिथि इस प्रारूप के लिए मान्य नहीं है।
       placeholder-put-your-date-string-here: यहां अपनी दिनांक स्ट्रिंग डालें...
       format-jalali: जलाली
@@ -5091,6 +5264,8 @@ tools:
       "आंतरिक टेक्स्ट" निकालकर इस प्रक्रिया को सरल बनाएगा।'
   otp-code-generator-and-validator:
     texts:
+      tooltip-new-secret: नई यादृच्छिक गुप्त कुंजी बनाएं
+      tag-next-in: अगला {seconds} से. में
       message-secret-should-be-a-base32-string: सीक्रेट एक बेस32 स्ट्रिंग होना चाहिए
       message-please-set-a-secret: कृपया एक गुप्त सेटिंग सेट करें
       label-secret: गुप्त
@@ -5698,6 +5873,7 @@ tools:
     description: इस ऑनलाइन chmod कैलकुलेटर का उपयोग करके अपनी chmod अनुमतियों और
       कमांड की गणना करें।
     texts:
+      link-cheatsheet: chmod कमांड की चीटशीट देखें।
       message-invalid-octal-permission-string: अमान्य ऑक्टल अनुमति स्ट्रिंग
       message-invalid-symbolic-permission-string: अमान्य प्रतीकात्मक अनुमति स्ट्रिंग
       placeholder-put-your-octal-permissions-here: अपनी ऑक्टल अनुमतियाँ यहाँ डालें...
@@ -5805,6 +5981,7 @@ tools:
         microphone-access-denied-the-error-is-also-in-the-console: "माइक्रोफ़ोन एक्सेस अस्वीकृत (त्रुटि कंसोल में भी दिखाई दे रही है):"
   qr-code-generator:
     texts:
+      button-download-as: डाउनलोड करें ({format})
       label-text: "मूलपाठ:"
       placeholder-your-link-or-text: आपका लिंक या टेक्स्ट...
       label-foreground-color: "अग्रभूमि का रंग:"
@@ -6044,6 +6221,7 @@ tools:
       tag-unicode-sets: यूनिकोड सेट (
       tag-v: में
       tag-xa0: "\u00A0"
+      tag-keep-empty-matches: खाली मिलान रखें
     groups: समूह
   email-parser:
     title: ईमेल पार्सर
@@ -6097,6 +6275,8 @@ tools:
     description: अपने JSON वेब टोकन (jwt) को पार्स और डिकोड करें और उसकी सामग्री
       प्रदर्शित करें।
     texts:
+      message-no-key: कोई गुप्त या सार्वजनिक कुंजी नहीं दी गई
+      message-no-token: कोई JWT टोकन नहीं दिया गया
       message-invalid-jwt: अमान्य JWT
       label-jwt-to-decode: JWT को डिकोड करने के लिए
       placeholder-put-your-token-here: अपना टोकन यहाँ डालें...
@@ -6202,6 +6382,7 @@ tools:
     title: Htpasswd/htaccess जनरेटर
     description: htpassword/htaccess उपयोगकर्ता/पासवर्ड जनरेटर
     texts:
+      message-empty: उपयोगकर्ता नाम और पासवर्ड खाली नहीं होने चाहिए
       label-bcrypt: बीक्रिप्ट
       label-md5: एमडी5
       label-apache-md5-apr1: अपाचे एमडी5 (अप्रैल 1)
@@ -6283,6 +6464,7 @@ tools:
       label-styled-numbers: सुपरस्क्रिप्ट, सबस्क्रिप्ट और गोले में लिखी संख्याएं (x² से x2, ① से 1)
   integer-base-converter:
     texts:
+      placeholder-base-will-be-here: आधार {base} में मान यहां होगा...
       label-input-number: इनपुट संख्या
       placeholder-put-your-number-here-ex-42: "यहां अपना नंबर लिखें (उदाहरण: 42)"
       label-input-base: इनपुट आधार
@@ -6463,6 +6645,8 @@ tools:
     description: हेक्साडेसिमल बफ़र्स को संख्याओं (बिट्स, एंडियननेस, साइन या
       फ़्लोटिंग पॉइंट या वर्ण) और संरचनाओं में एन्कोड और डीकोड करें।
     texts:
+      tag-types-syntax: "टाइप का सिंटैक्स:"
+      tag-types-legend: जहां "u" का अर्थ "unsigned" (अचिह्नित) है ; "be" का अर्थ "Big Endian" है ; {size} बिट की संख्या है ; {arraySize} ऐरे का निश्चित आकार है
       message-struct-definition-is-not-a-valid-json: स्ट्रक्चर परिभाषा एक मान्य JSON नहीं है
       label-decimal: दशमलव
       label-binary: द्विआधारी
@@ -6733,6 +6917,7 @@ tools:
     title: HTTP स्थिति कोड
     description: सभी HTTP स्टेटस कोड, उनके नाम और उनके अर्थ की सूची।
     texts:
+      title-search-results: खोज परिणाम
       placeholder-search-http-status: HTTP स्टेटस खोजें...
       title-view-mdn-documentation: MDN दस्तावेज़ देखें
     constants:
@@ -6963,6 +7148,7 @@ tools:
     title: डॉकर कंपोज़ से क्वाडलेट्स तक
     description: डॉकर कंपोज़ फ़ाइल की सामग्री को पॉडमैन क्वाडलेट्स में रूपांतरित करें
     texts:
+      title-quadlet-file: "Quadlet फ़ाइल: {file}"
       label-no: नहीं
       label-always: हमेशा
       label-on-failure: विफलता पर
@@ -7112,6 +7298,47 @@ tools:
     description: जांचें कि दिया गया आईपी किसी ज्ञात डीएनएस ब्लैकलिस्ट सर्वर (स्पैम
       ब्लॉकर) में तो नहीं है।
     texts:
+      list-combines-spamhaus-sbl-xbl-and-pbl-for-spam-and: स्पैम और एक्सप्लॉइट के लिए Spamhaus SBL, XBL और PBL को मिलाती है
+      list-spamcops-dynamic-spam-reporting-list: SpamCop की डायनामिक स्पैम रिपोर्टिंग सूची
+      list-barracudas-reputation-based-spam-blacklist: Barracuda की प्रतिष्ठा-आधारित स्पैम ब्लैकलिस्ट
+      list-sorbs-aggregate-list-for-spam-and-relays: स्पैम और रिले के लिए SORBS की समेकित सूची
+      list-passive-spam-block-list-based-on-reports: रिपोर्टों पर आधारित पैसिव स्पैम ब्लॉक सूची
+      list-botnet-and-malware-source-blacklist: बॉटनेट और मैलवेयर स्रोतों की ब्लैकलिस्ट
+      list-user-based-spam-and-unsubscribe-abuse-list: उपयोगकर्ताओं पर आधारित स्पैम और अनसब्सक्राइब दुरुपयोग सूची
+      list-open-proxies-and-spam-bots-used-by-spamhaus: खुले प्रॉक्सी और स्पैम बॉट (Spamhaus द्वारा उपयोग की जाती है)
+      list-uceprotect-level-1-direct-spam-sources: "UCEPROTECT स्तर 1: सीधे स्पैम स्रोत"
+      list-uceprotect-level-2-spammy-networks: "UCEPROTECT स्तर 2: स्पैम भेजने वाले नेटवर्क"
+      list-uceprotect-level-3-entire-isp-blocks: "UCEPROTECT स्तर 3: इंटरनेट सेवा प्रदाताओं के पूरे ब्लॉक"
+      list-spamlabs-real-time-spam-blacklist: Spamlab की रीयल-टाइम स्पैम ब्लैकलिस्ट
+      list-german-based-spam-dnsbl: जर्मनी स्थित स्पैम DNSBL
+      list-manitus-spam-and-abuse-blacklist: Manitu की स्पैम और दुरुपयोग ब्लैकलिस्ट
+      list-multi-level-dnsbl-with-whitelist-and-blacklist: व्हाइटलिस्ट और ब्लैकलिस्ट प्रविष्टियों वाली बहु-स्तरीय DNSBL
+      list-real-time-blacklist-for-spam-and-abuse: स्पैम और दुरुपयोग के लिए रीयल-टाइम ब्लैकलिस्ट
+      list-swiss-based-spam-dnsbl: स्विट्ज़रलैंड स्थित स्पैम DNSBL
+      list-justspams-spam-and-phishing-list: JustSpam की स्पैम और फ़िशिंग सूची
+      list-weighted-private-blacklist-for-spam-sources: स्पैम स्रोतों के लिए Weighted Private Blacklist
+      list-kempts-spam-dnsbl: Kempt की स्पैम DNSBL
+      list-efnets-irc-abuse-and-spam-blacklist: EFNet की IRC दुरुपयोग और स्पैम ब्लैकलिस्ट
+      list-tor-exit-node-blacklist: TOR एग्ज़िट नोड ब्लैकलिस्ट
+      list-japanese-short-url-spam-blacklist: जापानी शॉर्ट URL स्पैम ब्लैकलिस्ट
+      list-megarbl-for-spam-and-malware-sources: स्पैम और मैलवेयर स्रोतों के लिए MegaRBL
+      list-rats-spam-and-dynamic-ip-blacklists: RATS की स्पैम और डायनामिक IP ब्लैकलिस्ट
+      list-blocklist-des-abuse-based-blacklist: Blocklist.de की दुरुपयोग-आधारित ब्लैकलिस्ट
+      list-cyberlogics-spam-dnsbl: Cyberlogic की स्पैम DNSBL
+      list-sorbs-spam-specific-list: SORBS की विशेष स्पैम सूची
+      list-sorbs-smtp-open-relay-list: SORBS की खुले SMTP रिले की सूची
+      list-sorbs-web-server-spam-list: SORBS की वेब सर्वर स्पैम सूची
+      list-sorbs-zombie-host-list: SORBS की ज़ॉम्बी होस्ट सूची
+      list-sorbs-http-spam-list: SORBS की HTTP स्पैम सूची
+      list-sorbs-miscellaneous-spam-sources: SORBS के विविध स्पैम स्रोत
+      list-spfbls-spam-and-phishing-blacklist: SPFBL की स्पैम और फ़िशिंग ब्लैकलिस्ट
+      list-finnish-spam-dnsbl: फ़िनलैंड की स्पैम DNSBL
+      list-nordspams-spam-blacklist: Nordspam की स्पैम ब्लैकलिस्ट
+      list-fabelsources-spam-dnsbl: Fabelsources की स्पैम DNSBL
+      list-romanian-abuse-dnsbl: रोमानिया की दुरुपयोग DNSBL
+      list-indonesian-anti-spam-blacklist: इंडोनेशिया की एंटी-स्पैम ब्लैकलिस्ट
+      tag-error: त्रुटि
+      message-invalid-domain: अमान्य डोमेन या कोई A रिकॉर्ड नहीं मिला
       title-dnsbl-multi-checker: DNSBL मल्टी-चेकर
       placeholder-enter-ip-or-domain: आईपी या डोमेन दर्ज करें
       label-show-listed-only: केवल सूचीबद्ध आइटम दिखाएँ
@@ -7540,6 +7767,7 @@ tools:
     description: कोड सोर्स फाइलों की एक डायरेक्टरी को एक ही एआई द्वारा पार्स किए जा
       सकने वाले फॉर्मेट (जैसे कि रिपोमिक्स) में पैक करें।
     texts:
+      button-generate: "{format} बनाएं"
       title-repomix-like-ai-pack-generator: रेपोमिक्स जैसा एआई पैक जनरेटर
       label-directory-structure: "निर्देशिका संरचना:"
       label-include-files-regexp: "फ़ाइलें शामिल करें (रेगुलर एक्सप्रेशन):"
@@ -7565,6 +7793,7 @@ tools:
     title: प्रतिरोधक कैलकुलेटर
     description: बैंड रंगों से/तक प्रतिरोधक मानों की गणना करें
     texts:
+      tag-valid-colors: "मान्य रंग: {colors}"
       label-4-band: 4-बैंड
       label-5-band: 5-बैंड
       label-6-band: 6-बैंड
@@ -7649,6 +7878,8 @@ tools:
     title: SQL पैरामीटर जनरेटर
     description: दिए गए पैरामीटरयुक्त SQL क्वेरी और पैरामीटर से SQL स्टेटमेंट तैयार करें
     texts:
+      message-missing-named: नामित पैरामीटर "{name}" का मान अनुपस्थित है
+      message-missing-positional: इंडेक्स {index} पर स्थितीय पैरामीटर का मान अनुपस्थित है
       title-sql-generator: SQL जनरेटर
       label-parameterized-sql-statement: "पैरामीटरयुक्त SQL कथन:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
@@ -7674,6 +7905,8 @@ tools:
     title: पाठ अनुवादक
     description: opus-mt का उपयोग करके एक भाषा से दूसरी भाषा में पाठ का अनुवाद करें
     texts:
+      message-loading-model: अनुवाद मॉडल लोड हो रहा है...
+      message-translating: अनुवाद हो रहा है...
       label-afrikaans: अफ़्रीकी
       label-amharic: अम्हारिक्
       label-arabic: अरबी
@@ -8148,6 +8381,8 @@ tools:
     title: सीएसएस यूनिट्स कन्वर्टर
     description: सामान्य सीएसएस इकाइयों (em, rem, px, vw, vh, %) से मानों को परिवर्तित करें
     texts:
+      tag-for-base-font-size: ({size}px के आधार फ़ॉन्ट आकार के लिए)
+      tag-for-viewport: ({width}x{height} के व्यूपोर्ट के लिए)
       label-pixels-px: पिक्सेल (px)
       label-ems-em: एम्स (एम)
       label-rems-rem: रेम्स (रेम)
@@ -8176,6 +8411,9 @@ tools:
       व्यक्तिगत टैग (जैसे TVR (टैग 95), टर्मिनल क्षमताएं (टैग 9F33), आदि) को
       डिकोड करता है।
     texts:
+      form-factor-plastic-card: प्लास्टिक कार्ड
+      form-factor-mobile-device: मोबाइल डिवाइस
+      form-factor-tokenized-device: टोकनीकृत डिवाइस
       tag-: —
       tag-tag: टैग
       tag-length: लंबाई
@@ -8217,6 +8455,7 @@ tools:
     description: JSON, XML या टेक्स्ट फ़ाइल को नोड्स के समूह या लाइनों के समूह के
       आधार पर विभाजित करें।
     texts:
+      tag-chunk: खंड {number}
       placeholder-strategy-value: रणनीति का मूल्य...
       title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file:
         यहां TXT, JSON या XML फ़ाइल को खींचकर छोड़ें, या फ़ाइल चुनने के लिए
@@ -8370,8 +8609,7 @@ tools:
       tag-send: भेजना
   shamirs-secret-sharing:
     title: शमीर के गुप्त रहस्यों का साझाकरण
-    description: शमीर का उपयोग करके गुप्त जानकारी साझा करने और उसे पुनः संयोजित करने
-      की अनुमति दें।
+    description: 'शमीर का उपयोग करके गुप्त जानकारी साझा करने और उसे पुनः संयोजित करने की अनुमति दें।'
     texts:
       label-text: मूलपाठ
       label-hexadecimal: हेक्साडेसिमल
@@ -8706,6 +8944,8 @@ tools:
     externalAccess: यह टूल रजिस्ट्री से डॉकर इमेज डाउनलोड करता है (और आपके द्वारा
       प्रदान किए गए उपयोगकर्ता नाम, पासवर्ड या टोकन का उपयोग करके)।
     texts:
+      title-download-started: डाउनलोड शुरू हुआ
+      text-downloading: "{file} डाउनलोड हो रही है"
       label-linux-amd64: लिनक्स/एएमडी64
       label-linux-arm64: लिनक्स/आर्म64
       label-linux-arm-v7: लिनक्स/आर्म/v7
@@ -9229,6 +9469,9 @@ tools:
       tag-male: पुरुष
       tag-female: महिला
   food-energy-converter:
+    texts:
+      unit-calories-nutritional-kcal: कैलोरी (पोषण संबंधी, kcal)
+      unit-calories-cal: कैलोरी (cal)
     title: खाद्य ऊर्जा परिवर्तक
     description: भोजन को जूल और कैलोरी में परिवर्तित करें।
     externalAccess: व्यर्थ
@@ -9441,7 +9684,7 @@ tools:
   gpt-tokens:
     service:
       texts:
-        must-set-one-of-messages-or-function: संदेशों में से एक को सेट करना होगा | फ़ंक्शन
+        must-set-one-of-messages-or-function: संदेशों में से एक को सेट करना होगा {'|'} फ़ंक्शन
         function-must-set-messages: फ़ंक्शन को संदेश सेट करने होंगे
   dead-pixel-tester:
     title: डेड पिक्सेल परीक्षक
@@ -9460,6 +9703,7 @@ tools:
     externalAccess: यह टूल कॉन्फ़िगर किए गए *स्व-होस्टेड* पपेटियर वेबसेवा को यूआरएल
       और एचटीएमएल सामग्री भेजता है।
     texts:
+      tag-processed: "{done} / {total} संसाधित"
       label-a2: ए2
       label-a3: ए3
       label-a4: ए4
@@ -9670,6 +9914,7 @@ tools:
       रिकॉर्ड और RDAP की ऑनलाइन जांच करें।
     externalAccess: व्यर्थ
     texts:
+      message-query-failed: DNS क्वेरी विफल रही
       message-please-enter-a-valid-domain-name: कृपया एक वैध डोमेन नाम दर्ज करें
       text-dns-records-copied-to-the-clipboard: DNS रिकॉर्ड क्लिपबोर्ड पर कॉपी हो गए हैं
       label-domain-name: डोमेन नाम
@@ -9966,6 +10211,7 @@ tools:
     description: Nmap स्कैन कमांड उत्पन्न करने के लिए एक सरल कमांड बिल्डर।
     externalAccess: व्यर्थ
     texts:
+      message-no-target: "त्रुटि: लक्ष्य अनुपस्थित है"
       label-default-scan: डिफ़ॉल्ट स्कैन
       label-quick-scan: त्वरित स्कैन
       label-intense-scan: गहन स्कैन
@@ -10013,6 +10259,7 @@ tools:
       मिलान के लिए किया जाता है।
     externalAccess: व्यर्थ
     texts:
+      tag-no-extglob: Extglob के बिना (जैसे {example})
       label-pattern: "नमूना:"
       placeholder-enter-a-glob-pattern-like-js: "*.js जैसा ग्लोब पैटर्न दर्ज करें"
       label-options: "विकल्प:"
@@ -10039,6 +10286,7 @@ tools:
       का पता लगाएं।
     externalAccess: व्यर्थ
     texts:
+      label-presets: "प्रीसेट:"
       label-length: "लंबाई:"
       placeholder-e-g-10km-or-100m: उदाहरण के लिए, 10 किमी या 100 मीटर
       label-time: "समय:"
@@ -10186,6 +10434,7 @@ tools:
     description: स्टैंडर्ड मार्कडाउन, ऑब्सीडियन, लॉगसेक, स्लैक, जीरा और अन्य फॉर्मेट
       के बीच रूपांतरण करें।
     texts:
+      message-nothing-to-preview: पूर्वावलोकन के लिए कुछ नहीं है
       label-source-format: स्रोत प्रारूप
       label-target-format: लक्ष्य प्रारूप
       placeholder-input-markdown: यहां अपना स्टैंडर्ड, ऑब्सीडियन या लॉगसेक मार्कडाउन
@@ -10509,6 +10758,8 @@ tools:
       preset-16-bits: 16 बिट (0 से 65535)
   paste-image:
     texts:
+      label-format: "प्रारूप:"
+      label-quality: "गुणवत्ता:"
       copy-image: नकल छवि
       copy-as-base64: बेस64 के रूप में कॉपी करें
       getoutputextension-image: .{0}
@@ -10676,10 +10927,15 @@ tools:
     uppercase: अपरकेस (एबीसी...)
     lowercase: लोअरकेस (abc...)
     numbers: संख्याएँ (123...)
-    symbols: प्रतीक (!,
+    symbols: "प्रतीक (!, #, $...)"
     length: पासवर्ड की लंबाई
     count: जनरेट किए जाने वाले पासवर्ड की संख्या
     excludeSimilar: समान वर्णों को बाहर रखें (Il1O0o)
+    minLetters: "न्यूनतम अक्षर"
+    minNumbers: "न्यूनतम संख्याएँ"
+    minSymbols: "न्यूनतम प्रतीक"
+    minimumsExceedLength: "न्यूनतम मानों का योग पासवर्ड की लंबाई से अधिक है"
+    noPasswordGenerated: "वर्तमान सेटिंग्स से कोई पासवर्ड नहीं बनाया जा सका। कम से कम एक वर्ण प्रकार सक्षम करें या न्यूनतम मान घटाएँ।"
     customCharacters: अतिरिक्त वर्ण
     customCharactersPlaceholder: पासवर्ड वर्णमाला में अपने स्वयं के अक्षर जोड़ें
     passwordPlaceholder: आपका पासवर्ड...
@@ -10688,6 +10944,30 @@ tools:
     copied: पासवर्ड क्लिपबोर्ड पर कॉपी हो गया है
     linkToPassphraseGenerator: क्या आप यादगार पासवर्ड पसंद करते हैं? पासफ़्रेज़
       जनरेटर का उपयोग करके देखें।
+  nano-address:
+    title: Nano (XNO) पता और इकाई परिवर्तक
+    description: Nano (XNO) खाते के पते को सत्यापित करें और उसे उसकी सार्वजनिक कुंजी में डिकोड करें, सार्वजनिक कुंजी को पते के रूप में एन्कोड करें, और raw तथा XNO के बीच रूपांतरण करें। ऑफ़लाइन काम करता है; कुछ भी कहीं नहीं भेजा जाता।
+    texts:
+      title-decode: पता डिकोड और सत्यापित करें
+      label-address: Nano पता
+      label-valid: मान्य
+      yes: हां
+      label-public-key: सार्वजनिक कुंजी (हेक्स)
+      label-checksum: चेकसम (हेक्स)
+      label-prefix: उपसर्ग
+      label-normalized-address: पता (nano_ उपसर्ग)
+      title-encode: सार्वजनिक कुंजी से पता
+      label-public-key-hex: सार्वजनिक कुंजी (64 हेक्स वर्ण)
+      placeholder-public-key-hex: E89208DD038FBB269987689621D52292AE9C35941A7484756ECCED92A65093BA
+      title-units: raw / XNO परिवर्तक
+      label-raw: raw में राशि
+      label-xno: XNO में राशि
+      hint-units: 1 XNO = 10^30 raw, जो प्रोटोकॉल की सबसे छोटी इकाई है। रूपांतरण बिल्कुल सटीक होते हैं।
+      error-invalid-format: यह Nano पता नहीं है (nano_ या xrb_ और उसके बाद Nano वर्णमाला के 60 वर्ण अपेक्षित हैं)
+      error-invalid-checksum: अमान्य चेकसम - पते में टाइपिंग की गलती है
+      error-invalid-public-key: सार्वजनिक कुंजी 32 बाइट की होती है, जिसे 64 हेक्स वर्णों में लिखा जाता है
+      error-invalid-raw: raw एक गैर-ऋणात्मक पूर्णांक होना चाहिए
+      error-invalid-xno: XNO राशि अधिकतम 30 दशमलव स्थानों वाली गैर-ऋणात्मक संख्या होनी चाहिए
   matter-qr-code-decoder:
     title: मैटर क्यूआर कोड डिकोडर
     description: "मैटर ऑनबोर्डिंग पेलोड (MT:... क्यूआर कोड टेक्स्ट) को उसके घटकों
@@ -10836,3 +11116,16 @@ analogSignalConverter:
     formula-value: कीमत
     formula-signal: संकेत
     column-percent: श्रेणी
+ui:
+  invalid-mac-address: अमान्य MAC पता
+  invalid-partial-mac-address: अमान्य आंशिक MAC पता
+  browser-timezone: ब्राउज़र का समय क्षेत्र
+  original-text: मूल पाठ
+  modified-text: संशोधित पाठ
+  input-text: इनपुट टेक्स्ट
+  data-table: डेटा तालिका
+  drop-files: फ़ाइलों को यहां खींचकर छोड़ें, या फ़ाइलें चुनने के लिए क्लिक करें
+  search: खोजें...
+  no-results: कोई परिणाम नहीं मिला
+  browse-files: फ़ाइलें ब्राउज़ करें
+  paste-image: क्लिपबोर्ड से छवि पेस्ट करें

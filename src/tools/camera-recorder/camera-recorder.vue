@@ -118,8 +118,7 @@ function downloadMedia({ type, value, createdAt }: Media) {
     <c-card v-else-if="!permissionGranted" text-center>
       {{ t('tools.camera-recorder.texts.tag-you-need-to-grant-permission-to-use-your-camera-and-microphone')
       }}<c-alert v-if="permissionCannotBePrompted" mt-4 text-left>
-        Your browser has blocked permission request or does not support it. You need to grant permission manually in
-        your browser settings (usually the lock icon in the address bar).
+        {{ $t('tools.camera-recorder.texts.message-permission-blocked') }}
       </c-alert>
 
       <div v-else mt-4 flex justify-center>

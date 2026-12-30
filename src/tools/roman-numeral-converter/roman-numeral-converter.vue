@@ -21,7 +21,10 @@ const { attrs: validationNumeral } = useValidation({
   rules: [
     {
       validator: (value) => value >= MIN_ARABIC_TO_ROMAN && value <= MAX_ARABIC_TO_ROMAN,
-      message: `We can only convert numbers between ${MIN_ARABIC_TO_ROMAN.toLocaleString()} and ${MAX_ARABIC_TO_ROMAN.toLocaleString()}`,
+      message: t('tools.roman-numeral-converter.texts.message-out-of-range', {
+        min: MIN_ARABIC_TO_ROMAN.toLocaleString(),
+        max: MAX_ARABIC_TO_ROMAN.toLocaleString(),
+      }),
     },
   ],
 });

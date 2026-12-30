@@ -1,3 +1,4 @@
+import { translate as t } from '@/plugins/i18n.plugin';
 export function detectTypeAndEscape(val: string | null | undefined) {
   if (val === null || val === undefined || val.toLowerCase?.() === 'null') {
     return 'NULL';
@@ -28,7 +29,7 @@ export function generateSQLFromTemplate(template: string, parameters: Array<{ ke
   sql = sql.replace(/(:\w+|@\w+)/g, (match) => {
     const key = match.slice(1);
     if (!paramMap.has(key)) {
-      error = `Missing value for named parameter "${match}"`;
+      error = t('tools.sql-parameters.texts.message-missing-named', { name: match });
       return match;
     }
     return paramMap.get(key);
@@ -41,7 +42,7 @@ export function generateSQLFromTemplate(template: string, parameters: Array<{ ke
   sql = sql.replace(/(^|[^\\])\?/g, (_, prefix) => {
     const param = positionalParams[positionalIndex++];
     if (!param) {
-      error = `Missing value for positional parameter at index ${positionalIndex - 1}`;
+      error = t('tools.sql-parameters.texts.message-missing-positional', { index: positionalIndex - 1 });
       return `${prefix}?`;
     }
     return `${prefix}${detectTypeAndEscape(param.value)}`;

@@ -18,19 +18,19 @@ interface TagsSection {
 }
 
 const tagsSections = ref<{ name: string; title: string }[]>([
-  { name: 'file', title: 'File Tags' },
-  { name: 'jfif', title: 'JFIF Tags' },
-  { name: 'pngFile', title: 'PNG File Tags' },
-  { name: 'pngText', title: 'PNG Text Tags' },
-  { name: 'png', title: 'PNG Tags' },
-  { name: 'exif', title: 'EXIF Tags' },
-  { name: 'iptc', title: 'IPTC Tags' },
-  { name: 'xmp', title: 'XMP Tags' },
-  { name: 'icc', title: 'ICC Tags' },
-  { name: 'riff', title: 'RIFF Tags' },
-  { name: 'gif', title: 'GIF Tags' },
-  { name: 'Thumbnail', title: 'Thumbnail Tags' },
-  { name: 'photoshop', title: 'Photoshop Tags' },
+  { name: 'file', title: t('tools.image-exif-reader.texts.title-file-tags') },
+  { name: 'jfif', title: t('tools.image-exif-reader.texts.title-tags', { format: 'JFIF' }) },
+  { name: 'pngFile', title: t('tools.image-exif-reader.texts.title-png-file-tags') },
+  { name: 'pngText', title: t('tools.image-exif-reader.texts.title-png-text-tags') },
+  { name: 'png', title: t('tools.image-exif-reader.texts.title-tags', { format: 'PNG' }) },
+  { name: 'exif', title: t('tools.image-exif-reader.texts.title-tags', { format: 'EXIF' }) },
+  { name: 'iptc', title: t('tools.image-exif-reader.texts.title-tags', { format: 'IPTC' }) },
+  { name: 'xmp', title: t('tools.image-exif-reader.texts.title-tags', { format: 'XMP' }) },
+  { name: 'icc', title: t('tools.image-exif-reader.texts.title-tags', { format: 'ICC' }) },
+  { name: 'riff', title: t('tools.image-exif-reader.texts.title-tags', { format: 'RIFF' }) },
+  { name: 'gif', title: t('tools.image-exif-reader.texts.title-tags', { format: 'GIF' }) },
+  { name: 'Thumbnail', title: t('tools.image-exif-reader.texts.title-thumbnail-tags') },
+  { name: 'photoshop', title: t('tools.image-exif-reader.texts.title-tags', { format: 'Photoshop' }) },
 ]);
 
 const errorMessage = ref<string>('');
@@ -95,7 +95,9 @@ const addSpacesToTagNames = (label: string) => label.replace(/([A-Z][a-z])/g, ' 
       </c-card>
 
       <div v-if="status === 'error'">
-        <c-alert mt-4> Error parsing image file: {{ errorMessage }} </c-alert>
+        <c-alert mt-4>
+          {{ $t('tools.image-exif-reader.texts.message-error-parsing', { error: errorMessage }) }}
+        </c-alert>
       </div>
 
       <c-card v-if="quality >= 0" :title="t('tools.image-exif-reader.texts.title-jpeg-quality')" mt-4>

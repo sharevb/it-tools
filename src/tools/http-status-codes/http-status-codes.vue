@@ -30,7 +30,7 @@ const codesByCategoryFiltered = computed(() => {
     return codesByCategories;
   }
 
-  return [{ category: 'Search results', codes: searchResult.value }];
+  return [{ category: t('tools.http-status-codes.texts.title-search-results'), codes: searchResult.value }];
 });
 
 function getCategoryIcon(category: string) {

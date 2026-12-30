@@ -111,7 +111,7 @@ const MONACO_EDITOR_OPTIONS = {
     <c-card
       v-for="{ filename, content } in conversionResult.quadlets"
       :key="filename"
-      :title="`Quadlet file: ${filename}`"
+      :title="t('tools.docker-compose-to-quadlets.texts.title-quadlet-file', { file: filename })"
     >
       <input-copyable
         :label="t('tools.docker-compose-to-quadlets.texts.label-typical-storage-location')"

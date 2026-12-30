@@ -65,7 +65,7 @@ async function onFileUploaded(uploadedFile: File) {
 
     <div mt-3 flex justify-center>
       <c-alert v-if="status === 'error'" type="error">
-        An error occured processing <span>{{ fileName }}</span>
+        {{ $t('tools.remove-exif.texts.message-error-processing', { file: fileName }) }}
       </c-alert>
       <n-spin v-if="status === 'processing'" size="small" />
     </div>
