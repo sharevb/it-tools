@@ -159,7 +159,13 @@ const hasEmptyPasswords = computed(() => passwords.value.split('\n').every((pass
 
       <n-form-item :label="`${t('tools.password-generator.length')} (${length})`" label-placement="left">
         <n-slider v-model:value="length" :step="1" :min="4" :max="128" mr-2 />
-        <n-input-number-i18n v-model:value="length" :min="4" :max="128" size="small" data-test-id="password-length-input" />
+        <n-input-number-i18n
+          v-model:value="length"
+          :min="4"
+          :max="128"
+          size="small"
+          data-test-id="password-length-input"
+        />
       </n-form-item>
 
       <div v-if="minimumsExceedLength" mb-3>
