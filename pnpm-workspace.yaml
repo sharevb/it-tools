@@ -12,15 +12,26 @@ overrides:
   onnxruntime-node: file:./stubs/empty-stub
   elliptic: ^6.6.1
   # @boxyhq/saml20 pins 0.9.10 exactly, which upstream deprecated for "critical
-  # issues"; 0.9.11 is the patched release of that same line.
-  '@xmldom/xmldom@0.9.10': 0.9.11
+  # issues"; 0.9.12 is the patched release of that same line.
+  '@xmldom/xmldom@>=0.9.0 <0.9.12': ^0.9.12
+  # Packages that hold on to a version with known vulnerabilities. Each line can go once
+  # the package named here asks for a fixed version itself.
+  'epubjs>@xmldom/xmldom': ^0.8.15
+  'otpauth-migration>protobufjs': ^7.6.6
+  'jsonpath>underscore': ^1.13.9
+  'javascript-obfuscator>minimatch': ^11.0.31
+  'mailparser>linkify-it': ^5.0.5
+  'monaco-editor>dompurify': ^3.5.2
+  '@dice-roller/rpg-dice-roller>mathjs': ^15.3.0
+  'oxfmt>tinypool': ^2.2.0
   # @it-tools/bip39 pins ^0.9.0, whose Node fallback uses eval("require('crypto')")
   # and triggers rolldown EVAL build warnings; 0.11.x dropped the eval.
   js-sha256: ^0.11.1
   xlsx: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
 
 patchedDependencies:
-  node-forge@1.4.0: patches/node-forge@1.4.0.patch
+  '@visioncortex/vtracer@1.0.0': patches/@visioncortex__vtracer@1.0.0.patch
+  node-forge@1.6.0: patches/node-forge@1.6.0.patch
   esm-potrace-wasm: patches/esm-potrace-wasm.patch
   run-pace: patches/run-pace.patch
   curlconverter@4.12.0: patches/curlconverter@4.12.0.patch
@@ -70,3 +81,4 @@ minimumReleaseAgeExclude:
   - '@tabler/icons-vue@3.60.0'
   - '@tabler/icons@3.60.0'
   - countries-and-timezones@3.13.0
+  - minimatch@11.0.31

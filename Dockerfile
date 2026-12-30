@@ -11,7 +11,7 @@ WORKDIR /app
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY patches patches
 COPY stubs stubs
-RUN npm install -g pnpm@12.6.0 && pnpm i --ignore-scripts --frozen-lockfile
+RUN npm install -g pnpm@12.31.0 && pnpm i --ignore-scripts --frozen-lockfile
 COPY . .
 # Deliberately no BASE_URL here: the bundle is built path-agnostic (relative asset URLs
 # plus a `<base href="/">` in index.html) so that one image can be served from any
