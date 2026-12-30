@@ -8360,10 +8360,7 @@ tools:
       failed: Theip air
       no-redirect: Gan atreorú
       expanded: Leathnaithe
-    externalAccess: Úsáideann an uirlis seo sampla CORS Anywhere (de réir
-      réamhshocraithe, https://cors.outils-libre.org) chun iarratas HEAD http a
-      sheoladh (gan aon sonraí a íoslódáil) chun ceanntásca agus atreoruithe
-      HTTP a fháil.
+    externalAccess: Seolann an uirlis seo na naisc chuig an ásc CORS Anywhere a chumraíonn tú. Déanann an t-ásc sin iarratas HTTP HEAD (ní íoslódáiltear aon sonraí) chun ceanntásca HTTP agus atreoruithe a fháil
   amortization-calculator:
     title: Áireamhán Amúchta
     description: Ríomh sceidil amúchta iasachta le miondealú íocaíochta míosúla

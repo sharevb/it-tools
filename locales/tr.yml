@@ -8271,9 +8271,7 @@ tools:
       failed: Arızalı
       no-redirect: Yönlendirme yok
       expanded: Genişletilmiş
-    externalAccess: Bu araç, HTTP başlıklarını ve yönlendirmeleri almak için (veri
-      indirilmeden) HEAD HTTP isteği göndermek üzere bir CORS Anywhere örneği
-      (varsayılan olarak https://cors.outils-libre.org) kullanır.
+    externalAccess: Bu araç, bağlantıları yapılandırdığınız CORS Anywhere örneğine gönderir; bu örnek, HTTP başlıklarını ve yönlendirmeleri almak için bir HTTP HEAD isteği yapar (veri indirilmez)
   amortization-calculator:
     title: Amortisman Hesaplayıcısı
     description: Aylık ödeme dökümleriyle kredi geri ödeme planlarını hesaplayın.

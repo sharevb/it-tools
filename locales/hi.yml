@@ -8425,10 +8425,7 @@ tools:
       failed: असफल
       no-redirect: कोई पुनर्निर्देशन नहीं
       expanded: विस्तारित
-    externalAccess: यह टूल CORS Anywhere इंस्टेंस (डिफ़ॉल्ट रूप से,
-      https://cors.outils-libre.org) का उपयोग करके HEAD HTTP अनुरोध (कोई डेटा
-      डाउनलोड नहीं किया जाता) भेजता है ताकि HTTP हेडर और रीडायरेक्ट प्राप्त किए
-      जा सकें।
+    externalAccess: यह टूल लिंक को आपके द्वारा कॉन्फ़िगर किए गए CORS Anywhere इंस्टेंस पर भेजता है, जो HTTP हेडर और रीडायरेक्ट पाने के लिए HEAD HTTP अनुरोध करता है (कोई डेटा डाउनलोड नहीं होता)
   copy:
     text:
       copied-to-the-clipboard: क्लिपबोर्ड पर कॉपी हो गई

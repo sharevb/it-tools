@@ -8125,9 +8125,7 @@ tools:
       failed: فشل
       no-redirect: لا يوجد تحويل
       expanded: موسع
-    externalAccess: تستخدم هذه الأداة مثيل CORS Anywhere (افتراضيًا،
-      https://cors.outils-libre.org) لإرسال طلب HTTP من نوع HEAD (بدون تنزيل أي
-      بيانات) للحصول على رؤوس HTTP وعمليات إعادة التوجيه.
+    externalAccess: ترسل هذه الأداة الروابط إلى مثيل CORS Anywhere الذي تقوم بتكوينه، والذي يجري طلب HTTP من نوع HEAD (دون تنزيل أي بيانات) للحصول على ترويسات HTTP وعمليات إعادة التوجيه
   amortization-calculator:
     title: حاسبة الاستهلاك
     description: احسب جداول سداد القروض مع تفاصيل الدفعات الشهرية

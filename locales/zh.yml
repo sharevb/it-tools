@@ -7960,8 +7960,7 @@ tools:
       failed: 失败
       no-redirect: 无重定向
       expanded: 已展开
-    externalAccess: 此工具使用 CORS Anywhere 实例（默认为 https://cors.outils-libre.org）发送 HTTP
-      HEAD 请求（不下载数据），以获取 HTTP 标头和重定向信息。
+    externalAccess: 此工具会将链接发送到您配置的 CORS Anywhere 实例，由该实例发出 HEAD HTTP 请求（不下载数据）以获取 HTTP 标头和重定向
   copy:
     text:
       copied-to-the-clipboard: 已复制到剪贴板

@@ -8266,10 +8266,7 @@ tools:
       failed: Mislukt
       no-redirect: Geen omleiding
       expanded: Uitgebreid
-    externalAccess: Deze tool gebruikt een CORS Anywhere-instantie (standaard
-      https://cors.outils-libre.org) om een HEAD HTTP-verzoek te verzenden (er
-      worden geen gegevens gedownload) om HTTP-headers en omleidingen te
-      verkrijgen.
+    externalAccess: Deze tool stuurt de links naar de CORS Anywhere-instantie die u configureert, die een HTTP HEAD-verzoek doet (er worden geen gegevens gedownload) om HTTP-headers en omleidingen op te halen
   amortization-calculator:
     title: Amortisatiecalculator
     description: Bereken aflossingsschema's voor leningen met een overzicht van de

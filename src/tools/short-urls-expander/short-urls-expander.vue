@@ -16,7 +16,8 @@ const {
 } = useNetworkUtilsConfig({
   urlStorageKey: 'short-urls-expander:cors-anywhere-url',
   authStorageKey: 'short-urls-expander:auth',
-  defaultUrl: '//cors.outils-libre.org',
+  // No public instance by default: whoever runs it sees every link that is expanded.
+  defaultUrl: '',
 });
 
 function expandSingleUrl(
@@ -108,7 +109,7 @@ function downloadCsv() {
 <template>
   <div>
     <NSpace vertical>
-      <details v-if="!hasFixedConfig">
+      <details v-if="!hasFixedConfig" :open="!corsAnywhereUrl">
         <summary>
           ⚠ {{ t('tools.external-self-hosted-required') }} ⚠ -
           {{ t('tools.short-urls-expander.texts.cors-anywhere-configuration') }}
@@ -153,7 +154,7 @@ function downloadCsv() {
         mb-1
       />
       <n-space justify="center" mb-2>
-        <NButton type="primary" :loading="loading" @click="expandUrls">
+        <NButton type="primary" :loading="loading" :disabled="!corsAnywhereUrl.trim()" @click="expandUrls">
           {{ t('tools.short-urls-expander.texts.tag-expand-all') }}
         </NButton>
       </n-space>

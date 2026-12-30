@@ -8394,9 +8394,7 @@ tools:
       failed: Non riuscito
       no-redirect: Nessun reindirizzamento
       expanded: Espanso
-    externalAccess: Questo strumento usa un'istanza CORS Anywhere (di default,
-      https://cors.outils-libre.org) per inviare una richiesta HTTP HEAD (nessun
-      dato scaricato) e ottenere le intestazioni HTTP e i reindirizzamenti
+    externalAccess: Questo strumento invia i link all'istanza CORS Anywhere che configuri, la quale esegue una richiesta HTTP HEAD (nessun dato scaricato) per ottenere le intestazioni HTTP e i reindirizzamenti
   copy:
     text:
       copied-to-the-clipboard: Copiato negli appunti
