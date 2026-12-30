@@ -7,6 +7,8 @@ import {
   currencyOptions,
   fetchCurrencyRates,
   formatConverted,
+  hasDailyRates,
+  isDayWithoutRates,
 } from './currency-rates';
 import moneysData from './moneys.json';
 import { useQueryParam, useQueryParamOrStorage } from '@/composable/queryParams';
@@ -26,22 +28,35 @@ const currentCurrency = useQueryParamOrStorage<string>({
   defaultValue: 'eur',
 });
 const amount = useQueryParam({ tool: 'currency-conv', name: 'amount', defaultValue: 1 });
-const currentDatetime = ref(Date.now());
+const currentDatetime = ref<number | null>(Date.now());
 
 // An intranet mirror of the currency-api files, configured in tools-settings.json
 const currencyApiUrl = getToolsSettingString(toolsSettings, 'currency-converter', 'url') || DEFAULT_CURRENCY_API_URL;
 
-const convertedCurrencies = computedAsync<Record<string, string>>(async () => {
-  const currentCurrencyValue = currentCurrency.value;
-  const amountValue = amount.value;
-  // Read before the first await: what is read later doesn't start a new conversion when it changes
-  const targetCurrencies = otherCurrencies.value.map(({ name }) => name);
+// One fetch covers all targets
+const isLoadingRates = ref(false);
+const fetchedRates = computedAsync(
+  () =>
+    fetchCurrencyRates({
+      baseUrl: currencyApiUrl,
+      currency: currentCurrency.value,
+      date: currentDatetime.value ?? undefined,
+    }).catch(() => undefined),
+  undefined,
+  { evaluating: isLoadingRates },
+);
+// No results rather than those of another currency or day while loading
+const currencyRates = computed(() => (isLoadingRates.value ? undefined : fetchedRates.value));
 
-  // Always the latest rates: currency-exchanger-js, used before, ignored the date too. One fetch covers all targets.
-  const rates = await fetchCurrencyRates(currencyApiUrl, currentCurrencyValue);
-  return Object.fromEntries(
-    targetCurrencies.map((currency) => [currency, formatConverted(convertWithRates(rates, amountValue, currency))]),
-  );
+function convertTo(currency: string) {
+  return currencyRates.value
+    ? formatConverted(convertWithRates(currencyRates.value.rates, amount.value, currency))
+    : '';
+}
+
+const convertedTitle = computed(() => {
+  const title = t('tools.currency-converter.texts.title-converted-currencies');
+  return currencyRates.value ? `${title} (${currencyRates.value.date})` : title;
 });
 
 const countryToCurrenciesInput = ref('France');
@@ -67,11 +82,16 @@ const currencyToCountriesOutput = computed(() => code(currencyToCountriesInput.v
         <n-input-number-i18n v-model:value="amount" :min="0" />
       </n-form-item>
 
-      <n-form-item :label="t('tools.currency-converter.texts.label-for-date')" label-placement="left" mb-2>
-        <n-date-picker v-model:value="currentDatetime" type="date" />
+      <n-form-item
+        v-if="hasDailyRates(currencyApiUrl)"
+        :label="t('tools.currency-converter.texts.label-for-date')"
+        label-placement="left"
+        mb-2
+      >
+        <n-date-picker v-model:value="currentDatetime" type="date" :is-date-disabled="isDayWithoutRates" />
       </n-form-item>
 
-      <c-card :title="t('tools.currency-converter.texts.title-converted-currencies')">
+      <c-card :title="convertedTitle">
         <n-dynamic-input v-model:value="otherCurrencies" show-sort-button :on-create="() => ({ name: 'eur' })">
           <template #default="{ value }">
             <div max-w-350px w-full flex flex-wrap items-center gap-1>
@@ -82,7 +102,7 @@ const currencyToCountriesOutput = computed(() => code(currencyToCountriesInput.v
                 :options="allCurrencies"
                 w-full
               />
-              <input-copyable readonly :value="convertedCurrencies ? convertedCurrencies[value.name] : 0" />
+              <input-copyable readonly :value="convertTo(value.name)" />
             </div>
           </template>
         </n-dynamic-input>

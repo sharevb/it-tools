@@ -6,11 +6,12 @@ test.use({ serviceWorkers: 'block' });
 async function openWithRates(page: Page, query: string) {
   const rates: Record<string, object> = { irr: { usd: 4.9200616e-7 }, usd: { irr: 2032494.86875608, mmk: 2099.5 } };
   await page.route('**/v1/currencies/*.json', (route) => {
-    const currency = route
+    const [, day, currency] = route
       .request()
       .url()
-      .match(/(\w+)\.json/)![1];
-    return route.fulfill({ json: { date: '2026-12-30', [currency]: rates[currency] ?? {} } });
+      .match(/currency-api@([\w-]+)\/.*?(\w+)\.json/)!;
+    const past = day === '2025-06-01' && currency === 'usd' ? { irr: 42002.57430125 } : undefined;
+    return route.fulfill({ json: { date: day, [currency]: past ?? rates[currency] ?? {} } });
   });
   await page.goto(`/currency-converter?${query}`);
 }
@@ -38,5 +39,28 @@ test.describe('Tool - Currency converter', () => {
     await to.locator('.search-input').press('Enter');
 
     await expect(page.locator('.n-dynamic-input input')).toHaveValue('2099.5');
+  });
+
+  test('Converts with the rates of the chosen day', async ({ page }) => {
+    await openWithRates(page, 'from=usd&amount=1&to=[{"name":"irr"}]');
+    await expect(page.locator('.n-dynamic-input input')).toHaveValue('2032494.86875608');
+
+    const date = page.locator('.n-date-picker input');
+    await date.fill('2025-06-01');
+    await date.press('Enter');
+
+    await expect(page.locator('.n-dynamic-input input')).toHaveValue('42002.57430125');
+    await expect(page.getByText('Converted currencies (2025-06-01)')).toBeVisible();
+  });
+
+  test('Reads a single comma in the amount as thousands', async ({ page }) => {
+    await openWithRates(page, 'from=irr&amount=1&to=[{"name":"usd"}]');
+
+    const amount = page.locator('.n-input-number input');
+    await amount.fill('100,000');
+    await amount.blur();
+
+    await expect(amount).toHaveValue('100000');
+    await expect(page.locator('.n-dynamic-input input')).toHaveValue('0.049200616');
   });
 });
