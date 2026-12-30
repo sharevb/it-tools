@@ -5855,6 +5855,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: 合并失败：{0}\n\n输入：{1}
     text:
       regenerate-uids: 重新生成 UID
+  unicode-number-converter:
+    title: Unicode 数字转换器
+    description: 将任何文字体系的数字（波斯文、阿拉伯文、印地文、中文、日文、泰文...）转换为常用的 0-9 数字，其余文本保持不变
+    texts:
+      label-input: 您的文本
+      placeholder-input: 请在此处输入包含数字的文本...
+      label-output: 使用 0-9 数字的文本
+      label-chinese-numerals: 中文和日文数字（三百二十五 转换为 325）
+      note-chinese-numerals: 处理普通文本时请关闭此选项，因为这些字符也会出现在词语中
+      label-separators: 阿拉伯文和波斯文的分隔符与百分号（۱۲٬۳۴۵٫۶۷ 转换为 12,345.67）
+      label-styled-numbers: 上标、下标和带圈数字（x² 转换为 x2，① 转换为 1）
   integer-base-converter:
     texts:
       label-input-number: 输入数字

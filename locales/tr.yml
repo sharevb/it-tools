@@ -6277,6 +6277,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Birleştirme başarısız oldu: {0}\\n\\nGirişle: {1}"
     text:
       regenerate-uids: UID'leri yeniden oluştur
+  unicode-number-converter:
+    title: Unicode sayı dönüştürücü
+    description: Herhangi bir yazı sistemindeki (Farsça, Arapça, Hintçe, Çince, Japonca, Tayca...) sayıları bilinen 0-9 rakamlarına dönüştürün ve metnin geri kalanını olduğu gibi bırakın
+    texts:
+      label-input: Metniniz
+      placeholder-input: Sayı içeren metninizi buraya yazın...
+      label-output: 0-9 rakamlarıyla metin
+      label-chinese-numerals: Çince ve Japonca sayılar (三百二十五 → 325)
+      note-chinese-numerals: Bu karakterlerin kelimelerin de parçası olduğu normal metinlerde bunu kapatın
+      label-separators: Arapça ve Farsça ayırıcılar ile yüzde işareti (۱۲٬۳۴۵٫۶۷ → 12,345.67)
+      label-styled-numbers: Üst simge, alt simge ve daire içindeki sayılar (x² → x2, ① → 1)
   integer-base-converter:
     texts:
       label-input-number: Giriş numarası

@@ -6207,6 +6207,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Kunne ikke flette: {0}\\n\\nMed input: {1}"
     text:
       regenerate-uids: Regenerer UID'er
+  unicode-number-converter:
+    title: Konverter til Unicode-tal
+    description: Konverter tal fra ethvert skriftsystem (persisk, arabisk, hindi, kinesisk, japansk, thai...) til de almindelige cifre 0-9, og behold resten af teksten, som den er
+    texts:
+      label-input: Din tekst
+      placeholder-input: Indsæt din tekst med tal her...
+      label-output: Tekst med cifrene 0-9
+      label-chinese-numerals: Kinesiske og japanske taltegn (三百二十五 til 325)
+      note-chinese-numerals: Slå dette fra for almindelig tekst, hvor disse tegn også indgår i ord
+      label-separators: Arabiske og persiske skilletegn og procenttegn (۱۲٬۳۴۵٫۶۷ til 12,345.67)
+      label-styled-numbers: Hævede, sænkede og indcirklede tal (x² til x2, ① til 1)
   integer-base-converter:
     texts:
       label-input-number: Indtastningsnummer

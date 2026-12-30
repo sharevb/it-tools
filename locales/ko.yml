@@ -5912,6 +5912,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "병합 실패: {0}\\n\\n입력: {1}"
     text:
       regenerate-uids: UID 재생성
+  unicode-number-converter:
+    title: 유니코드 숫자 변환기
+    description: 모든 문자 체계(페르시아어, 아랍어, 힌디어, 중국어, 일본어, 태국어...)의 숫자를 일반적인 0-9 숫자로 변환하고 나머지 텍스트는 그대로 유지합니다
+    texts:
+      label-input: 텍스트
+      placeholder-input: 숫자가 포함된 텍스트를 여기에 입력하세요...
+      label-output: 0-9 숫자로 변환된 텍스트
+      label-chinese-numerals: 중국어 및 일본어 숫자 (三百二十五 → 325)
+      note-chinese-numerals: 이 문자들이 단어의 일부로도 쓰이는 일반 텍스트에서는 이 옵션을 끄세요
+      label-separators: 아랍어 및 페르시아어 구분 기호와 백분율 기호 (۱۲٬۳۴۵٫۶۷ → 12,345.67)
+      label-styled-numbers: 위 첨자, 아래 첨자 및 원문자 숫자 (x² → x2, ① → 1)
   integer-base-converter:
     texts:
       label-input-number: 입력 번호

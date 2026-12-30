@@ -3257,6 +3257,17 @@ tools:
         Faites glisser et déposez une image ici, ou cliquez pour sélectionner un
         fichier
     title: Image à CSS
+  unicode-number-converter:
+    title: Convertisseur de nombres Unicode
+    description: Convertissez les nombres de n'importe quelle écriture (persan, arabe, hindi, chinois, japonais, thaï...) en chiffres usuels 0-9, sans modifier le reste du texte
+    texts:
+      label-input: Votre texte
+      placeholder-input: Saisissez ici votre texte contenant des nombres...
+      label-output: Texte avec les chiffres 0-9
+      label-chinese-numerals: Chiffres chinois et japonais (三百二十五 en 325)
+      note-chinese-numerals: Désactivez cette option pour un texte ordinaire, où ces caractères font aussi partie de mots
+      label-separators: Séparateurs et signe pourcentage arabes et persans (۱۲٬۳۴۵٫۶۷ en 12,345.67)
+      label-styled-numbers: Nombres en exposant, en indice et cerclés (x² en x2, ① en 1)
   integer-base-converter:
     model:
       text:

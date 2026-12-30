@@ -6251,6 +6251,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Kunne ikke slå sammen: {0}\\n\\nMed inndata: {1}"
     text:
       regenerate-uids: Regenerer UID-er
+  unicode-number-converter:
+    title: Konvertering av Unicode-tall
+    description: Konverter tall fra alle skriftsystemer (persisk, arabisk, hindi, kinesisk, japansk, thai...) til de vanlige sifrene 0-9, og behold resten av teksten som den er
+    texts:
+      label-input: Teksten din
+      placeholder-input: Skriv inn teksten din med tall her...
+      label-output: Tekst med sifrene 0-9
+      label-chinese-numerals: Kinesiske og japanske talltegn (三百二十五 → 325)
+      note-chinese-numerals: Slå av dette for vanlig tekst, der disse tegnene også er en del av ord
+      label-separators: Arabiske og persiske skilletegn og prosenttegn (۱۲٬۳۴۵٫۶۷ → 12,345.67)
+      label-styled-numbers: Tall som er hevet, senket eller i sirkel (x² → x2, ① → 1)
   integer-base-converter:
     texts:
       label-input-number: Inndatanummer

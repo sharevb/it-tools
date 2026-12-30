@@ -6278,6 +6278,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Samenvoegen mislukt: {0}\\n\\nMet invoer: {1}"
     text:
       regenerate-uids: UID's regenereren
+  unicode-number-converter:
+    title: Unicode-getallenconverter
+    description: Zet de getallen van elk schrift (Perzisch, Arabisch, Hindi, Chinees, Japans, Thai...) om naar de gewone cijfers 0-9 en laat de rest van de tekst zoals die is
+    texts:
+      label-input: Uw tekst
+      placeholder-input: Plaats hier uw tekst met getallen...
+      label-output: Tekst met de cijfers 0-9
+      label-chinese-numerals: Chinese en Japanse getaltekens (三百二十五 naar 325)
+      note-chinese-numerals: Schakel dit uit voor gewone tekst, waarin deze tekens ook deel uitmaken van woorden
+      label-separators: Arabische en Perzische scheidingstekens en procentteken (۱۲٬۳۴۵٫۶۷ naar 12,345.67)
+      label-styled-numbers: Getallen in superscript, in subscript en in een cirkel (x² naar x2, ① naar 1)
   integer-base-converter:
     texts:
       label-input-number: Invoernummer

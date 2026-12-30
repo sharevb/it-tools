@@ -6077,6 +6077,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Nie udało się scalić: {0}\\n\\nZ danymi wejściowymi: {1}"
     text:
       regenerate-uids: Regeneruj UID-y
+  unicode-number-converter:
+    title: Konwerter liczb Unicode
+    description: Zamień liczby zapisane w dowolnym piśmie (perskim, arabskim, hindi, chińskim, japońskim, tajskim...) na zwykłe cyfry 0-9, a resztę tekstu pozostaw bez zmian
+    texts:
+      label-input: Twój tekst
+      placeholder-input: Wpisz tutaj swój tekst z liczbami...
+      label-output: Tekst z cyframi 0-9
+      label-chinese-numerals: Liczebniki chińskie i japońskie (三百二十五 → 325)
+      note-chinese-numerals: Wyłącz tę opcję dla zwykłego tekstu, w którym te znaki są też częścią słów
+      label-separators: Arabskie i perskie separatory oraz znak procentu (۱۲٬۳۴۵٫۶۷ → 12,345.67)
+      label-styled-numbers: Liczby w indeksie górnym, dolnym i w kółku (x² → x2, ① → 1)
   integer-base-converter:
     texts:
       label-input-number: Wprowadź numer

@@ -6156,6 +6156,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Error en la fusión: {0}\\n\\nCon entrada: {1}"
     text:
       regenerate-uids: Regenerar UID
+  unicode-number-converter:
+    title: Convertidor de números Unicode
+    description: Convierta los números de cualquier escritura (persa, árabe, hindi, chino, japonés, tailandés...) a los dígitos habituales 0-9 y deje el resto del texto como está
+    texts:
+      label-input: Su texto
+      placeholder-input: Escriba aquí su texto con números...
+      label-output: Texto con dígitos 0-9
+      label-chinese-numerals: Numerales chinos y japoneses (三百二十五 a 325)
+      note-chinese-numerals: Desactive esta opción para texto normal, donde estos caracteres también forman parte de palabras
+      label-separators: Separadores y signo de porcentaje árabes y persas (۱۲٬۳۴۵٫۶۷ a 12,345.67)
+      label-styled-numbers: Números en superíndice, en subíndice y en círculo (x² a x2, ① a 1)
   integer-base-converter:
     texts:
       label-input-number: Número de entrada

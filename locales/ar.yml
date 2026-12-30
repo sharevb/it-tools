@@ -6165,6 +6165,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "فشل الدمج: {0}\\n\\nمع الإدخال: {1}"
     text:
       regenerate-uids: تجديد معرفات المستخدم الفريدة
+  unicode-number-converter:
+    title: محول أرقام يونيكود
+    description: حوّل الأرقام من أي نظام كتابة (الفارسية والعربية والهندية والصينية واليابانية والتايلاندية...) إلى الأرقام المعتادة 0-9، مع إبقاء بقية النص كما هو
+    texts:
+      label-input: النص الخاص بك
+      placeholder-input: ضع النص الذي يحتوي على أرقام هنا...
+      label-output: النص بالأرقام 0-9
+      label-chinese-numerals: الأعداد الصينية واليابانية (三百二十五 إلى 325)
+      note-chinese-numerals: أوقف هذا الخيار للنصوص العادية، حيث تكون هذه الرموز أيضًا جزءًا من الكلمات
+      label-separators: الفواصل وعلامات النسبة المئوية العربية والفارسية (۱۲٬۳۴۵٫۶۷ إلى 12,345.67)
+      label-styled-numbers: الأرقام المرتفعة والمنخفضة والمحاطة بدائرة (x² إلى x2، و ① إلى 1)
   integer-base-converter:
     texts:
       label-input-number: رقم الإدخال

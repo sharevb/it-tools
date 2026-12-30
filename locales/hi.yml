@@ -6184,6 +6184,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "विलय करने में विफल: {0}\\n\\nइनपुट के साथ: {1}"
     text:
       regenerate-uids: यूआईडी को पुनः उत्पन्न करें
+  unicode-number-converter:
+    title: यूनिकोड संख्या परिवर्तक
+    description: किसी भी लिपि (फ़ारसी, अरबी, हिंदी, चीनी, जापानी, थाई...) की संख्याओं को सामान्य 0-9 अंकों में बदलें, और बाकी पाठ को जैसा है वैसा ही रखें
+    texts:
+      label-input: आपका पाठ
+      placeholder-input: संख्याओं वाला अपना पाठ यहां डालें...
+      label-output: 0-9 अंकों वाला पाठ
+      label-chinese-numerals: चीनी और जापानी संख्यांक (三百二十五 से 325)
+      note-chinese-numerals: सामान्य पाठ के लिए इसे बंद करें, क्योंकि उसमें ये वर्ण शब्दों का भी हिस्सा होते हैं
+      label-separators: अरबी और फ़ारसी विभाजक तथा प्रतिशत चिह्न (۱۲٬۳۴۵٫۶۷ से 12,345.67)
+      label-styled-numbers: सुपरस्क्रिप्ट, सबस्क्रिप्ट और गोले में लिखी संख्याएं (x² से x2, ① से 1)
   integer-base-converter:
     texts:
       label-input-number: इनपुट संख्या

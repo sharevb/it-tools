@@ -5828,6 +5828,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: 合併失敗：{0} 輸入：{1}
     text:
       regenerate-uids: 重新生成 UID
+  unicode-number-converter:
+    title: Unicode 數字轉換器
+    description: 將任何文字系統的數字（波斯文、阿拉伯文、印地文、中文、日文、泰文...）轉換為常用的 0-9 數字，其餘文字維持不變
+    texts:
+      label-input: 您的文字
+      placeholder-input: 請在此處輸入含有數字的文字...
+      label-output: 使用 0-9 數字的文字
+      label-chinese-numerals: 中文與日文數字（三百二十五 轉換為 325）
+      note-chinese-numerals: 處理一般文字時請關閉此選項，因為這些字元也會出現在詞語中
+      label-separators: 阿拉伯文與波斯文的分隔符號和百分號（۱۲٬۳۴۵٫۶۷ 轉換為 12,345.67）
+      label-styled-numbers: 上標、下標與圓圈數字（x² 轉換為 x2，① 轉換為 1）
   integer-base-converter:
     texts:
       label-input-number: 輸入數字

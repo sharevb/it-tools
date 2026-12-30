@@ -6493,6 +6493,17 @@ tools:
     ical-generator:
       texts:
         label-description: Опис
+  unicode-number-converter:
+    title: Конвертер чисел Unicode
+    description: Перетворюйте числа будь-якої писемності (перської, арабської, гінді, китайської, японської, тайської...) на звичайні цифри 0-9, залишаючи решту тексту без змін
+    texts:
+      label-input: Ваш текст
+      placeholder-input: Введіть тут свій текст із числами...
+      label-output: Текст із цифрами 0-9
+      label-chinese-numerals: Китайські та японські числівники (三百二十五 → 325)
+      note-chinese-numerals: Вимкніть для звичайного тексту, де ці символи також входять до складу слів
+      label-separators: Арабські та перські роздільники і знак відсотка (۱۲٬۳۴۵٫۶۷ → 12,345.67)
+      label-styled-numbers: Числа у верхньому та нижньому індексі й у кружечках (x² → x2, ① → 1)
   integer-base-converter:
     texts:
       label-input-number: Введіть номер

@@ -6252,6 +6252,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Không thể hợp nhất: {0}\\n\\nVới đầu vào: {1}"
     text:
       regenerate-uids: Tạo lại UID
+  unicode-number-converter:
+    title: Trình chuyển đổi số Unicode
+    description: Chuyển các số thuộc mọi hệ chữ viết (Ba Tư, Ả Rập, Hindi, Trung, Nhật, Thái...) thành các chữ số 0-9 thông thường và giữ nguyên phần còn lại của văn bản
+    texts:
+      label-input: Văn bản của bạn
+      placeholder-input: Nhập văn bản có chứa số của bạn vào đây...
+      label-output: Văn bản với chữ số 0-9
+      label-chinese-numerals: Chữ số Trung Quốc và Nhật Bản (三百二十五 thành 325)
+      note-chinese-numerals: Hãy tắt tùy chọn này với văn bản thông thường, vì ở đó các ký tự này cũng là một phần của từ
+      label-separators: Dấu phân cách và dấu phần trăm Ả Rập và Ba Tư (۱۲٬۳۴۵٫۶۷ thành 12,345.67)
+      label-styled-numbers: Số viết trên, viết dưới và số trong vòng tròn (x² thành x2, ① thành 1)
   integer-base-converter:
     texts:
       label-input-number: Số đầu vào
