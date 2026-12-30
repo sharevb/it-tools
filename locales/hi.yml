@@ -1203,8 +1203,8 @@ tools:
     title: टेक्स्ट को यूनिकोड में बदलें
     description: पाठ को पार्स करें और उसे यूनिकोड में परिवर्तित करें तथा इसके विपरीत भी।
     texts:
-      label-html-decimal-amp-160: एचटीएमएल दशमल (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: एचटीएमएल हेक्साडेसिमल (&amp;#xA0;)
+      label-html-decimal-amp-160: 'एचटीएमएल दशमल (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'एचटीएमएल हेक्साडेसिमल (&#xA0;)'
       label-u-00a0: यू+00ए0
       label-u00a0: \\u00A0
       label-css-0000a0: सीएसएस (\\0000A0)
@@ -1238,7 +1238,7 @@ tools:
       placeholder-start-ipv4-address: आईपीवी4 पता प्रारंभ करें...
       placeholder-end-ipv4-address: IPv4 पते का अंत...
       title-invalid-combination-of-start-and-end-ipv4-address: प्रारंभ और अंत IPv4 पते का अमान्य संयोजन
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: पुराना मूल्य
       tag-new-value: नया मूल्य
       tag-switch-start-and-end-ipv4-address: स्विच का प्रारंभ और समाप्ति IPv4 पता
@@ -4631,7 +4631,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: इनपुट श्रृंखला में दूसरे नियम को हटा दें
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: NAT टेबल में दूसरा नियम हटा दें
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;ip address&gt;" -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip address>" -j DROP'
       tag-block-a-specific-ip-address: किसी विशिष्ट आईपी पते को ब्लॉक करें
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
@@ -6043,7 +6043,7 @@ tools:
       tag-u: में
       tag-unicode-sets: यूनिकोड सेट (
       tag-v: में
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: समूह
   email-parser:
     title: ईमेल पार्सर
@@ -8197,8 +8197,7 @@ tools:
       placeholder-paste-abi-json-here: यहां ABI JSON पेस्ट करें
       label-raw-transaction-0x-or-json-transaction: "रॉ ट्रांजैक्शन (0x...) या JSON ट्रांजैक्शन:"
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} या रॉ 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} या रॉ 0x....'
       title-decoded-transaction: डिकोड किया गया लेनदेन
       label-from: से
       label-to: को
@@ -9119,7 +9118,7 @@ tools:
       tag-this-is-a-port-of-wonderful: यह एक अद्भुत बंदरगाह है
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch कैलेंडर कनवर्टर
       tag-by-john-walker: जॉन वॉकर द्वारा
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: अन्य कैलेंडर अपडेट करें
       tag-today: आज
   bech32:
@@ -9519,9 +9518,9 @@ tools:
       label-cancel: रद्द करना
       label-hibernate: हाइबरनेट
       title-generated-command: उत्पन्न कमांड
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: •m•
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: रैंडम लाइन पिकर
     description: टेक्स्ट इनपुट से यादृच्छिक पंक्तियाँ चुनें
@@ -10149,7 +10148,7 @@ tools:
       सर्विस को कॉल करता है।
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "लक्ष्य (आईपी/सीडीआर/होस्टनाम, प्रति पंक्ति एक या ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "गिनती करना:"
       label-timeout-seconds: "समय अवधि (सेकंड):"
       tag-ping-all: सभी को पिंग करें

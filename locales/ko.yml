@@ -1433,8 +1433,8 @@ tools:
     title: 텍스트 ↔ 유니코드
     description: 텍스트를 유니코드로, 또는 반대로 변환합니다.
     texts:
-      label-html-decimal-amp-160: HTML 10진수(&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML 16진수(&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML 10진수(&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML 16진수(&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1467,7 +1467,7 @@ tools:
       placeholder-start-ipv4-address: IPv4 주소 시작...
       placeholder-end-ipv4-address: IPv4 주소 종료...
       title-invalid-combination-of-start-and-end-ipv4-address: 시작 및 종료 IPv4 주소의 조합이 잘못되었습니다.
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: 이전 값
       tag-new-value: 새로운 가치
       tag-switch-start-and-end-ipv4-address: 시작 및 종료 IPv4 주소 전환
@@ -2985,7 +2985,7 @@ tools:
       tag-search-result: 검색 결과
       tag-iso2-iso3: 이소2/이소3
       tag-name-and-info: 이름 및 정보
-      tag-gt-see-on-openstreetmap: "&gt; OpenStreetMap에서 보기"
+      tag-gt-see-on-openstreetmap: '> OpenStreetMap에서 보기'
       loading-more-results: 더 많은 결과를 불러오는 중...
   javascript-prettifier:
     title: 자바스크립트 프리티파이어
@@ -4059,7 +4059,7 @@ tools:
       tag-category: 범주
       tag-html: HTML
       tag-name: 이름
-      tag-gt-more-info: "&gt; 자세한 정보"
+      tag-gt-more-info: '> 자세한 정보'
   url-cleaner:
     title: URL 클리너
     description: URL에서 광고 추적기, UTM, Facebook 및 기타 광고 제공자 매개변수를 정리합니다.
@@ -4815,7 +4815,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: INPUT 체인의 두 번째 규칙을 삭제합니다.
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D 프리라우팅 2
       tag-delete-the-second-rule-in-the-nat-table: NAT 테이블에서 두 번째 규칙을 삭제합니다.
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A 입력 -s "&lt;ip 주소&gt;" -j 삭제
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A 입력 -s "<ip 주소>" -j 삭제'
       tag-block-a-specific-ip-address: 특정 IP 주소 차단
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept: iptables -A 입력 -p tcp --dport 80 -m 제한 --제한 25/분 --제한-버스트 100 -j 허용
       tag-limit-connections-to-25-per-minute-on-port-80-after-100-connections-have-been-reached: 100개의 연결에 도달한 후 포트 80에서 분당 25개로 연결을 제한합니다.
@@ -5159,13 +5159,10 @@ tools:
       tag-https-www-tcpdump-org-manpages-tcpdump-1-html: https://www.tcpdump.org/manpages/tcpdump.1.html
       tag-note: "메모:"
       tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon:
-        "&nbsp;호스트, 소스 호스트, 대상 호스트에 여러 항목을 입력할 수 있습니다. 각 항목은 쉼표, 공백 또는 세미콜론으로
-        구분하세요."
+        "\u00A0호스트, 소스 호스트, 대상 호스트에 여러 항목을 입력할 수 있습니다. 각 항목은 쉼표, 공백 또는 세미콜론으로 구분하세요."
       tag-note-2: "참고사항 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        '&nbsp;소스(src) 또는 대상(dst) 플래그를 지정하면 tcpdump는 해당 방향으로만 필터링합니다. 전체 TCP
-        핸드셰이크를 캡처하려면 요청 및 응답 흐름을 모두 확인하려면 "src host" 또는 "dst host" 대신 "host"를
-        사용해야 합니다.'
+        "\u00A0소스(src) 또는 대상(dst) 플래그를 지정하면 tcpdump는 해당 방향으로만 필터링합니다. 전체 TCP 핸드셰이크를 캡처하려면 요청 및 응답 흐름을 모두 확인하려면 \"src host\" 또는 \"dst host\" 대신 \"host\"를 사용해야 합니다."
       tag-the-network-interface-to-capture-packets-from: 패킷을 캡처할 네트워크 인터페이스입니다.
       tag-capture-packets-originating-from-this-host: 이 호스트에서 발생한 패킷을 캡처합니다.
       tag-capture-packets-destined-for-this-host: 이 호스트로 전송되는 패킷을 캡처합니다.
@@ -5920,7 +5917,7 @@ tools:
       tag-u: ~에
       tag-unicode-sets: 유니코드 세트(
       tag-v: ~에
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: 여러 떼
   email-parser:
     title: 이메일 파서
@@ -8553,7 +8550,7 @@ tools:
       tag-this-is-a-port-of-wonderful: 이곳은 멋진 항구입니다
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch 달력 변환기
       tag-by-john-walker: 존 워커 지음
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: 다른 캘린더도 업데이트하세요
       tag-today: 오늘
   bech32:
@@ -8938,9 +8935,9 @@ tools:
       label-cancel: 취소
       label-hibernate: 절전 모드
       title-generated-command: 생성된 명령
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
-      tag-nbsp-m-nbsp: "&nbsp;m&nbsp;"
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
+      tag-nbsp-m-nbsp: "\u00A0m\u00A0"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: 무작위 줄 선택기
     description: 텍스트 입력에서 무작위 줄을 선택합니다
@@ -9578,7 +9575,7 @@ tools:
     externalAccess: 이 도구는 ICMP 핑을 수행하기 위해 자체 호스트 네트워크 유틸리티 서비스를 호출합니다.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "대상(IP 주소/CIDR/호스트 이름, 한 줄에 하나씩 또는 세미콜론(;) 또는 쉼표(;)):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "세다:"
       label-timeout-seconds: "타임아웃(초):"
       tag-ping-all: 모두 핑

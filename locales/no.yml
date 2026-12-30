@@ -769,7 +769,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Arabisk tall kopiert til utklippstavlen
       title-arabic-to-roman: Arabisk til romersk
       title-roman-to-arabic: Romersk til arabisk
-      tag-min-arabic-to-roman-value: = MIN_ARABISK_TIL_ROMERSK &amp;&amp; verdi
+      tag-min-arabic-to-roman-value: '= MIN_ARABISK_TIL_ROMERSK && verdi'
       tag-copy: Kopiere
   hmac-generator:
     title: Hmac-generator
@@ -800,7 +800,7 @@ tools:
     description: Generer et BIP39 nøkkelord fra en eksisterende eller tilfeldig
       huskesetning, eller få ut en huskesetning fra nøkkelordet.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Entropilengden bør være &gt;= 16, &lt;= 32 og være et multiplum av 4
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Entropilengden bør være >= 16, <= 32 og være et multiplum av 4'
       message-entropy-should-be-an-hexadecimal-string: Entropien skal være en heksadesimal streng
       message-invalid-mnemonic: Ugyldig mnemonisk kode
       text-entropy-copied-to-the-clipboard: Entropi kopiert til utklippstavlen
@@ -1023,7 +1023,7 @@ tools:
       bokstaven i og den siste bokstaven n i ordet.
     texts:
       placeholder-enter-a-word-e-g-internationalization: Skriv inn et ord, f.eks. «internasjonalisering»
-      placeholder-your-numeronym-will-be-here-e-g-i18n: Tallnavnet ditt vil være her, f.eks. &#39;i18n&#39;
+      placeholder-your-numeronym-will-be-here-e-g-i18n: 'Tallnavnet ditt vil være her, f.eks. ''i18n'''
   case-converter:
     title: Bokstavkonvertering
     description: Formater bokstavene med store eller små bokstaver, samt andre format.
@@ -1192,8 +1192,7 @@ tools:
       text:
         invalid-octal-permissions-must-be-3-or-4-octal-digits-octalpermissions: "Ugyldige oktale tillatelser (må være 3 eller 4 oktale sifre): {0}"
         invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions:
-          "Ugyldige strengtillatelser (må være i formatet &#39;rwxrwxrwx&#39;):
-          {0}"
+          'Ugyldige strengtillatelser (må være i formatet ''rwxrwxrwx''): {0}'
   rsa-key-pair-generator:
     title: RSA nøkkelpar generator
     description: Generer et nytt tilfeldig RSA privat og offentlig pem sertifikat
@@ -1205,7 +1204,7 @@ tools:
       label-openssh-standard: OpenSSH-standarden
       label-openssh-new: OpenSSH Ny
       label-putty: PuTTY
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bitene skal være 256 &lt;= bits &lt;= 16384 og være et multiplum av 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Bitene skal være 256 <= bits <= 16384 og være et multiplum av 8'
       label-format: "Format:"
       placeholder-select-a-key-format: Velg et nøkkelformat
       label-bits: "Biter:"
@@ -1213,7 +1212,7 @@ tools:
       placeholder-passphrase: Passordfrase
       label-comment: "Kommentar:"
       placeholder-comment: Kommentar
-      tag-256-value: = 256 &amp;&amp; verdi
+      tag-256-value: '= 256 && verdi'
       tag-refresh-key-pair: Oppdater nøkkelpar
       tag-public-key: Offentlig nøkkel
       tag-private-key: Privat nøkkel
@@ -1541,7 +1540,7 @@ tools:
       input-label-your-yaml: Din YAML
       input-placeholder-paste-your-yaml-here: Lim inn yamlen din her...
       output-label-json-from-your-yaml: JSON fra YAML-filen din
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; til nestede objekter)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' til nestede objekter)'
   uuid-generator:
     title: UUID-generator
     description: En universell Unik Identifikator (UUID) er et 128-bit nummer, brukt
@@ -1634,8 +1633,8 @@ tools:
     title: Tekst til Unicode
     description: Parser og konverter tekst til unicode og visa-versa
     texts:
-      label-html-decimal-amp-160: HTML-desimal (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Heksadesimal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML-desimal (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Heksadesimal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1669,7 +1668,7 @@ tools:
       placeholder-start-ipv4-address: Start IPv4-adresse...
       placeholder-end-ipv4-address: Slutt på IPv4-adresse...
       title-invalid-combination-of-start-and-end-ipv4-address: Ugyldig kombinasjon av start- og slutt-IPv4-adresse
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: gammel verdi
       tag-new-value: ny verdi
       tag-switch-start-and-end-ipv4-address: Bytt start- og slutt-IPv4-adresse
@@ -1725,7 +1724,7 @@ tools:
       label-binary-from-your-text: Binær fra teksten din
       placeholder-the-binary-representation-of-your-text-will-be-here: Den binære representasjonen av teksten din vil være her
       title-utf-8-binary-to-text: UTF-8 binær til tekst
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: f.eks. &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'f.eks. ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Skriv inn binær for å konvertere til tekst
       label-text-from-your-binary: Tekst fra binærfilen din
       placeholder-the-text-representation-of-your-binary-will-be-here: Tekstrepresentasjonen av binærfilen din vil være her
@@ -2113,7 +2112,7 @@ tools:
       label-code-snippet-to-format: "Kodebit som skal formateres:"
       placeholder-put-your-code-snippet-here: Sett inn kodebiten din her
       label-show-line-numbers: Vis linjenumre
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Kopier HTML-formatert
       tag-copy-code-text: Kopier kodetekst
       tag-copy-html-word: Kopier til HTML/rik tekst i Word
@@ -2961,7 +2960,7 @@ tools:
       label-separator: Separator
       placeholder-separator: Separator
       label-prefix: Prefiks
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Skriv inn et prefiks (f.eks. 0x, &amp;H eller tomt)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Skriv inn et prefiks (f.eks. 0x, &H eller tomt)'
       label-file-in-hex: Fil i heksadesimal
       placeholder-file-in-hex-will-be-here: Fil i heksadesimal skal være her
       tag-download-file: Last ned filen
@@ -3232,7 +3231,7 @@ tools:
       tag-search-result: Søkeresultat
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Navn og informasjon
-      tag-gt-see-on-openstreetmap: "&gt; Se på OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Se på OpenStreetMap'
       loading-more-results: Laster inn flere resultater ...
   javascript-prettifier:
     title: Javascript Prettifier
@@ -3516,7 +3515,7 @@ tools:
     description: Konverter alle slags enheter
     texts:
       label-units-expression: Enhetsuttrykk
-      placeholder-please-enter-an-unit-expression-ie-1d-2m: Vennligst skriv inn et enhetsuttrykk, f.eks. &#39;1d 2m&#39;
+      placeholder-please-enter-an-unit-expression-ie-1d-2m: 'Vennligst skriv inn et enhetsuttrykk, f.eks. ''1d 2m'''
       label-target-unit: "Målenhet:"
       placeholder-select-the-target-unit: Velg målenheten
       title-result: Resultat
@@ -3917,7 +3916,7 @@ tools:
       label-your-text-decrypted: "Teksten din dekryptert:"
       placeholder-your-string-decrypted: Strengen din ble dekryptert
       tag-your-browser-is-not-in: Nettleseren din er ikke i
-      tag-secure-context-https: "&quot;Sikker kontekst&quot; (HTTPS)"
+      tag-secure-context-https: '"Sikker kontekst" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         Dette verktøyet fungerer kanskje ikke som det skal og krever HTTPS for å
         fungere fullt ut.
@@ -4199,7 +4198,7 @@ tools:
     texts:
       message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Smart Raw-verdien må være desimal eller «0x» heksadesimal.
       label-smart-raw-value: Smart råverdi
-      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Skriv inn din smarte råverdi (desimal eller &#39;0x&#39; heksadesimal)
+      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Skriv inn din smarte råverdi (desimal eller ''0x'' heksadesimal)'
       title-decoded: Dekodet
   smart-text-replacer:
     title: Smart teksterstatning og linjebryter
@@ -4339,7 +4338,7 @@ tools:
       tag-category: Kategori
       tag-html: Html
       tag-name: Navn
-      tag-gt-more-info: "&gt; Mer informasjon"
+      tag-gt-more-info: '> Mer informasjon'
   url-cleaner:
     title: URL-renser
     description: Rengjør annonsesporings-, UTM-, Facebook- og andre
@@ -4509,8 +4508,7 @@ tools:
       label-month: "Måned:"
   wpa-psk-generator:
     title: WPA PSK-generator
-    description: WPA-forhåndsdelt nøkkelgenerator for å konvertere et WPA-passord og
-      SSID til den 256-bits forhåndsdelte (&quot;rå&quot;) nøkkelen
+    description: 'WPA-forhåndsdelt nøkkelgenerator for å konvertere et WPA-passord og SSID til den 256-bits forhåndsdelte ("rå") nøkkelen'
     texts:
       message-ssid-must-not-be-empty: SSID-en må ikke være tom.
       title-wifi-infos: Wifi-informasjon
@@ -4740,7 +4738,7 @@ tools:
       label-title: "Tittel:"
       placeholder-e-g-introduction-to-vue-3: f.eks. introduksjon til Vue 3
       label-publisher: "Forlegger:"
-      placeholder-e-g-o-reilly-media: f.eks. O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'f.eks. O''Reilly Media'
       label-publication-year: "Utgivelsesår:"
       label-url-optional: "URL (valgfritt):"
       placeholder-e-g-https-example-com: f.eks. https://example.com
@@ -4801,7 +4799,7 @@ tools:
       label-paste-your-csv-content: "Lim inn CSV-innholdet ditt:"
       placeholder-your-csv: Din CSV-fil...
       label-typed-values: Typede verdier
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; til nestede objekter)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' til nestede objekter)'
       label-select-output-format: "Velg utdataformat:"
       placeholder-select-format: Velg format
       label-table-name: "Tabellnavn:"
@@ -4936,7 +4934,7 @@ tools:
       placeholder-select-sheet: Velg ark
       label-select-output-format: "Velg utdataformat:"
       placeholder-select-format: Velg format
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; til nestede objekter)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' til nestede objekter)'
       label-table-name: "Tabellnavn:"
       title-converted-data: Konverterte data
       tag-convert: Konvertere
@@ -4973,7 +4971,7 @@ tools:
       title-move-up: Flytt opp
       title-move-down: Flytt ned
       title-remove: Fjerne
-      tag-0-recentindex: = 0 &amp;&amp; nylig indeks
+      tag-0-recentindex: '= 0 && nylig indeks'
       tag-add-new-option: Legg til nytt alternativ
       tag-add-option: Legg til alternativ
       tag-clear-all-options: Fjern alle alternativer
@@ -5114,7 +5112,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Slett den andre regelen i INPUT-kjeden
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D FORHÅNDSRUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Slett den andre regelen i NAT-tabellen
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;ip-adresse&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip-adresse>" -j DROP'
       tag-block-a-specific-ip-address: Blokker en spesifikk IP-adresse
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INNGANG -p tcp --dport 80 -m grense --grense 25/minutt
@@ -5311,7 +5309,7 @@ tools:
     description: Generer nye tilfeldige PGP private og offentlige nøkler (med eller
       uten passordfrase).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bitene skal være 256 &lt;= bits &lt;= 16384 og være et multiplum av 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Bitene skal være 256 <= bits <= 16384 og være et multiplum av 8'
       label-format: "Format:"
       placeholder-select-a-key-format: Velg et nøkkelformat
       label-rsa-bits: "RSA-biter:"
@@ -5321,9 +5319,9 @@ tools:
       placeholder-user-email: Brukerens e-post
       label-passphrase: "Passordfrase:"
       placeholder-passphrase: Passordfrase
-      tag-256-value: = 256 &amp;&amp; verdi
+      tag-256-value: '= 256 && verdi'
       tag-your-browser-is-not-in: Nettleseren din er ikke i
-      tag-secure-context-https: "&quot;Sikker kontekst&quot; (HTTPS)"
+      tag-secure-context-https: '"Sikker kontekst" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         Dette verktøyet fungerer kanskje ikke som det skal og krever HTTPS for å
         fungere fullt ut.
@@ -5457,12 +5455,7 @@ tools:
       placeholder-e-g-src-port-443-and-dst-10-0-0-1: f.eks. src port 443 og dst 10.0.0.1
       title-generated-tcpdump-command: Genererte tcpdump-kommandoen
       tag-tcpdump-is-a-utility-commonly-installed-available-to-many-linux-distributions-to-quickly-gather-a-network-trace-packet-capture-in-short-it-s-the-wireshark-of-linux-to-gathering-packet-captures-tcpdump-is-very-versatile-with-many-switches-to-granularly-capture-what-you-need-to-dubug-network-traffic-with-options-to-output-results-via-console-file-or-wireshark-pcap:
-        tcpdump er et verktøy som ofte installeres/tilgjengelig for mange
-        Linux-distribusjoner for raskt å samle nettverksspor/pakkeregistrering.
-        Kort sagt, det er Linux&#39; Wireshark for å samle pakkeregistreringer.
-        tcpdump er svært allsidig med mange brytere for å detaljert registrere
-        det du trenger for å dubbe nettverkstrafikk; med alternativer for å
-        sende ut resultater via konsoll, fil eller Wireshark PCAP.
+        'tcpdump er et verktøy som ofte installeres/tilgjengelig for mange Linux-distribusjoner for raskt å samle nettverksspor/pakkeregistrering. Kort sagt, det er Linux'' Wireshark for å samle pakkeregistreringer. tcpdump er svært allsidig med mange brytere for å detaljert registrere det du trenger for å dubbe nettverkstrafikk; med alternativer for å sende ut resultater via konsoll, fil eller Wireshark PCAP.'
       tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp:
         "Dette verktøyet skal hjelpe til med å generere en tcpdump-kommando ved
         hjelp av noen av de vanligste bryterne/filtrene som tilbys av tcpdump.
@@ -5561,13 +5554,7 @@ tools:
       input-placeholder-paste-your-raw-html-here: Lim inn din rå HTML-kode her...
       output-label-text-from-your-html: Tekst fra HTML-koden din
     title: Trekk ut tekst fra HTML
-    description: "Lim inn HTML-koden din i inndataskjemaet til venstre, så får du
-      tekst umiddelbart. Av og til må du kanskje trekke ut ren tekst fra en
-      HTML-side der CSS-egenskaper (som brukervalg: ingen;) forhindrer
-      tekstvalg. Den typiske løsningen innebærer å bruke DevTools (F12) til å
-      velge &quot;Kopier → ytre HTML&quot;. Det foreslåtte verktøyet vil
-      forenkle denne prosessen ved å trekke ut den &quot;indre teksten&quot;
-      direkte fra den kopierte HTML-koden."
+    description: 'Lim inn HTML-koden din i inndataskjemaet til venstre, så får du tekst umiddelbart. Av og til må du kanskje trekke ut ren tekst fra en HTML-side der CSS-egenskaper (som brukervalg: ingen;) forhindrer tekstvalg. Den typiske løsningen innebærer å bruke DevTools (F12) til å velge "Kopier → ytre HTML". Det foreslåtte verktøyet vil forenkle denne prosessen ved å trekke ut den "indre teksten" direkte fra den kopierte HTML-koden.'
   otp-code-generator-and-validator:
     texts:
       message-secret-should-be-a-base32-string: Hemmeligheten bør være en base32-streng
@@ -5676,7 +5663,7 @@ tools:
       not-found: Ikke funnet
   sharepoint-decoder:
     title: SharePoint-delings-URL-dekoder
-    description: Dekode sharepoint.com-delings-URL-er til &quot;normal&quot; SharePoint-URL
+    description: 'Dekode sharepoint.com-delings-URL-er til "normal" SharePoint-URL'
     texts:
       placeholder-your-input-sharepoint-url: Din inndata SharePoint-URL...
       label-your-input-sharepoint-url: "Din inndata-SharePoint-URL:"
@@ -5846,7 +5833,7 @@ tools:
     title: Pomodoro-timer
     description: Grunnleggende Pomodoro-timer
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: importer PomodoroApp fra &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'importer PomodoroApp fra ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Pomodoro-timer
@@ -6259,7 +6246,7 @@ tools:
       tag-u: i
       tag-unicode-sets: Unicode-sett (
       tag-v: i
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Grupper
   email-parser:
     title: E-postparser
@@ -6578,11 +6565,10 @@ tools:
         binært
     service:
       text:
-        unexpected-key-obj-key: Uventet &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Uventet ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Uventet arraystørrelse &#39;{0}&#39;=&#39;{1}&#39; forventet {2}
-          elementer
-        unexpected-non-array-key-value: Uventet ikke-matrise &#39;{0}&#39;=&#39;{1}&#39;
+          'Uventet arraystørrelse ''{0}''=''{1}'' forventet {2} elementer'
+        unexpected-non-array-key-value: 'Uventet ikke-matrise ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Ugyldig bufferlengdeavlesning {0}({1}) ved forskyvning {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Kan ikke dekode en struktur med array (key={0}). Må uttrykkes som en
@@ -6639,9 +6625,9 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Emoji {0} kopiert til utklippstavlen
-      code-points-completecodepoints-value-copied-to-clipboard: Kodepunktene &#39;{0}&#39; kopiert til utklippstavlen
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: Unicode &#39;{0}&#39; kopiert til utklippstavlen
-      name-emojiinfo-value-title-copied-to-clipboard: Navnet &#39;{0}&#39; kopiert til utklippstavlen
+      code-points-completecodepoints-value-copied-to-clipboard: 'Kodepunktene ''{0}'' kopiert til utklippstavlen'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'Unicode ''{0}'' kopiert til utklippstavlen'
+      name-emojiinfo-value-title-copied-to-clipboard: 'Navnet ''{0}'' kopiert til utklippstavlen'
       click-to-copy-emojiinfo-emoji: Klikk for å kopiere {0}
       click-to-copy-name-emojiinfo-title: "Klikk for å kopiere navnet: {0}"
       click-to-copy-completecodepoints: "Klikk for å kopiere: {0}"
@@ -6812,8 +6798,7 @@ tools:
       label-typical-storage-location: "Typisk lagringssted:"
   json-flatten-nestify:
     title: JSON-utflatning/oppheving av utflatning
-    description: Flat ut eller nestifisere/oppheve flatheten i JSON-innhold (f.eks.
-      {'{'}a:{'{'}b:1{'}'}{'}'} vs. {'{'}&quot;ab&quot;:1{'}'}
+    description: 'Flat ut eller nestifisere/oppheve flatheten i JSON-innhold (f.eks. {''{''}a:{''{''}b:1{''}''}{''}''} vs. {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: Den angitte JSON-en er ikke gyldig
       label-mode: Modus
@@ -7466,15 +7451,13 @@ tools:
       title-sql-generator: SQL-generator
       label-parameterized-sql-statement: "Parameterisert SQL-setning:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        f.eks. VELG * FRA brukere HVOR navn = :navn OG alder &gt; ? OG type =
-        {'@'}type
+        'f.eks. VELG * FRA brukere HVOR navn = :navn OG alder > ? OG type = {''@''}type'
       title-parameters: Parametere
       placeholder-name-e-g-name-or-type: Navn (f.eks. navn eller type)
       placeholder-value-e-g-alice-or-42-or-1-3: Verdi (f.eks. Alice eller 42 eller 1,3)
       label-generated-sql: "Generert SQL:"
       tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix:
-        For posisjonsparametere, la Navn stå tomt. For navngitte parametere,
-        skriv inn navn uten prefikset &#39;?&#39; eller &#39;{'@'}&#39;
+        'For posisjonsparametere, la Navn stå tomt. For navngitte parametere, skriv inn navn uten prefikset ''?'' eller ''{''@''}'''
       tag-generate-sql: Generer SQL
   toml-linter:
     title: TOML-linter
@@ -7770,7 +7753,7 @@ tools:
       label-ssl-enabled: SSL aktivert
       label-timeout-s: Tidsavbrudd (s)
       label-extra-params: Ekstra parametere
-      placeholder-e-g-charset-utf8-applicationname-myapp: f.eks. charset=utf8&amp;programnavn=minapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'f.eks. charset=utf8&programnavn=minapp'
       title-generate-connection-string: Generer tilkoblingsstreng
       tag-options: Alternativer
       tag-advanced-options: Avanserte alternativer
@@ -8980,7 +8963,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Dette er en fantastisk havn
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Kalenderkonverter
       tag-by-john-walker: av John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Oppdater andre kalendere
       tag-today: I dag
   bech32:
@@ -9373,7 +9356,7 @@ tools:
       label-cancel: Kansellere
       label-hibernate: Dvale
       title-generated-command: Generert kommando
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: m
       tag-nbsp-s: s
   random-line-picker:
@@ -10030,7 +10013,7 @@ tools:
       for å utføre ICMP-pinger.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Mål (IP-er/CIDR-er/vertsnavn, én per linje eller , eller ;)):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Telle:"
       label-timeout-seconds: "Tidsavbrudd (sekunder):"
       tag-ping-all: Ping alle

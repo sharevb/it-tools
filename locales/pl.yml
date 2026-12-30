@@ -488,7 +488,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Liczba arabska skopiowana do schowka
       title-arabic-to-roman: Arabski na rzymski
       title-roman-to-arabic: Z rzymskiego na arabski
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; wartość
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && wartość'
       tag-copy: Kopia
   hmac-generator:
     title: Generator Hmac
@@ -519,7 +519,7 @@ tools:
     description: Wygeneruj hasło BIP39 z istniejącego lub losowego mnemonika albo
       pobierz mnemonik z hasła.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Długość entropii powinna być &gt;= 16, &lt;= 32 i być wielokrotnością 4
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Długość entropii powinna być >= 16, <= 32 i być wielokrotnością 4'
       message-entropy-should-be-an-hexadecimal-string: Entropia powinna być ciągiem szesnastkowym
       message-invalid-mnemonic: Nieprawidłowy mnemonik
       text-entropy-copied-to-the-clipboard: Entropia skopiowana do schowka
@@ -739,9 +739,7 @@ tools:
       placeholder-your-language: Język Tytuł wielkość liter...
   html-entities:
     title: Ucieczka z encji HTML
-    description: Użyj symboli ucieczki lub usuń symbole ucieczki w encjach HTML
-      (zastąp znaki takie jak &lt;,&gt;, &amp;, &quot; i \&#39; ich wersjami
-      HTML)
+    description: "Użyj symboli ucieczki lub usuń symbole ucieczki w encjach HTML (zastąp znaki takie jak <,>, &, \" i \\' ich wersjami HTML)"
     texts:
       title-escape-html-entities: Ucieczka z encji HTML
       label-your-string: "Twój ciąg:"
@@ -855,8 +853,7 @@ tools:
       tag-bar: bar
   temperature-converter:
     title: Konwerter temperatury
-    description: "Konwersja stopni temperatury: Kelvin, Celsjusza, Fahrenheita,
-      Rankine&#39;a, Delisle&#39;a, Newtona, Réaumura i Rømera."
+    description: 'Konwersja stopni temperatury: Kelvin, Celsjusza, Fahrenheita, Rankine''a, Delisle''a, Newtona, Réaumura i Rømera.'
   rsa-key-pair-generator:
     title: Generator par kluczy RSA
     description: "Wygeneruj nową losową parę kluczy certyfikatu PEM RSA: prywatny i
@@ -869,8 +866,7 @@ tools:
       label-openssh-new: OpenSSH Nowy
       label-putty: Kit
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
-        Liczba bitów powinna wynosić 256 &lt;= bitów &lt;= 16384 i być
-        wielokrotnością 8
+        'Liczba bitów powinna wynosić 256 <= bitów <= 16384 i być wielokrotnością 8'
       label-format: "Format:"
       placeholder-select-a-key-format: Wybierz format klucza
       label-bits: "Bity:"
@@ -878,7 +874,7 @@ tools:
       placeholder-passphrase: Hasło
       label-comment: "Komentarz:"
       placeholder-comment: Komentarz
-      tag-256-value: = 256 &amp;&amp; wartość
+      tag-256-value: '= 256 && wartość'
       tag-refresh-key-pair: Odśwież parę kluczy
       tag-public-key: Klucz publiczny
       tag-private-key: Klucz prywatny
@@ -1097,7 +1093,7 @@ tools:
       input-label-your-yaml: Twój YAML
       input-placeholder-paste-your-yaml-here: Wklej tutaj swój plik yaml...
       output-label-json-from-your-yaml: JSON z Twojego YAML
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; do obiektów zagnieżdżonych)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' do obiektów zagnieżdżonych)'
   uuid-generator:
     title: Generator UUID
     description: Uniwersalnie Unikalny Identyfikator (UUID) to 128-bitowa liczba
@@ -1199,8 +1195,8 @@ tools:
     title: Tekst do Unicode
     description: Analizuj i konwertuj tekst na Unicode i odwrotnie
     texts:
-      label-html-decimal-amp-160: Dziesiętne HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML szesnastkowy (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Dziesiętne HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML szesnastkowy (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1234,7 +1230,7 @@ tools:
       placeholder-start-ipv4-address: Adres początkowy IPv4...
       placeholder-end-ipv4-address: Końcowy adres IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Nieprawidłowa kombinacja adresu początkowego i końcowego IPv4
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: stara wartość
       tag-new-value: nowa wartość
       tag-switch-start-and-end-ipv4-address: Zmień początkowy i końcowy adres IPv4
@@ -1567,7 +1563,7 @@ tools:
       label-code-snippet-to-format: "Fragment kodu do sformatowania:"
       placeholder-put-your-code-snippet-here: Wstaw tutaj fragment kodu
       label-show-line-numbers: Pokaż numery wierszy
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Kopiuj format HTML
       tag-copy-code-text: Kopiuj tekst kodu
       tag-copy-html-word: Kopiuj do HTML/Rich text w Wordzie
@@ -2427,7 +2423,7 @@ tools:
       label-separator: Separator
       placeholder-separator: Separator
       label-prefix: Prefiks
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Wprowadź prefiks (np. 0x, &amp;H lub pusty)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Wprowadź prefiks (np. 0x, &H lub pusty)'
       label-file-in-hex: Plik w formacie szesnastkowym
       placeholder-file-in-hex-will-be-here: Plik w formacie szesnastkowym będzie tutaj
       tag-download-file: Pobierz plik
@@ -2701,7 +2697,7 @@ tools:
       tag-search-result: Wynik wyszukiwania
       tag-iso2-iso3: Izo2/Izo3
       tag-name-and-info: Imię i nazwisko oraz informacje
-      tag-gt-see-on-openstreetmap: "&gt; Zobacz na OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Zobacz na OpenStreetMap'
       loading-more-results: Ładowanie większej liczby wyników...
   javascript-prettifier:
     title: Upiększacz JavaScript
@@ -3141,8 +3137,8 @@ tools:
       placeholder-put-your-table-name-here: Wpisz tutaj nazwę tabeli...
       label-table-name: Nazwa tabeli
   morse-converter:
-    title: Konwerter kodu Morse&#39;a
-    description: Kodowanie/dekodowanie do kodu Morse&#39;a
+    title: 'Konwerter kodu Morse''a'
+    description: 'Kodowanie/dekodowanie do kodu Morse''a'
     texts:
       title-encode: Kodować
       label-your-text: "Twój tekst:"
@@ -3814,7 +3810,7 @@ tools:
       tag-category: Kategoria
       tag-html: HTML
       tag-name: Nazwa
-      tag-gt-more-info: "&gt; Więcej informacji"
+      tag-gt-more-info: '> Więcej informacji'
   url-cleaner:
     title: Czyszczenie adresów URL
     description: Wyczyść parametry trackera reklam, UTM, Facebooka i innych
@@ -4216,7 +4212,7 @@ tools:
       label-title: "Tytuł:"
       placeholder-e-g-introduction-to-vue-3: np. Wprowadzenie do Vue 3
       label-publisher: "Wydawca:"
-      placeholder-e-g-o-reilly-media: np. O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'np. O''Reilly Media'
       label-publication-year: "Rok publikacji:"
       label-url-optional: "Adres URL (opcjonalnie):"
       placeholder-e-g-https-example-com: np. https://example.com
@@ -4280,7 +4276,7 @@ tools:
       label-paste-your-csv-content: "Wklej zawartość pliku CSV:"
       placeholder-your-csv: Twój plik CSV...
       label-typed-values: Wartości wpisane
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; do obiektów zagnieżdżonych)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' do obiektów zagnieżdżonych)'
       label-select-output-format: "Wybierz format wyjściowy:"
       placeholder-select-format: Wybierz format
       label-table-name: "Nazwa tabeli:"
@@ -4417,7 +4413,7 @@ tools:
       placeholder-select-sheet: Wybierz arkusz
       label-select-output-format: "Wybierz format wyjściowy:"
       placeholder-select-format: Wybierz format
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; do obiektów zagnieżdżonych)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' do obiektów zagnieżdżonych)'
       label-table-name: "Nazwa tabeli:"
       title-converted-data: Przekonwertowane dane
       tag-convert: Konwertować
@@ -4596,7 +4592,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Usuń drugą regułę w łańcuchu INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Usuń drugą regułę w tabeli NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;adres IP&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<adres IP>" -j DROP'
       tag-block-a-specific-ip-address: Zablokuj konkretny adres IP
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minutę
@@ -4793,8 +4789,7 @@ tools:
     description: Generuj nowe losowe klucze prywatne i publiczne PGP (z hasłem lub bez).
     texts:
       message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8:
-        Liczba bitów powinna wynosić 256 &lt;= bitów &lt;= 16384 i być
-        wielokrotnością 8
+        'Liczba bitów powinna wynosić 256 <= bitów <= 16384 i być wielokrotnością 8'
       label-format: "Format:"
       placeholder-select-a-key-format: Wybierz format klucza
       label-rsa-bits: "Bity RSA:"
@@ -4804,7 +4799,7 @@ tools:
       placeholder-user-email: Adres e-mail użytkownika
       label-passphrase: "Hasło:"
       placeholder-passphrase: Hasło
-      tag-256-value: = 256 &amp;&amp; wartość
+      tag-256-value: '= 256 && wartość'
       tag-your-browser-is-not-in: Twoja przeglądarka nie jest włączona
       tag-secure-context-https: „Bezpieczny kontekst” (HTTPS)
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
@@ -5023,7 +5018,7 @@ tools:
       placeholder-enter-cert-resolver-name: Wprowadź nazwę programu rozwiązującego certyfikaty
       label-postmaster-email: "Adres e-mail naczelnika poczty:"
       placeholder-enter-email: Wprowadź adres e-mail
-      label-let-s-encrypt-test-mode: Tryb testowy Let&#39;s Encrypt
+      label-let-s-encrypt-test-mode: 'Tryb testowy Let''s Encrypt'
       label-enable-dashboard: Włącz pulpit nawigacyjny
       label-log-level-debug: Poziom dziennika (DEBUG)
       label-traefik-dashboard-host-name: "Nazwa hosta panelu Traefik:"
@@ -5144,7 +5139,7 @@ tools:
       label-binary-from-your-text: Binarny z twojego tekstu
       placeholder-the-binary-representation-of-your-text-will-be-here: Tutaj będzie binarna reprezentacja Twojego tekstu
       title-utf-8-binary-to-text: UTF-8 binarny na tekst
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: np. &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'np. ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Wprowadź kod binarny, aby przekonwertować go na tekst
       label-text-from-your-binary: Tekst z twojego pliku binarnego
       placeholder-the-text-representation-of-your-binary-will-be-here: Reprezentacja tekstowa Twojego pliku binarnego będzie tutaj
@@ -5390,7 +5385,7 @@ tools:
     title: Timer Pomodoro
     description: Podstawowy timer Pomodoro
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: importuj PomodoroApp z &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'importuj PomodoroApp z ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Timer Pomodoro
@@ -5939,7 +5934,7 @@ tools:
       tag-u: W
       tag-unicode-sets: Zestawy Unicode (
       tag-v: W
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Grupy
   email-parser:
     title: Parser e-maili
@@ -6406,11 +6401,10 @@ tools:
         formacie szesnastkowym i binarnym
     service:
       text:
-        unexpected-key-obj-key: Nieoczekiwane &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Nieoczekiwane ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Nieoczekiwany rozmiar tablicy &#39;{0}&#39;=&#39;{1}&#39; oczekiwano
-          {2} elementów
-        unexpected-non-array-key-value: Nieoczekiwany element niebędący tablicą &#39;{0}&#39;=&#39;{1}&#39;
+          'Nieoczekiwany rozmiar tablicy ''{0}''=''{1}'' oczekiwano {2} elementów'
+        unexpected-non-array-key-value: 'Nieoczekiwany element niebędący tablicą ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Nieprawidłowa długość bufora odczytu {0}({1}) przy przesunięciu {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Nie można zdekodować struktury z tablicą (klucz = {0}). Musi być
@@ -6467,9 +6461,9 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Emoji {0} skopiowano do schowka
-      code-points-completecodepoints-value-copied-to-clipboard: Punkty kodowe &#39;{0}&#39; skopiowano do schowka
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: Unicode &#39;{0}&#39; skopiowano do schowka
-      name-emojiinfo-value-title-copied-to-clipboard: Nazwa &#39;{0}&#39; została skopiowana do schowka
+      code-points-completecodepoints-value-copied-to-clipboard: 'Punkty kodowe ''{0}'' skopiowano do schowka'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'Unicode ''{0}'' skopiowano do schowka'
+      name-emojiinfo-value-title-copied-to-clipboard: 'Nazwa ''{0}'' została skopiowana do schowka'
       click-to-copy-emojiinfo-emoji: Kliknij, aby skopiować {0}
       click-to-copy-name-emojiinfo-title: "Kliknij, aby skopiować nazwę: {0}"
       click-to-copy-completecodepoints: "Kliknij, aby skopiować: {0}"
@@ -6863,8 +6857,7 @@ tools:
       label-typical-storage-location: "Typowe miejsce przechowywania:"
   json-flatten-nestify:
     title: Spłaszczacz/odspłaszczacz JSON
-    description: Spłaszcz lub zagnieżdż/odspłaszcz zawartość JSON (np.
-      {'{'}a:{'{'}b:1{'}'}{'}'} vs {'{'}&quot;ab&quot;:1{'}'}
+    description: 'Spłaszcz lub zagnieżdż/odspłaszcz zawartość JSON (np. {''{''}a:{''{''}b:1{''}''}{''}''} vs {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: Podany kod JSON jest nieprawidłowy
       label-mode: Tryb
@@ -7517,8 +7510,7 @@ tools:
       title-sql-generator: Generator SQL
       label-parameterized-sql-statement: "Sparametryzowane polecenie SQL:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        np. SELECT * FROM users WHERE name = :name AND age &gt; ? AND type =
-        {'@'}type
+        'np. SELECT * FROM users WHERE name = :name AND age > ? AND type = {''@''}type'
       title-parameters: Parametry
       placeholder-name-e-g-name-or-type: Nazwa (np. nazwa lub typ)
       placeholder-value-e-g-alice-or-42-or-1-3: Wartość (np. Alicja, 42 lub 1,3)
@@ -7824,7 +7816,7 @@ tools:
       label-ssl-enabled: Włączono SSL
       label-timeout-s: Przerwa (s)
       label-extra-params: Dodatkowe parametry
-      placeholder-e-g-charset-utf8-applicationname-myapp: np. charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'np. charset=utf8&applicationName=myapp'
       title-generate-connection-string: Wygeneruj ciąg połączenia
       tag-options: Opcje
       tag-advanced-options: Opcje zaawansowane
@@ -9035,7 +9027,7 @@ tools:
       tag-this-is-a-port-of-wonderful: To jest port pełen cudów
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Konwerter kalendarza
       tag-by-john-walker: przez Johna Walkera
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Aktualizuj inne kalendarze
       tag-today: Dzisiaj
   bech32:
@@ -9432,9 +9424,9 @@ tools:
       label-cancel: Anulować
       label-hibernate: Hibernować
       title-generated-command: Wygenerowane polecenie
-      tag-nbsp-h-nbsp: h&nbsp;
-      tag-nbsp-m-nbsp: m&nbsp;
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-h-nbsp: "h\u00A0"
+      tag-nbsp-m-nbsp: "m\u00A0"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Losowy wybór linii
     description: Wybierz losowe linie z pola tekstowego

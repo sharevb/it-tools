@@ -1148,7 +1148,7 @@ tools:
       label-string-to-obfuscate: 'String to obfuscate:'
       tag-keep-first: 'Keep first:'
       tag-keep-last: 'Keep last:'
-      tag-keep-nbsp-spaces: 'Keep&nbsp;spaces:'
+      tag-keep-nbsp-spaces: "Keep\u00A0spaces:"
   base-converter:
     title: Integer base converter
     description: >-
@@ -1270,8 +1270,8 @@ tools:
     title: Text to Unicode
     description: Parse and convert text to unicode and vice-versa
     texts:
-      label-html-decimal-amp-160: HTML Decimal (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Hexadecimal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'HTML Decimal (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Hexadecimal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1306,7 +1306,7 @@ tools:
       placeholder-start-ipv4-address: Start IPv4 address...
       placeholder-end-ipv4-address: End IPv4 address...
       title-invalid-combination-of-start-and-end-ipv4-address: Invalid combination of start and end IPv4 address
-      tag-nbsp: '&nbsp;'
+      tag-nbsp: "\u00A0"
       tag-old-value: old value
       tag-new-value: new value
       tag-switch-start-and-end-ipv4-address: Switch start and end IPv4 address
@@ -2799,7 +2799,7 @@ tools:
       tag-search-result: Search result
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Name and Info
-      tag-gt-see-on-openstreetmap: '&gt; See on OpenStreetMap'
+      tag-gt-see-on-openstreetmap: '> See on OpenStreetMap'
       loading-more-results: Loading more results...
   javascript-prettifier:
     title: Javascript Prettifier
@@ -4691,7 +4691,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Delete the second rule in the INPUT chain
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Delete the second rule in the NAT table
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s "&lt;ip address&gt;" -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip address>" -j DROP'
       tag-block-a-specific-ip-address: Block a specific IP address
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept: >-
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minute
@@ -5038,22 +5038,12 @@ tools:
         is very versatile with many switches to granularly capture what you need
         to dubug network traffic; with options to output results via console,
         file, or wireshark pcap.
-      tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp: >-
-        This utility is to help generate a tcpdump command using some of the
-        more common switches / filters offered by the tcpdump. This utility is
-        not encompassing of all options tcpdump offers; a complete list of
-        options can be found via its manual:&nbsp;
+      tag-this-utility-is-to-help-generate-a-tcpdump-command-using-some-of-the-more-common-switches-filters-offered-by-the-tcpdump-this-utility-is-not-encompassing-of-all-options-tcpdump-offers-a-complete-list-of-options-can-be-found-via-its-manual-nbsp: "This utility is to help generate a tcpdump command using some of the more common switches / filters offered by the tcpdump. This utility is not encompassing of all options tcpdump offers; a complete list of options can be found via its manual:\u00A0"
       tag-https-www-tcpdump-org-manpages-tcpdump-1-html: https://www.tcpdump.org/manpages/tcpdump.1.html
       tag-note: 'Note:'
-      tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon: >-
-        &nbsp;Host, Source Host, and Destination Host can take multiple entries.
-        Separate your entries with a comma, space, or semicolon.
+      tag-nbsp-host-source-host-and-destination-host-can-take-multiple-entries-separate-your-entries-with-a-comma-space-or-semicolon: "\u00A0Host, Source Host, and Destination Host can take multiple entries. Separate your entries with a comma, space, or semicolon."
       tag-note-2: 'Note 2:'
-      tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow: >-
-        &nbsp;When you specify a source (src) or destination (dst) flags,
-        tcpdump will only filter in that direction. If you are looking to
-        capture full TCP handshake, make sure you use "host" vs "src host" or
-        "dst host" to see both request and response flow.
+      tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow: "\u00A0When you specify a source (src) or destination (dst) flags, tcpdump will only filter in that direction. If you are looking to capture full TCP handshake, make sure you use \"host\" vs \"src host\" or \"dst host\" to see both request and response flow."
       tag-the-network-interface-to-capture-packets-from: The network interface to capture packets from.
       tag-capture-packets-originating-from-this-host: Capture packets originating from this host.
       tag-capture-packets-destined-for-this-host: Capture packets destined for this host.
@@ -6140,7 +6130,7 @@ tools:
       tag-u: u
       tag-unicode-sets: Unicode Sets (
       tag-v: v
-      tag-xa0: '&#xa0;'
+      tag-xa0: "\u00A0"
       tag-keep-empty-matches: Keep Empty Matches
     groups: Groups
   email-parser:
@@ -8290,9 +8280,7 @@ tools:
       label-smart-contract-abi: 'Smart Contract ABI:'
       placeholder-paste-abi-json-here: Paste ABI JSON here
       label-raw-transaction-0x-or-json-transaction: 'Raw Transaction (0x...) or JSON Transaction:'
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: >-
-        {'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quot;{'}'}
-        or raw 0x....
+      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: '{''{''}"to":"0x...","data":"0x..."{''}''} or raw 0x....'
       title-decoded-transaction: Decoded Transaction
       label-from: From
       label-to: To
@@ -9212,7 +9200,7 @@ tools:
       tag-this-is-a-port-of-wonderful: This is a port of wonderful
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Calendar converter
       tag-by-john-walker: by John Walker
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Update other calendars
       tag-today: Today
   bech32:
@@ -9610,9 +9598,9 @@ tools:
       label-cancel: Cancel
       label-hibernate: Hibernate
       title-generated-command: Generated command
-      tag-nbsp-h-nbsp: '&nbsp;h&nbsp;'
-      tag-nbsp-m-nbsp: '&nbsp;m&nbsp;'
-      tag-nbsp-s: '&nbsp;s'
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
+      tag-nbsp-m-nbsp: "\u00A0m\u00A0"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Random Line Picker
     description: Pick random lines from a text input
@@ -10246,7 +10234,7 @@ tools:
       pings.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: 'Targets (IPs/CIDRs/Hostnames, one per line or , or ;):'
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: 'Count:'
       label-timeout-seconds: 'Timeout (seconds):'
       tag-ping-all: Ping All

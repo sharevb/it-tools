@@ -456,8 +456,7 @@ tools:
       label-your-decrypted-text: "Seu texto descriptografado:"
   random-port-generator:
     title: Gerador de portas aleatórias
-    description: Gere números de porta aleatórios fora do intervalo de portas
-      &quot;conhecidas&quot; (0-1023).
+    description: 'Gere números de porta aleatórios fora do intervalo de portas "conhecidas" (0-1023).'
     texts:
       text-port-copied-to-the-clipboard: Porta copiada para a área de transferência
       tag-copy: Cópia
@@ -495,7 +494,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Número arábico copiado para a área de transferência
       title-arabic-to-roman: árabe para romano
       title-roman-to-arabic: Romano para árabe
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; valor
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && valor'
       tag-copy: Cópia
   hmac-generator:
     title: Gerador Hmac
@@ -527,8 +526,7 @@ tools:
       aleatório, ou obtenha o mnemônico a partir da senha.
     texts:
       message-entropy-length-should-be-16-32-and-be-a-multiple-of-4:
-        O comprimento da entropia deve ser &gt;= 16, &lt;= 32 e ser um múltiplo
-        de 4
+        'O comprimento da entropia deve ser >= 16, <= 32 e ser um múltiplo de 4'
       message-entropy-should-be-an-hexadecimal-string: Entropia deve ser uma string hexadecimal
       message-invalid-mnemonic: Mnemônico inválido
       text-entropy-copied-to-the-clipboard: Entropia copiada para a área de transferência
@@ -710,13 +708,10 @@ tools:
       output-label-json-from-your-javascript-object: JSON do seu objeto JavaScript
   numeronym-generator:
     title: Gerador de numerônimos
-    description: Um numerônimo é uma palavra em que um número é usado para formar
-      uma abreviação. Por exemplo, &quot;i18n&quot; é um numerônimo de
-      &quot;internacionalização&quot;, em que 18 representa o número de letras
-      entre o primeiro i e o último n da palavra.
+    description: 'Um numerônimo é uma palavra em que um número é usado para formar uma abreviação. Por exemplo, "i18n" é um numerônimo de "internacionalização", em que 18 representa o número de letras entre o primeiro i e o último n da palavra.'
     texts:
-      placeholder-enter-a-word-e-g-internationalization: Digite uma palavra, por exemplo, &#39;internacionalização&#39;
-      placeholder-your-numeronym-will-be-here-e-g-i18n: Seu numerônimo estará aqui, por exemplo &#39;i18n&#39;
+      placeholder-enter-a-word-e-g-internationalization: 'Digite uma palavra, por exemplo, ''internacionalização'''
+      placeholder-your-numeronym-will-be-here-e-g-i18n: 'Seu numerônimo estará aqui, por exemplo ''i18n'''
   case-converter:
     title: Conversor de caixa
     description: Transforme a caixa de uma string e escolha entre diferentes formatos
@@ -748,8 +743,7 @@ tools:
       placeholder-your-language: "Idioma do título: maiúsculas e minúsculas..."
   html-entities:
     title: Entidades HTML de escape
-    description: Escape ou desescape entidades HTML (substitua caracteres como
-      &lt;,&gt;, &amp;, &quot; e \&#39; por sua versão HTML)
+    description: "Escape ou desescape entidades HTML (substitua caracteres como <,>, &, \" e \\' por sua versão HTML)"
     texts:
       title-escape-html-entities: Entidades HTML de escape
       label-your-string: "Sua sequência:"
@@ -771,7 +765,7 @@ tools:
       é enviado externamente.
   docker-run-to-docker-compose-converter:
     title: Conversor Docker Run para Docker Compose
-    description: Transforma comandos &quot;docker run&quot; em arquivos docker-compose!
+    description: 'Transforma comandos "docker run" em arquivos docker-compose!'
     texts:
       label-v2-2-x: V2 - 2.x
       label-v2-3-x: V2 - 3.x
@@ -875,7 +869,7 @@ tools:
       label-openssh-standard: Padrão OpenSSH
       label-openssh-new: OpenSSH Novo
       label-putty: Massa de vidraceiro
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Os bits devem ser 256 &lt;= bits &lt;= 16384 e ser um múltiplo de 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Os bits devem ser 256 <= bits <= 16384 e ser um múltiplo de 8'
       label-format: "Formatar:"
       placeholder-select-a-key-format: Selecione um formato de chave
       label-bits: "Pedaços:"
@@ -883,7 +877,7 @@ tools:
       placeholder-passphrase: Senha
       label-comment: "Comentário:"
       placeholder-comment: Comentário
-      tag-256-value: = 256 &amp;&amp; valor
+      tag-256-value: '= 256 && valor'
       tag-refresh-key-pair: Atualizar par de chaves
       tag-public-key: Chave pública
       tag-private-key: Chave privada
@@ -1086,7 +1080,7 @@ tools:
       input-label-your-yaml: Seu YAML
       input-placeholder-paste-your-yaml-here: Cole seu yaml aqui...
       output-label-json-from-your-yaml: JSON do seu YAML
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; para objetos aninhados)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' para objetos aninhados)'
   uuid-generator:
     title: Gerador de UUIDs
     description: Um Identificador Universalmente Único (UUID) é um número de 128
@@ -1187,8 +1181,8 @@ tools:
     title: Texto para Unicode
     description: Analisar e converter texto para Unicode e vice-versa
     texts:
-      label-html-decimal-amp-160: Decimal HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML Hexadecimal (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Decimal HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML Hexadecimal (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1197,7 +1191,7 @@ tools:
       label-utf-16-with-surrogates: UTF 16 (com substitutos)
       title-text-to-unicode: Texto para Unicode
       label-unicode-encoding: Codificação Unicode
-      placeholder-e-g-hello-avengers: por exemplo &#39;Olá Vingadores&#39;
+      placeholder-e-g-hello-avengers: 'por exemplo ''Olá Vingadores'''
       label-enter-text-to-convert-to-unicode: Insira o texto para converter para Unicode
       label-unicode-from-your-text: Unicode do seu texto
       placeholder-the-unicode-representation-of-your-text-will-be-here: A representação unicode do seu texto estará aqui
@@ -1222,7 +1216,7 @@ tools:
       placeholder-start-ipv4-address: Iniciar endereço IPv4...
       placeholder-end-ipv4-address: Fim do endereço IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Combinação inválida de endereço IPv4 inicial e final
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: valor antigo
       tag-new-value: novo valor
       tag-switch-start-and-end-ipv4-address: Alternar endereço IPv4 inicial e final
@@ -1239,8 +1233,7 @@ tools:
       para autenticação multifator.
   url-encoder:
     title: Codificar/decodificar strings formatadas em URL
-    description: Codifique para o formato codificado em URL (também conhecido como
-      &quot;codificado em porcentagem&quot;) ou decodifique a partir dele.
+    description: 'Codifique para o formato codificado em URL (também conhecido como "codificado em porcentagem") ou decodifique a partir dele.'
     texts:
       label-uricomponent: Componente URI
       label-rfc3986-uricomponent: RFC3986 - Componente URI
@@ -1555,7 +1548,7 @@ tools:
       label-code-snippet-to-format: "Trecho de código a ser formatado:"
       placeholder-put-your-code-snippet-here: Coloque seu trecho de código aqui
       label-show-line-numbers: Mostrar números de linha
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Copiar HTML formatado
       tag-copy-code-text: Copiar código de texto
       tag-copy-html-word: Copiar para HTML/Texto formatado no Word
@@ -2314,16 +2307,16 @@ tools:
     title: Estimador de Token GPT
     description: Estimador de Tokens OpenAI GPT
     texts:
-      message-invalid-messages-array: Matriz &quot;mensagens&quot; inválida
-      message-invalid-tools-array: Matriz &quot;ferramentas&quot; inválida
+      message-invalid-messages-array: 'Matriz "mensagens" inválida'
+      message-invalid-tools-array: 'Matriz "ferramentas" inválida'
       label-model: "Modelo:"
       placeholder-select-gpt-model: Selecione o modelo GPT
       label-advanded-json-mode: Modo JSON avançado
       title-prompts: Avisos
-      placeholder-your-messages-json-array: Seu array JSON &#39;mensagens&#39;...
-      label-your-messages-json-array: "Sua matriz JSON &#39;mensagens&#39;:"
-      placeholder-your-tools-json-array: Seu array JSON &#39;tools&#39;...
-      label-your-tools-json-array: "Seu array JSON &#39;tools&#39;:"
+      placeholder-your-messages-json-array: 'Seu array JSON ''mensagens''...'
+      label-your-messages-json-array: 'Sua matriz JSON ''mensagens'':'
+      placeholder-your-tools-json-array: 'Seu array JSON ''tools''...'
+      label-your-tools-json-array: 'Seu array JSON ''tools'':'
       title-input-json-s: JSON(s) de entrada
       placeholder-your-system-prompt-content: Conteúdo do prompt do seu sistema...
       label-your-system-prompt-content: "Conteúdo do prompt do seu sistema:"
@@ -2407,7 +2400,7 @@ tools:
       label-separator: Separador
       placeholder-separator: Separador
       label-prefix: Prefixo
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Digite um prefixo (por exemplo, 0x, &amp;H ou vazio)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Digite um prefixo (por exemplo, 0x, &H ou vazio)'
       label-file-in-hex: Arquivo em Hex
       placeholder-file-in-hex-will-be-here: O arquivo em hexadecimal estará aqui
       tag-download-file: Baixar arquivo
@@ -2685,7 +2678,7 @@ tools:
       tag-search-result: Resultado da pesquisa
       tag-iso2-iso3: Iso2/Iso3
       tag-name-and-info: Nome e informações
-      tag-gt-see-on-openstreetmap: "&gt; Veja no OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Veja no OpenStreetMap'
       loading-more-results: Carregando mais resultados...
   javascript-prettifier:
     title: Embelezador Javascript
@@ -2939,7 +2932,7 @@ tools:
       label-is-valid: É válido?
       label-luhn-key: Chave Luhn
       label-value-with-luhn-key: Valor com Luhn Key
-      placeholder-enter-a-luhn-validated-value: Insira um valor &#39;validado por Luhn&#39;...
+      placeholder-enter-a-luhn-validated-value: 'Insira um valor ''validado por Luhn''...'
       label-probably-correct: Provavelmente correto
       title-infos: Informações
       tag-invalid-luhn-key: Chave Luhn inválida.
@@ -2970,7 +2963,7 @@ tools:
     description: Converta todos os tipos de unidades
     texts:
       label-units-expression: Expressão de unidades
-      placeholder-please-enter-an-unit-expression-ie-1d-2m: Por favor, insira uma expressão unitária, por exemplo, &#39;1d 2m&#39;
+      placeholder-please-enter-an-unit-expression-ie-1d-2m: 'Por favor, insira uma expressão unitária, por exemplo, ''1d 2m'''
       label-target-unit: "Unidade alvo:"
       placeholder-select-the-target-unit: Selecione a unidade de destino
       title-result: Resultado
@@ -3372,7 +3365,7 @@ tools:
       label-your-text-decrypted: "Seu texto decifrado:"
       placeholder-your-string-decrypted: Sua string descriptografada
       tag-your-browser-is-not-in: Seu navegador não está em
-      tag-secure-context-https: "&quot;Contexto Seguro&quot; (HTTPS)"
+      tag-secure-context-https: '"Contexto Seguro" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         . Esta ferramenta pode não funcionar corretamente e exigir HTTPS para
         funcionar totalmente.
@@ -3600,7 +3593,7 @@ tools:
       label-rune-type: "Tipo de runa:"
       placeholder-rune-type: "Tipo de runa:"
       title-text-to-runes: Texto para Runas
-      placeholder-e-g-hello-avengers: por exemplo &#39;Olá Vingadores&#39;
+      placeholder-e-g-hello-avengers: 'por exemplo ''Olá Vingadores'''
       label-enter-text-to-convert-to-runes: Digite o texto para converter em runas
       label-runes-from-your-text: Runas do seu texto
       placeholder-the-runes-representation-of-your-text-will-be-here: A representação das runas do seu texto estará aqui
@@ -3655,9 +3648,9 @@ tools:
     title: Conversor SMART Raw
     description: Converta valores SMART Raw para legíveis por humanos
     texts:
-      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: O Smart Raw Value deve ser decimal ou hexadecimal &quot;0x&quot;.
+      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'O Smart Raw Value deve ser decimal ou hexadecimal "0x".'
       label-smart-raw-value: Valor Bruto Inteligente
-      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Coloque seu Smart Raw Value (decimal ou hexadecimal &#39;0x&#39;)
+      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Coloque seu Smart Raw Value (decimal ou hexadecimal ''0x'')'
       title-decoded: Decodificado
   smart-text-replacer:
     title: Substituidor de texto inteligente e quebra de linha
@@ -3796,8 +3789,7 @@ tools:
     description: Pesquisar em caracteres Unicode
     texts:
       placeholder-search-unicode-by-name-e-g-zero-width-or-code-point:
-        Pesquise Unicode por nome (por exemplo, &#39;largura zero&#39;) ou ponto
-        de código...
+        'Pesquise Unicode por nome (por exemplo, ''largura zero'') ou ponto de código...'
       label-max-results: "Resultados máximos:"
       tag-no-results: Nenhum resultado
       tag-search-result: Resultado da pesquisa
@@ -3806,7 +3798,7 @@ tools:
       tag-category: Categoria
       tag-html: HTML
       tag-name: Nome
-      tag-gt-more-info: "&gt; Mais informações"
+      tag-gt-more-info: '> Mais informações'
   url-cleaner:
     title: Limpador de URL
     description: Rastreador de anúncios limpos, UTM, Facebook e outros parâmetros de
@@ -3976,8 +3968,7 @@ tools:
       label-month: "Mês:"
   wpa-psk-generator:
     title: Gerador WPA PSK
-    description: Gerador de chaves pré-compartilhadas WPA para converter uma senha
-      WPA e SSID para a chave pré-compartilhada (&quot;bruta&quot;) de 256 bits
+    description: 'Gerador de chaves pré-compartilhadas WPA para converter uma senha WPA e SSID para a chave pré-compartilhada ("bruta") de 256 bits'
     texts:
       message-ssid-must-not-be-empty: O SSID não deve estar vazio.
       title-wifi-infos: Informações sobre Wi-Fi
@@ -4271,7 +4262,7 @@ tools:
       label-paste-your-csv-content: "Cole seu conteúdo CSV:"
       placeholder-your-csv: Seu CSV...
       label-typed-values: Valores digitados
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; para objetos aninhados)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' para objetos aninhados)'
       label-select-output-format: "Selecione o formato de saída:"
       placeholder-select-format: Selecione o formato
       label-table-name: "Nome da tabela:"
@@ -4408,7 +4399,7 @@ tools:
       placeholder-select-sheet: Selecionar folha
       label-select-output-format: "Selecione o formato de saída:"
       placeholder-select-format: Selecione o formato
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; para objetos aninhados)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' para objetos aninhados)'
       label-table-name: "Nome da tabela:"
       title-converted-data: Dados convertidos
       tag-convert: Converter
@@ -4445,7 +4436,7 @@ tools:
       title-move-up: Mover para cima
       title-move-down: Mover para baixo
       title-remove: Remover
-      tag-0-recentindex: = 0 &amp;&amp; índiceRecente
+      tag-0-recentindex: '= 0 && índiceRecente'
       tag-add-new-option: Adicionar nova opção
       tag-add-option: Adicionar opção
       tag-clear-all-options: Limpar todas as opções
@@ -4477,8 +4468,7 @@ tools:
         "Por padrão: opções de montagem padrão (rw, suid, dev, exec, auto,
         nouser, async)"
       label-dump-determines-whether-the-dump-utility-should-back-up-this-filesystem:
-        "Dump (Determina se o utilitário &#39;dump&#39; deve fazer backup deste
-        sistema de arquivos):"
+        'Dump (Determina se o utilitário ''dump'' deve fazer backup deste sistema de arquivos):'
       label-pass-controls-the-order-for-filesystem-checks-at-boot:
         "Pass (controla a ordem das verificações do sistema de arquivos na
         inicialização):"
@@ -4588,14 +4578,14 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Exclua a segunda regra na cadeia INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PRÉ-ROTEAMENTO 2
       tag-delete-the-second-rule-in-the-nat-table: Exclua a segunda regra na tabela NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;endereço IP&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<endereço IP>" -j DROP'
       tag-block-a-specific-ip-address: Bloquear um endereço IP específico
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A INPUT -p tcp --dport 80 -m limit --limit 25/minuto
         --limit-burst 100 -j ACEITAR
       tag-limit-connections-to-25-per-minute-on-port-80-after-100-connections-have-been-reached: Limite as conexões a 25 por minuto na porta 80, após atingir 100 conexões
       tag-iptables-n-mychain: iptables -N MINHACADA
-      tag-create-a-new-chain-called-mychain: Crie uma nova cadeia chamada &quot;MYCHAIN&quot;
+      tag-create-a-new-chain-called-mychain: 'Crie uma nova cadeia chamada "MYCHAIN"'
   json-query:
     title: Consulta Json
     description: Execute JSON Query lang em um determinado conteúdo JSON
@@ -4784,7 +4774,7 @@ tools:
     title: Gerador de chaves PGP
     description: Gere novas chaves PGP privadas e públicas aleatórias (com ou sem senha).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Os bits devem ser 256 &lt;= bits &lt;= 16384 e ser um múltiplo de 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Os bits devem ser 256 <= bits <= 16384 e ser um múltiplo de 8'
       label-format: "Formatar:"
       placeholder-select-a-key-format: Selecione um formato de chave
       label-rsa-bits: "Bits RSA:"
@@ -4794,9 +4784,9 @@ tools:
       placeholder-user-email: E-mail do usuário
       label-passphrase: "Senha:"
       placeholder-passphrase: Senha
-      tag-256-value: = 256 &amp;&amp; valor
+      tag-256-value: '= 256 && valor'
       tag-your-browser-is-not-in: Seu navegador não está em
-      tag-secure-context-https: "&quot;Contexto Seguro&quot; (HTTPS)"
+      tag-secure-context-https: '"Contexto Seguro" (HTTPS)'
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         . Esta ferramenta pode não funcionar corretamente e exigir HTTPS para
         funcionar totalmente.
@@ -4951,11 +4941,7 @@ tools:
         Separe suas entradas com vírgula, espaço ou ponto e vírgula.
       tag-note-2: "Nota 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        Ao especificar um sinalizador de origem (src) ou destino (dst), o
-        tcpdump filtrará apenas nessa direção. Se você deseja capturar o
-        handshake TCP completo, certifique-se de usar &quot;host&quot; em vez de
-        &quot;src host&quot; ou &quot;dst host&quot; para visualizar o fluxo de
-        solicitação e resposta.
+        'Ao especificar um sinalizador de origem (src) ou destino (dst), o tcpdump filtrará apenas nessa direção. Se você deseja capturar o handshake TCP completo, certifique-se de usar "host" em vez de "src host" ou "dst host" para visualizar o fluxo de solicitação e resposta.'
       tag-the-network-interface-to-capture-packets-from: A interface de rede para capturar pacotes.
       tag-capture-packets-originating-from-this-host: Capturar pacotes originados deste host.
       tag-capture-packets-destined-for-this-host: Capturar pacotes destinados a este host.
@@ -4976,7 +4962,7 @@ tools:
       nomes Unicode para cada caractere
     texts:
       title-text-to-unicode-names: Texto para nomes Unicode
-      placeholder-e-g-hello-world: por exemplo &#39;Olá mundo&#39;
+      placeholder-e-g-hello-world: 'por exemplo ''Olá mundo'''
       label-enter-text-to-convert-to-unicode-names: Insira o texto para converter em nomes Unicode
       label-unicode-names-from-your-text: Nomes Unicode do seu texto
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: A representação dos nomes Unicode do seu texto estará aqui
@@ -5012,7 +4998,7 @@ tools:
       placeholder-enter-cert-resolver-name: Digite o nome do resolvedor de certificado
       label-postmaster-email: "E-mail do chefe dos correios:"
       placeholder-enter-email: Digite o e-mail
-      label-let-s-encrypt-test-mode: Modo de teste Let&#39;s Encrypt
+      label-let-s-encrypt-test-mode: 'Modo de teste Let''s Encrypt'
       label-enable-dashboard: Habilitar painel
       label-log-level-debug: Nível de Log (DEBUG)
       label-traefik-dashboard-host-name: "Nome do host do painel Traefik:"
@@ -5038,13 +5024,7 @@ tools:
       input-placeholder-paste-your-raw-html-here: Cole seu HTML bruto aqui...
       output-label-text-from-your-html: Texto do seu HTML
     title: Extrair texto de HTML
-    description: "Cole seu HTML no formulário de entrada à esquerda e você obterá o
-      texto instantaneamente. Ocasionalmente, você pode precisar extrair texto
-      simples de uma página HTML onde propriedades CSS (como user-select: none;)
-      impedem a seleção de texto. A solução alternativa típica envolve usar o
-      DevTools (F12) para selecionar &quot;Copiar → HTML externo&quot;. A
-      ferramenta proposta simplificaria esse processo, extraindo o &quot;texto
-      interno&quot; diretamente do HTML copiado."
+    description: 'Cole seu HTML no formulário de entrada à esquerda e você obterá o texto instantaneamente. Ocasionalmente, você pode precisar extrair texto simples de uma página HTML onde propriedades CSS (como user-select: none;) impedem a seleção de texto. A solução alternativa típica envolve usar o DevTools (F12) para selecionar "Copiar → HTML externo". A ferramenta proposta simplificaria esse processo, extraindo o "texto interno" diretamente do HTML copiado.'
   otp-code-generator-and-validator:
     texts:
       message-secret-should-be-a-base32-string: O segredo deve ser uma string base32
@@ -5070,7 +5050,7 @@ tools:
   unicode-characters-to-java-entities-converter:
     texts:
       title-unicode-characters-to-java-entities: Caracteres Unicode para entidades Java
-      placeholder-e-g-hello-avengers: por exemplo &#39;Olá Vingadores&#39;
+      placeholder-e-g-hello-avengers: 'por exemplo ''Olá Vingadores'''
       label-enter-unicode-characters-to-convert-to-java-entities: Insira caracteres Unicode para converter em entidades Java
       label-java-entities-from-your-text: Entidades Java do seu texto
       placeholder-the-unicode-representation-of-your-text-will-be-here: A representação unicode do seu texto estará aqui
@@ -5126,12 +5106,12 @@ tools:
       label-hexadecimal: Hexadecimal
       label-conversion-base: "Base de conversão:"
       title-text-to-utf-8-binary: Texto para binário UTF-8
-      placeholder-e-g-hello-world: por exemplo &#39;Olá mundo&#39;
+      placeholder-e-g-hello-world: 'por exemplo ''Olá mundo'''
       label-enter-text-to-convert-to-binary: Digite o texto para converter para binário
       label-binary-from-your-text: Binário do seu texto
       placeholder-the-binary-representation-of-your-text-will-be-here: A representação binária do seu texto estará aqui
       title-utf-8-binary-to-text: UTF-8 binário para texto
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: por exemplo &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'por exemplo ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Digite binário para converter em texto
       label-text-from-your-binary: Texto do seu binário
       placeholder-the-text-representation-of-your-binary-will-be-here: A representação de texto do seu binário estará aqui
@@ -5189,8 +5169,7 @@ tools:
       not-found: Não encontrado
   sharepoint-decoder:
     title: Decodificador de URL de compartilhamento do SharePoint
-    description: Decodifique URLs de compartilhamento do sharepoint.com para URLs
-      &quot;normais&quot; do Sharepoint
+    description: 'Decodifique URLs de compartilhamento do sharepoint.com para URLs "normais" do Sharepoint'
     texts:
       placeholder-your-input-sharepoint-url: Sua entrada URL do SharePoint...
       label-your-input-sharepoint-url: "Sua entrada URL do SharePoint:"
@@ -5349,8 +5328,8 @@ tools:
       pomodoro-timer: Temporizador Pomodoro
       loading: Carregando...
   watermarker:
-    title: Marcador d&#39;água
-    description: Adicionar marca d&#39;água ou logotipo a uma ou mais imagens
+    title: 'Marcador d''água'
+    description: 'Adicionar marca d''água ou logotipo a uma ou mais imagens'
     texts:
       label-center: Centro
       label-top-left: Canto superior esquerdo
@@ -5358,15 +5337,15 @@ tools:
       label-bottom-left: Canto inferior esquerdo
       label-bottom-right: Canto inferior direito
       title-drag-and-drop-images-here-or-click-to-select-some-files: Arraste e solte as imagens aqui ou clique para selecionar alguns arquivos
-      label-watermark-text: "Texto da marca d&#39;água:"
-      placeholder-watermark-text: Texto de marca d&#39;água
+      label-watermark-text: 'Texto da marca d''água:'
+      placeholder-watermark-text: 'Texto de marca d''água'
       label-font-size: "Tamanho da fonte:"
       label-opacity: "Opacidade:"
       label-color: "Cor:"
       label-rotation: "Rotação (°):"
-      label-repeat-watermark: "Repetir marca d&#39;água:"
+      label-repeat-watermark: 'Repetir marca d''água:'
       label-position: "Posição:"
-      placeholder-watermark-position: Posição da marca d&#39;água
+      placeholder-watermark-position: 'Posição da marca d''água'
       title-optional-logo: Logotipo opcional
       label-logo-width: "Largura do logotipo:"
       title-download-format: Formato de download
@@ -5381,7 +5360,7 @@ tools:
     title: Temporizador Pomodoro
     description: Temporizador Pomodoro básico
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: importar PomodoroApp de &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'importar PomodoroApp de ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Temporizador Pomodoro
@@ -5609,8 +5588,7 @@ tools:
       text:
         invalid-octal-permissions-must-be-3-or-4-octal-digits-octalpermissions: "Permissões octais inválidas (deve ter 3 ou 4 dígitos octais): {0}"
         invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions:
-          "Permissões de string inválidas (devem estar no formato
-          &#39;rwxrwxrwx&#39;): {0}"
+          'Permissões de string inválidas (devem estar no formato ''rwxrwxrwx''): {0}'
   color-converter:
     title: Conversor de cores
     description: Converta cores entre os diferentes formatos (hex, rgb, hsl e nome css)
@@ -5939,7 +5917,7 @@ tools:
       tag-u: em
       tag-unicode-sets: Conjuntos Unicode (
       tag-v: em
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Grupos
   email-parser:
     title: Analisador de e-mail
@@ -6204,7 +6182,7 @@ tools:
       label-custom-size: Tamanho personalizado
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: Dígito inválido &quot;{0}&quot; para base {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'Dígito inválido "{0}" para base {1}.'
     bit-fields:
       title: Campos de bits
       hint: As posições começam em 0 (LSB), separadas por vírgulas ou espaços. Um
@@ -6407,11 +6385,10 @@ tools:
       tag-can-prefix-integer-with-0x-or-0b-to-display-as-hex-and-binary: pode prefixar inteiro com 0x ou 0b para exibir como hexadecimal e binário
     service:
       text:
-        unexpected-key-obj-key: Inesperado &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Inesperado ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Tamanho inesperado do array &#39;{0}&#39;=&#39;{1}&#39; esperados {2}
-          elementos
-        unexpected-non-array-key-value: Não array inesperado &#39;{0}&#39;=&#39;{1}&#39;
+          'Tamanho inesperado do array ''{0}''=''{1}'' esperados {2} elementos'
+        unexpected-non-array-key-value: 'Não array inesperado ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Leitura incorreta do comprimento do buffer {0}({1}) no deslocamento {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Não é possível decodificar uma estrutura com array (chave={0}). Deve
@@ -6467,9 +6444,9 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Emoji {0} copiado para a área de transferência
-      code-points-completecodepoints-value-copied-to-clipboard: Pontos de código &#39;{0}&#39; copiados para a área de transferência
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: Unicode &#39;{0}&#39; copiado para a área de transferência
-      name-emojiinfo-value-title-copied-to-clipboard: Nome &#39;{0}&#39; copiado para a área de transferência
+      code-points-completecodepoints-value-copied-to-clipboard: 'Pontos de código ''{0}'' copiados para a área de transferência'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'Unicode ''{0}'' copiado para a área de transferência'
+      name-emojiinfo-value-title-copied-to-clipboard: 'Nome ''{0}'' copiado para a área de transferência'
       click-to-copy-emojiinfo-emoji: Clique para copiar {0}
       click-to-copy-name-emojiinfo-title: "Clique para copiar o nome: {0}"
       click-to-copy-completecodepoints: "Clique para copiar: {0}"
@@ -6481,12 +6458,10 @@ tools:
     texts:
       title-this-emoji-might-not-display-correctly-on-your-system: Este emoji pode não ser exibido corretamente no seu sistema
       tag-️: ⚠️
-      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: "Pesquise emojis
-        (ex.: &#39;sorriso&#39;) ou cole um emoji (ex.: &#39;😄&#39;)"
+      placeholder-search-emojis-e-g-smile-or-paste-an-emoji-e-g: 'Pesquise emojis (ex.: ''sorriso'') ou cole um emoji (ex.: ''😄'')'
       label-max-results: "Resultados máximos:"
       tag-no-results-found: Nenhum resultado encontrado
-      tag-try-searching-for-something-else-like-smile-flag-or: Tente pesquisar por
-        algo como &quot;sorriso&quot;, &quot;bandeira&quot; ou &quot;😄&quot;
+      tag-try-searching-for-something-else-like-smile-flag-or: 'Tente pesquisar por algo como "sorriso", "bandeira" ou "😄"'
       tag-search-results: Resultados da pesquisa
     text:
       loading-more-groups: Carregando mais grupos...
@@ -6508,7 +6483,7 @@ tools:
       label-viewer: Visualizador
     text:
       provided-json-is-not-valid: O JSON fornecido não é válido.
-      try-again-with-repairjsonlabel: Tente novamente com &quot;{0}&quot;
+      try-again-with-repairjsonlabel: 'Tente novamente com "{0}"'
       repair-json: Reparar JSON
   spf-dns-generator:
     title: Gerador de DNS SPF
@@ -6780,8 +6755,7 @@ tools:
           solicitações futuras ainda devem usar o URI original.
         temporary-redirect: Redirecionamento temporário
         no-longer-used-originally-meant-subsequent-requests-should-use-the-specified-proxy:
-          Não é mais usado. Originalmente significava &quot;Solicitações
-          subsequentes devem usar o proxy especificado&quot;.
+          'Não é mais usado. Originalmente significava "Solicitações subsequentes devem usar o proxy especificado".'
         switch-proxy: Alternar proxy
         the-requested-resource-is-available-only-through-a-proxy-the-address-for-which-is-provided-in-the-response:
           O recurso solicitado está disponível somente por meio de um proxy,
@@ -6888,8 +6862,7 @@ tools:
       label-typical-storage-location: "Local típico de armazenamento:"
   json-flatten-nestify:
     title: Achatador/Desachatador JSON
-    description: Achatar ou aninhar/desachatar conteúdo JSON (por exemplo,
-      {'{'}a:{'{'}b:1{'}'}{'}'} vs {'{'}&quot;ab&quot;:1{'}'}
+    description: 'Achatar ou aninhar/desachatar conteúdo JSON (por exemplo, {''{''}a:{''{''}b:1{''}''}{''}''} vs {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: JSON fornecido não é válido
       label-mode: Modo
@@ -7545,15 +7518,13 @@ tools:
       title-sql-generator: Gerador de SQL
       label-parameterized-sql-statement: "Instrução SQL parametrizada:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        por exemplo SELECIONE * DE usuários ONDE nome = :nome E idade &gt; ? E
-        tipo = {'@'}tipo
+        'por exemplo SELECIONE * DE usuários ONDE nome = :nome E idade > ? E tipo = {''@''}tipo'
       title-parameters: Parâmetros
       placeholder-name-e-g-name-or-type: Nome (por exemplo, nome ou tipo)
       placeholder-value-e-g-alice-or-42-or-1-3: Valor (por exemplo, Alice ou 42 ou 1,3)
       label-generated-sql: "SQL gerado:"
       tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix:
-        Para parâmetros posicionais, deixe o nome em branco. Para parâmetros
-        nomeados, insira o nome sem o prefixo &#39;?&#39; ou &#39;{'@'}&#39;.
+        'Para parâmetros posicionais, deixe o nome em branco. Para parâmetros nomeados, insira o nome sem o prefixo ''?'' ou ''{''@''}''.'
       tag-generate-sql: Gerar SQL
   toml-linter:
     title: TOML Linter
@@ -7851,7 +7822,7 @@ tools:
       label-ssl-enabled: SSL habilitado
       label-timeout-s: Tempo limite (s)
       label-extra-params: Parâmetros extras
-      placeholder-e-g-charset-utf8-applicationname-myapp: por exemplo charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'por exemplo charset=utf8&applicationName=myapp'
       title-generate-connection-string: Gerar string de conexão
       tag-options: Opções
       tag-advanced-options: Opções avançadas
@@ -8101,8 +8072,7 @@ tools:
       label-arguments: Argumentos
       title-structured-output-json: JSON de saída estruturada
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} ou raw 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} ou raw 0x....'
     service:
       texts:
         transaction-data-must-start-with-0x: Os dados da transação devem começar com 0x.
@@ -9075,7 +9045,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Este é um porto maravilhoso.
       tag-fourmilab-ch-calendar-converter: Conversor de calendário Fourmilab.ch
       tag-by-john-walker: Por John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Atualizar outros calendários
       tag-today: Hoje
   bech32:
@@ -9473,9 +9443,9 @@ tools:
       label-cancel: Cancelar
       label-hibernate: Hibernar
       title-generated-command: Comando gerado
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: m
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Seletor de linhas aleatórias
     description: Selecione linhas aleatórias de um texto
@@ -10140,7 +10110,7 @@ tools:
       para realizar pings ICMP.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Alvos (IPs/CIDRs/Nomes de host, um por linha ou , ou ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Contar:"
       label-timeout-seconds: "Tempo limite (em segundos):"
       tag-ping-all: Ping All

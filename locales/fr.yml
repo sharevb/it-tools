@@ -16,7 +16,7 @@ home:
   subtitle: Outils pour les développeurs
   toggleMenu: Menu
   home: Accueil
-  uiLib: Bibliothèque d&#39;interface utilisateur
+  uiLib: 'Bibliothèque d''interface utilisateur'
   buyMeACoffee: Soutenez IT-Tools
   follow:
     title: Vous aimez it-tools ?
@@ -60,7 +60,7 @@ about:
   put-your-favorites-json-array-here: Mettez votre liste JSON de favoris ici...
   import-button: Importer
   favorites-imported-successfully: Favoris importés avec succès !
-  error-importing-favorites-e: "Erreur lors de l&#39;importation des favoris : {0}"
+  error-importing-favorites-e: "Erreur lors de l'importation des favoris\u00A0: {0}"
   content-fork: >
     # À propos d'IT-Tools
 
@@ -362,7 +362,7 @@ tools:
       tag-underline: Souligner
       title-output-ansi-escape-sequence: "Séquence d'échappement ANSI de sortie :"
       title-terminal-preview: "Aperçu du terminal :"
-    title: Testeur d&#39;échappement ANSI
+    title: 'Testeur d''échappement ANSI'
   ansible-vault-crypt-decrypt:
     texts:
       label-decrypted-string: Chaîne décryptée
@@ -3583,7 +3583,7 @@ tools:
       tag-old-value: valeur ancienne
       tag-switch-start-and-end-ipv4-address: Switch Start and End Address IPv4
       title-invalid-combination-of-start-and-end-ipv4-address: Combinaison non valide de l'adresse de début et de fin IPv4
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
     title: Expanseur de plage IPv4
   ipv4-subnet-calculator:
     description: Analyser vos blocs IPv4 CIDR et obtenir toutes les informations
@@ -3710,7 +3710,7 @@ tools:
       label-timezones: Fuseau horaire
       placeholder-search-countries-by-name-iso2-iso3: Pays de recherche par nom, ISO2, ISO3…
       tag-iso2-iso3: ISO2 / ISO3
-      tag-gt-see-on-openstreetmap: "&gt; Voir sur OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Voir sur OpenStreetMap'
       loading-more-results: Chargement des résultats...
     title: Chercheur de codes de pays ISO 3166
   javascript-prettifier:
@@ -6242,7 +6242,7 @@ tools:
       tag-unicode: Unicode (
       tag-unicode-sets: Sets Unicode (
       tag-v: V
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     title: Testeur Regex
     unicode: |-
       Unicode;
@@ -6864,7 +6864,7 @@ tools:
     description: Tester Swagger Manifeste
     texts:
       placeholder-paste-your-swagger-openapi-json-manifest-here: Collez votre Swagger / OpenAPI JSON manifeste ici
-      tag-render-swagger-ui: Rendu de l&#39;interface utilisateur de Swagger
+      tag-render-swagger-ui: 'Rendu de l''interface utilisateur de Swagger'
       tag-swagger-manifest: "Swagger Manifeste :"
       title-swagger-ui: Swagger ui
     title: Testeur d'interface utilisateur de fanfaronnade
@@ -6950,11 +6950,7 @@ tools:
         plusieurs entrées. Séparez-les par une virgule, un espace ou un
         point-virgule.
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        Lorsque vous spécifiez une source (src) ou une destination (dst),
-        tcpdump filtre uniquement dans cette direction. Si vous souhaitez
-        capturer l&#39;intégralité du protocole TCP, veillez à utiliser « hôte »
-        plutôt que « hôte source » ou « hôte dst » pour visualiser le flux des
-        requêtes et des réponses.
+        "Lorsque vous spécifiez une source (src) ou une destination (dst), tcpdump filtre uniquement dans cette direction. Si vous souhaitez capturer l'intégralité du protocole TCP, veillez à utiliser «\u00A0hôte\u00A0» plutôt que «\u00A0hôte source\u00A0» ou «\u00A0hôte dst\u00A0» pour visualiser le flux des requêtes et des réponses."
     title: Générateur TCPDUmp
   temperature-converter:
     description: Conversions de température de degrés pour Kelvin, Celsius,
@@ -7365,7 +7361,7 @@ tools:
       tag-no-results: Aucun résultat
       tag-search-result: Résultat de la recherche
       tag-ucod: Ucod
-      tag-gt-more-info: "&gt; Plus d&#39;infos"
+      tag-gt-more-info: '> Plus d''infos'
     title: Recherche Unicode
   unicode-to-gsm7:
     description: Encoder le texte Unicode vers SMS GSM-7 Encodage et afficher des
@@ -7969,7 +7965,7 @@ tools:
       title-schema-validation-errors: Erreurs de validation du schéma
       title-the-following-errors-occured: Les erreurs suivantes se sont produites
     text:
-      see-error-messages: "#voir les messages d&#39;erreur"
+      see-error-messages: '#voir les messages d''erreur'
   zpool-calculator:
     description: Déterminez la capacité utilisable et les autres mesures d'une
       piscine de stockage ZFS et comparez les dispositions, y compris la bande,
@@ -8081,10 +8077,8 @@ tools:
       loading: Chargement...
       pomodoro-timer: Minuterie de pomodoro
   image-color-inverter:
-    title: Inverseur de couleur d&#39;image
-    description: Inversez les couleurs d&#39;une image pour créer un effet négatif.
-      Téléchargez n&#39;importe quelle image et obtenez instantanément la
-      version inversée.
+    title: 'Inverseur de couleur d''image'
+    description: 'Inversez les couleurs d''une image pour créer un effet négatif. Téléchargez n''importe quelle image et obtenez instantanément la version inversée.'
     texts:
       title-drag-and-drop-an-image-here-or-click-to-select: Faites glisser et déposez une image ici, ou cliquez pour sélectionner
       label-original-image: Image originale
@@ -8094,9 +8088,9 @@ tools:
       tag-clear-and-upload-new: Effacer et télécharger un nouveau
       error-file-must-be-an-image: Le fichier doit être une image
       error-image-file-size-must-be-less-than-10mb: La taille du fichier image doit être inférieure à 10 Mo
-      error-failed-to-get-canvas-context: Échec de l&#39;obtention du contexte du canevas
-      error-failed-to-process-image: Échec du traitement de l&#39;image
-      error-failed-to-load-image: Échec du chargement de l&#39;image
+      error-failed-to-get-canvas-context: 'Échec de l''obtention du contexte du canevas'
+      error-failed-to-process-image: 'Échec du traitement de l''image'
+      error-failed-to-load-image: 'Échec du chargement de l''image'
       error-failed-to-read-file: Échec de la lecture du fichier
       success-inverted-image-base64-copied-to-clipboard: Image inversée base64 copiée dans le presse-papiers
       text-inverted-image-base64-copied-to-clipboard: Image inversée base64 copiée dans le presse-papiers
@@ -8109,7 +8103,7 @@ tools:
         failed-to-process-image-err: "Échec du traitement de l'image :"
   credit-card-checker:
     title: Vérificateur de carte de crédit
-    description: Vérifier la validité d&#39;un numéro de carte de crédit
+    description: 'Vérifier la validité d''un numéro de carte de crédit'
     texts:
       label-credit-card-number: "Numéro de Carte de Crédit:"
       placeholder-e-g-4111-1111-1111-1111: par exemple 4111 1111 1111 1111
@@ -8117,8 +8111,8 @@ tools:
       label-formatted: "Formaté:"
       label-pan-truncated: "PAN tronqué :"
       label-scheme: "Schème:"
-      label-major-industry-identifier: "Identifiant de l&#39;industrie principale :"
-      label-issuer-identifier-number: "Numéro d&#39;identification de l&#39;émetteur :"
+      label-major-industry-identifier: 'Identifiant de l''industrie principale :'
+      label-issuer-identifier-number: 'Numéro d''identification de l''émetteur :'
       label-cvv-length: "Longueur CVV :"
       tag-invlid-credit-card-number: Numéro de carte de crédit invalide
   database-connection-string-builder:
@@ -8132,32 +8126,32 @@ tools:
       label-mongodb: MongoDB
       label-uri-scheme: Schéma URI
       label-keyword-value-pairs: Paires mot-clé-valeur
-      label-username-password: Nom d&#39;utilisateur/Mot de passe
+      label-username-password: 'Nom d''utilisateur/Mot de passe'
       label-peer: Pair
       label-gssapi-sspi: GSSAPI/SSPI
       label-windows-integrated: Windows intégré
-      label-username-password-scram: Nom d&#39;utilisateur/Mot de passe (SCRAM)
+      label-username-password-scram: 'Nom d''utilisateur/Mot de passe (SCRAM)'
       label-x-509-certificate: Certificat X.509
       title-database-connection-string-generator: Générateur de chaîne de connexion à la base de données
       placeholder-select-a-database: Sélectionnez une base de données
       label-database-type: "Type de base de données :"
       placeholder-select-format: Sélectionnez le format
       label-connection-string-format: "Format de la chaîne de connexion :"
-      label-authentication-type: Type d&#39;authentification
-      placeholder-select-authentication: Sélectionnez l&#39;authentification
+      label-authentication-type: 'Type d''authentification'
+      placeholder-select-authentication: 'Sélectionnez l''authentification'
       label-host: Hôte
       placeholder-e-g-localhost: par exemple localhost
       label-port: Port
-      label-username: Nom d&#39;utilisateur
+      label-username: 'Nom d''utilisateur'
       label-password: Mot de passe
       label-database: Base de données
       placeholder-e-g-mydb: par exemple mydb
       label-file-path: Chemin du fichier
       placeholder-path-to-sqlite-db: /chemin/vers/sqlite.db
       label-ssl-enabled: SSL activé
-      label-timeout-s: Délai d&#39;attente (s)
+      label-timeout-s: 'Délai d''attente (s)'
       label-extra-params: Paramètres supplémentaires
-      placeholder-e-g-charset-utf8-applicationname-myapp: par exemple charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'par exemple charset=utf8&applicationName=myapp'
       title-generate-connection-string: Générer une chaîne de connexion
       tag-options: Options
       tag-advanced-options: Options avancées
@@ -8176,7 +8170,7 @@ tools:
         power-in-milliwatts-must-be-greater-than-0: La puissance en milliwatts doit être supérieure à 0
   diceware-generator:
     title: Générateur de mots de passe Diceware
-    description: Générer un mot de passe aléatoire à l&#39;aide de la méthode Diceware
+    description: 'Générer un mot de passe aléatoire à l''aide de la méthode Diceware'
     texts:
       label-english: Anglais
       label-english-eff: Anglais EFF
@@ -8193,9 +8187,7 @@ tools:
       label-russian: russe
   gtin-validator:
     title: Validateur GTIN
-    description: Valider et afficher les informations sur le GTIN (Global Trade
-      Identifier Number, anciennement numéro EAN), l&#39;UPC et d&#39;autres
-      formats de codes produits
+    description: 'Valider et afficher les informations sur le GTIN (Global Trade Identifier Number, anciennement numéro EAN), l''UPC et d''autres formats de codes produits'
     texts:
       placeholder-enter-gtin-e-g-4006381333931: Saisissez le GTIN (par exemple, 4006381333931)
       label-gtin: "Code GTIN :"
@@ -8207,7 +8199,7 @@ tools:
       tag-gtin-is-valid: Le GTIN est valide
   iana-whois-checker:
     title: Vérificateur Whois
-    description: Vérifiez le Whois d&#39;un domaine en utilisant le site Web de l&#39;IANA
+    description: 'Vérifiez le Whois d''un domaine en utilisant le site Web de l''IANA'
     texts:
       label-domain-to-check: "Domaine à vérifier :"
       placeholder-enter-a-domain-e-g-example-com: Entrez un domaine (par exemple example.com)
@@ -8216,8 +8208,7 @@ tools:
       https://www.iana.org/whois
   keyboard-layout-converter:
     title: Convertisseur de disposition de clavier
-    description: Convertir la séquence de touches d&#39;une disposition de clavier à
-      une autre
+    description: 'Convertir la séquence de touches d''une disposition de clavier à une autre'
     texts:
       label-arabic-ar-arabic-keyboard: Arabe (ar) – Clavier arabe
       label-belarusian-by-cyrillic-qwerty: Biélorusse (par) – Cyrillique QWERTY
@@ -8242,12 +8233,12 @@ tools:
       placeholder-source-layout: Disposition des sources
       placeholder-target-layout: Disposition de la cible
       placeholder-type-here: Tapez ici…
-      label-input-value: "Valeur d&#39;entrée :"
+      label-input-value: "Valeur d'entrée\u00A0:"
       title-converted-to-target-keyboard-layout: Converti à la disposition du clavier cible
       placeholder-converted-output: Sortie convertie
   niceware-bytes-to-passphrase:
     title: Niceware Octets en phrase de passe
-    description: Convertir un tableau d&#39;octets en phrase secrète et inversement
+    description: 'Convertir un tableau d''octets en phrase secrète et inversement'
     texts:
       title-hex-array-to-niceware-passphrase: Tableau hexadécimal vers phrase de passe Niceware
       placeholder-put-your-hex-array-here: Mettez votre tableau hexadécimal ici...
@@ -8410,8 +8401,7 @@ tools:
       label-arguments: Arguments
       title-structured-output-json: Sortie structurée JSON
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} ou 0x brut...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} ou 0x brut....'
     service:
       texts:
         transaction-data-must-start-with-0x: Les données de transaction doivent commencer par 0x
@@ -9388,7 +9378,7 @@ tools:
       tag-this-is-a-port-of-wonderful: C'est un port merveilleux
       tag-fourmilab-ch-calendar-converter: Fourmilab.ch Convertisseur de calendrier
       tag-by-john-walker: par John Walker
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Mettre à jour les autres calendriers
       tag-today: Aujourd'hui
   bech32:
@@ -9788,9 +9778,9 @@ tools:
       label-cancel: Annuler
       label-hibernate: Hiberner
       title-generated-command: Commande générée
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: m
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Sélecteur de lignes aléatoires
     description: Sélectionnez des lignes aléatoires depuis un texte
@@ -10454,7 +10444,7 @@ tools:
       auto-hébergé pour effectuer des requêtes ping ICMP.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Cibles (adresses IP/CIDR/noms d'hôte, une par ligne ou , ou ;) :"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Compter:"
       label-timeout-seconds: "Délai d'attente (secondes) :"
       tag-ping-all: Ping All

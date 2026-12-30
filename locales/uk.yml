@@ -50,7 +50,7 @@ home:
 about:
   alltools-title: Усі інструменти ({toolsCount})
   tools:
-    name: Ім&#39;я
+    name: 'Ім''я'
     desc: Опис
     category: Категорія
   import-favorites: Імпортувати обране
@@ -357,7 +357,7 @@ tools:
       label-cmyk: CMYK
       label-lab: лабораторія
       label-xyz: xyz
-      label-name: ім&#39;я
+      label-name: 'ім''я'
       title-transformations: Трансформації
       label-saturation: Насиченість
       label-brightness: Яскравість
@@ -489,7 +489,7 @@ tools:
         expectation-failed: Очікування не справдилося
         the-client-has-asked-for-a-portion-of-the-file-but-the-server-cannot-supply-that-portion: Клієнт запросив частину файлу, але сервер не може надати цю частину.
         range-not-satisfiable: Діапазон незадовільний
-        the-request-entity-has-a-media-type-which-the-server-or-resource-does-not-support: Об&#39;єкт запиту має тип медіа, який сервер або ресурс не підтримує.
+        the-request-entity-has-a-media-type-which-the-server-or-resource-does-not-support: 'Об''єкт запиту має тип медіа, який сервер або ресурс не підтримує.'
         unsupported-media-type: Непідтримуваний тип медіа
         the-uri-provided-was-too-long-for-the-server-to-process: Наданий URI був занадто довгим для обробки сервером.
         uri-too-long: URI занадто довгий
@@ -579,8 +579,7 @@ tools:
           результату.
         im-used: Використані миттєві повідомлення
         the-members-of-a-dav-binding-have-already-been-enumerated-in-a-preceding-part-of-the-multistatus-response:
-          Члени зв&#39;язування DAV вже були перераховані в попередній частині
-          (багатостатусної) відповіді.
+          'Члени зв''язування DAV вже були перераховані в попередній частині (багатостатусної) відповіді.'
         already-reported: Вже повідомлено
         the-message-body-that-follows-is-an-xml-message-and-can-contain-a-number-of-separate-response-codes:
           Тіло повідомлення, що наведено далі, є XML-повідомленням і може
@@ -752,7 +751,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Арабське число скопійовано в буфер обміну
       title-arabic-to-roman: З арабської на римську
       title-roman-to-arabic: З римської на арабську
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; значення
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && значення'
       tag-copy: Копіювати
   hmac-generator:
     title: Генератор Hmac
@@ -783,7 +782,7 @@ tools:
     description: Генеруйте BIP39 пароль з існуючої або випадкової мнемоніки, або
       отримуйте мнемоніку з пароля.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Довжина ентропії повинна бути &gt;= 16, &lt;= 32 та кратною 4
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Довжина ентропії повинна бути >= 16, <= 32 та кратною 4'
       message-entropy-should-be-an-hexadecimal-string: Ентропія має бути шістнадцятковим рядком
       message-invalid-mnemonic: Недійсна мнемоніка
       text-entropy-copied-to-the-clipboard: Ентропію скопійовано в буфер обміну
@@ -800,7 +799,7 @@ tools:
       message-invalid-base-64-string: Недійсний рядок base 64
       text-base64-string-copied-to-the-clipboard: Рядок Base64 скопійовано в буфер обміну
       title-base64-to-file: Base64 у файл
-      label-file-name: Ім&#39;я файлу
+      label-file-name: 'Ім''я файлу'
       placeholder-download-filename: Завантажити файл
       label-extension: Розширення
       placeholder-extension: Розширення
@@ -988,7 +987,7 @@ tools:
     description: Визначайте та розбирайте браузер, движок, ОС, ЦП та тип/модель
       пристрою з рядка user-agent.
     texts:
-      label-name: Ім&#39;я
+      label-name: 'Ім''я'
       label-version: Версія
       label-model: Модель
       label-vendor: Постачальник
@@ -1087,12 +1086,12 @@ tools:
     texts:
       placeholder-select-your-mimetype-here-ex-application-pdf: "Виберіть тут свій MIME-тип... (наприклад: application/pdf)"
       tag-mime-type-to-extension: MIME-тип для розширення
-      tag-know-which-file-extensions-are-associated-to-a-mime-type: Дізнайтеся, які розширення файлів пов&#39;язані з MIME-типом
+      tag-know-which-file-extensions-are-associated-to-a-mime-type: 'Дізнайтеся, які розширення файлів пов''язані з MIME-типом'
       tag-extensions-of-files-with-the: Розширення файлів з
       tag-mime-type: "MIME-тип:"
       tag-file-extension-to-mime-type: Розширення файлу для MIME-типу
-      tag-know-which-mime-type-is-associated-to-a-file-extension: Дізнайтеся, який MIME-тип пов&#39;язаний з розширенням файлу
-      tag-mime-type-associated-to-the-extension: Тип MIME, пов&#39;язаний з розширенням
+      tag-know-which-mime-type-is-associated-to-a-file-extension: 'Дізнайтеся, який MIME-тип пов''язаний з розширенням файлу'
+      tag-mime-type-associated-to-the-extension: 'Тип MIME, пов''язаний з розширенням'
       tag-mime-types: Типи MIME
       tag-extensions: Розширення
   toml-to-json:
@@ -1173,20 +1172,19 @@ tools:
       text:
         invalid-octal-permissions-must-be-3-or-4-octal-digits-octalpermissions: "Недійсні вісімкові дозволи (має бути 3 або 4 вісімкові цифри): {0}"
         invalid-string-permissions-must-be-in-form-rwxrwxrwx-symbolicpermissions:
-          "Недійсні дозволи на рядок (мають бути у форматі &#39;rwxrwxrwx&#39;):
-          {0}"
+          'Недійсні дозволи на рядок (мають бути у форматі ''rwxrwxrwx''): {0}'
   rsa-key-pair-generator:
     title: Генератор RSA ключів
     description: Генеруйте нову випадкову пару приватного та публічного сертифікатів
       RSA у форматі pem.
     texts:
-      label-pem: П&#39;ЯТЬ
+      label-pem: 'П''ЯТЬ'
       label-pkcs-1: PKCS №1
       label-pkcs-8: PKCS#8
       label-openssh-standard: Стандарт OpenSSH
       label-openssh-new: Новий OpenSSH
       label-putty: PuTTY
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Біти повинні бути 256 &lt;= біти &lt;= 16384 та кратними 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Біти повинні бути 256 <= біти <= 16384 та кратними 8'
       label-format: "Формат:"
       placeholder-select-a-key-format: Виберіть формат ключа
       label-bits: "Біти:"
@@ -1194,7 +1192,7 @@ tools:
       placeholder-passphrase: Парольна фраза
       label-comment: "Коментар:"
       placeholder-comment: Коментар
-      tag-256-value: = 256 &amp;&amp; значення
+      tag-256-value: '= 256 && значення'
       tag-refresh-key-pair: Оновити пару ключів
       tag-public-key: Відкритий ключ
       tag-private-key: Закритий ключ
@@ -1309,9 +1307,7 @@ tools:
         code-hash-value: Хеш-значення коду
         access-token-hash-value: Хеш-значення токена доступу
         time-when-the-authentication-occurred: Час, коли відбулася автентифікація
-        value-used-to-associate-a-client-session-with-an-id-token: Значення, яке
-          використовується для пов&#39;язування сеансу клієнта з токеном
-          ідентифікатора
+        value-used-to-associate-a-client-session-with-an-id-token: 'Значення, яке використовується для пов''язування сеансу клієнта з токеном ідентифікатора'
         authorized-party-the-party-to-which-the-id-token-was-issued: Уповноважена сторона – сторона, якій було видано ідентифікаційний токен
         time-the-information-was-last-updated: Час останнього оновлення інформації
         preferred-postal-address: Бажана поштова адреса
@@ -1326,13 +1322,12 @@ tools:
         profile-picture-url: URL-адреса зображення профілю
         profile-page-url: URL-адреса сторінки профілю
         shorthand-name-by-which-the-end-user-wishes-to-be-referred-to:
-          Скорочене ім&#39;я, за яким Кінцевий користувач бажає, щоб його
-          називали
-        casual-name: Невимушене ім&#39;я
+          'Скорочене ім''я, за яким Кінцевий користувач бажає, щоб його називали'
+        casual-name: 'Невимушене ім''я'
         middle-name-s: По батькові
         surname-s-or-last-name-s: Прізвище(а) або по батькові
-        given-name-s-or-first-name-s: Ім&#39;я (імена) або ім&#39;я (імена)
-        full-name: Повне ім&#39;я
+        given-name-s-or-first-name-s: 'Ім''я (імена) або ім''я (імена)'
+        full-name: 'Повне ім''я'
         jwt-id: Ідентифікатор JWT
         issued-at: Видано в
         not-before: Не раніше
@@ -1531,7 +1526,7 @@ tools:
       input-label-your-yaml: Ваш YAML
       input-placeholder-paste-your-yaml-here: Вставте сюди свій yaml-файл...
       output-label-json-from-your-yaml: JSON з вашого YAML
-      label-nestify-a-b-c-to-nested-objects: Вкладення (&#39;abc&#39; для вкладених об&#39;єктів)
+      label-nestify-a-b-c-to-nested-objects: 'Вкладення (''abc'' для вкладених об''єктів)'
   uuid-generator:
     title: Генератор UUID
     description: Універсально унікальний ідентифікатор (UUID) - це 128-бітове число,
@@ -1545,8 +1540,8 @@ tools:
       placeholder-uuid-quantity: Кількість UUID
       label-namespace: Простір імен
       placeholder-namespace: Простір імен
-      placeholder-name: Ім&#39;я
-      label-name: Ім&#39;я
+      placeholder-name: 'Ім''я'
+      label-name: 'Ім''я'
       placeholder-your-uuids: Ваші UUID
       tag-quantity: Кількість
       tag-copy: Копіювати
@@ -1615,19 +1610,19 @@ tools:
       користувача та пароля.
     button:
       copy: Копіювати заголовок
-    yourusername: Ваше ім&#39;я користувача...
+    yourusername: 'Ваше ім''я користувача...'
     password: Пароль
     yourpassword: Ваш пароль...
     copied: Заголовок скопійовано в буфер обміну
     texts:
       label-authorization-header: "Заголовок авторизації:"
-    username: Ім&#39;я користувача
+    username: 'Ім''я користувача'
   text-to-unicode:
     title: Текст у Unicode
     description: Парсинг та конвертація тексту у Unicode та навпаки.
     texts:
-      label-html-decimal-amp-160: Десятковий код HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: Шістнадцяткове число HTML (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Десятковий код HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'Шістнадцяткове число HTML (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1661,7 +1656,7 @@ tools:
       placeholder-start-ipv4-address: Початкова IPv4-адреса...
       placeholder-end-ipv4-address: Кінець IPv4-адреси...
       title-invalid-combination-of-start-and-end-ipv4-address: Недійсна комбінація початкової та кінцевої IPv4-адреси
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: старе значення
       tag-new-value: нове значення
       tag-switch-start-and-end-ipv4-address: Змінити початкову та кінцеву IPv4-адреси
@@ -1719,7 +1714,7 @@ tools:
       label-binary-from-your-text: Бінарний файл з вашого тексту
       placeholder-the-binary-representation-of-your-text-will-be-here: Двійкове представлення вашого тексту буде тут
       title-utf-8-binary-to-text: UTF-8 бінарний код у текст
-      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: наприклад, &#39;01001000 01100101 01101100 01101100 01101111&#39;
+      placeholder-e-g-01001000-01100101-01101100-01101100-01101111: 'наприклад, ''01001000 01100101 01101100 01101100 01101111'''
       label-enter-binary-to-convert-to-text: Введіть двійковий код для конвертації в текст
       label-text-from-your-binary: Текст з вашого двійкового файлу
       placeholder-the-text-representation-of-your-binary-will-be-here: Текстове представлення вашого бінарного файлу буде тут
@@ -1746,17 +1741,17 @@ tools:
       label-indent-size: "Розмір відступу:"
       input-label-your-json: Ваш JSON
       input-placeholder-paste-your-json-here: Вставте сюди свій JSON...
-      output-label-javascript-object-from-your-json: Об&#39;єкт JavaScript з вашого JSON
+      output-label-javascript-object-from-your-json: 'Об''єкт JavaScript з вашого JSON'
   javascript-to-json:
     title: JS в JSON
     description: Просто конвертуйте об'єкт Javascript у JSON за допомогою цього
       онлайн-конвертера.
     texts:
-      message-provided-js-object-is-not-valid: Наданий JS-об&#39;єкт недійсний.
+      message-provided-js-object-is-not-valid: 'Наданий JS-об''єкт недійсний.'
       label-indent-size: "Розмір відступу:"
-      input-label-your-javascript-object: Ваш об&#39;єкт JavaScript
-      input-placeholder-paste-your-js-object-here: Вставте сюди свій JS-об&#39;єкт...
-      output-label-json-from-your-javascript-object: JSON з вашого JavaScript-об&#39;єкта
+      input-label-your-javascript-object: 'Ваш об''єкт JavaScript'
+      input-placeholder-paste-your-js-object-here: 'Вставте сюди свій JS-об''єкт...'
+      output-label-json-from-your-javascript-object: 'JSON з вашого JavaScript-об''єкта'
   mic-tester:
     title: Тестер мікрофона
     description: Відтворюйте та візуалізуйте звук із вашого мікрофона з доданою
@@ -1771,7 +1766,7 @@ tools:
     description: Генеруйте та завантажуйте QR-коди для контактної інформації (vCard)
       та налаштовуйте кольори фону та переднього плану.
     texts:
-      label-full-name: Повне ім&#39;я
+      label-full-name: 'Повне ім''я'
       placeholder-john-doe: Джон Доу
       label-job-role: Посада
       placeholder-software-engineer: Інженер-програміст
@@ -1880,7 +1875,7 @@ tools:
       message-provided-json-is-not-valid: Наданий JSON недійсний.
       input-label-your-json: Ваш JSON
       input-placeholder-paste-your-json-here: Вставте сюди свій JSON...
-      output-label-object-from-your-json: Об&#39;єкт з вашого JSON
+      output-label-object-from-your-json: 'Об''єкт з вашого JSON'
   multi-link-downloader:
     title: Завантажувач за кількома посиланнями
     description: Асинхронно завантажуйте за кількома посиланнями у zip-файл, тоді як
@@ -2252,7 +2247,7 @@ tools:
       label-code-snippet-to-format: "Фрагмент коду для форматування:"
       placeholder-put-your-code-snippet-here: Вставте тут фрагмент вашого коду
       label-show-line-numbers: Показати номери рядків
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Копіювати у форматі HTML
       tag-copy-code-text: Скопіювати текст коду
       tag-copy-html-word: Копіювати в HTML/RFT у Word
@@ -2339,9 +2334,9 @@ tools:
     title: Генератор CSR
     description: Генеруйте запити на підпис сертифікатів (PEM формат)
     texts:
-      message-common-name-domain-name-must-not-be-empty: Загальне ім&#39;я/ім&#39;я домену не повинно бути порожнім
-      label-common-name-domain-name: "Загальне ім&#39;я/доменне ім&#39;я:"
-      placeholder-common-domain-name: Загальне/доменне ім&#39;я
+      message-common-name-domain-name-must-not-be-empty: 'Загальне ім''я/ім''я домену не повинно бути порожнім'
+      label-common-name-domain-name: 'Загальне ім''я/доменне ім''я:'
+      placeholder-common-domain-name: 'Загальне/доменне ім''я'
       label-organization-name: "Назва організації:"
       placeholder-organization-name: Назва організації
       label-organization-unit: "Організаційний підрозділ:"
@@ -2602,8 +2597,7 @@ tools:
       label-reference-date: "Дата порівняння:"
       label-duration-s: Тривалість(и)
       placeholder-please-enter-duration-one-per-line-with-optional-sign:
-        Будь ласка, введіть тривалість, по одній на рядок із необов&#39;язковим
-        знаком
+        'Будь ласка, введіть тривалість, по одній на рядок із необов''язковим знаком'
       title-lines-errors: Помилки ліній
       label-result-date: "Дата результату:"
       label-result-iso-date: "Результат ISO Дата:"
@@ -2630,7 +2624,7 @@ tools:
       label-tuesday: Вівторок
       label-wednesday: Середа
       label-thursday: Четвер
-      label-friday: П&#39;ятниця
+      label-friday: 'П''ятниця'
       label-saturday: Субота
       label-sunday: Неділя
       title-result: Результат
@@ -2657,7 +2651,7 @@ tools:
       label-tuesdays: Вівторки
       label-wednesdays: Середи
       label-thursdays: Четверги
-      label-fridays: П&#39;ятниці
+      label-fridays: 'П''ятниці'
       label-saturdays: Суботи
       label-sundays: Неділі
       label-weekend-days: Вихідні дні
@@ -2694,7 +2688,7 @@ tools:
       label-raw-email-content: Необроблений вміст електронної пошти
       placeholder-put-your-eml-email-content-here: Розмістіть тут вміст вашого eml/електронного листа...
       title-output: Вихід
-      label-file-name: Ім&#39;я файлу
+      label-file-name: 'Ім''я файлу'
       label-orgname: "Назва організації:"
       label-email: "Електронна пошта:"
       label-extracontactinfo: "ДодатковаКонтактнаІнформація:"
@@ -2714,8 +2708,8 @@ tools:
     title: DNS запити
     description: Виконуйте DNS запити (через HTTPS)
     texts:
-      label-name: Ім&#39;я
-      placeholder-name-to-query: Ім&#39;я для запиту
+      label-name: 'Ім''я'
+      placeholder-name-to-query: 'Ім''я для запиту'
       label-dns-record-type: "Тип DNS-запису:"
       title-query-results: Результати запиту
       tag-send-dns-query: Надіслати DNS-запит
@@ -2746,7 +2740,7 @@ tools:
     texts:
       label-paste-your-docker-compose-file-content: "Вставте вміст вашого Docker Compose-файлу:"
       title-the-following-errors-occured: Виникли такі помилки
-      tag-detach-d: Від&#39;єднати (-d)
+      tag-detach-d: 'Від''єднати (-d)'
       tag-remove-rm: Видалити (--rm)
       tag-long-arguments: Довгі суперечки
       tag-multiline: Багаторядковий
@@ -2792,8 +2786,7 @@ tools:
     texts:
       label-duration-s: Тривалість(и)
       placeholder-please-enter-duration-one-per-line-with-optional-sign:
-        Будь ласка, введіть тривалість, по одній на рядок із необов&#39;язковим
-        знаком
+        'Будь ласка, введіть тривалість, по одній на рядок із необов''язковим знаком'
       title-total: Всього
       label-prettified: Прикрашений
       label-prettified-full: Преттифікований (повний)
@@ -2820,7 +2813,7 @@ tools:
       label-nistp256: nistp256
       label-nistp384: nistp384
       label-nistp521: nistp521
-      label-pem: П&#39;ЯТЬ
+      label-pem: 'П''ЯТЬ'
       label-pkcs-8: PKCS#8
       label-openssh-standard: Стандарт OpenSSH
       label-openssh-new: Новий OpenSSH
@@ -2843,7 +2836,7 @@ tools:
     description: Генеруйте нові випадкові приватні та публічні ключі Ed25519 (з
       паролем або без)
     texts:
-      label-pem: П&#39;ЯТЬ
+      label-pem: 'П''ЯТЬ'
       label-pkcs-8: PKCS#8
       label-openssh-standard: Стандарт OpenSSH
       label-openssh-new: Новий OpenSSH
@@ -2882,9 +2875,9 @@ tools:
       label-email-content: Вміст електронного листа
       placeholder-put-your-eml-email-content-here: Розмістіть тут вміст вашого eml/електронного листа...
       title-output: Вихід
-      label-file-name: Ім&#39;я файлу
+      label-file-name: 'Ім''я файлу'
       label-date: Дата
-      label-from-name: Від (ім&#39;я)
+      label-from-name: 'Від (ім''я)'
       label-from-address: Від (адреса)
       label-to: До
       label-cc: Копія
@@ -2898,7 +2891,7 @@ tools:
       label-references: Посилання
       label-delivered-to: Доставлено
       label-return-path: Зворотний шлях
-      label-sender-name: Відправник (ім&#39;я)
+      label-sender-name: 'Відправник (ім''я)'
       label-sender-address: Відправник (адреса)
       title-all-headers: Усі заголовки
       tag-see-content: Переглянути вміст
@@ -2987,7 +2980,7 @@ tools:
     texts:
       title-drag-and-drop-a-file-here-or-click-to-select-a-file: Перетягніть файл сюди або клацніть, щоб вибрати файл
       title-information: Інформація
-      label-file-name: "Ім&#39;я файлу:"
+      label-file-name: 'Ім''я файлу:'
       label-extension: "Розширення:"
       label-mime-type: "Тип MIME:"
       an-error-occured-processing: Сталася помилка під час обробки
@@ -3036,7 +3029,7 @@ tools:
     description: Обчислюйте відстань між двома геолокаціями (і відображайте
       інформацію про поточну локацію користувача)
     texts:
-      title-distance-computer: Комп&#39;ютер відстані
+      title-distance-computer: 'Комп''ютер відстані'
       label-geolocation-1-latitude-longitude: "Геолокація 1 (широта, довгота):"
       placeholder-latitude: Широта...
       placeholder-longitude: Довгота...
@@ -3056,8 +3049,8 @@ tools:
     title: Оцінювач токенів GPT
     description: Оцінювач токенів OpenAI GPT
     texts:
-      message-invalid-messages-array: Недійсний масив &quot;messages&quot;
-      message-invalid-tools-array: Недійсний масив &quot;інструменти&quot;
+      message-invalid-messages-array: 'Недійсний масив "messages"'
+      message-invalid-tools-array: 'Недійсний масив "інструменти"'
       label-model: "Модель:"
       placeholder-select-gpt-model: Виберіть модель GPT
       label-advanded-json-mode: Розширений режим JSON
@@ -3183,11 +3176,10 @@ tools:
         шістнадцятковому та двійковому форматах
     service:
       text:
-        unexpected-key-obj-key: Неочікуване &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Неочікуване ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Неочікуваний розмір масиву &#39;{0}&#39;=&#39;{1}&#39;, очікувалося
-          {2} елементів
-        unexpected-non-array-key-value: Неочікуваний не масив &#39;{0}&#39;=&#39;{1}&#39;
+          'Неочікуваний розмір масиву ''{0}''=''{1}'', очікувалося {2} елементів'
+        unexpected-non-array-key-value: 'Неочікуваний не масив ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Неправильне зчитування довжини буфера {0}({1}) зі зміщенням {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Неможливо декодувати структуру з масивом (ключ={0}). Має бути виражена
@@ -3199,7 +3191,7 @@ tools:
     texts:
       text-hex-string-copied-to-the-clipboard: Шістнадцятковий рядок скопійовано в буфер обміну
       title-hex-to-file: HEX у файл
-      label-file-name: Ім&#39;я файлу
+      label-file-name: 'Ім''я файлу'
       placeholder-download-filename: Завантажити файл
       label-extension: Розширення
       placeholder-extension: Розширення
@@ -3210,7 +3202,7 @@ tools:
       label-separator: Роздільник
       placeholder-separator: Роздільник
       label-prefix: Префікс
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Введіть префікс (наприклад, 0x, &amp;H або порожній)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Введіть префікс (наприклад, 0x, &H або порожній)'
       label-file-in-hex: Файл у шістнадцятковому форматі
       placeholder-file-in-hex-will-be-here: Файл у шістнадцятковому форматі буде тут
       tag-download-file: Завантажити файл
@@ -3253,8 +3245,8 @@ tools:
       label-apache-md5-apr1: Apache MD5 (1 квітня)
       label-sha256: SHA256
       label-sha512: SHA512
-      label-username: Ім&#39;я користувача
-      placeholder-your-username: Ваше ім&#39;я користувача...
+      label-username: 'Ім''я користувача'
+      placeholder-your-username: 'Ваше ім''я користувача...'
       label-password: Пароль
       placeholder-your-password: Ваш пароль...
       label-hash-method: "Хеш-метод:"
@@ -3271,7 +3263,7 @@ tools:
     description: Генеруйте ICAL/ICS файл з інформації про події
     texts:
       placeholder-generated-if-empty: Генерується, якщо порожнє
-      label-output-filename: "Ім&#39;я вихідного файлу:"
+      label-output-filename: 'Ім''я вихідного файлу:'
       label-title: "Назва:"
       label-dates-and-hours: "Дати та години:"
       placeholder-put-a-description-here: Введіть тут опис
@@ -3287,18 +3279,18 @@ tools:
     texts:
       title-drag-and-drop-ical-file-here-or-click-to-select-a-file: Перетягніть файл iCal сюди або клацніть, щоб вибрати файл
       label-title: "Назва:"
-      placeholder-please-input-merge-calendar-title: Будь ласка, введіть назву календаря об&#39;єднання...
+      placeholder-please-input-merge-calendar-title: 'Будь ласка, введіть назву календаря об''єднання...'
       label-description: "Опис:"
-      placeholder-please-input-merged-calendar-description: Будь ласка, введіть опис об&#39;єднаного календаря...
-      label-merged-ical: Об&#39;єднаний ICAL
+      placeholder-please-input-merged-calendar-description: 'Будь ласка, введіть опис об''єднаного календаря...'
+      label-merged-ical: 'Об''єднаний ICAL'
       tag-delete: Видалити
-      tag-merge-ical-files: Об&#39;єднання файлів iCal
+      tag-merge-ical-files: 'Об''єднання файлів iCal'
       file-to-merge-file-name: "Файл для об'єднання: {0}"
       download-merged-ical: Завантажити об'єднаний iCal
     service:
       text:
         no-icals-parsed-successfully: Ікали не проаналізовано успішно
-        failed-to-merge-e-n-nwith-input-input: "Не вдалося об&#39;єднати: {0}\\n\\nЗ вхідними даними: {1}"
+        failed-to-merge-e-n-nwith-input-input: "Не вдалося об'єднати: {0}\\n\\nЗ вхідними даними: {1}"
     text:
       regenerate-uids: Регенерувати UID
   ical-parser:
@@ -3535,7 +3527,7 @@ tools:
     texts:
       placeholder-search-countries-by-name-iso2-iso3: Пошук країн за назвою, ISO2, ISO3...
       label-max-results: "Максимальні результати:"
-      label-name: Ім&#39;я
+      label-name: 'Ім''я'
       label-official-name: Офіційна назва
       label-domain: Домен
       label-emoji: Емодзі
@@ -3554,8 +3546,8 @@ tools:
       tag-no-results: Немає результатів
       tag-search-result: Результат пошуку
       tag-iso2-iso3: Ізо2/Ізо3
-      tag-name-and-info: Ім&#39;я та інформація
-      tag-gt-see-on-openstreetmap: "&gt; Див. на OpenStreetMap"
+      tag-name-and-info: 'Ім''я та інформація'
+      tag-gt-see-on-openstreetmap: '> Див. на OpenStreetMap'
       loading-more-results: Завантаження додаткових результатів...
   javascript-prettifier:
     title: Форматувач Javascript
@@ -3687,14 +3679,14 @@ tools:
       title-json-to-go: JSON для використання
       placeholder-put-your-json-string-here: Вставте сюди свій JSON-рядок...
       label-json-to-go: JSON для використання
-      label-root-name: Кореневе ім&#39;я
+      label-root-name: 'Кореневе ім''я'
       label-package-name: Назва пакета
       label-list-of-tags-which-should-be-generated-for-fields: Список тегів, які слід створити для полів
       title-your-go-code: Ваш код Go
       tag-plain-types-only: Тільки прості типи
       tag-plain-types-with-package-only: Звичайні типи лише з упаковкою
       tag-omit-empty: Пропустити порожнє
-      tag-make-all-properties-optional: Зробити всі властивості необов&#39;язковими
+      tag-make-all-properties-optional: 'Зробити всі властивості необов''язковими'
   json-to-java:
     title: JSON у Java
     description: Конвертуйте JSON у сутності Java
@@ -4114,7 +4106,7 @@ tools:
       title-input: Вхід
       title-drag-and-drop-msg-file-here-or-click-to-select-a-file: Перетягніть файл MSG сюди або клацніть, щоб вибрати файл
       title-output: Вихід
-      label-file-name: Ім&#39;я файлу
+      label-file-name: 'Ім''я файлу'
       label-creation-date: Дата створення
       label-submit-date: Дата подання
       label-delivery-date: Дата доставки
@@ -4126,7 +4118,7 @@ tools:
       title-rtf-content: Вміст у форматі RTF
       title-attachments: Вкладення
       label-message-id: Ідентифікатор повідомлення
-      label-sender-name: Відправник (ім&#39;я)
+      label-sender-name: 'Відправник (ім''я)'
       label-sender-email: Відправник (електронна пошта)
       title-all-headers: Усі заголовки
       title-all-rawprops: Усі сирі реквізити
@@ -4210,9 +4202,9 @@ tools:
       label-control-modify-access-by-level: Контроль змінення доступу за рівнем
       label-control-printing-access: Контроль доступу до друку
       label-owner-password: "Пароль власника:"
-      placeholder-owner-password-optional: Пароль власника (необов&#39;язково)
+      placeholder-owner-password-optional: 'Пароль власника (необов''язково)'
       label-user-password: "Пароль користувача:"
-      placeholder-user-password-optional: Пароль користувача (необов&#39;язково)
+      placeholder-user-password-optional: 'Пароль користувача (необов''язково)'
       title-logs: Журнали
       label-qpdf: qpdf
       tag-output-file: "Вихідний файл:"
@@ -4272,8 +4264,8 @@ tools:
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
         Цей інструмент може працювати неправильно та потребувати HTTPS для
         повноцінної роботи.
-      tag-signing-private-key-optional: Підписування закритого ключа (необов&#39;язково)
-      tag-signing-public-key-optional: Відкритий ключ підпису (необов&#39;язково)
+      tag-signing-private-key-optional: 'Підписування закритого ключа (необов''язково)'
+      tag-signing-public-key-optional: 'Відкритий ключ підпису (необов''язково)'
   pgp-key-pair-generator:
     title: Генератор PGP ключів
     description: Генеруйте нові випадкові приватні та публічні PGP ключі (з паролем або без)
@@ -4299,7 +4291,7 @@ tools:
     title: Таймер Pomodoro
     description: Базовий таймер Pomodoro
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: імпортувати PomodoroApp з &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'імпортувати PomodoroApp з ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Таймер Помідора
@@ -4314,7 +4306,7 @@ tools:
         when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: Коли задзвонить таймер, зробіть коротку перерву (зазвичай 5-10 хвилин).
         work-on-the-task-during-that-time: Працюйте над завданням протягом цього часу.
         decide-on-a-task-and-set-the-timer-25-minutes-is-common: Визначтеся із завданням і встановіть таймер (зазвичай 25 хвилин).
-        five-steps-of-the-pomodoro-technique: П&#39;ять кроків техніки Помідоро
+        five-steps-of-the-pomodoro-technique: 'П''ять кроків техніки Помідоро'
         the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student:
           Техніка помідора — це метод управління часом, розроблений Франческо
           Чірілло у 1980-х роках. Вона використовує таймер для розбиття роботи
@@ -4510,22 +4502,19 @@ tools:
           RAID 70 вимагає щонайменше 10 дисків, по 5 мінімум на смугу. Смуги
           повинні містити однакову кількість дисків.
         raid-70-stripes-multiple-raid-7-arrays-together-raid-7-raid-0-each-raid-7-set-can-sustain-three-drive-failures:
-          RAID 70 об&#39;єднує кілька масивів RAID 7 разом (RAID 7 + RAID 0).
-          Кожен набір RAID 7 може витримати три відмови дисків.
+          'RAID 70 об''єднує кілька масивів RAID 7 разом (RAID 7 + RAID 0). Кожен набір RAID 7 може витримати три відмови дисків.'
         2-drive-failures-per-raid-6-set: 2 збої дисків на комплект RAID 6
         raid-60-requires-at-least-8-disks-with-4-minimum-per-stripe-stripes-must-contain-an-equal-number-of-disks:
           RAID 60 вимагає щонайменше 8 дисків, по 4 диски на кожну смугу. Смуги
           повинні містити однакову кількість дисків.
         raid-60-stripes-multiple-raid-6-arrays-together-raid-6-raid-0-each-raid-6-set-can-sustain-two-drive-failures:
-          RAID 60 об&#39;єднує кілька масивів RAID 6 разом (RAID 6 + RAID 0).
-          Кожен набір RAID 6 може витримати два збої дисків.
+          'RAID 60 об''єднує кілька масивів RAID 6 разом (RAID 6 + RAID 0). Кожен набір RAID 6 може витримати два збої дисків.'
         1-drive-failure-per-raid-5-set: 1 збій диска на комплект RAID 5
         raid-50-requires-at-least-6-disks-with-3-minimum-per-stripe-stripes-must-contain-an-equal-number-of-disks:
           RAID 50 вимагає щонайменше 6 дисків, по 3 диски на кожну смугу. Смуги
           повинні містити однакову кількість дисків.
         raid-50-stripes-multiple-raid-5-arrays-together-raid-5-raid-0-each-raid-5-set-can-sustain-a-single-drive-failure:
-          RAID 50 об&#39;єднує кілька масивів RAID 5 разом (RAID 5 + RAID 0).
-          Кожен набір RAID 5 може витримати збій одного диска.
+          'RAID 50 об''єднує кілька масивів RAID 5 разом (RAID 5 + RAID 0). Кожен набір RAID 5 може витримати збій одного диска.'
         1-drive-failure-per-mirrored-set: 1 збій диска на дзеркальний набір
         raid-10-requires-an-even-number-of-at-least-4-disks: RAID 10 вимагає парної кількості дисків, щонайменше 4.
         raid-10-is-a-stripe-of-mirrors-raid-1-raid-0-each-set-of-drives-is-mirrored-and-striped-together-so-that-each-drive-in-the-set-is-fault-tolerant-within-the-group:
@@ -4547,9 +4536,7 @@ tools:
         1-drive-failure: 1 збій диска
         raid-5-requires-at-least-3-disks: RAID 5 вимагає щонайменше 3 дисків
         raid-5-uses-block-level-striping-with-parity-this-allows-for-fault-tolerance-with-a-storage-reduction-equal-to-one-drive-for-the-parity-information:
-          RAID 5 використовує блочне чергування з контролем парності. Це
-          забезпечує відмовостійкість зі зменшенням обсягу пам&#39;яті, що
-          дорівнює одному диску для зберігання інформації про парність.
+          'RAID 5 використовує блочне чергування з контролем парності. Це забезпечує відмовостійкість зі зменшенням обсягу пам''яті, що дорівнює одному диску для зберігання інформації про парність.'
         raid-1-requires-at-least-1-disk: RAID 1 вимагає щонайменше 1 диск
         raid-1-consists-of-an-exact-copy-of-the-data-mirror-across-two-or-more-disks-the-array-will-operate-as-long-as-at-least-one-drive-is-operational:
           RAID 1 складається з точної копії даних (дзеркала) на двох або більше
@@ -4599,13 +4586,13 @@ tools:
       tag-u: в
       tag-unicode-sets: Набори Юнікоду (
       tag-v: в
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Групи
   rem-px-converter:
     title: Конвертер REM у пікселі
     description: Конвертуйте px у rem та навпаки
     texts:
-      title-px-to-rem: пікселів у пам&#39;ять
+      title-px-to-rem: 'пікселів у пам''ять'
       label-pixel-value-px: "Значення пікселя (px):"
       label-corresponding-rem-value: "Відповідне значення rem:"
       title-rem-to-px: rem у px
@@ -4643,7 +4630,7 @@ tools:
       title-verify: Перевірити
       label-your-text-to-verify: "Ваш текст для підтвердження:"
       placeholder-the-string-to-verify: Рядок для перевірки
-      label-associated-signature: "Пов&#39;язаний підпис:"
+      label-associated-signature: 'Пов''язаний підпис:'
       placeholder-text-signature: Текстовий підпис
       label-public-key: "Відкритий ключ:"
       placeholder-public-key: Відкритий ключ
@@ -4749,18 +4736,16 @@ tools:
       label-tuesday: Вівторок
       label-wednesday: Середа
       label-thursday: Четвер
-      label-friday: П&#39;ятниця
+      label-friday: 'П''ятниця'
       label-saturday: Субота
       label-sunday: Неділя
   smart-raw-converter:
     title: Конвертер SMART Raw
     description: Конвертуйте значення SMART Raw у зручний для читання формат
     texts:
-      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: Значення Smart Raw
-        має бути десятковим або шістнадцятковим &quot;0x&quot;.
+      message-smart-raw-value-must-be-decimal-or-0x-hexadecimal: 'Значення Smart Raw має бути десятковим або шістнадцятковим "0x".'
       label-smart-raw-value: Розумна цінність сировини
-      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: Введіть ваше значення
-        Smart Raw (десяткове або шістнадцяткове &#39;0x&#39;)
+      placeholder-put-your-smart-raw-value-decimal-or-0x-hexa: 'Введіть ваше значення Smart Raw (десяткове або шістнадцяткове ''0x'')'
       title-decoded: Розшифровано
   smart-text-replacer:
     title: Розумний замінник тексту
@@ -4792,8 +4777,7 @@ tools:
       placeholder-put-snowflake-id-here-eg-1263785187301658678: Введіть тут ідентифікатор сніжинки (наприклад, 1263785187301658678)
       label-epoch: Епоха
       placeholder-put-epoch-timestamp-here-optional-eg-1420070400000:
-        Введіть тут позначку часу епохи (необов&#39;язково, наприклад,
-        1420070400000)
+        'Введіть тут позначку часу епохи (необов''язково, наприклад, 1420070400000)'
       label-local-date: Місцева дата
       placeholder-epoch-timestamp-will-be-here: Мітка часу епохи буде тут...
       label-timestamp: Позначка часу
@@ -4940,13 +4924,13 @@ tools:
       title-math-double-struck: Математика з подвійним ударом
       title-fullwidth: Повна ширина
       title-math-fraktur: Математичний перелом
-      title-math-fraktur-bold: Математичний м&#39;яч для переломів
+      title-math-fraktur-bold: 'Математичний м''яч для переломів'
       title-script: Сценарій
       title-bold-script: Жирний шрифт
       title-circled: Обведений колом
       title-circled-negative: Обведений негатив
       title-squared: У квадраті
-      title-squared-negative: Квадрат від&#39;ємного значення
+      title-squared-negative: 'Квадрат від''ємного значення'
       title-parenthesized: У дужках
       title-small-caps: Маленькі капітелі
       title-subscript: Підрядковий індекс
@@ -5001,8 +4985,8 @@ tools:
       tag-display-utf8: Дисплей/UTF8
       tag-category: Категорія
       tag-html: HTML-код
-      tag-name: Ім&#39;я
-      tag-gt-more-info: "&gt; Більше інформації"
+      tag-name: 'Ім''я'
+      tag-gt-more-info: '> Більше інформації'
   url-cleaner:
     title: Очищувач URL
     description: Очищуйте URL від трекерів реклами, UTM, Facebook та інших
@@ -5046,8 +5030,7 @@ tools:
       placeholder-suffix-search: Пошук за суфіксом
       label-searchable-url: "URL-адреса для пошуку:"
       tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id:
-        URL-адреса з фрагментами тексту дозволяє створювати посилання на
-        контент, який не має прив&#39;язки або {'@'}id.
+        'URL-адреса з фрагментами тексту дозволяє створювати посилання на контент, який не має прив''язки або {''@''}id.'
       tag-see-mdn-for-more-info: Дивіться MDN для отримання додаткової інформації
       tag-test-searchable-url: Тестовий URL-адреса для пошуку
   utm-url-generator:
@@ -5056,8 +5039,8 @@ tools:
     texts:
       message-invalid-url-string: Недійсний рядок URL-адреси
       message-utm-medium-is-required: Потрібно вказати UTM-середовище
-      message-utm-source-is-required: Джерело UTM обов&#39;язкове
-      message-utm-campaign-is-required: Кампанія UTM обов&#39;язкова
+      message-utm-source-is-required: 'Джерело UTM обов''язкове'
+      message-utm-campaign-is-required: 'Кампанія UTM обов''язкова'
       text-utmified-url-copied: UTM-адресу скопійовано.
       label-website-url: URL-адреса веб-сайту
       placeholder-put-your-website-url-here: Введіть тут URL-адресу вашого веб-сайту...
@@ -5159,7 +5142,7 @@ tools:
     title: Тестер WebSocket
     description: Тестуйте WebSocket з'єднання
     texts:
-      title-connection: З&#39;єднання
+      title-connection: 'З''єднання'
       placeholder-enter-url-of-websocket-server-here: Введіть тут URL-адресу сервера WebSocket
       placeholder-enter-token-here: Введіть токен тут
       label-token: Токен
@@ -5208,9 +5191,9 @@ tools:
     title: Генератор X509 сертифікатів
     description: Генеруйте самопідписані SSL/x509 сертифікати
     texts:
-      message-common-name-domain-name-must-not-be-empty: Загальне ім&#39;я/ім&#39;я домену не повинно бути порожнім
-      label-common-name-domain-name: "Загальне ім&#39;я/доменне ім&#39;я:"
-      placeholder-common-domain-name: Загальне/доменне ім&#39;я
+      message-common-name-domain-name-must-not-be-empty: 'Загальне ім''я/ім''я домену не повинно бути порожнім'
+      label-common-name-domain-name: 'Загальне ім''я/доменне ім''я:'
+      placeholder-common-domain-name: 'Загальне/доменне ім''я'
       label-duration-days: "Тривалість (дні):"
       placeholder-duration-days: Тривалість (дні)
       label-organization-name: "Назва організації:"
@@ -5398,14 +5381,14 @@ tools:
       label-apa: ЩО
       label-mla: МЛА
       title-citation-generator: Генератор цитат
-      label-authors-in-last-name-first-name-format: "Автори (у форматі Прізвище, Ім&#39;я):"
-      placeholder-enter-author-name: Введіть ім&#39;я автора
+      label-authors-in-last-name-first-name-format: 'Автори (у форматі Прізвище, Ім''я):'
+      placeholder-enter-author-name: 'Введіть ім''я автора'
       label-title: "Назва:"
       placeholder-e-g-introduction-to-vue-3: наприклад, вступ до Vue 3
       label-publisher: "Видавець:"
-      placeholder-e-g-o-reilly-media: наприклад, O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'наприклад, O''Reilly Media'
       label-publication-year: "Рік публікації:"
-      label-url-optional: "URL-адреса (необов&#39;язково):"
+      label-url-optional: 'URL-адреса (необов''язково):'
       placeholder-e-g-https-example-com: наприклад, https://example.com
       label-citation-style: Стиль цитування
       title-generated-citation: Згенероване цитування
@@ -5424,7 +5407,7 @@ tools:
         "Це скопіює рядок cookie у ваш буфер обміну. Примітка: Це скопіює лише
         файли cookie, доступні для javascript (лише HTTP, а захищені файли
         cookie будуть пропущені)."
-      tag-name: Ім&#39;я
+      tag-name: 'Ім''я'
       tag-value: Значення
       tag-no-cookies-found: Файли cookie не знайдено
   cron-alarm:
@@ -5437,7 +5420,7 @@ tools:
       label-tuesday: Вівторок
       label-wednesday: Середа
       label-thursday: Четвер
-      label-friday: П&#39;ятниця
+      label-friday: 'П''ятниця'
       label-saturday: Субота
       label-sunday: Неділя
       title-timer-finished: Таймер закінчився
@@ -5466,7 +5449,7 @@ tools:
       label-paste-your-csv-content: "Вставте вміст CSV-файлу:"
       placeholder-your-csv: Ваш CSV-файл...
       label-typed-values: Типізовані значення
-      label-nestify-a-b-c-to-nested-objects: Вкладення (&#39;abc&#39; для вкладених об&#39;єктів)
+      label-nestify-a-b-c-to-nested-objects: 'Вкладення (''abc'' для вкладених об''єктів)'
       label-select-output-format: "Виберіть формат виводу:"
       placeholder-select-format: Виберіть формат
       label-table-name: "Назва таблиці:"
@@ -5510,9 +5493,9 @@ tools:
       placeholder-enter-json-template: Введіть шаблон JSON...
       title-faker-method-insertion: Вставка методом Факера
       placeholder-search-faker-method: Метод пошуку фальшивого
-      label-number-of-objects-to-generate: "Кількість об&#39;єктів для створення:"
-      placeholder-number-of-objects-to-generate: Кількість об&#39;єктів для створення
-      label-nestify-handle-nested-objects: Вкладання (обробка вкладених об&#39;єктів)
+      label-number-of-objects-to-generate: 'Кількість об''єктів для створення:'
+      placeholder-number-of-objects-to-generate: 'Кількість об''єктів для створення'
+      label-nestify-handle-nested-objects: 'Вкладання (обробка вкладених об''єктів)'
       label-locale: "Місцеві:"
       placeholder-search-locale-version: Пошук версії локалізації
       label-select-output-format: "Виберіть формат виводу:"
@@ -5538,11 +5521,10 @@ tools:
       label-1024-bit-less-secure-but-faster: 1024-бітний (менш безпечний, але швидший)
       label-2048-bit-recommended-for-security: 2048-біт (рекомендовано для безпеки)
       label-4096-bit-stronger-security-but-slower: 4096-біт (міцніший захист, але повільніший)
-      label-domain-name: "Доменне ім&#39;я:"
+      label-domain-name: 'Доменне ім''я:'
       placeholder-enter-domain-e-g-example-com: Введіть домен (наприклад, example.com)
       label-selector-unique-name-used-to-distinguish-dkim-records-for-the-same-domain:
-        "Селектор (унікальне ім&#39;я, що використовується для розрізнення
-        записів DKIM для одного й того ж домену):"
+        'Селектор (унікальне ім''я, що використовується для розрізнення записів DKIM для одного й того ж домену):'
       placeholder-enter-selector-e-g-default: Введіть селектор (наприклад, за замовчуванням)
       label-key-size-of-the-rsa-key-used-for-signing-emails: "Розмір ключа (RSA-ключа,
         що використовується для підписання електронних листів):"
@@ -5602,7 +5584,7 @@ tools:
       placeholder-select-sheet: Вибрати аркуш
       label-select-output-format: "Виберіть формат виводу:"
       placeholder-select-format: Виберіть формат
-      label-nestify-a-b-c-to-nested-objects: Вкладення (&#39;abc&#39; для вкладених об&#39;єктів)
+      label-nestify-a-b-c-to-nested-objects: 'Вкладення (''abc'' для вкладених об''єктів)'
       label-table-name: "Назва таблиці:"
       title-converted-data: Конвертовані дані
       tag-convert: Конвертувати
@@ -5639,7 +5621,7 @@ tools:
       title-move-up: Перемістити вгору
       title-move-down: Перемістити вниз
       title-remove: Видалити
-      tag-0-recentindex: = 0 &amp;&amp; останній_індекс
+      tag-0-recentindex: '= 0 && останній_індекс'
       tag-add-new-option: Додати новий параметр
       tag-add-option: Додати опцію
       tag-clear-all-options: Очистити всі параметри
@@ -5676,8 +5658,8 @@ tools:
       label-pass-controls-the-order-for-filesystem-checks-at-boot:
         "Pass (Контролює порядок перевірок файлової системи під час
         завантаження):"
-      placeholder-username: Ім&#39;я користувача
-      label-username: "Ім&#39;я користувача:"
+      placeholder-username: 'Ім''я користувача'
+      label-username: 'Ім''я користувача:'
       placeholder-password: Пароль
       label-password: "Пароль:"
       title-generated-etc-fstab-line: Згенеровано рядок /etc/fstab
@@ -5700,7 +5682,7 @@ tools:
       label-block: Блок
       title-htaccess-generator: Генератор HTAccess
       title-rewrite-to-www: Переписати на www
-      label-domain-name: Доменне ім&#39;я
+      label-domain-name: 'Доменне ім''я'
       placeholder-example-com: example.com
       title-301-redirect-file-or-directory: 301 Файл або каталог перенаправлення
       placeholder-old-path: Старий шлях
@@ -5782,7 +5764,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Видалити друге правило в ланцюжку INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D ПОПЕРЕДНЯ МАРШРУТИЗАЦІЯ 2
       tag-delete-the-second-rule-in-the-nat-table: Видалити друге правило в таблиці NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;ip-адреса&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip-адреса>" -j DROP'
       tag-block-a-specific-ip-address: Блокування певної IP-адреси
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A ВВОД -p tcp --dport 80 -m limit --limit 25/хвилину
@@ -5791,7 +5773,7 @@ tools:
         Обмежити кількість підключень до 25 за хвилину на порту 80 після
         досягнення 100 підключень
       tag-iptables-n-mychain: iptables -N МІЙ ЛАНЦЕЖ
-      tag-create-a-new-chain-called-mychain: Створіть новий ланцюжок під назвою &quot;MYCHAIN&quot;
+      tag-create-a-new-chain-called-mychain: 'Створіть новий ланцюжок під назвою "MYCHAIN"'
   json-query:
     title: Json-запит
     description: Виконати JSON-запит lang для заданого JSON-контенту
@@ -5811,23 +5793,23 @@ tools:
       message-provided-json-is-not-valid: Наданий JSON недійсний.
       title-json-to-php: JSON до PHP
       placeholder-put-your-json-string-here: Вставте сюди свій JSON-рядок...
-      label-your-json-object: "Ваш JSON-об&#39;єкт:"
-      label-root-name: "Кореневе ім&#39;я:"
+      label-your-json-object: 'Ваш JSON-об''єкт:'
+      label-root-name: 'Кореневе ім''я:'
       title-your-php-code: Ваш PHP-код
       tag-create-getter: Створити геттер
       tag-getter-without-validation: Геттер без перевірки
       tag-create-setter: Створити сеттер
       tag-php-closing-tag: Закриваючий тег PHP
-      tag-make-all-properties-optional: Зробити всі властивості необов&#39;язковими
+      tag-make-all-properties-optional: 'Зробити всі властивості необов''язковими'
   json-to-protobuf:
     title: Json до Protobuf
-    description: Генерація декларації Protobuf з об&#39;єктів JSON
+    description: 'Генерація декларації Protobuf з об''єктів JSON'
     texts:
       message-provided-json-is-not-valid: Наданий JSON недійсний.
-      label-root-name: "Кореневе ім&#39;я:"
+      label-root-name: 'Кореневе ім''я:'
       input-label-your-json: Ваш JSON
       input-placeholder-paste-your-json-here: Вставте сюди свій JSON...
-      output-label-protobuf-version-of-your-json-objects: "Версія ваших JSON-об&#39;єктів у форматі ProtoBuf:"
+      output-label-protobuf-version-of-your-json-objects: 'Версія ваших JSON-об''єктів у форматі ProtoBuf:'
   json-to-python:
     title: Json на Python
     description: Конвертувати JSON у класи Python
@@ -5835,15 +5817,15 @@ tools:
       message-provided-json-is-not-valid: Наданий JSON недійсний.
       title-json-to-python: JSON на Python
       placeholder-put-your-json-string-here: Вставте сюди свій JSON-рядок...
-      label-json-object: "Об&#39;єкт JSON:"
-      label-root-name: "Кореневе ім&#39;я:"
+      label-json-object: 'Об''єкт JSON:'
+      label-root-name: 'Кореневе ім''я:'
       label-python-version: "Версія для Python:"
       placeholder-python-version: Версія Python
       title-your-python-code: Ваш код на Python
       tag-classes-only: Тільки заняття
       tag-transform-property-names-to-be-pythonic: Перетворити назви властивостей на Python
       tag-uses-pydantic-basemodel: Використовує базову модель pydantic
-      tag-make-all-properties-optional: Зробити всі властивості необов&#39;язковими
+      tag-make-all-properties-optional: 'Зробити всі властивості необов''язковими'
   json-to-sql-ddl:
     title: Json до SQL DDL
     description: JSON до SQL СТВОРИТИ ТАБЛИЦЮ
@@ -5872,7 +5854,7 @@ tools:
       title-json-to-typescript: JSON у Typescript
       placeholder-put-your-json-string-here: Вставте сюди свій JSON-рядок...
       label-json-to-typescript: JSON у Typescript
-      label-root-name: Кореневе ім&#39;я
+      label-root-name: 'Кореневе ім''я'
       title-your-typescript-code: Ваш код Typescript
       tag-use-interfaces-only: Використовувати лише інтерфейси
       tag-transform-property-names-to-javascripty: Перетворення назв властивостей у JavaScript
@@ -5881,8 +5863,8 @@ tools:
       tag-use-union-type-instead-of-enum: Використовуйте тип Union замість Enum
       tag-use-types-instead-of-interfaces: Використовуйте типи замість інтерфейсів
       tag-use-string-instead-of-enum-for-single-value-enums: Використовуйте рядок замість переліку для переліків з одним значенням
-      tag-use-readonly-type-members: Використовувати члени типу &quot;тільки для читання&quot;
-      tag-make-all-properties-optional: Зробити всі властивості необов&#39;язковими
+      tag-use-readonly-type-members: 'Використовувати члени типу "тільки для читання"'
+      tag-make-all-properties-optional: 'Зробити всі властивості необов''язковими'
   k8s-memo:
     title: Шпаргалка для K8s
     description: Корисні команди Kubernetes
@@ -5938,7 +5920,7 @@ tools:
       tag-refresh-key: Ключ оновлення
   pdf-concat:
     title: PDF-конкатенер
-    description: Об&#39;єднати PDF-файл в один
+    description: 'Об''єднати PDF-файл в один'
     texts:
       title-drag-and-drop-a-pdf-files-here-or-click-to-select-some-files: Перетягніть PDF-файли сюди або клацніть, щоб вибрати кілька файлів
       label-output-file: "Вихідний файл:"
@@ -5949,7 +5931,7 @@ tools:
       label-qpdf: qpdf
       tag-for-details-about-range-options-see: Докладніше про параметри діапазону див.
       tag-qpdf-documentation: Документація QPDF
-      tag-concat-pdfs: Зв&#39;язані PDF-файли
+      tag-concat-pdfs: 'Зв''язані PDF-файли'
   pdf-extract:
     title: Екстрактор сторінок PDF
     description: Вилучити діапазон сторінок з PDF-файлу
@@ -5969,9 +5951,9 @@ tools:
     description: Витяг тексту з PDF-файлу
     texts:
       title-drag-and-drop-a-pdf-file-here-or-click-to-select-a-file: Перетягніть PDF-файл сюди або клацніть, щоб вибрати файл
-      label-merge-pages: Об&#39;єднати сторінки
+      label-merge-pages: 'Об''єднати сторінки'
       title-output: Вихід
-      label-file-name: "Ім&#39;я файлу:"
+      label-file-name: 'Ім''я файлу:'
       label-text: "Текст:"
       label-total-pages: "Всього сторінок:"
       tag-extract-text: Витяг тексту
@@ -5980,17 +5962,17 @@ tools:
     description: Генерувати нові випадкові закриті та відкриті ключі PGP (з
       парольною фразою або без неї).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Біти повинні бути 256 &lt;= біти &lt;= 16384 та кратними 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Біти повинні бути 256 <= біти <= 16384 та кратними 8'
       label-format: "Формат:"
       placeholder-select-a-key-format: Виберіть формат ключа
       label-rsa-bits: "Біти RSA:"
-      label-user-name: "Ім&#39;я користувача:"
-      placeholder-user-name: Ім&#39;я користувача
+      label-user-name: 'Ім''я користувача:'
+      placeholder-user-name: 'Ім''я користувача'
       label-user-email: "Електронна адреса користувача:"
       placeholder-user-email: Електронна пошта користувача
       label-passphrase: "Пароль:"
       placeholder-passphrase: Парольна фраза
-      tag-256-value: = 256 &amp;&amp; значення
+      tag-256-value: '= 256 && значення'
       tag-your-browser-is-not-in: Ваш браузер не ввімкнено
       tag-secure-context-https: «Безпечний контекст» (HTTPS)
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
@@ -6019,13 +6001,12 @@ tools:
     texts:
       title-punycode-to-international: З Пунікоду до міжнародного
       placeholder-put-your-punycode-domain-name-or-email-to-decode:
-        Введіть своє доменне ім&#39;я або електронну адресу в punycode для
-        розшифровки...
-      label-punycode-domain-name-email: Доменне ім&#39;я/електронна пошта Punycode
-      label-decoded-domain-name-email: Розшифроване доменне ім&#39;я/електронна адреса
+        'Введіть своє доменне ім''я або електронну адресу в punycode для розшифровки...'
+      label-punycode-domain-name-email: 'Доменне ім''я/електронна пошта Punycode'
+      label-decoded-domain-name-email: 'Розшифроване доменне ім''я/електронна адреса'
       title-international-to-punycode: Міжнародний до Пунікоду
-      placeholder-put-your-international-domain-or-email-name-here: Введіть тут свій міжнародний домен або ім&#39;я електронної пошти...
-      label-domain-name-or-email-to-encode: Доменне ім&#39;я або електронна адреса для кодування
+      placeholder-put-your-international-domain-or-email-name-here: 'Введіть тут свій міжнародний домен або ім''я електронної пошти...'
+      label-domain-name-or-email-to-encode: 'Доменне ім''я або електронна адреса для кодування'
   quote-converter:
     title: Конвертер котирувань
     description: Конвертувати рядок у лапках з/на \
@@ -6060,13 +6041,13 @@ tools:
       placeholder-enter-source-directory: Введіть вихідний каталог
       label-source-ssh-host: "Вихідний SSH-хост:"
       placeholder-enter-ssh-host: Введіть SSH-хост
-      label-source-ssh-username: "Ім&#39;я користувача SSH джерела:"
-      placeholder-enter-ssh-username-optional: Введіть ім&#39;я користувача SSH (необов&#39;язково)
+      label-source-ssh-username: 'Ім''я користувача SSH джерела:'
+      placeholder-enter-ssh-username-optional: 'Введіть ім''я користувача SSH (необов''язково)'
       label-destination-type: "Тип пункту призначення:"
       label-destination: "Пункт призначення:"
       placeholder-enter-destination-directory: Введіть каталог призначення
       label-destination-ssh-host: "Цільовий SSH-хост:"
-      label-destination-ssh-username: "Ім&#39;я користувача SSH для цільового доступу:"
+      label-destination-ssh-username: 'Ім''я користувача SSH для цільового доступу:'
       label-options: "Варіанти:"
       title-generated-rsync-command: Згенерована команда rsync
       tag-local: Місцевий
@@ -6149,11 +6130,7 @@ tools:
         Розділяйте записи комою, пробілом або крапкою з комою.
       tag-note-2: "Примітка 2:"
       tag-nbsp-when-you-specify-a-source-src-or-destination-dst-flags-tcpdump-will-only-filter-in-that-direction-if-you-are-looking-to-capture-full-tcp-handshake-make-sure-you-use-host-vs-src-host-or-dst-host-to-see-both-request-and-response-flow:
-        Коли ви вказуєте прапорці джерела (src) або призначення (dst), tcpdump
-        фільтруватиме лише в цьому напрямку. Якщо ви хочете зафіксувати повне
-        TCP-підтвердження, переконайтеся, що ви використовуєте &quot;host&quot;
-        замість &quot;src host&quot; або &quot;dst host&quot;, щоб побачити
-        потік запитів і відповідей.
+        'Коли ви вказуєте прапорці джерела (src) або призначення (dst), tcpdump фільтруватиме лише в цьому напрямку. Якщо ви хочете зафіксувати повне TCP-підтвердження, переконайтеся, що ви використовуєте "host" замість "src host" або "dst host", щоб побачити потік запитів і відповідей.'
       tag-the-network-interface-to-capture-packets-from: Мережевий інтерфейс для захоплення пакетів.
       tag-capture-packets-originating-from-this-host: Захоплювати пакети, що надходять з цього хоста.
       tag-capture-packets-destined-for-this-host: Захоплювати пакети, призначені для цього хоста.
@@ -6201,20 +6178,20 @@ tools:
       placeholder-enter-service-name: Введіть назву служби
       label-proxied-service-image: "Зображення проксі-сервісу:"
       placeholder-enter-image-name: Введіть назву зображення
-      label-proxied-service-host-name: "Ім&#39;я хоста проксі-сервісу:"
-      placeholder-enter-service-hostname: Введіть ім&#39;я хоста служби
+      label-proxied-service-host-name: 'Ім''я хоста проксі-сервісу:'
+      placeholder-enter-service-hostname: 'Введіть ім''я хоста служби'
       label-proxied-service-load-balancer-port: "Порт балансувальника навантаження проксі-сервісу:"
       placeholder-enter-port: Введіть порт
       label-enable-load-balancer: Увімкнути балансувальник навантаження
-      label-cert-resolver-name: "Ім&#39;я розв&#39;язувача сертифікатів:"
-      placeholder-enter-cert-resolver-name: Введіть ім&#39;я розпізнавальника сертифікатів
+      label-cert-resolver-name: 'Ім''я розв''язувача сертифікатів:'
+      placeholder-enter-cert-resolver-name: 'Введіть ім''я розпізнавальника сертифікатів'
       label-postmaster-email: "Електронна пошта поштмейстера:"
       placeholder-enter-email: Введіть електронну адресу
-      label-let-s-encrypt-test-mode: Тестовий режим &quot;Давайте зашифруємо&quot;
+      label-let-s-encrypt-test-mode: 'Тестовий режим "Давайте зашифруємо"'
       label-enable-dashboard: Увімкнути інформаційну панель
       label-log-level-debug: Рівень журналу (DEBUG)
-      label-traefik-dashboard-host-name: "Ім&#39;я хоста панелі інструментів Traefik:"
-      placeholder-enter-dashboard-host-name: Введіть ім&#39;я хоста інформаційної панелі
+      label-traefik-dashboard-host-name: 'Ім''я хоста панелі інструментів Traefik:'
+      placeholder-enter-dashboard-host-name: 'Введіть ім''я хоста інформаційної панелі'
       label-dashboard-user-and-password: "Користувач та пароль панелі керування:"
       placeholder-user-password: "Користувач: Пароль"
       title-generated-compose-entry: Згенерований запис написання
@@ -6236,13 +6213,7 @@ tools:
       input-placeholder-paste-your-raw-html-here: Вставте сюди ваш необроблений HTML-код...
       output-label-text-from-your-html: Текст з вашого HTML-коду
     title: Витяг тексту з HTML
-    description: "Вставте свій HTML-код у форму введення ліворуч, і ви миттєво
-      отримаєте текст. Іноді вам може знадобитися витягти звичайний текст зі
-      сторінки HTML, де властивості CSS (наприклад, user-select: none;)
-      запобігають виділенню тексту. Типовий спосіб вирішення проблеми полягає у
-      використанні DevTools (F12) для вибору &quot;Копіювати → зовнішній
-      HTML&quot;. Запропонований інструмент спростить цей процес, витягнувши
-      &quot;внутрішній текст&quot; безпосередньо зі скопійованого HTML."
+    description: 'Вставте свій HTML-код у форму введення ліворуч, і ви миттєво отримаєте текст. Іноді вам може знадобитися витягти звичайний текст зі сторінки HTML, де властивості CSS (наприклад, user-select: none;) запобігають виділенню тексту. Типовий спосіб вирішення проблеми полягає у використанні DevTools (F12) для вибору "Копіювати → зовнішній HTML". Запропонований інструмент спростить цей процес, витягнувши "внутрішній текст" безпосередньо зі скопійованого HTML.'
   otp-code-generator-and-validator:
     texts:
       message-secret-should-be-a-base32-string: Секрет має бути рядком base32
@@ -6259,7 +6230,7 @@ tools:
       label-count: "Кількість:"
       placeholder-iteration-count-will-be-displayed-here: Тут буде відображатися кількість ітерацій
       placeholder-iteration-count-in-hex-will-be-displayed-here: Тут буде відображатися кількість ітерацій у шістнадцятковому форматі
-      label-padded-hex: "М&#39;який шестикутник:"
+      label-padded-hex: 'М''який шестикутник:'
       tag-open-key-uri-in-new-tab: Відкрити URI ключа в новій вкладці
       tag-iteration: Ітерація
       tag-previous: Попередній
@@ -6431,7 +6402,7 @@ tools:
       book: Книга
     article:
       text:
-        tag-words-associated-with-this-article: Теги слів, пов&#39;язаних із цією статтею...
+        tag-words-associated-with-this-article: 'Теги слів, пов''язаних із цією статтею...'
         tag: Тег
         a-high-level-section-name-e-g-technology: Назва розділу високого рівня. Наприклад, Технології..
         section: Розділ
@@ -6445,7 +6416,7 @@ tools:
         publishing-date: Дата публікації
     book:
       text:
-        tag-words-associated-with-this-book: Теги слів, пов&#39;язаних з цією книгою...
+        tag-words-associated-with-this-book: 'Теги слів, пов''язаних з цією книгою...'
         the-date-the-book-was-released: Дата виходу книги...
         release-date: Дата випуску
         the-international-standard-book-number: Міжнародний стандартний номер книги...
@@ -6485,11 +6456,11 @@ tools:
       text:
         enter-the-gender-of-the-person: Введіть стать особи...
         gender: Стать
-        enter-the-username-of-the-person: Введіть ім&#39;я користувача особи...
+        enter-the-username-of-the-person: 'Введіть ім''я користувача особи...'
         enter-the-last-name-of-the-person: Введіть прізвище особи...
         last-name: Прізвище
-        enter-the-first-name-of-the-person: Введіть ім&#39;я особи...
-        first-name: Ім&#39;я
+        enter-the-first-name-of-the-person: 'Введіть ім''я особи...'
+        first-name: 'Ім''я'
     musicSong:
       text:
         which-track-this-song-is: Який трек ця пісня...
@@ -6522,14 +6493,14 @@ tools:
         video-episode-details: Деталі епізоду відео
     videoMovie:
       text:
-        tag-words-associated-with-this-movie: Теги, пов&#39;язані з цим фільмом...
+        tag-words-associated-with-this-movie: 'Теги, пов''язані з цим фільмом...'
         the-date-the-movie-was-released: Дата виходу фільму...
         the-movie-s-length-in-seconds: Тривалість фільму в секундах...
         writers-of-the-movie: Автори фільму...
         writer: Письменник
-        name-of-the-director: Ім&#39;я режисера...
+        name-of-the-director: 'Ім''я режисера...'
         director: Директор
-        name-of-the-actress-actor: Ім&#39;я акторки/актора...
+        name-of-the-actress-actor: 'Ім''я акторки/актора...'
         actor: Актор
         movie-details: Деталі фільму
     videoOther:
@@ -6616,7 +6587,7 @@ tools:
       label-custom-size: Нестандартний розмір
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: Недійсна цифра &quot;{0}&quot; для бази {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'Недійсна цифра "{0}" для бази {1}.'
     bit-fields:
       title: Бітові поля
       hint: Позиції починаються з 0 (найменший біт), розділяються комами або
@@ -6666,9 +6637,9 @@ tools:
       toggle-header-cell: Перемикання комірки заголовка
       toggle-header-row: Перемикання рядка заголовка
       toggle-header-column: Перемикання стовпця заголовка
-      merge-or-split: Об&#39;єднати або розділити
+      merge-or-split: 'Об''єднати або розділити'
       split-cell: Розділити клітинку
-      merge-cells: Об&#39;єднати клітинки
+      merge-cells: 'Об''єднати клітинки'
       delete-table: Видалити таблицю
       delete-row: Видалити рядок
       add-row-after: Додати рядок після
@@ -6752,11 +6723,11 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Емодзі {0} скопійовано в буфер обміну
-      code-points-completecodepoints-value-copied-to-clipboard: Кодові точки &#39;{0}&#39; скопійовано в буфер обміну
+      code-points-completecodepoints-value-copied-to-clipboard: 'Кодові точки ''{0}'' скопійовано в буфер обміну'
       unicode-emojiinfo-value-unicode-copied-to-clipboard: Юнікод '{0}'; скопійовано в буфер обміну
-      name-emojiinfo-value-title-copied-to-clipboard: Ім&#39;я &#39;{0}&#39; скопійовано в буфер обміну
+      name-emojiinfo-value-title-copied-to-clipboard: 'Ім''я ''{0}'' скопійовано в буфер обміну'
       click-to-copy-emojiinfo-emoji: Натисніть, щоб скопіювати {0}
-      click-to-copy-name-emojiinfo-title: "Натисніть, щоб скопіювати ім&#39;я: {0}"
+      click-to-copy-name-emojiinfo-title: 'Натисніть, щоб скопіювати ім''я: {0}'
       click-to-copy-completecodepoints: "Натисніть, щоб скопіювати: {0}"
       click-to-copy-emojiinfo-unicode: "Натисніть, щоб скопіювати: {0}"
   json-viewer:
@@ -6776,7 +6747,7 @@ tools:
       label-viewer: Глядач
     text:
       provided-json-is-not-valid: Наданий JSON недійсний.
-      try-again-with-repairjsonlabel: Спробуйте ще раз з &quot;{0}&quot;
+      try-again-with-repairjsonlabel: 'Спробуйте ще раз з "{0}"'
       repair-json: Відновлення JSON
   spf-dns-generator:
     title: Генератор SPF DNS
@@ -6793,7 +6764,7 @@ tools:
       tag-ptr: PTR
       title-generated-spf-record: Згенерований SPF-запис
       tag-neutral-all: Нейтральний (?всі)
-      tag-softfail-all: М&#39;який збій (~всі)
+      tag-softfail-all: 'М''який збій (~всі)'
       tag-fail-all: Невдача (-всі)
       tag-pass-all: Пас (+всі)
       tag-redirect: Перенаправлення
@@ -6837,8 +6808,7 @@ tools:
       label-typical-storage-location: "Типове місце зберігання:"
   json-flatten-nestify:
     title: Зведення/розведення JSON
-    description: Згладити або вкласти/розгладити JSON-контент (наприклад,
-      {'{'}a:{'{'}b:1{'}'}{'}'} проти {'{'}&quot;ab&quot;:1{'}'}
+    description: 'Згладити або вкласти/розгладити JSON-контент (наприклад, {''{''}a:{''{''}b:1{''}''}{''}''} проти {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: Наданий JSON недійсний
       label-mode: Режим
@@ -6849,14 +6819,14 @@ tools:
       tag-unflatten-nestify: Розгорнути/Вкласти
   json-merger:
     title: Злиття JSON
-    description: Глибоке об&#39;єднання двох JSON-контентів
+    description: 'Глибоке об''єднання двох JSON-контентів'
     texts:
       message-provided-json-is-not-valid: Наданий JSON недійсний
       title-your-first-json-content: "Ваш перший JSON-контент:"
       placeholder-put-your-json-content: Розмістіть свій JSON-контент
       title-your-second-json-content: "Ваш другий JSON-контент:"
-      title-merged-json: "Об&#39;єднаний JSON:"
-      placeholder-your-merged-json-will-be-here: Ваш об&#39;єднаний JSON буде тут
+      title-merged-json: 'Об''єднаний JSON:'
+      placeholder-your-merged-json-will-be-here: 'Ваш об''єднаний JSON буде тут'
   levenshtein-calculator:
     title: Калькулятор Левенштейна
     description: Обчисліть відстань Левенштейна та оцінки між двома рядками
@@ -6891,14 +6861,14 @@ tools:
       tag-unflatten-nestify: Розгорнути/Вкласти
   yaml-merger:
     title: Злиття YAML
-    description: Глибоке об&#39;єднання двох YAML-контентів
+    description: 'Глибоке об''єднання двох YAML-контентів'
     texts:
       message-provided-yaml-is-not-valid: За умови, що YAML недійсний
       title-your-first-yaml-content: "Ваш перший YAML-контент:"
       placeholder-put-your-yaml-content: Розмістіть свій YAML-контент
       title-your-second-yaml-content: "Ваш другий YAML-контент:"
-      title-merged-yaml: "Об&#39;єднаний YAML:"
-      placeholder-your-merged-yaml-will-be-here: Ваш об&#39;єднаний YAML буде тут
+      title-merged-yaml: 'Об''єднаний YAML:'
+      placeholder-your-merged-yaml-will-be-here: 'Ваш об''єднаний YAML буде тут'
   json-to-data:
     texts:
       title-json-converter: JSON-конвертер
@@ -6937,7 +6907,7 @@ tools:
       title-possible-encodings: Можливі кодування
       title-decoded-text: Розшифрований текст
       tag-confidence: Впевненість
-      tag-name: Ім&#39;я
+      tag-name: 'Ім''я'
       tag-lang: Просто
       tag-decode: Розшифрувати
   django-secret-generator:
@@ -7014,7 +6984,7 @@ tools:
       label-times-new-roman: Times New Roman
       label-georgia: Грузія
       label-garamond: Гарамонд
-      label-courier-new: Кур&#39;єр Новий
+      label-courier-new: 'Кур''єр Новий'
       label-lucida-console: Консоль Lucida
       label-lucida-sans-unicode: Lucida Sans Unicode
       label-palatino-linotype: Лінотипія Палатіно
@@ -7315,9 +7285,7 @@ tools:
       tag-key-terms-explained: 🧠 Пояснення ключових термінів
       tag-raid-level: Рівень RAID
       tag-raid-redundant-array-of-independent-disks-is-a-method-of-combining-multiple-physical-drives-into-one-logical-unit-to-improve-performance-redundancy-or-both:
-        RAID (надмірний масив незалежних дисків) – це метод об&#39;єднання
-        кількох фізичних дисків в один логічний блок для покращення
-        продуктивності, резервування або того й іншого.
+        'RAID (надмірний масив незалежних дисків) – це метод об''єднання кількох фізичних дисків в один логічний блок для покращення продуктивності, резервування або того й іншого.'
       tag-description: Опис
       tag-raid-0: RAID 0
       tag-striping-only-no-redundancy-fast-but-risky-if-one-drive-fails-all-data-is-lost:
@@ -7335,8 +7303,7 @@ tools:
       tag-double-parity-can-survive-two-drive-failures: Подвійна парність. Може витримати два збої диска.
       tag-raid-10: RAID 10
       tag-mirrored-pairs-striped-together-high-performance-and-redundancy:
-        Дзеркальні пари, з&#39;єднані разом. Висока продуктивність та
-        резервування.
+        'Дзеркальні пари, з''єднані разом. Висока продуктивність та резервування.'
       tag-raid-z1-z2-z3: RAID-Z1/Z2/Z3
       tag-zfs-based-raid-levels-with-single-double-or-triple-parity-designed-for-data-integrity:
         RAID-масиви на базі ZFS з одинарною, подвійною або потрійною парністю.
@@ -7372,8 +7339,7 @@ tools:
         сприяє ризику URE, що може поставити під загрозу відновлення RAID.
       tag-drive-capacity-tb: 📦 Ємність диска (ТБ)
       tag-total-storage-per-drive-larger-drives-take-longer-to-rebuild-and-are-more-susceptible-to-ber-related-errors:
-        Загальний обсяг пам&#39;яті на диск. Більші диски потребують більше часу
-        для відновлення та більш схильні до помилок, пов&#39;язаних з BER.
+        'Загальний обсяг пам''яті на диск. Більші диски потребують більше часу для відновлення та більш схильні до помилок, пов''язаних з BER.'
       tag-failure-probability: 📈 Ймовірність невдачі
       tag-the-chance-that-the-raid-system-will-experience-data-loss-over-a-given-time-period-e-g-5-years-calculated-using-mttdl-and-exponential-failure-models:
         Ймовірність втрати даних у системі RAID протягом заданого періоду часу
@@ -7497,22 +7463,20 @@ tools:
       title-sql-generator: Генератор SQL
       label-parameterized-sql-statement: "Параметризований SQL-запит:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        наприклад, SELECT * FROM users WHERE name = :name AND age &gt; ? AND
-        type = {'@'}type
+        'наприклад, SELECT * FROM users WHERE name = :name AND age > ? AND type = {''@''}type'
       title-parameters: Параметри
-      placeholder-name-e-g-name-or-type: Ім&#39;я (наприклад, ім&#39;я або тип)
+      placeholder-name-e-g-name-or-type: 'Ім''я (наприклад, ім''я або тип)'
       placeholder-value-e-g-alice-or-42-or-1-3: Значення (наприклад, Аліса або 42 або 1.3)
       label-generated-sql: "Згенерований SQL:"
       tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix:
-        Для позиційних параметрів залиште поле «Назва» порожнім. Для іменованих
-        параметрів введіть назву без префікса &#39;?&#39; або &#39;{'@'}&#39;.
+        'Для позиційних параметрів залиште поле «Назва» порожнім. Для іменованих параметрів введіть назву без префікса ''?'' або ''{''@''}''.'
       tag-generate-sql: Згенерувати SQL
   toml-linter:
     title: TOML-лінтер
     description: Lint та перевірка вмісту TOML
     texts:
       title-your-toml-content: "Ваш TOML-контент:"
-      title-linting-error: Помилка зв&#39;язування
+      title-linting-error: 'Помилка зв''язування'
       title-valid-toml: Дійсний TOML
       tag-no-errors-found-your-toml-is-valid: Помилок не знайдено. Ваш TOML дійсний!
   translator:
@@ -7573,7 +7537,7 @@ tools:
       label-turkish: Турецька
       label-ukrainian: українська
       label-urdu: Урду
-      label-vietnamese: В&#39;єтнамська
+      label-vietnamese: 'В''єтнамська'
       label-welsh: Валлійська
       title-text-translator: Перекладач тексту
       placeholder-enter-text-to-translate: Введіть текст для перекладу...
@@ -7581,14 +7545,13 @@ tools:
       placeholder-from: Від
       label-to: "До:"
       placeholder-to: До
-      placeholder-translation-will-appear-here: Переклад з&#39;явиться тут...
+      placeholder-translation-will-appear-here: 'Переклад з''явиться тут...'
       tag-translate: Перекласти
     externalAccess: Цей інструмент завантажує моделі перекладу
       (Xenova/opus-mt-[source]-[target]) на https://huggingface.co/
   unicode-to-gsm7:
     title: Юнікод до GSM-7
-    description: Кодування тексту Unicode для SMS GSM-7 та відображення
-      пов&#39;язаної з цим інформації про надсилання SMS
+    description: 'Кодування тексту Unicode для SMS GSM-7 та відображення пов''язаної з цим інформації про надсилання SMS'
     texts:
       input-label-your-text-to-encode-to-gsm-7: Ваш текст для кодування у форматі GSM-7
       input-placeholder-put-your-text-here: Вставте сюди свій текст...
@@ -7614,7 +7577,7 @@ tools:
       tuesday: Вівторок
       wednesday: Середа
       thursday: Четвер
-      friday: П&#39;ятниця
+      friday: 'П''ятниця'
       saturday: Субота
       year: Рік
       weekday: Будній день
@@ -7624,8 +7587,8 @@ tools:
     texts:
       placeholder-put-your-input-configuration-here: Введіть тут свою конфігурацію введення...
       title-configuration: Конфігурація
-      label-server-name: "Ім&#39;я сервера:"
-      placeholder-server-name-or-fqdn: Ім&#39;я сервера або повне доменне ім&#39;я (FQDN)
+      label-server-name: 'Ім''я сервера:'
+      placeholder-server-name-or-fqdn: 'Ім''я сервера або повне доменне ім''я (FQDN)'
       label-server-port: "Порт сервера:"
       label-server-cidr: "CIDR сервера:"
       placeholder-server-cidr: CIDR сервера
@@ -7634,7 +7597,7 @@ tools:
       label-use-pre-shared-keys: Використовувати попередньо надані спільні ключі
       label-client-allowed-ips: "Дозволені IP-адреси клієнта:"
       placeholder-client-allowed-ips: Дозволені IP-адреси клієнта
-      label-endpoint-optional: "Кінцева точка (необов&#39;язково):"
+      label-endpoint-optional: 'Кінцева точка (необов''язково):'
       placeholder-endpoint: Кінцева точка
       label-dns: ДНС
       placeholder-dns-servers: "DNS-сервери:"
@@ -7650,7 +7613,7 @@ tools:
     description: Вміст Lint XML для виявлення синтаксичних помилок
     texts:
       title-your-xml-content: "Ваш XML-контент:"
-      title-linting-error: Помилка зв&#39;язування
+      title-linting-error: 'Помилка зв''язування'
       title-valid-xml: Дійсний XML
       tag-no-errors-found-your-xml-is-valid: Помилок не знайдено. Ваш XML дійсний!
   zpool-calculator:
@@ -7779,11 +7742,11 @@ tools:
       label-mongodb: MongoDB
       label-uri-scheme: Схема URI
       label-keyword-value-pairs: Пари ключове слово-значення
-      label-username-password: Ім&#39;я користувача/Пароль
+      label-username-password: 'Ім''я користувача/Пароль'
       label-peer: Однолітки
       label-gssapi-sspi: GSSAPI/SSPI
       label-windows-integrated: Інтегрована Windows
-      label-username-password-scram: Ім&#39;я користувача/пароль (SCRAM)
+      label-username-password-scram: 'Ім''я користувача/пароль (SCRAM)'
       label-x-509-certificate: Сертифікат X.509
       title-database-connection-string-generator: Генератор рядків підключення до бази даних
       placeholder-select-a-database: Виберіть базу даних
@@ -7795,7 +7758,7 @@ tools:
       label-host: Хост
       placeholder-e-g-localhost: наприклад, локальний хост
       label-port: Порт
-      label-username: Ім&#39;я користувача
+      label-username: 'Ім''я користувача'
       label-password: Пароль
       label-database: База даних
       placeholder-e-g-mydb: наприклад, mydb
@@ -7804,7 +7767,7 @@ tools:
       label-ssl-enabled: SSL увімкнено
       label-timeout-s: Тайм-аут (с)
       label-extra-params: Додаткові параметри
-      placeholder-e-g-charset-utf8-applicationname-myapp: наприклад, кодування=utf8&amp;назва_програми=моя_програма
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'наприклад, кодування=utf8&назва_програми=моя_програма'
       title-generate-connection-string: Згенерувати рядок підключення
       tag-options: Опції
       tag-advanced-options: Розширені параметри
@@ -10075,7 +10038,7 @@ tools:
       виконання запитів ICMP ping.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Цілі (IP-адреси/CIDR/імена хостів, по одній на рядок або , або ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Кількість:"
       label-timeout-seconds: "Тайм-аут (секунди):"
       tag-ping-all: Пінгувати все

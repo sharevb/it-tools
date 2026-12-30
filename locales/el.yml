@@ -1199,8 +1199,8 @@ tools:
     title: Κείμενο σε Unicode
     description: Ανάλυση και μετατροπή κειμένου σε Unicode και αντίστροφα
     texts:
-      label-html-decimal-amp-160: Δεκαδικός αριθμός HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: Δεκαεξαδικό HTML (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Δεκαδικός αριθμός HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'Δεκαεξαδικό HTML (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1235,7 +1235,7 @@ tools:
       placeholder-start-ipv4-address: Έναρξη διεύθυνσης IPv4...
       placeholder-end-ipv4-address: Τέλος διεύθυνσης IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Μη έγκυρος συνδυασμός αρχικής και τελικής διεύθυνσης IPv4
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: παλιά αξία
       tag-new-value: νέα αξία
       tag-switch-start-and-end-ipv4-address: Αλλαγή αρχικής και τελικής διεύθυνσης IPv4
@@ -9677,9 +9677,9 @@ tools:
       label-cancel: Ματαίωση
       label-hibernate: Διαχειμάζω
       title-generated-command: Δημιουργήθηκε εντολή
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
-      tag-nbsp-m-nbsp: "&nbsp;μ&nbsp;"
-      tag-nbsp-s: "&nbsp;s"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
+      tag-nbsp-m-nbsp: "\u00A0μ\u00A0"
+      tag-nbsp-s: "\u00A0s"
   random-line-picker:
     title: Επιλογέας Τυχαίων Γραμμών
     description: Επιλέξτε τυχαίες γραμμές από ένα κείμενο
@@ -10347,7 +10347,7 @@ tools:
       για να εκτελέσει ping ICMP.
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Στόχοι (IP/CIDR/Ονόματα κεντρικού υπολογιστή, ένα ανά γραμμή ή , ή ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Κόμης:"
       label-timeout-seconds: "Χρονικό όριο (δευτερόλεπτα):"
       tag-ping-all: Ping σε όλα

@@ -764,7 +764,7 @@ tools:
       text-arabic-number-copied-to-the-clipboard: Арабская цифра скопирована в буфер обмена.
       title-arabic-to-roman: С арабского на римский
       title-roman-to-arabic: С римского на арабский
-      tag-min-arabic-to-roman-value: = MIN_ARABIC_TO_ROMAN &amp;&amp; значение
+      tag-min-arabic-to-roman-value: '= MIN_ARABIC_TO_ROMAN && значение'
       tag-copy: Копировать
   hmac-generator:
     title: Генератор Hmac
@@ -795,7 +795,7 @@ tools:
     description: Генерируйте BIP39 пароль из существующей или случайной мнемоники,
       или получайте мнемонику из пароля.
     texts:
-      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: Длина энтропии должна быть &gt;= 16, &lt;= 32 и быть кратной 4
+      message-entropy-length-should-be-16-32-and-be-a-multiple-of-4: 'Длина энтропии должна быть >= 16, <= 32 и быть кратной 4'
       message-entropy-should-be-an-hexadecimal-string: Энтропия должна быть шестнадцатеричной строкой.
       message-invalid-mnemonic: Неверная мнемоника
       text-entropy-copied-to-the-clipboard: Энтропия скопирована в буфер обмена
@@ -1201,7 +1201,7 @@ tools:
       label-openssh-standard: Стандарт OpenSSH
       label-openssh-new: OpenSSH Новый
       label-putty: Шпатлевка
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Биты должны быть 256 &lt;= бит &lt;= 16384 и быть кратными 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Биты должны быть 256 <= бит <= 16384 и быть кратными 8'
       label-format: "Формат:"
       placeholder-select-a-key-format: Выберите формат ключа
       label-bits: "Биты:"
@@ -1209,7 +1209,7 @@ tools:
       placeholder-passphrase: Парольная фраза
       label-comment: "Комментарий:"
       placeholder-comment: Комментарий
-      tag-256-value: = 256 &amp;&amp; значение
+      tag-256-value: '= 256 && значение'
       tag-refresh-key-pair: Обновить пару ключей
       tag-public-key: Открытый ключ
       tag-private-key: Закрытый ключ
@@ -1550,7 +1550,7 @@ tools:
       input-label-your-yaml: Ваш YAML
       input-placeholder-paste-your-yaml-here: Вставьте свой yaml-файл сюда...
       output-label-json-from-your-yaml: JSON из вашего YAML
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; для вложенных объектов)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' для вложенных объектов)'
   uuid-generator:
     title: Генератор UUID
     description: Универсально уникальный идентификатор (UUID) - это 128-битное
@@ -1645,8 +1645,8 @@ tools:
     title: Текст в Unicode
     description: Парсинг и конвертация текста в Unicode и наоборот.
     texts:
-      label-html-decimal-amp-160: Десятичный HTML (&amp;#160;)
-      label-html-hexadecimal-amp-xa0: HTML шестнадцатеричный (&amp;#xA0;)
+      label-html-decimal-amp-160: 'Десятичный HTML (&#160;)'
+      label-html-hexadecimal-amp-xa0: 'HTML шестнадцатеричный (&#xA0;)'
       label-u-00a0: U+00A0
       label-u00a0: \\u00A0
       label-css-0000a0: CSS (\\0000A0)
@@ -1680,7 +1680,7 @@ tools:
       placeholder-start-ipv4-address: Начальный адрес IPv4...
       placeholder-end-ipv4-address: Конечный адрес IPv4...
       title-invalid-combination-of-start-and-end-ipv4-address: Недопустимая комбинация начального и конечного адреса IPv4
-      tag-nbsp: "&nbsp;"
+      tag-nbsp: "\u00A0"
       tag-old-value: старое значение
       tag-new-value: новое значение
       tag-switch-start-and-end-ipv4-address: Изменить начальный и конечный адрес IPv4
@@ -2265,7 +2265,7 @@ tools:
       label-code-snippet-to-format: "Фрагмент кода для форматирования:"
       placeholder-put-your-code-snippet-here: Вставьте сюда фрагмент кода
       label-show-line-numbers: Показать номера строк
-      tag-: "&#39;, &#39;"
+      tag-: ''', '''
       tag-copy-html-formatted: Копировать в формате HTML
       tag-copy-code-text: Скопировать текст кода
       tag-copy-html-word: Скопировать в HTML/форматированный текст в Word
@@ -3201,11 +3201,10 @@ tools:
         шестнадцатеричном и двоичном виде
     service:
       text:
-        unexpected-key-obj-key: Неожиданное &#39;{0}&#39;=&#39;{1}&#39;
+        unexpected-key-obj-key: 'Неожиданное ''{0}''=''{1}'''
         unexpected-array-size-key-value-expected-coderoption-size-elements:
-          Неожиданный размер массива &#39;{0}&#39;=&#39;{1}&#39; ожидалось {2}
-          элементов
-        unexpected-non-array-key-value: Неожиданный не массив &#39;{0}&#39;=&#39;{1}&#39;
+          'Неожиданный размер массива ''{0}''=''{1}'' ожидалось {2} элементов'
+        unexpected-non-array-key-value: 'Неожиданный не массив ''{0}''=''{1}'''
         bad-buffer-length-reading-key-obj-key-at-offset-offset: Неправильное чтение длины буфера {0}({1}) по смещению {2}
         cannot-decode-a-struct-with-array-key-key-must-be-expressed-as-string-with-fixed-length:
           Невозможно декодировать структуру с массивом (ключ = {0}). Должна быть
@@ -3228,7 +3227,7 @@ tools:
       label-separator: Разделитель
       placeholder-separator: Разделитель
       label-prefix: Префикс
-      placeholder-enter-a-prefix-ie-0x-h-or-empty: Введите префикс (например, 0x, &amp;H или пустой)
+      placeholder-enter-a-prefix-ie-0x-h-or-empty: 'Введите префикс (например, 0x, &H или пустой)'
       label-file-in-hex: Файл в шестнадцатеричном формате
       placeholder-file-in-hex-will-be-here: Файл в шестнадцатеричном формате будет здесь
       tag-download-file: Загрузить файл
@@ -3576,7 +3575,7 @@ tools:
       tag-search-result: Результат поиска
       tag-iso2-iso3: Изо2/Изо3
       tag-name-and-info: Имя и информация
-      tag-gt-see-on-openstreetmap: "&gt; Посмотреть на OpenStreetMap"
+      tag-gt-see-on-openstreetmap: '> Посмотреть на OpenStreetMap'
       loading-more-results: Загрузка дополнительных результатов...
   javascript-prettifier:
     title: Форматирование JavaScript
@@ -4319,7 +4318,7 @@ tools:
     title: Таймер Pomodoro
     description: Базовый таймер Pomodoro
     texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: импортировать PomodoroApp из &#39;./app/PomodoroApp.vue&#39;;
+      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 'импортировать PomodoroApp из ''./app/PomodoroApp.vue'';'
     SplashScreen:
       text:
         pomodoro-timer-0: Таймер Помодоро
@@ -4620,7 +4619,7 @@ tools:
       tag-u: в
       tag-unicode-sets: Наборы Unicode (
       tag-v: в
-      tag-xa0: "&#xa0;"
+      tag-xa0: "\u00A0"
     groups: Группы
   rem-px-converter:
     title: Конвертер REM в пиксели
@@ -5022,7 +5021,7 @@ tools:
       tag-category: Категория
       tag-html: HTML-код
       tag-name: Имя
-      tag-gt-more-info: "&gt; Дополнительная информация"
+      tag-gt-more-info: '> Дополнительная информация'
   url-cleaner:
     title: Очиститель URL
     description: Удаляйте параметры трекеров рекламы, UTM, Facebook и других
@@ -5431,7 +5430,7 @@ tools:
       label-title: "Заголовок:"
       placeholder-e-g-introduction-to-vue-3: например, Введение в Vue 3
       label-publisher: "Издатель:"
-      placeholder-e-g-o-reilly-media: например, O&#39;Reilly Media
+      placeholder-e-g-o-reilly-media: 'например, O''Reilly Media'
       label-publication-year: "Год публикации:"
       label-url-optional: "URL-адрес (необязательно):"
       placeholder-e-g-https-example-com: например https://example.com
@@ -5495,7 +5494,7 @@ tools:
       label-paste-your-csv-content: "Вставьте содержимое CSV-файла:"
       placeholder-your-csv: Ваш CSV...
       label-typed-values: Типизированные значения
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; для вложенных объектов)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' для вложенных объектов)'
       label-select-output-format: "Выберите выходной формат:"
       placeholder-select-format: Выберите формат
       label-table-name: "Название таблицы:"
@@ -5633,7 +5632,7 @@ tools:
       placeholder-select-sheet: Выбрать лист
       label-select-output-format: "Выберите выходной формат:"
       placeholder-select-format: Выберите формат
-      label-nestify-a-b-c-to-nested-objects: Nestify (&#39;abc&#39; для вложенных объектов)
+      label-nestify-a-b-c-to-nested-objects: 'Nestify (''abc'' для вложенных объектов)'
       label-table-name: "Название таблицы:"
       title-converted-data: Преобразованные данные
       tag-convert: Конвертировать
@@ -5670,7 +5669,7 @@ tools:
       title-move-up: Двигаться вверх
       title-move-down: Двигаться вниз
       title-remove: Удалять
-      tag-0-recentindex: = 0 &amp;&amp; recentIndex
+      tag-0-recentindex: '= 0 && recentIndex'
       tag-add-new-option: Добавить новую опцию
       tag-add-option: Добавить вариант
       tag-clear-all-options: Очистить все параметры
@@ -5811,7 +5810,7 @@ tools:
       tag-delete-the-second-rule-in-the-input-chain: Удалить второе правило в цепочке INPUT
       tag-iptables-t-nat-d-prerouting-2: iptables -t nat -D PREROUTING 2
       tag-delete-the-second-rule-in-the-nat-table: Удалить второе правило в таблице NAT
-      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: iptables -A INPUT -s &quot;&lt;ip-адрес&gt;&quot; -j DROP
+      tag-iptables-a-input-s-lt-ip-address-gt-j-drop: 'iptables -A INPUT -s "<ip-адрес>" -j DROP'
       tag-block-a-specific-ip-address: Заблокировать определенный IP-адрес
       tag-iptables-a-input-p-tcp-dport-80-m-limit-limit-25-minute-limit-burst-100-j-accept:
         iptables -A ВВОД -p tcp --dport 80 -m limit --limit 25/минута
@@ -6009,7 +6008,7 @@ tools:
     description: Сгенерируйте новые случайные закрытые и открытые ключи PGP (с
       парольной фразой или без нее).
     texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Биты должны быть 256 &lt;= бит &lt;= 16384 и быть кратными 8
+      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 'Биты должны быть 256 <= бит <= 16384 и быть кратными 8'
       label-format: "Формат:"
       placeholder-select-a-key-format: Выберите формат ключа
       label-rsa-bits: "Биты RSA:"
@@ -6019,7 +6018,7 @@ tools:
       placeholder-user-email: Электронная почта пользователя
       label-passphrase: "Парольная фраза:"
       placeholder-passphrase: Парольная фраза
-      tag-256-value: = 256 &amp;&amp; значение
+      tag-256-value: '= 256 && значение'
       tag-your-browser-is-not-in: Ваш браузер не в
       tag-secure-context-https: «Безопасный контекст» (HTTPS)
       tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully:
@@ -6240,7 +6239,7 @@ tools:
       placeholder-enter-cert-resolver-name: Введите имя распознавателя сертификатов
       label-postmaster-email: "Электронная почта почтмейстера:"
       placeholder-enter-email: Введите адрес электронной почты
-      label-let-s-encrypt-test-mode: Тестовый режим Let&#39;s Encrypt
+      label-let-s-encrypt-test-mode: 'Тестовый режим Let''s Encrypt'
       label-enable-dashboard: Включить панель инструментов
       label-log-level-debug: Уровень журнала (DEBUG)
       label-traefik-dashboard-host-name: "Имя хоста панели управления Traefik:"
@@ -6643,7 +6642,7 @@ tools:
       label-custom-size: Индивидуальный размер
     model:
       text:
-        invalid-digit-digit-for-base-finalfrombase: Недопустимая цифра &quot;{0}&quot; для базы {1}.
+        invalid-digit-digit-for-base-finalfrombase: 'Недопустимая цифра "{0}" для базы {1}.'
     bit-fields:
       title: Битовые поля
       hint: Позиции начинаются с 0 (младший бит), разделены запятыми или пробелами.
@@ -6779,8 +6778,8 @@ tools:
   emoji-card:
     text:
       emoji-emojiinfo-value-emoji-copied-to-clipboard: Эмодзи {0} скопировано в буфер обмена
-      code-points-completecodepoints-value-copied-to-clipboard: Кодовые точки &#39;{0}&#39; скопированы в буфер обмена
-      unicode-emojiinfo-value-unicode-copied-to-clipboard: Unicode &#39;{0}&#39; скопирован в буфер обмена
+      code-points-completecodepoints-value-copied-to-clipboard: 'Кодовые точки ''{0}'' скопированы в буфер обмена'
+      unicode-emojiinfo-value-unicode-copied-to-clipboard: 'Unicode ''{0}'' скопирован в буфер обмена'
       name-emojiinfo-value-title-copied-to-clipboard: Имя «{0}» скопировано в буфер обмена.
       click-to-copy-emojiinfo-emoji: Нажмите, чтобы скопировать {0}
       click-to-copy-name-emojiinfo-title: "Нажмите, чтобы скопировать имя: {0}"
@@ -6803,7 +6802,7 @@ tools:
       label-viewer: Зритель
     text:
       provided-json-is-not-valid: Указанный JSON недействителен.
-      try-again-with-repairjsonlabel: Попробуйте еще раз с &quot;{0}&quot;
+      try-again-with-repairjsonlabel: 'Попробуйте еще раз с "{0}"'
       repair-json: Восстановить JSON
   spf-dns-generator:
     title: Генератор SPF DNS
@@ -6864,8 +6863,7 @@ tools:
       label-typical-storage-location: "Типичное место хранения:"
   json-flatten-nestify:
     title: Сглаживатель/распрямитель JSON
-    description: Сглаживание или вложение/распрямление содержимого JSON (например,
-      {'{'}a:{'{'}b:1{'}'}{'}'} вместо {'{'}&quot;ab&quot;:1{'}'}
+    description: 'Сглаживание или вложение/распрямление содержимого JSON (например, {''{''}a:{''{''}b:1{''}''}{''}''} вместо {''{''}"ab":1{''}''}'
     texts:
       message-provided-json-is-not-valid: При условии, что JSON недействителен
       label-mode: Режим
@@ -7527,8 +7525,7 @@ tools:
       title-sql-generator: Генератор SQL
       label-parameterized-sql-statement: "Параметризованный оператор SQL:"
       placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type:
-        например, SELECT * FROM users WHERE name = :name AND age &gt; ? AND type
-        = {'@'}type
+        'например, SELECT * FROM users WHERE name = :name AND age > ? AND type = {''@''}type'
       title-parameters: Параметры
       placeholder-name-e-g-name-or-type: Имя (например, имя или тип)
       placeholder-value-e-g-alice-or-42-or-1-3: Значение (например, Alice или 42 или 1.3)
@@ -7767,7 +7764,7 @@ tools:
         можете нажать на ячейки таблицы, чтобы зафиксировать или разблокировать
         эти значения.
       tag-common-layouts: Общие макеты
-      tag-raw-stripes-mirrors: Raw, Stripes, &amp; Mirrors
+      tag-raw-stripes-mirrors: 'Raw, Stripes, & Mirrors'
       tag-calculation-values: Расчетные значения
       tag-click-table-cells-above-to-freeze-unfreeze: (Щелкните по ячейкам таблицы выше, чтобы заморозить/разморозить)
   zpool-memo:
@@ -7834,7 +7831,7 @@ tools:
       label-ssl-enabled: SSL включен
       label-timeout-s: Тайм-аут (с)
       label-extra-params: Дополнительные параметры
-      placeholder-e-g-charset-utf8-applicationname-myapp: например, charset=utf8&amp;applicationName=myapp
+      placeholder-e-g-charset-utf8-applicationname-myapp: 'например, charset=utf8&applicationName=myapp'
       title-generate-connection-string: Сгенерировать строку подключения
       tag-options: Параметры
       tag-advanced-options: Расширенные параметры
@@ -8084,8 +8081,7 @@ tools:
       label-arguments: Аргументы
       title-structured-output-json: Структурированный вывод JSON
       placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x:
-        "{'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quo\
-        t;{'}'} или необработанный 0x...."
+        '{''{''}"to":"0x...","data":"0x..."{''}''} или необработанный 0x....'
     service:
       texts:
         transaction-data-must-start-with-0x: Данные транзакции должны начинаться с 0x.
@@ -9053,7 +9049,7 @@ tools:
       tag-this-is-a-port-of-wonderful: Это замечательный порт
       tag-fourmilab-ch-calendar-converter: Конвертер календарей Fourmilab.ch
       tag-by-john-walker: Джон Уокер
-      tag-xa0-xa0: "&#xa0;.&#xa0;"
+      tag-xa0-xa0: "\u00A0.\u00A0"
       tag-update-other-calendars: Обновить другие календари
       tag-today: Сегодня
   bech32:
@@ -9455,7 +9451,7 @@ tools:
       label-cancel: Отмена
       label-hibernate: Впасть в спячку
       title-generated-command: Сгенерированная команда
-      tag-nbsp-h-nbsp: "&nbsp;h&nbsp;"
+      tag-nbsp-h-nbsp: "\u00A0h\u00A0"
       tag-nbsp-m-nbsp: м
       tag-nbsp-s: с
   random-line-picker:
@@ -10127,7 +10123,7 @@ tools:
     texts:
       label-targets-ips-cidrs-hostnames-one-per-line-or-or: "Целевые адреса
         (IP-адреса/CIDR-адреса/имена хостов, по одному на строку или , или ;):"
-      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: 192.168.1.1&#10;google.com&#10;10.0.0.0/24
+      placeholder-192-168-1-1-10-google-com-10-10-0-0-0-24: "192.168.1.1\ngoogle.com\n10.0.0.0/24"
       label-count: "Считать:"
       label-timeout-seconds: "Время ожидания (секунды):"
       tag-ping-all: Пинг всех
