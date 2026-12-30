@@ -8414,6 +8414,14 @@ tools:
       title-recombined-secret: Ανασυνδυασμένο μυστικό
       tag-split-secret: Διαχωρισμένο μυστικό
       tag-recombine: Ανασυνδυασμός
+  secret-key-generator:
+    title: Γεννήτρια μυστικών κλειδιών
+    description: Δημιουργήστε ένα τυχαίο μυστικό κλειδί για την υπογραφή συνεδριών, διακριτικών ή webhooks, με το μέγεθος και την κωδικοποίηση που χρειάζεται η εφαρμογή σας
+    texts:
+      label-size: Μέγεθος κλειδιού
+      label-size-option: "{bits} bit ({bytes} byte)"
+      label-encoding: Κωδικοποίηση
+      button-generate: Δημιουργία νέου κλειδιού
   short-urls-expander:
     title: Επεκτατήρας σύντομων URL
     description: Αναπτύξτε σύντομες διευθύνσεις URL για να στοχεύσετε ολόκληρες

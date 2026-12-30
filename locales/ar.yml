@@ -7993,6 +7993,14 @@ tools:
       title-recombined-secret: سر مُعاد تجميعه
       tag-split-secret: سر الانقسام
       tag-recombine: إعادة التجميع
+  secret-key-generator:
+    title: مولد المفاتيح السرية
+    description: أنشئ مفتاحًا سريًا عشوائيًا لتوقيع الجلسات أو الرموز المميزة أو خطافات الويب، بالحجم والترميز اللذين يحتاجهما تطبيقك
+    texts:
+      label-size: حجم المفتاح
+      label-size-option: "{bits} بت ({bytes} بايت)"
+      label-encoding: الترميز
+      button-generate: إنشاء مفتاح جديد
   short-urls-expander:
     title: مُوسِّع عناوين URL القصيرة
     description: توسيع عناوين URL القصيرة لاستهداف عناوين URL الكاملة

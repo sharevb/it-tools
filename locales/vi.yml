@@ -8098,6 +8098,14 @@ tools:
       title-recombined-secret: Bí mật được kết hợp lại
       tag-split-secret: Bí mật chia tách
       tag-recombine: Kết hợp lại
+  secret-key-generator:
+    title: Trình tạo khóa bí mật
+    description: Tạo khóa bí mật ngẫu nhiên để ký phiên, token hoặc webhook, với kích thước và kiểu mã hóa mà ứng dụng của bạn cần
+    texts:
+      label-size: Kích thước khóa
+      label-size-option: "{bits} bit ({bytes} byte)"
+      label-encoding: Mã hóa
+      button-generate: Tạo khóa mới
   short-urls-expander:
     title: Mở rộng URL ngắn
     description: Mở rộng các url ngắn để nhắm mục tiêu đến các url đầy đủ

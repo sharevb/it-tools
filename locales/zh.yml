@@ -7830,6 +7830,14 @@ tools:
       title-recombined-secret: 重组后的秘密
       tag-split-secret: 拆分秘密
       tag-recombine: 重组
+  secret-key-generator:
+    title: 密钥生成器
+    description: 生成随机密钥，用于对会话、令牌或 Webhook 进行签名，并可选择应用所需的长度和编码
+    texts:
+      label-size: 密钥长度
+      label-size-option: "{bits} 位（{bytes} 字节）"
+      label-encoding: 编码
+      button-generate: 生成新密钥
   short-urls-expander:
     title: 短链接展开器
     description: 将短链接展开为完整链接

@@ -8186,6 +8186,14 @@ tools:
       title-recombined-secret: Segredo recombinado
       tag-split-secret: Segredo Dividido
       tag-recombine: Recombinar
+  secret-key-generator:
+    title: Gerador de chave secreta
+    description: Gere uma chave secreta aleatória para assinar sessões, tokens ou webhooks, com o tamanho e a codificação de que seu aplicativo precisa
+    texts:
+      label-size: Tamanho da chave
+      label-size-option: "{bits} bits ({bytes} bytes)"
+      label-encoding: Codificação
+      button-generate: Gerar nova chave
   short-urls-expander:
     title: Expansor de URLs curtas
     description: Expandir URLs curtas para exibir URLs completas
