@@ -212,10 +212,15 @@ tools:
     uppercase: Uppercase (ABC...)
     lowercase: Lowercase (abc...)
     numbers: Numbers (123...)
-    symbols: Symbols (!,
+    symbols: 'Symbols (!, #, $...)'
     length: Password length
     count: Number of passwords to generate
     excludeSimilar: Exclude similar characters (Il1O0o)
+    minLetters: Minimum letters
+    minNumbers: Minimum numbers
+    minSymbols: Minimum symbols
+    minimumsExceedLength: The minimums add up to more than the password length
+    noPasswordGenerated: No password could be generated with the current settings. Enable at least one character type or lower the minimums.
     customCharacters: Additional characters
     customCharactersPlaceholder: Add your own characters to the password alphabet
     passwordPlaceholder: Your password...
