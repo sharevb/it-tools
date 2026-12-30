@@ -8287,11 +8287,13 @@ tools:
     title: Trình xem trước SVG
     description: Xem trước các tệp SVG
     texts:
+      message-no-svg: Chưa tải SVG nào
       title-upload-a-svg-file: Tải lên tệp SVG
       title-raw-svg-content: "Nội dung SVG thô:"
       placeholder-paste-raw-svg-content-here: Dán nội dung SVG thô vào đây...
       label-select-background: "Chọn hình nền:"
       title-svg-preview: Xem trước SVG
+      tag-invalid-svg: SVG này không hợp lệ nên không thể hiển thị.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Bảng tóm tắt các lệnh Tmux

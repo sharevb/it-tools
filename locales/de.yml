@@ -8533,11 +8533,13 @@ tools:
     title: SVG-Vorschau
     description: Vorschau der SVG-Dateien
     texts:
+      message-no-svg: Noch kein SVG geladen
       title-upload-a-svg-file: Laden Sie eine SVG-Datei hoch.
       title-raw-svg-content: "Unverarbeiteter SVG-Inhalt:"
       placeholder-paste-raw-svg-content-here: Fügen Sie hier den rohen SVG-Inhalt ein...
       label-select-background: "Hintergrund auswählen:"
       title-svg-preview: SVG-Vorschau
+      tag-invalid-svg: Dieses SVG ist ungültig und kann daher nicht angezeigt werden.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux-Befehlsübersicht

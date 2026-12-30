@@ -225,7 +225,7 @@ export function getOption43Infos(ip_addr: string, wifi_vendor: string, dhcp_vend
       );
     case 'aruba_01':
       option43_type = 'ip';
-      option43_value = ip_addr;
+      option43_value = ip_addr_array.join(' ');
       option60_type = 'ascii';
       option60_value = 'ArubaAP';
       return renderSettings(
@@ -290,7 +290,7 @@ export function getOption43Infos(ip_addr: string, wifi_vendor: string, dhcp_vend
     case 'cambium_01':
       option43_type = 'ascii';
       // option43_subtype = "01";
-      option43_value = `"https://${ip_addr[0]}"`;
+      option43_value = `"https://${ip_addr_array[0] ?? ''}"`;
       // option60_type = "ascii";
       // option60_value = "Ruckus CPE";
       // vendor_link = "https://docs.commscope.com/bundle/zd-10.2-userguide/page/GUID-D5CF7FE0-D73F-4B4B-95C8-08CAB5B235D5.html";
@@ -305,7 +305,7 @@ export function getOption43Infos(ip_addr: string, wifi_vendor: string, dhcp_vend
         diff_number,
       );
     case 'linux_01':
-      return `Linux:<br />Option 43 (IP-address): ${ip_addr}<br /> You also <b>need</b>:<br />Option 60 (String): "ArubaAP".`;
+      return `Linux:<br />Option 43 (IP-address): ${ip_addr_array.join(' ')}<br /> You also <b>need</b>:<br />Option 60 (String): "ArubaAP".`;
     case 'netgear_01':
       option43_type = 'hex';
       option43_subtype = '0204';

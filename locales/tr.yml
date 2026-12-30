@@ -8327,11 +8327,13 @@ tools:
     title: SVG Önizleyici
     description: SVG dosyalarının önizlemesi
     texts:
+      message-no-svg: Henüz SVG yüklenmedi
       title-upload-a-svg-file: SVG Dosyası Yükle
       title-raw-svg-content: "Ham SVG İçeriği:"
       placeholder-paste-raw-svg-content-here: Ham SVG içeriğini buraya yapıştırın...
       label-select-background: "Arka plan seçin:"
       title-svg-preview: SVG Önizlemesi
+      tag-invalid-svg: Bu SVG geçerli değil, bu nedenle görüntülenemiyor.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Tmux Komutları Hızlı Referans Kılavuzu

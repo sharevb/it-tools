@@ -8180,11 +8180,13 @@ tools:
     title: معاينة ملفات SVG
     description: معاينة ملفات SVG
     texts:
+      message-no-svg: لم يتم تحميل أي ملف SVG بعد
       title-upload-a-svg-file: قم بتحميل ملف SVG
       title-raw-svg-content: "محتوى SVG الخام:"
       placeholder-paste-raw-svg-content-here: ألصق محتوى SVG الخام هنا...
       label-select-background: "اختر الخلفية:"
       title-svg-preview: معاينة SVG
+      tag-invalid-svg: ملف SVG هذا غير صالح، لذا لا يمكن عرضه.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: دليل أوامر Tmux

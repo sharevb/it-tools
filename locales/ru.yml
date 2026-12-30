@@ -8351,11 +8351,13 @@ tools:
     title: Предварительный просмотр SVG
     description: Предварительный просмотр SVG-файлов
     texts:
+      message-no-svg: SVG еще не загружен
       title-upload-a-svg-file: Загрузите SVG-файл
       title-raw-svg-content: "Исходный SVG-контент:"
       placeholder-paste-raw-svg-content-here: Вставьте сюда исходный SVG-контент...
       label-select-background: "Выберите фон:"
       title-svg-preview: Предварительный просмотр SVG
+      tag-invalid-svg: Этот SVG недействителен, поэтому его невозможно отобразить.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Шпаргалка по командам Tmux

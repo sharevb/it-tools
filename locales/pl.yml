@@ -8342,11 +8342,13 @@ tools:
     title: Podgląd SVG
     description: Podgląd plików SVG
     texts:
+      message-no-svg: Nie wczytano jeszcze pliku SVG
       title-upload-a-svg-file: Prześlij plik SVG
       title-raw-svg-content: "Surowa zawartość SVG:"
       placeholder-paste-raw-svg-content-here: Wklej tutaj surową zawartość SVG...
       label-select-background: "Wybierz tło:"
       title-svg-preview: Podgląd SVG
+      tag-invalid-svg: Ten plik SVG jest nieprawidłowy, więc nie można go wyświetlić.
       tag-const-svgcontent-ref: stała svgContent = ref
   tmux-memo:
     title: Arkusz ściągawek poleceń Tmux

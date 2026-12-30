@@ -40,38 +40,31 @@ const matcher = computed(() => {
 
 const batchLines = computed(() => batchInput.value.split(/\r?\n/).filter((l) => l.trim().length > 0));
 
-function highlightDiff(line: string) {
-  if (!matcher.value) {
-    return line;
-  }
+function splitOnMatch(line: string): { text: string; type?: 'pre' | 'hit' | 'post' | 'no-match' }[] {
   const re = regex.value;
-  if (!re) {
-    return line;
+  if (!matcher.value || !re) {
+    return [{ text: line }];
   }
 
-  const m = line.match(re);
-  if (!m) {
-    return `<span class="no-match">${line}</span>`;
+  const match = line.match(re);
+  if (!match) {
+    return [{ text: line, type: 'no-match' }];
   }
 
-  const match = m[0];
-  const idx = line.indexOf(match);
-  if (idx === -1) {
-    return line;
-  }
-
-  return (
-    `<span class="pre">${line.slice(0, idx)}</span>` +
-    `<span class="hit">${match}</span>` +
-    `<span class="post">${line.slice(idx + match.length)}</span>`
-  );
+  const start = match.index ?? 0;
+  const end = start + match[0].length;
+  return [
+    { text: line.slice(0, start), type: 'pre' },
+    { text: line.slice(start, end), type: 'hit' },
+    { text: line.slice(end), type: 'post' },
+  ];
 }
 
 const batchResults = computed(() =>
   batchLines.value.map((line) => ({
     line,
     isMatch: matcher.value ? matcher.value(line) : false,
-    html: highlightDiff(line),
+    parts: splitOnMatch(line),
   })),
 );
 </script>
@@ -123,7 +116,9 @@ const batchResults = computed(() =>
       <div class="pico-batch-results">
         <div v-for="(r, i) in batchResults" :key="i" class="batch-line">
           <NAlert :type="r.isMatch ? 'success' : 'error'" :bordered="false">
-            <div class="diff-line" v-html="r.html" />
+            <div class="diff-line">
+              <span v-for="(part, j) in r.parts" :key="j" :class="part.type">{{ part.text }}</span>
+            </div>
           </NAlert>
         </div>
       </div>

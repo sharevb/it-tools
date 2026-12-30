@@ -8375,11 +8375,13 @@ tools:
     title: Visualizador de SVG
     description: Pré-visualização de arquivos SVG
     texts:
+      message-no-svg: Nenhum SVG carregado ainda
       title-upload-a-svg-file: Carregar um arquivo SVG
       title-raw-svg-content: "Conteúdo SVG bruto:"
       placeholder-paste-raw-svg-content-here: Cole aqui o conteúdo SVG bruto...
       label-select-background: "Selecione o plano de fundo:"
       title-svg-preview: Pré-visualização SVG
+      tag-invalid-svg: Este SVG não é válido, portanto não pode ser exibido.
       tag-const-svgcontent-ref: const svgContent = ref
   tmux-memo:
     title: Guia de comandos Tmux

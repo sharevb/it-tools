@@ -8418,11 +8418,13 @@ tools:
     title: Réamhamharcóir SVG
     description: Réamhamharc ar chomhaid SVG
     texts:
+      message-no-svg: Níl aon SVG lódáilte fós
       title-upload-a-svg-file: Uaslódáil Comhad SVG
       title-raw-svg-content: "Ábhar SVG Amh:"
       placeholder-paste-raw-svg-content-here: Greamaigh ábhar SVG amh anseo...
       label-select-background: "Roghnaigh cúlra:"
       title-svg-preview: Réamhamharc SVG
+      tag-invalid-svg: Níl an SVG seo bailí, mar sin ní féidir é a thaispeáint.
       tag-const-svgcontent-ref: const svgContent = tag
   tmux-memo:
     title: Bileog Cheat Ordú Tmux

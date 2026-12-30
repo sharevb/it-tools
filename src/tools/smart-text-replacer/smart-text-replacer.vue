@@ -1,6 +1,7 @@
 <!-- eslint-disable vue/no-side-effects-in-computed-properties -->
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
+import { addLineBreaks, highlightMatches } from './smart-text-replacer.service';
 import { useCopy } from '@/composable/copy';
 
 const { t } = useI18n();
@@ -20,7 +21,6 @@ const currentActiveIndex = ref(0);
 const totalMatches = ref(0);
 
 const highlightedText = computed(() => {
-  const findWhatValue = findWhat.value;
   let strValue = str.value;
 
   if (!strValue) {
@@ -31,35 +31,23 @@ const highlightedText = computed(() => {
     strValue = strValue.replace(/\r?\n/g, '');
   }
 
-  if (addLineBreakRegex.value) {
-    const addLBRegex = new RegExp(addLineBreakRegex.value, matchCase.value ? 'g' : 'gi');
-    if (addLineBreakPlace.value === 'before') {
-      strValue = strValue.replace(addLBRegex, (m) => `\n${m}`);
-    } else if (addLineBreakPlace.value === 'after') {
-      strValue = strValue.replace(addLBRegex, (m) => `${m}\n`);
-    } else if (addLineBreakPlace.value === 'place') {
-      strValue = strValue.replace(addLBRegex, '\n');
-    }
-  }
+  strValue = addLineBreaks({
+    text: strValue,
+    pattern: addLineBreakRegex.value,
+    place: addLineBreakPlace.value,
+    matchCase: matchCase.value,
+  });
   if (splitEveryCharacterCounts.value) {
     strValue = strValue.replace(new RegExp(`[^\n]{${splitEveryCharacterCounts.value}}`, 'g'), (m) => `${m}\n`);
   }
 
-  if (!findWhatValue) {
-    return strValue;
+  const { html, count } = highlightMatches({ text: strValue, search: findWhat.value, matchCase: matchCase.value });
+  if (findWhat.value) {
+    totalMatches.value = count;
+    // Reset to -1 to ensure the first match is highlighted upon next search
+    currentActiveIndex.value = -1;
   }
-
-  const regex = new RegExp(findWhatValue, matchCase.value ? 'g' : 'gi');
-  let index = 0;
-  const newStr = strValue.replace(regex, (match) => {
-    index++;
-    return `<span class="${match === findWhatValue ? 'highlight' : 'outline'}">${match}</span>`;
-  });
-
-  totalMatches.value = index;
-  // Reset to -1 to ensure the first match is highlighted upon next search
-  currentActiveIndex.value = -1;
-  return newStr;
+  return html;
 });
 
 // Automatically highlight the first occurrence after any change
@@ -128,7 +116,13 @@ function findNext() {
   updateHighlighting();
 }
 
-const { copy } = useCopy({ source: highlightedText });
+// The replacements are made in the rendered result, so that is what gets copied.
+const output = ref<HTMLElement>();
+const { copy: copyText } = useCopy();
+
+function copy() {
+  return copyText(output.value?.textContent ?? '');
+}
 </script>
 
 <template>
@@ -203,8 +197,8 @@ const { copy } = useCopy({ source: highlightedText });
       </n-form-item>
     </div>
     <c-card v-if="highlightedText" mt-60px flex items-center gap-5px font-mono>
-      <!-- //NOSONAR -->
-      <div flex-1 break-anywhere text-wrap style="white-space: pre-wrap" v-html="highlightedText" />
+      <!-- The service escapes the text, only its own highlight tags are HTML. //NOSONAR -->
+      <div ref="output" flex-1 break-anywhere text-wrap style="white-space: pre-wrap" v-html="highlightedText" />
 
       <c-button @click="copy()">
         <icon-mdi:content-copy />
