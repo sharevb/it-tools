@@ -27,7 +27,8 @@ export const config = figue({
       doc: 'Application current env',
       format: 'enum',
       values: ['production', 'development', 'preview', 'test'],
-      default: 'development',
+      // A build without VITE_VERCEL_ENV is still a production one: no link to the UI demo, which it doesn't include
+      default: import.meta.env.PROD ? 'production' : 'development',
       env: 'VITE_VERCEL_ENV',
     },
   },
