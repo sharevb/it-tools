@@ -6082,6 +6082,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Falha ao mesclar: {0}\\n\\nCom entrada: {1}"
     text:
       regenerate-uids: Regenerar UIDs
+  unicode-number-converter:
+    title: Conversor de números Unicode
+    description: Converta os números de qualquer escrita (persa, árabe, hindi, chinês, japonês, tailandês...) para os algarismos comuns 0-9 e mantenha o restante do texto como está
+    texts:
+      label-input: Seu texto
+      placeholder-input: Digite aqui seu texto com números...
+      label-output: Texto com algarismos 0-9
+      label-chinese-numerals: Numerais chineses e japoneses (三百二十五 para 325)
+      note-chinese-numerals: Desative esta opção para textos comuns, em que esses caracteres também fazem parte de palavras
+      label-separators: Separadores e sinal de porcentagem árabes e persas (۱۲٬۳۴۵٫۶۷ para 12,345.67)
+      label-styled-numbers: Números sobrescritos, subscritos e circulados (x² para x2, ① para 1)
   integer-base-converter:
     texts:
       label-input-number: Número de entrada

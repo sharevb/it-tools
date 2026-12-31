@@ -6153,6 +6153,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Unione non riuscita: {0}\\n\\nCon input: {1}"
     text:
       regenerate-uids: Rigenera gli UID
+  unicode-number-converter:
+    title: Convertitore di numeri Unicode
+    description: Converti i numeri di qualsiasi scrittura (persiano, arabo, hindi, cinese, giapponese, thai...) nelle normali cifre 0-9, lasciando invariato il resto del testo
+    texts:
+      label-input: Il tuo testo
+      placeholder-input: Inserisci qui il tuo testo con i numeri...
+      label-output: Testo con cifre 0-9
+      label-chinese-numerals: Numeri cinesi e giapponesi (三百二十五 in 325)
+      note-chinese-numerals: Disattiva questa opzione per il testo normale, dove questi caratteri fanno parte anche di parole
+      label-separators: Separatori e segno di percentuale arabi e persiani (۱۲٬۳۴۵٫۶۷ in 12,345.67)
+      label-styled-numbers: Numeri in apice, in pedice e cerchiati (x² in x2, ① in 1)
   integer-base-converter:
     texts:
       label-input-number: Numero di input

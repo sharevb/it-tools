@@ -6463,6 +6463,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Zusammenführung fehlgeschlagen: {0}\\n\\nMit Eingabe: {1}"
     text:
       regenerate-uids: UIDs neu generieren
+  unicode-number-converter:
+    title: Unicode-Zahlen-Konverter
+    description: Wandeln Sie die Zahlen beliebiger Schriften (Persisch, Arabisch, Hindi, Chinesisch, Japanisch, Thai...) in die üblichen Ziffern 0-9 um, der übrige Text bleibt unverändert
+    texts:
+      label-input: Ihr Text
+      placeholder-input: Geben Sie hier Ihren Text mit Zahlen ein...
+      label-output: Text mit den Ziffern 0-9
+      label-chinese-numerals: Chinesische und japanische Zahlzeichen (三百二十五 zu 325)
+      note-chinese-numerals: Schalten Sie dies für normalen Text aus, in dem diese Zeichen auch Teil von Wörtern sind
+      label-separators: Arabische und persische Trennzeichen und Prozentzeichen (۱۲٬۳۴۵٫۶۷ zu 12,345.67)
+      label-styled-numbers: Hochgestellte, tiefgestellte und eingekreiste Zahlen (x² zu x2, ① zu 1)
   integer-base-converter:
     texts:
       label-input-number: Eingabenummer

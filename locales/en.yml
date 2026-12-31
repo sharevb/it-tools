@@ -6276,6 +6276,19 @@ tools:
         failed-to-merge-e-n-nwith-input-input: 'Failed to merge: {0}\n\nWith input: {1}'
     text:
       regenerate-uids: Regenerate UIDs
+  unicode-number-converter:
+    title: Unicode number converter
+    description: >-
+      Convert the numbers of any script (Persian, Arabic, Hindi, Chinese, Japanese, Thai...) to the usual 0-9 digits,
+      and keep the rest of the text as it is
+    texts:
+      label-input: Your text
+      placeholder-input: Put your text with numbers here...
+      label-output: Text with 0-9 digits
+      label-chinese-numerals: 'Chinese and Japanese numerals (三百二十五 to 325)'
+      note-chinese-numerals: Turn this off for normal text, where these characters are also part of words
+      label-separators: 'Arabic and Persian separators and percent sign (۱۲٬۳۴۵٫۶۷ to 12,345.67)'
+      label-styled-numbers: 'Superscript, subscript and circled numbers (x² to x2, ① to 1)'
   integer-base-converter:
     texts:
       label-input-number: Input number

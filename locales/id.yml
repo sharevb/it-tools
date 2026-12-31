@@ -6198,6 +6198,17 @@ tools:
         failed-to-merge-e-n-nwith-input-input: "Gagal menggabungkan: {0}\\n\\nDengan masukan: {1}"
     text:
       regenerate-uids: Buat ulang UID
+  unicode-number-converter:
+    title: Konverter angka Unicode
+    description: Ubah angka dari aksara apa pun (Persia, Arab, Hindi, Tionghoa, Jepang, Thai...) menjadi digit 0-9 yang biasa, dan biarkan teks lainnya apa adanya
+    texts:
+      label-input: Teks Anda
+      placeholder-input: Masukkan teks Anda yang berisi angka di sini...
+      label-output: Teks dengan digit 0-9
+      label-chinese-numerals: Angka Tionghoa dan Jepang (三百二十五 menjadi 325)
+      note-chinese-numerals: Nonaktifkan untuk teks biasa, karena karakter ini juga menjadi bagian dari kata
+      label-separators: Pemisah dan tanda persen Arab dan Persia (۱۲٬۳۴۵٫۶۷ menjadi 12,345.67)
+      label-styled-numbers: Angka superskrip, subskrip, dan dalam lingkaran (x² menjadi x2, ① menjadi 1)
   integer-base-converter:
     texts:
       label-input-number: Masukkan angka

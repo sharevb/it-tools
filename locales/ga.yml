@@ -6609,6 +6609,17 @@ tools:
     ical-generator:
       texts:
         label-description: Cur síos
+  unicode-number-converter:
+    title: Tiontaire uimhreacha Unicode
+    description: Tiontaigh uimhreacha as aon script (Peirsis, Araibis, Hiondúis, Sínis, Seapáinis, Téalainnis...) go dtí na gnáthdhigití 0-9, agus coinnigh an chuid eile den téacs mar atá
+    texts:
+      label-input: Do théacs
+      placeholder-input: Cuir do théacs ina bhfuil uimhreacha anseo...
+      label-output: Téacs le digití 0-9
+      label-chinese-numerals: Uimhreacha Síneacha agus Seapánacha (三百二十五 → 325)
+      note-chinese-numerals: Múch é seo i gcás gnáth-théacs, áit a mbíonn na carachtair seo ina gcuid d'fhocail freisin
+      label-separators: Deighilteoirí agus comhartha céatadáin na hAraibise agus na Peirsise (۱۲٬۳۴۵٫۶۷ → 12,345.67)
+      label-styled-numbers: Uimhreacha forscripte, foscripte agus ciorclaithe (x² → x2, ① → 1)
   integer-base-converter:
     texts:
       label-input-number: Uimhir ionchuir
