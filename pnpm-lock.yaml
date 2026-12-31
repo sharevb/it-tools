@@ -417,8 +417,8 @@ importers:
         specifier: ^0.13.0
         version: 0.13.0
       '@vicons/tabler':
-        specifier: ^0.12.0
-        version: 0.12.0
+        specifier: ^0.13.0
+        version: 0.13.0
       '@visioncortex/vtracer':
         specifier: 1.0.0
         version: 1.0.0(patch_hash=d870fa673890b72d656f18608878e759d25c75433a9440690e2f998d723ce158)
@@ -5160,8 +5160,8 @@ packages:
   '@vicons/material@0.13.0':
     resolution: {integrity: sha512-lKVxFNprM+CaBkUH3gt6VjIeiMsKQl2zARQMwTCZruQl2vRHzyeZiKeCflWS99CEfv2JzX/6y697smxlzyxcVw==}
 
-  '@vicons/tabler@0.12.0':
-    resolution: {integrity: sha512-3+wUFuxb7e8OzZ8Wryct1pzfA2vyoF4lwW98O9s27ZrfCGaJGNmqG+q8A7vQ92Mf+COCgxpK+rhNPTtTvaU6qw==}
+  '@vicons/tabler@0.13.0':
+    resolution: {integrity: sha512-AykuhiqjszkIoAL/7knIFm6RDOBS1ZmQdJfQ+RNLEah0fVsxykUFCfMBSNZh8lOzC85EtdD1k5g/sv5GYk0Ohg==}
 
   '@visioncortex/vtracer@1.0.0':
     resolution: {integrity: sha512-KA3IvAGpKeMFCLo3BxsQRlBrHKjlBUnn497uWS/sUwbrOyHEtbqROPdoPq15v3lkACt3WK7zLMp6pmHUbEebIg==}
@@ -15821,7 +15821,7 @@ snapshots:
 
   '@vicons/material@0.13.0': {}
 
-  '@vicons/tabler@0.12.0': {}
+  '@vicons/tabler@0.13.0': {}
 
   '@visioncortex/vtracer@1.0.0(patch_hash=d870fa673890b72d656f18608878e759d25c75433a9440690e2f998d723ce158)': {}
 
