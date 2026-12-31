@@ -195,7 +195,7 @@ overrides:
   monaco-editor>dompurify: ^3.5.2
   '@dice-roller/rpg-dice-roller>mathjs': ^15.3.0
   oxfmt>tinypool: ^2.2.0
-  js-sha256: ^0.11.1
+  js-sha256: ^1.0.0
   xlsx: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
 
 patchedDependencies:
@@ -8372,8 +8372,8 @@ packages:
   js-cookie@3.0.8:
     resolution: {integrity: sha512-yeJd4aNAdYZQjaon2bpD/Gb0B/omw7HQOsynXXcOiWVCacbBcPlgn8S/d1X6blFSaHao7ozqtW7NZW19xpCtIw==}
 
-  js-sha256@0.11.1:
-    resolution: {integrity: sha512-o6WSo/LUvY2uC4j7mO50a2ms7E/EAdbP0swigLV+nzHKTTaYnaLIWJ02VdXrsJX0vGedDESQnLsOekr94ryfjg==}
+  js-sha256@1.1.0:
+    resolution: {integrity: sha512-1RbCPZbbTi4BuTGrbREOz/AvAuLFcKowsALy9LhBrRMmlTMiNSwA1MwcqYbCFfVg6rvbFwJ/qqJlw8aBz3S9oA==}
 
   js-string-escape@1.0.1:
     resolution: {integrity: sha512-Smw4xcfIQ5LVjAOuJCvN/zIodzA/BBSsluuoSykP+lUvScIi4U6RJLfwHet5cxFnCswUjISV8oAXaqaJDY3chg==}
@@ -13638,7 +13638,7 @@ snapshots:
 
   '@it-tools/bip39@0.0.4':
     dependencies:
-      js-sha256: 0.11.1
+      js-sha256: 1.1.0
       nanoid: 3.3.20
 
   '@it-tools/oggen@1.3.0': {}
@@ -19361,7 +19361,7 @@ snapshots:
 
   js-cookie@3.0.8: {}
 
-  js-sha256@0.11.1: {}
+  js-sha256@1.1.0: {}
 
   js-string-escape@1.0.1: {}
 
