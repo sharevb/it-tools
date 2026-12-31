@@ -5040,6 +5040,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: This date is invalid for this format
       placeholder-put-your-date-string-here: Put your date string here...
+      format-jalali: Jalali
       placeholder-invalid-date: Invalid date...
       button-add-timezone: Add Timezone
       placeholder-select-timezone: Select a timezone...
@@ -8378,6 +8379,14 @@ tools:
       title-recombined-secret: Recombined secret
       tag-split-secret: Split Secret
       tag-recombine: Recombine
+  secret-key-generator:
+    title: Secret key generator
+    description: Generate a random secret key to sign sessions, tokens or webhooks, with the size and encoding your application needs
+    texts:
+      label-size: Key size
+      label-size-option: '{bits} bits ({bytes} bytes)'
+      label-encoding: Encoding
+      button-generate: Generate new key
   short-urls-expander:
     title: Short Urls Expander
     description: Expand short urls to target full urls

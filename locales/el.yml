@@ -5060,6 +5060,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Αυτή η ημερομηνία δεν είναι έγκυρη για αυτήν τη μορφή
       placeholder-put-your-date-string-here: Βάλτε εδώ την ημερομηνία που θέλετε...
+      format-jalali: Τζαλαλί
       placeholder-invalid-date: Μη έγκυρη ημερομηνία...
       button-add-timezone: Προσθήκη ζώνης ώρας
       placeholder-select-timezone: Επιλέξτε μια ζώνη ώρας...
@@ -8414,6 +8415,14 @@ tools:
       title-recombined-secret: Ανασυνδυασμένο μυστικό
       tag-split-secret: Διαχωρισμένο μυστικό
       tag-recombine: Ανασυνδυασμός
+  secret-key-generator:
+    title: Γεννήτρια μυστικών κλειδιών
+    description: Δημιουργήστε ένα τυχαίο μυστικό κλειδί για την υπογραφή συνεδριών, διακριτικών ή webhooks, με το μέγεθος και την κωδικοποίηση που χρειάζεται η εφαρμογή σας
+    texts:
+      label-size: Μέγεθος κλειδιού
+      label-size-option: "{bits} bit ({bytes} byte)"
+      label-encoding: Κωδικοποίηση
+      button-generate: Δημιουργία νέου κλειδιού
   short-urls-expander:
     title: Επεκτατήρας σύντομων URL
     description: Αναπτύξτε σύντομες διευθύνσεις URL για να στοχεύσετε ολόκληρες

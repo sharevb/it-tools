@@ -5465,6 +5465,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Denne datoen er ugyldig for dette formatet
       placeholder-put-your-date-string-here: Sett inn datoen din her...
+      format-jalali: Jalali
       placeholder-invalid-date: Ugyldig dato...
       button-add-timezone: Legg til tidssone
       placeholder-select-timezone: Velg en tidssone...
@@ -8099,6 +8100,14 @@ tools:
       title-recombined-secret: Rekombinert hemmelighet
       tag-split-secret: Del hemmeligheten
       tag-recombine: Rekombiner
+  secret-key-generator:
+    title: Generator for hemmelige nøkler
+    description: Generer en tilfeldig hemmelig nøkkel for å signere økter, tokener eller webhooks, med den størrelsen og kodingen applikasjonen din trenger
+    texts:
+      label-size: Nøkkelstørrelse
+      label-size-option: "{bits} biter ({bytes} byte)"
+      label-encoding: Koding
+      button-generate: Generer ny nøkkel
   short-urls-expander:
     title: Utvider for korte URL-er
     description: Utvid korte nettadresser for å målrette mot fullstendige nettadresser

@@ -82,4 +82,43 @@ test.describe('Date time converter', () => {
       });
     });
   });
+
+  test('A jalali date is detected and correctly converted', async ({ page }) => {
+    const format = page.getByTestId('date-time-converter-format-select');
+    await page.getByTestId('date-time-converter-input').fill('۱۴۰۵/۱۰/۰۹ ۱۴:۳۰');
+
+    await expect(format).toHaveText('Jalali', { useInnerText: true });
+    await expect(page.getByTestId('Jalali')).toHaveValue('1405/10/09 14:30:00');
+    await expect(page.getByTestId('ISO 8601')).toHaveValue('2026-12-30T14:30:00+01:00');
+
+    await page.getByTestId('date-time-converter-input').fill('1404/12/30');
+    await expect(page.getByText('This date is invalid for this format')).toBeVisible();
+
+    await page.getByTestId('date-time-converter-input').fill('2026-12-30T14:30:00+01:00');
+    await expect(format).toHaveText('ISO 8601', { useInnerText: true });
+    await expect(page.getByTestId('Jalali')).toHaveValue('1405/10/09 14:30:00');
+  });
+
+  test('A jalali date can be typed with dashes when the format is selected', async ({ page }) => {
+    const format = page.getByTestId('date-time-converter-format-select');
+    await format.click();
+    await format.getByText('Jalali', { exact: true }).click();
+    await page.getByTestId('date-time-converter-input').pressSequentially('1405-10-09');
+
+    await expect(format).toHaveText('Jalali', { useInnerText: true });
+    await expect(page.getByTestId('ISO 9075')).toHaveValue('2026-12-30 00:00:00');
+  });
+
+  test('A jalali date can be typed with dashes in other languages', async ({ page }) => {
+    await page.evaluate(() => localStorage.setItem('locale', 'de'));
+    await page.reload();
+
+    const format = page.getByTestId('date-time-converter-format-select');
+    await format.click();
+    await format.getByText(/^(Jalali|Dschalali)$/).click();
+    await page.getByTestId('date-time-converter-input').pressSequentially('1405-10-09');
+
+    await expect(format).toHaveText(/^(Jalali|Dschalali)$/, { useInnerText: true });
+    await expect(page.getByTestId('ISO 9075')).toHaveValue('2026-12-30 00:00:00');
+  });
 });

@@ -5455,6 +5455,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Deze datum is ongeldig voor dit formaat
       placeholder-put-your-date-string-here: Voer hier uw datumreeks in...
+      format-jalali: Jalali
       placeholder-invalid-date: Ongeldige datum...
       button-add-timezone: Tijdzone toevoegen
       placeholder-select-timezone: Selecteer een tijdzone...
@@ -8134,6 +8135,14 @@ tools:
       title-recombined-secret: Gerecombineerd geheim
       tag-split-secret: Gespleten geheim
       tag-recombine: Recombineren
+  secret-key-generator:
+    title: Generator voor geheime sleutels
+    description: Genereer een willekeurige geheime sleutel om sessies, tokens of webhooks te ondertekenen, met de grootte en codering die uw toepassing nodig heeft
+    texts:
+      label-size: Sleutelgrootte
+      label-size-option: "{bits} bits ({bytes} bytes)"
+      label-encoding: Codering
+      button-generate: Nieuwe sleutel genereren
   short-urls-expander:
     title: Korte URL's Expander
     description: Breid korte URL's uit om volledige URL's te targeten

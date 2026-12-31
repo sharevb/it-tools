@@ -5460,6 +5460,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Ngày này không hợp lệ cho định dạng này
       placeholder-put-your-date-string-here: Đặt chuỗi ngày của bạn vào đây...
+      format-jalali: Jalali
       placeholder-invalid-date: Ngày không hợp lệ...
       button-add-timezone: Thêm múi giờ
       placeholder-select-timezone: Chọn múi giờ...
@@ -8098,6 +8099,14 @@ tools:
       title-recombined-secret: Bí mật được kết hợp lại
       tag-split-secret: Bí mật chia tách
       tag-recombine: Kết hợp lại
+  secret-key-generator:
+    title: Trình tạo khóa bí mật
+    description: Tạo khóa bí mật ngẫu nhiên để ký phiên, token hoặc webhook, với kích thước và kiểu mã hóa mà ứng dụng của bạn cần
+    texts:
+      label-size: Kích thước khóa
+      label-size-option: "{bits} bit ({bytes} byte)"
+      label-encoding: Mã hóa
+      button-generate: Tạo khóa mới
   short-urls-expander:
     title: Mở rộng URL ngắn
     description: Mở rộng các url ngắn để nhắm mục tiêu đến các url đầy đủ

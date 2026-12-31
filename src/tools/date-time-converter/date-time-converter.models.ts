@@ -1,5 +1,6 @@
 import * as _ from 'es-toolkit/compat';
 import { addMilliseconds } from 'date-fns';
+import { isValidJalaaliDate, toGregorian, toJalaali } from 'jalaali-js';
 import Long from 'long';
 
 export {
@@ -25,6 +26,10 @@ export {
   dateToWin32FileTime,
   lDAPTimestampToDate,
   dateToLDAPTimestamp,
+  isJalaliDateString,
+  isPartialJalaliDateString,
+  dateToJalali,
+  jalaliToDate,
 };
 
 const ISO8601_REGEX =
@@ -44,6 +49,10 @@ const JS_DATE_REGEX =
 
 const LDAP_TIMESTAMP_REGEX =
   /^([0-9]{4})(0[0-9]|1[012])([012][0-9]|3[01])([01][0-9]|2[0123])([0-5][0-9])([0-5][0-9])Z$/;
+
+// Only the years 1000 to 1599 (1621 to 2221 in gregorian) are supported, to not mistake a gregorian date like 2024/01/15 for a jalali one
+const JALALI_REGEX = /^(1[0-5]\d{2})([/-])(\d{1,2})\2(\d{1,2})(?:\s+([01]?\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?)?$/;
+const PARTIAL_JALALI_REGEX = /^1(?:[0-5](?:\d(?:\d(?:[/-]\d{0,2}(?:[/-]\d{0,2}(?:\s+[\d:]*)?)?)?)?)?)?$/;
 
 function createRegexMatcher(regex: RegExp) {
   return (date?: string) => !_.isNil(date) && regex.test(date);
@@ -143,4 +152,47 @@ function lDAPTimestampToDate(ldapTimestamp: string) {
 function dateToLDAPTimestamp(date: Date) {
   const pad2 = (n: number) => n.toString().padStart(2, '0');
   return `${date.getUTCFullYear()}${pad2(date.getUTCMonth() + 1)}${pad2(date.getUTCDate())}${pad2(date.getUTCHours())}${pad2(date.getUTCMinutes())}${pad2(date.getUTCSeconds())}Z`;
+}
+
+function normalizeJalaliDateString(date: string) {
+  return date
+    .trim()
+    .replace(/[۰-۹]/g, (digit) => String(digit.charCodeAt(0) - '۰'.charCodeAt(0)))
+    .replace(/[٠-٩]/g, (digit) => String(digit.charCodeAt(0) - '٠'.charCodeAt(0)));
+}
+
+// With dashes, 1405-10-09 is also a valid ISO 8601 date, so only the dates with slashes are recognized as jalali
+function isJalaliDateString(date?: string) {
+  return !_.isNil(date) && date.includes('/') && JALALI_REGEX.test(normalizeJalaliDateString(date));
+}
+
+// Whether the string is, or could become while typing, a jalali date with any separator
+function isPartialJalaliDateString(date: string) {
+  return PARTIAL_JALALI_REGEX.test(normalizeJalaliDateString(date));
+}
+
+function dateToJalali(date: Date) {
+  const { jy, jm, jd } = toJalaali(date.getFullYear(), date.getMonth() + 1, date.getDate());
+  const pad = (value: number) => String(value).padStart(2, '0');
+
+  return `${jy}/${pad(jm)}/${pad(jd)} ${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`;
+}
+
+function jalaliToDate(jalaliDate: string) {
+  const match = normalizeJalaliDateString(jalaliDate).match(JALALI_REGEX);
+
+  if (!match) {
+    return new Date(Number.NaN);
+  }
+
+  const [, year, , month, day, hours = 0, minutes = 0, seconds = 0] = match;
+  const [jy, jm, jd] = [Number(year), Number(month), Number(day)];
+
+  if (!isValidJalaaliDate(jy, jm, jd)) {
+    return new Date(Number.NaN);
+  }
+
+  const { gy, gm, gd } = toGregorian(jy, jm, jd);
+
+  return new Date(gy, gm - 1, gd, Number(hours), Number(minutes), Number(seconds));
 }

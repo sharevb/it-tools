@@ -6306,6 +6306,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Tá an dáta seo neamhbhailí don fhormáid seo
       placeholder-put-your-date-string-here: Cuir do theaghrán dáta anseo...
+      format-jalali: Jalali
       placeholder-invalid-date: Dáta neamhbhailí...
       button-add-timezone: Cuir Crios Ama leis
       placeholder-select-timezone: Roghnaigh crios ama...
@@ -8228,6 +8229,14 @@ tools:
       title-recombined-secret: Rún athcheangailte
       tag-split-secret: Rún Scoilte
       tag-recombine: Athcheangail
+  secret-key-generator:
+    title: Gineadóir eochracha rúnda
+    description: Gin eochair rúnda randamach chun seisiúin, comharthaí nó webhooks a shíniú, leis an méid agus an t-ionchódú atá ag teastáil ó d'fheidhmchlár
+    texts:
+      label-size: Méid na heochrach
+      label-size-option: "{bits} giotán ({bytes} beart)"
+      label-encoding: Ionchódú
+      button-generate: Gin eochair nua
   short-urls-expander:
     title: Leathnaitheoir URLanna Gearra
     description: Leathnaigh URLanna gearra chun díriú ar URLanna iomlána

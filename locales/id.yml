@@ -4971,6 +4971,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Tanggal ini tidak valid untuk format ini.
       placeholder-put-your-date-string-here: Masukkan string tanggal Anda di sini...
+      format-jalali: Jalali
       placeholder-invalid-date: Tanggal tidak valid...
       button-add-timezone: Tambahkan Zona Waktu
       placeholder-select-timezone: Pilih zona waktu...
@@ -8309,6 +8310,14 @@ tools:
       title-recombined-secret: Rahasia yang digabungkan kembali
       tag-split-secret: Rahasia Terpecah
       tag-recombine: Menggabungkan kembali
+  secret-key-generator:
+    title: Generator kunci rahasia
+    description: Buat kunci rahasia acak untuk menandatangani sesi, token, atau webhook, dengan ukuran dan pengkodean yang dibutuhkan aplikasi Anda
+    texts:
+      label-size: Ukuran kunci
+      label-size-option: "{bits} bit ({bytes} byte)"
+      label-encoding: Pengkodean
+      button-generate: Buat kunci baru
   short-urls-expander:
     title: Ekspander URL Pendek
     description: Perluas URL pendek untuk menargetkan URL lengkap.

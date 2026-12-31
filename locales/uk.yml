@@ -6140,6 +6140,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Ця дата недійсна для цього формату
       placeholder-put-your-date-string-here: Введіть тут свою дату...
+      format-jalali: Джалалі
       placeholder-invalid-date: Недійсна дата...
       button-add-timezone: Додати часовий пояс
       placeholder-select-timezone: Виберіть часовий пояс...
@@ -8131,6 +8132,14 @@ tools:
       title-recombined-secret: Рекомбінований секрет
       tag-split-secret: Розділити секрет
       tag-recombine: Рекомбінувати
+  secret-key-generator:
+    title: Генератор секретних ключів
+    description: Згенеруйте випадковий секретний ключ для підпису сесій, токенів або вебхуків із розміром і кодуванням, які потрібні вашому застосунку
+    texts:
+      label-size: Розмір ключа
+      label-size-option: "{bits} біт ({bytes} байт)"
+      label-encoding: Кодування
+      button-generate: Згенерувати новий ключ
   short-urls-expander:
     title: Розширювач коротких URL-адрес
     description: Розгорнути короткі URL-адреси для цільового відображення повних URL-адрес

@@ -5150,6 +5150,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: 이 날짜는 이 형식에 유효하지 않습니다.
       placeholder-put-your-date-string-here: 여기에 날짜를 입력하세요...
+      format-jalali: 잘랄리력
       placeholder-invalid-date: 잘못된 날짜입니다.
       button-add-timezone: 시간대 추가
       placeholder-select-timezone: 시간대를 선택하세요...
@@ -7689,6 +7690,14 @@ tools:
       title-recombined-secret: 재조합된 비밀
       tag-split-secret: 분할 비밀
       tag-recombine: 재결합하다
+  secret-key-generator:
+    title: 비밀 키 생성기
+    description: 세션, 토큰 또는 웹훅 서명에 사용할 무작위 비밀 키를 애플리케이션에 필요한 크기와 인코딩으로 생성합니다
+    texts:
+      label-size: 키 크기
+      label-size-option: "{bits}비트 ({bytes}바이트)"
+      label-encoding: 인코딩
+      button-generate: 새 키 생성
   short-urls-expander:
     title: 짧은 URL 확장기
     description: 짧은 URL을 확장하여 전체 URL을 타겟팅합니다.

@@ -21,6 +21,7 @@ import type { DateFormat, ToDateMapper } from './date-time-converter.types';
 import { getBrowserTimeZone, getIanaTimeZoneOptions, isAllowedTimeZone } from './date-time-converter.timezones';
 import {
   dateToExcelFormat,
+  dateToJalali,
   dateToLDAPTimestamp,
   dateToWin32FileTime,
   excelFormatToDate,
@@ -30,14 +31,17 @@ import {
   isISO8601DateTimeString,
   isISO9075DateString,
   isJSDate,
+  isJalaliDateString,
   isLDAPTimestamp,
   isMongoObjectId,
+  isPartialJalaliDateString,
   isRFC3339DateString,
   isRFC7231DateString,
   isTimestamp,
   isUTCDateString,
   isUnixTimestamp,
   isWin32FileTime,
+  jalaliToDate,
   lDAPTimestampToDate,
   toJSDate,
   win32FileTimeToUnix,
@@ -149,6 +153,12 @@ const formats: DateFormat[] = [
     toDate: (date) => ticksToDate(date) || new Date(),
     formatMatcher: (date) => /^\d+$/.test(date || ''),
   },
+  {
+    name: t('tools.date-time-converter.texts.format-jalali'),
+    fromDate: dateToJalali,
+    toDate: jalaliToDate,
+    formatMatcher: (date) => isJalaliDateString(date),
+  },
 ];
 
 const formatIndex = ref(6);
@@ -189,6 +199,11 @@ const normalizedDate = computed(() => {
 });
 
 function onDateInputChanged(value: string) {
+  // Do not switch to another format in the middle of a jalali date, 1405 and 1405-10-09 are also valid ISO 8601 dates
+  if (formats[formatIndex.value].toDate === jalaliToDate && isPartialJalaliDateString(value)) {
+    return;
+  }
+
   const matchingIndex = formats.findIndex(({ formatMatcher }) => formatMatcher(value));
   if (matchingIndex !== -1) {
     formatIndex.value = matchingIndex;

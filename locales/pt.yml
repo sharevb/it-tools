@@ -4942,6 +4942,7 @@ tools:
     texts:
       message-this-date-is-invalid-for-this-format: Esta data é inválida para este formato
       placeholder-put-your-date-string-here: Coloque sua sequência de datas aqui...
+      format-jalali: Jalali
       placeholder-invalid-date: Data inválida...
       button-add-timezone: Adicionar fuso horário
       placeholder-select-timezone: Selecione um fuso horário...
@@ -8186,6 +8187,14 @@ tools:
       title-recombined-secret: Segredo recombinado
       tag-split-secret: Segredo Dividido
       tag-recombine: Recombinar
+  secret-key-generator:
+    title: Gerador de chave secreta
+    description: Gere uma chave secreta aleatória para assinar sessões, tokens ou webhooks, com o tamanho e a codificação de que seu aplicativo precisa
+    texts:
+      label-size: Tamanho da chave
+      label-size-option: "{bits} bits ({bytes} bytes)"
+      label-encoding: Codificação
+      button-generate: Gerar nova chave
   short-urls-expander:
     title: Expansor de URLs curtas
     description: Expandir URLs curtas para exibir URLs completas
