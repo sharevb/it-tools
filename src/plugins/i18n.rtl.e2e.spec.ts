@@ -8,7 +8,8 @@ test.describe('Languages written from right to left', () => {
 
     expect(new URL((await font).url()).origin).toBe(new URL(page.url()).origin);
     await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
-    await expect(page.locator('body')).toHaveCSS('font-family', /^"Vazirmatn Variable"/);
+    // WebKit leaves out the quotes around the name
+    await expect(page.locator('body')).toHaveCSS('font-family', /^"?Vazirmatn Variable"?,/);
   });
 
   test('English does not download the font', async ({ page }) => {
