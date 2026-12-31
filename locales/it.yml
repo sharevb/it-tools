@@ -8262,6 +8262,14 @@ tools:
       title-recombined-secret: Segreto ricomposto
       tag-split-secret: Suddividi il segreto
       tag-recombine: Ricomponi
+  secret-key-generator:
+    title: Generatore di chiavi segrete
+    description: Genera una chiave segreta casuale per firmare sessioni, token o webhook, con la dimensione e la codifica richieste dalla tua applicazione
+    texts:
+      label-size: Dimensione della chiave
+      label-size-option: "{bits} bit ({bytes} byte)"
+      label-encoding: Codifica
+      button-generate: Genera una nuova chiave
   short-urls-expander:
     title: Espansore di URL brevi
     description: Espandi gli url brevi negli url completi di destinazione

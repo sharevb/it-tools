@@ -8139,6 +8139,14 @@ tools:
       title-recombined-secret: Yeniden birleştirilmiş sır
       tag-split-secret: Bölünmüş Sır
       tag-recombine: Yeniden birleştirmek
+  secret-key-generator:
+    title: Gizli anahtar oluşturucu
+    description: Oturumları, token'ları veya webhook'ları imzalamak için uygulamanızın ihtiyaç duyduğu boyut ve kodlamada rastgele bir gizli anahtar oluşturun
+    texts:
+      label-size: Anahtar boyutu
+      label-size-option: "{bits} bit ({bytes} bayt)"
+      label-encoding: Kodlama
+      button-generate: Yeni anahtar oluştur
   short-urls-expander:
     title: Kısa URL Genişletici
     description: Kısa URL'leri tam URL'leri hedefleyecek şekilde genişletin

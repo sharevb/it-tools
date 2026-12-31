@@ -8343,6 +8343,14 @@ tools:
       title-recombined-secret: Rekombiniertes Geheimnis
       tag-split-secret: Geheimnis teilen
       tag-recombine: Rekombinieren
+  secret-key-generator:
+    title: Generator für geheime Schlüssel
+    description: Erzeugen Sie einen zufälligen geheimen Schlüssel zum Signieren von Sitzungen, Token oder Webhooks, in der Größe und Kodierung, die Ihre Anwendung benötigt
+    texts:
+      label-size: Schlüsselgröße
+      label-size-option: "{bits} Bit ({bytes} Byte)"
+      label-encoding: Kodierung
+      button-generate: Neuen Schlüssel generieren
   short-urls-expander:
     title: Kurz-URL-Expander
     description: Kurze URLs in vollständige URLs umwandeln

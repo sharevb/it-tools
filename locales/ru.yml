@@ -8164,6 +8164,14 @@ tools:
       title-recombined-secret: Рекомбинированный секрет
       tag-split-secret: Разделить секрет
       tag-recombine: Рекомбинировать
+  secret-key-generator:
+    title: Генератор секретных ключей
+    description: Сгенерируйте случайный секретный ключ для подписи сессий, токенов или вебхуков с размером и кодировкой, которые нужны вашему приложению
+    texts:
+      label-size: Размер ключа
+      label-size-option: "{bits} бит ({bytes} байт)"
+      label-encoding: Кодировка
+      button-generate: Сгенерировать новый ключ
   short-urls-expander:
     title: Расширитель коротких URL-адресов
     description: Расширьте короткие URL-адреса, чтобы использовать полные URL-адреса

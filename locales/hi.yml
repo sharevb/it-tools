@@ -8293,6 +8293,14 @@ tools:
       title-recombined-secret: पुनर्संयोजित रहस्य
       tag-split-secret: स्प्लिट सीक्रेट
       tag-recombine: पुनः संयोजित
+  secret-key-generator:
+    title: गुप्त कुंजी जनरेटर
+    description: सेशन, टोकन या वेबहुक पर हस्ताक्षर करने के लिए एक यादृच्छिक गुप्त कुंजी बनाएं, उस आकार और एन्कोडिंग में जिसकी आपके एप्लिकेशन को ज़रूरत है
+    texts:
+      label-size: कुंजी का आकार
+      label-size-option: "{bits} बिट ({bytes} बाइट)"
+      label-encoding: एन्कोडिंग
+      button-generate: नई कुंजी बनाएं
   short-urls-expander:
     title: लघु यूआरएल विस्तारक
     description: संक्षिप्त यूआरएल को पूर्ण यूआरएल को लक्षित करने के लिए विस्तारित करें

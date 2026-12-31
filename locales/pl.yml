@@ -8154,6 +8154,14 @@ tools:
       title-recombined-secret: Zrekombinowany sekret
       tag-split-secret: Podzielony sekret
       tag-recombine: Połącz ponownie
+  secret-key-generator:
+    title: Generator tajnych kluczy
+    description: Wygeneruj losowy tajny klucz do podpisywania sesji, tokenów lub webhooków, o rozmiarze i kodowaniu wymaganym przez Twoją aplikację
+    texts:
+      label-size: Rozmiar klucza
+      label-size-option: "Bity: {bits} (bajty: {bytes})"
+      label-encoding: Kodowanie
+      button-generate: Wygeneruj nowy klucz
   short-urls-expander:
     title: Rozszerzacz krótkich adresów URL
     description: Rozszerz krótkie adresy URL, aby kierować je do pełnych adresów URL
