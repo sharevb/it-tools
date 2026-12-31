@@ -7,8 +7,8 @@ import { Base64 } from 'js-base64';
 import TextareaCopyable from '@/components/TextareaCopyable.vue';
 import { potrace as colorPotrace, init as colorPotraceInit } from 'esm-potrace-wasm';
 import { useQueryParamOrStorage } from '@/composable/queryParams';
-import { convertToSVG } from './colorVTracer';
-import { appBaseUrl as base } from '@/utils/base-url';
+import { loadColorTracer, traceColors } from './color-tracer.service';
+import tracerWasmUrl from '@visioncortex/vtracer/pkg/vtracer_wasm_bg.wasm?url';
 
 const { t } = useI18n();
 
@@ -45,12 +45,22 @@ function file2Buffer(file: File) {
   });
 }
 
-// import vtracer as JS module populating window.vtracerInit and ColorImageConverter
-const { load: loadVTracer } = useScriptTag(`${base}vtracer/vtracer_webapp.js`, undefined, {
-  type: 'module',
-  manual: true,
-});
-await loadVTracer();
+async function file2ImageData(file: File) {
+  const image = await createImageBitmap(file);
+  const canvas = document.createElement('canvas');
+  canvas.width = image.width;
+  canvas.height = image.height;
+
+  const context = canvas.getContext('2d');
+  if (!context) {
+    throw new Error('Unable to get 2D context');
+  }
+  context.drawImage(image, 0, 0);
+  image.close();
+  return context.getImageData(0, 0, canvas.width, canvas.height);
+}
+
+const fetchTracerWasm = async () => (await fetch(tracerWasmUrl)).arrayBuffer();
 
 const file2Blob = async (file: File) => new Blob([new Uint8Array(await file.arrayBuffer())], { type: file.type });
 
@@ -107,9 +117,6 @@ const interpolate = ref(false);
 const fileInput = ref() as Ref<File>;
 const svg = ref<string>('');
 
-function deg2rad(deg: number) {
-  return (deg / 180) * 3.141592654;
-}
 async function computeSVG() {
   const file = fileInput.value;
   if (!file) {
@@ -144,19 +151,17 @@ async function computeSVG() {
         });
         break;
       case 'vtracer':
-        svg.value = await convertToSVG(file, {
-          color: true,
-          color_precision: 8 - color_precision.value,
-          corner_threshold: deg2rad(corner_threshold.value),
-          filter_speckle: filter_speckle.value * filter_speckle.value,
-          hierarchical: hierarchical.value,
-          length_threshold: length_threshold.value,
-          splice_threshold: deg2rad(splice_threshold.value),
+        await loadColorTracer(fetchTracerWasm);
+
+        svg.value = traceColors(await file2ImageData(file), {
           mode: fitting.value,
-          wasmPath: `${base}vtracer/vtracer_webapp_bg.wasm`,
-          clustering_mode: 'color',
-          layer_difference: layer_difference.value,
-          path_precision: 8,
+          hierarchical: hierarchical.value,
+          colorPrecision: color_precision.value,
+          layerDifference: layer_difference.value,
+          filterSpeckle: filter_speckle.value,
+          cornerThreshold: corner_threshold.value,
+          lengthThreshold: length_threshold.value,
+          spliceThreshold: splice_threshold.value,
         });
         break;
     }

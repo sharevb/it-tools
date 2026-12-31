@@ -1,0 +1,35 @@
+diff --git a/pkg/vtracer_wasm.d.ts b/pkg/vtracer_wasm.d.ts
+index c088038..0e88929 100644
+--- a/pkg/vtracer_wasm.d.ts
++++ b/pkg/vtracer_wasm.d.ts
+@@ -10,3 +10,8 @@ export function vectorize_bytes(data: Uint8Array | number[], options: any): stri
+  * Vectorize a raw RGBA8 buffer (`width * height * 4` bytes). Returns the SVG.
+  */
+ export function vectorize_rgba(data: Uint8Array | number[], width: number, height: number, options: any): string;
++
++/**
++ * Has to finish before the first call: takes the bytes of vtracer_wasm_bg.wasm.
++ */
++export function init(wasmBytes: BufferSource): Promise<void>;
+diff --git a/pkg/vtracer_wasm.js b/pkg/vtracer_wasm.js
+index 36d4c53..24aac04 100644
+--- a/pkg/vtracer_wasm.js
++++ b/pkg/vtracer_wasm.js
+@@ -423,9 +423,11 @@ if (!('encodeInto' in cachedTextEncoder)) {
+ 
+ let WASM_VECTOR_LEN = 0;
+ 
+-const wasmPath = `${__dirname}/vtracer_wasm_bg.wasm`;
+-const wasmBytes = require('fs').readFileSync(wasmPath);
+-const wasmModule = new WebAssembly.Module(wasmBytes);
+-let wasmInstance = new WebAssembly.Instance(wasmModule, __wbg_get_imports());
+-let wasm = wasmInstance.exports;
+-wasm.__wbindgen_start();
++let wasm;
++
++/** Browser entry point: takes the bytes of vtracer_wasm_bg.wasm instead of reading them from disk. */
++exports.init = async function init(wasmBytes) {
++    const { instance } = await WebAssembly.instantiate(wasmBytes, __wbg_get_imports());
++    wasm = instance.exports;
++    wasm.__wbindgen_start();
++};
