@@ -8321,6 +8321,19 @@ tools:
       title-recombined-secret: Rahasia yang digabungkan kembali
       tag-split-secret: Rahasia Terpecah
       tag-recombine: Menggabungkan kembali
+  ml-dsa-keys-signatures:
+    title: Kunci dan tanda tangan ML-DSA
+    description: Buat kunci pascakuantum ML-DSA (FIPS 204), lalu tanda tangani dan verifikasi pesan di browser. Hanya untuk pengujian, bukan untuk rahasia sungguhan
+    texts:
+      label-parameter-set: Set parameter
+      button-generate: Buat kunci baru
+      label-private-key: Kunci privat
+      label-public-key: Kunci publik
+      label-message: Pesan
+      button-sign: Tanda tangani
+      label-signature: Tanda tangan (Base64)
+      text-valid: Tanda tangan valid
+      text-invalid: Tanda tangan tidak valid
   secret-key-generator:
     title: Generator kunci rahasia
     description: Buat kunci rahasia acak untuk menandatangani sesi, token, atau webhook, dengan ukuran dan pengkodean yang dibutuhkan aplikasi Anda

@@ -8274,6 +8274,19 @@ tools:
       title-recombined-secret: Segreto ricomposto
       tag-split-secret: Suddividi il segreto
       tag-recombine: Ricomponi
+  ml-dsa-keys-signatures:
+    title: Chiavi e firme ML-DSA
+    description: Genera chiavi post-quantistiche ML-DSA (FIPS 204), firma e verifica messaggi nel browser. Solo per test, non per segreti reali
+    texts:
+      label-parameter-set: Set di parametri
+      button-generate: Genera nuove chiavi
+      label-private-key: Chiave privata
+      label-public-key: Chiave pubblica
+      label-message: Messaggio
+      button-sign: Firma
+      label-signature: Firma (Base64)
+      text-valid: La firma è valida
+      text-invalid: La firma non è valida
   secret-key-generator:
     title: Generatore di chiavi segrete
     description: Genera una chiave segreta casuale per firmare sessioni, token o webhook, con la dimensione e la codifica richieste dalla tua applicazione

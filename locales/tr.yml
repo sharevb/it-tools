@@ -8151,6 +8151,19 @@ tools:
       title-recombined-secret: Yeniden birleştirilmiş sır
       tag-split-secret: Bölünmüş Sır
       tag-recombine: Yeniden birleştirmek
+  ml-dsa-keys-signatures:
+    title: ML-DSA anahtarları ve imzaları
+    description: Kuantum sonrası ML-DSA (FIPS 204) anahtarları oluşturun, tarayıcınızda mesaj imzalayın ve doğrulayın. Yalnızca test içindir, gerçek sırlar için değildir
+    texts:
+      label-parameter-set: Parametre kümesi
+      button-generate: Yeni anahtarlar oluştur
+      label-private-key: Özel anahtar
+      label-public-key: Açık anahtar
+      label-message: Mesaj
+      button-sign: İmzala
+      label-signature: İmza (Base64)
+      text-valid: İmza geçerli
+      text-invalid: İmza geçerli değil
   secret-key-generator:
     title: Gizli anahtar oluşturucu
     description: Oturumları, token'ları veya webhook'ları imzalamak için uygulamanızın ihtiyaç duyduğu boyut ve kodlamada rastgele bir gizli anahtar oluşturun

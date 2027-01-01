@@ -8355,6 +8355,19 @@ tools:
       title-recombined-secret: Rekombiniertes Geheimnis
       tag-split-secret: Geheimnis teilen
       tag-recombine: Rekombinieren
+  ml-dsa-keys-signatures:
+    title: ML-DSA-Schlüssel und -Signaturen
+    description: Erzeugen Sie Post-Quanten-Schlüssel mit ML-DSA (FIPS 204) und signieren und prüfen Sie Nachrichten im Browser. Nur für Tests, nicht für echte Geheimnisse
+    texts:
+      label-parameter-set: Parametersatz
+      button-generate: Neue Schlüssel erzeugen
+      label-private-key: Privater Schlüssel
+      label-public-key: Öffentlicher Schlüssel
+      label-message: Nachricht
+      button-sign: Signieren
+      label-signature: Signatur (Base64)
+      text-valid: Die Signatur ist gültig
+      text-invalid: Die Signatur ist ungültig
   secret-key-generator:
     title: Generator für geheime Schlüssel
     description: Erzeugen Sie einen zufälligen geheimen Schlüssel zum Signieren von Sitzungen, Token oder Webhooks, in der Größe und Kodierung, die Ihre Anwendung benötigt

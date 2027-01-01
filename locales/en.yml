@@ -8392,6 +8392,19 @@ tools:
       title-recombined-secret: Recombined secret
       tag-split-secret: Split Secret
       tag-recombine: Recombine
+  ml-dsa-keys-signatures:
+    title: ML-DSA keys and signatures
+    description: Generate post-quantum ML-DSA (FIPS 204) keys, and sign and verify messages in your browser. For tests only, not for real secrets
+    texts:
+      label-parameter-set: Parameter set
+      button-generate: Generate new keys
+      label-private-key: Private key
+      label-public-key: Public key
+      label-message: Message
+      button-sign: Sign
+      label-signature: Signature (Base64)
+      text-valid: The signature is valid
+      text-invalid: The signature is not valid
   secret-key-generator:
     title: Secret key generator
     description: Generate a random secret key to sign sessions, tokens or webhooks, with the size and encoding your application needs

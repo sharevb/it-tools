@@ -8143,6 +8143,19 @@ tools:
       title-recombined-secret: Рекомбінований секрет
       tag-split-secret: Розділити секрет
       tag-recombine: Рекомбінувати
+  ml-dsa-keys-signatures:
+    title: Ключі та підписи ML-DSA
+    description: Створюйте постквантові ключі ML-DSA (FIPS 204), підписуйте та перевіряйте повідомлення у браузері. Лише для тестів, не для справжніх секретів
+    texts:
+      label-parameter-set: Набір параметрів
+      button-generate: Створити нові ключі
+      label-private-key: Закритий ключ
+      label-public-key: Відкритий ключ
+      label-message: Повідомлення
+      button-sign: Підписати
+      label-signature: Підпис (Base64)
+      text-valid: Підпис дійсний
+      text-invalid: Підпис недійсний
   secret-key-generator:
     title: Генератор секретних ключів
     description: Згенеруйте випадковий секретний ключ для підпису сесій, токенів або вебхуків із розміром і кодуванням, які потрібні вашому застосунку

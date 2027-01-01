@@ -8426,6 +8426,19 @@ tools:
       title-recombined-secret: Ανασυνδυασμένο μυστικό
       tag-split-secret: Διαχωρισμένο μυστικό
       tag-recombine: Ανασυνδυασμός
+  ml-dsa-keys-signatures:
+    title: Κλειδιά και υπογραφές ML-DSA
+    description: Δημιουργήστε μετακβαντικά κλειδιά ML-DSA (FIPS 204) και υπογράψτε και επαληθεύστε μηνύματα στον browser. Μόνο για δοκιμές, όχι για πραγματικά μυστικά
+    texts:
+      label-parameter-set: Σύνολο παραμέτρων
+      button-generate: Δημιουργία νέων κλειδιών
+      label-private-key: Ιδιωτικό κλειδί
+      label-public-key: Δημόσιο κλειδί
+      label-message: Μήνυμα
+      button-sign: Υπογραφή μηνύματος
+      label-signature: Υπογραφή (Base64)
+      text-valid: Η υπογραφή είναι έγκυρη
+      text-invalid: Η υπογραφή δεν είναι έγκυρη
   secret-key-generator:
     title: Γεννήτρια μυστικών κλειδιών
     description: Δημιουργήστε ένα τυχαίο μυστικό κλειδί για την υπογραφή συνεδριών, διακριτικών ή webhooks, με το μέγεθος και την κωδικοποίηση που χρειάζεται η εφαρμογή σας

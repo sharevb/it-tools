@@ -8305,6 +8305,19 @@ tools:
       title-recombined-secret: पुनर्संयोजित रहस्य
       tag-split-secret: स्प्लिट सीक्रेट
       tag-recombine: पुनः संयोजित
+  ml-dsa-keys-signatures:
+    title: ML-DSA कुंजियाँ और हस्ताक्षर
+    description: पोस्ट-क्वांटम ML-DSA (FIPS 204) कुंजियाँ बनाएँ, और अपने ब्राउज़र में संदेशों पर हस्ताक्षर करें और उन्हें सत्यापित करें। केवल परीक्षण के लिए, असली गोपनीय जानकारी के लिए नहीं
+    texts:
+      label-parameter-set: पैरामीटर सेट
+      button-generate: नई कुंजियाँ बनाएँ
+      label-private-key: निजी कुंजी
+      label-public-key: सार्वजनिक कुंजी
+      label-message: संदेश
+      button-sign: हस्ताक्षर करें
+      label-signature: हस्ताक्षर (Base64)
+      text-valid: हस्ताक्षर मान्य है
+      text-invalid: हस्ताक्षर मान्य नहीं है
   secret-key-generator:
     title: गुप्त कुंजी जनरेटर
     description: सेशन, टोकन या वेबहुक पर हस्ताक्षर करने के लिए एक यादृच्छिक गुप्त कुंजी बनाएं, उस आकार और एन्कोडिंग में जिसकी आपके एप्लिकेशन को ज़रूरत है

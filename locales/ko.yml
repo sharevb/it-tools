@@ -7701,6 +7701,19 @@ tools:
       title-recombined-secret: 재조합된 비밀
       tag-split-secret: 분할 비밀
       tag-recombine: 재결합하다
+  ml-dsa-keys-signatures:
+    title: ML-DSA 키와 서명
+    description: 양자 내성 ML-DSA(FIPS 204) 키를 생성하고 브라우저에서 메시지에 서명하고 검증합니다. 테스트용이며 실제 비밀에는 사용하지 마세요
+    texts:
+      label-parameter-set: 매개변수 집합
+      button-generate: 새 키 생성
+      label-private-key: 개인 키
+      label-public-key: 공개 키
+      label-message: 메시지
+      button-sign: 서명하기
+      label-signature: 서명 (Base64)
+      text-valid: 서명이 유효합니다
+      text-invalid: 서명이 유효하지 않습니다
   secret-key-generator:
     title: 비밀 키 생성기
     description: 세션, 토큰 또는 웹훅 서명에 사용할 무작위 비밀 키를 애플리케이션에 필요한 크기와 인코딩으로 생성합니다

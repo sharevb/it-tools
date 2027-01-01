@@ -8198,6 +8198,19 @@ tools:
       title-recombined-secret: Segredo recombinado
       tag-split-secret: Segredo Dividido
       tag-recombine: Recombinar
+  ml-dsa-keys-signatures:
+    title: Chaves e assinaturas ML-DSA
+    description: Gere chaves pós-quânticas ML-DSA (FIPS 204) e assine e verifique mensagens no navegador. Apenas para testes, não para segredos reais
+    texts:
+      label-parameter-set: Conjunto de parâmetros
+      button-generate: Gerar novas chaves
+      label-private-key: Chave privada
+      label-public-key: Chave pública
+      label-message: Mensagem
+      button-sign: Assinar
+      label-signature: Assinatura (Base64)
+      text-valid: A assinatura é válida
+      text-invalid: A assinatura não é válida
   secret-key-generator:
     title: Gerador de chave secreta
     description: Gere uma chave secreta aleatória para assinar sessões, tokens ou webhooks, com o tamanho e a codificação de que seu aplicativo precisa
