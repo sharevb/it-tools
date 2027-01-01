@@ -823,7 +823,7 @@ importers:
         version: 1.0.7
       javascript-obfuscator:
         specifier: ^5.12.1
-        version: 5.12.1
+        version: 5.12.6
       javastack.js:
         specifier: ^1.0.3
         version: 1.0.3
@@ -8325,8 +8325,8 @@ packages:
   javascript-natural-sort@0.7.1:
     resolution: {integrity: sha512-nO6jcEfZWQXDhOiBtG2KvKyEptz7RVbpGP4vTD2hLBdmNQSsCiicO2Ioinv6UI4y9ukqnBpy+XZ9H6uLNgJTlw==}
 
-  javascript-obfuscator@5.12.1:
-    resolution: {integrity: sha512-6vYT7C5r9Gjy7HSDrxwzWH8zWUwoSWeTyPtslwoHUuI1cekmdXfcoV1Wei1d+7HNdjsDjYgZASOYUwUUmwsx5Q==}
+  javascript-obfuscator@5.12.6:
+    resolution: {integrity: sha512-CCl33ZmzI92PFpL6WfLVrhuglLducd6PXtS6M+Td34YBz3NBsZX5tjVVIDgOkCwBzyh+NFq8dJoTJVwcKeiNRg==}
     engines: {node: '>=20.0.0'}
     hasBin: true
 
@@ -19286,7 +19286,7 @@ snapshots:
 
   javascript-natural-sort@0.7.1: {}
 
-  javascript-obfuscator@5.12.1:
+  javascript-obfuscator@5.12.6:
     dependencies:
       '@javascript-obfuscator/escodegen': 2.4.2
       '@javascript-obfuscator/estraverse': 5.4.0
