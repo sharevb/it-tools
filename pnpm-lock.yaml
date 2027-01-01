@@ -284,6 +284,9 @@ importers:
       '@finegym/fitness-calc':
         specifier: ^1.0.1
         version: 1.0.1
+      '@fontsource-variable/vazirmatn':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource/open-sans':
         specifier: ^5.3.1
         version: 5.3.1
@@ -2587,6 +2590,9 @@ packages:
 
   '@floating-ui/utils@0.2.11':
     resolution: {integrity: sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==}
+
+  '@fontsource-variable/vazirmatn@6.0.1':
+    resolution: {integrity: sha512-yI7AT/UJGlUDlhFdAF5Snr01NUAMDP5ku9+ziht2K4sfS6UyOKVpaEpMoDRbqdrseJkdqph5vvx+DRrL0zKp4g==}
 
   '@fontsource/open-sans@5.3.1':
     resolution: {integrity: sha512-wlDkPKQM9qrD98W/7UfeAMv3fBcBX8WZo+EqhFK4ePRCvEAe1LELSz6KJ1UQYa44x9fTXMBOolQZ8lsGx4Q5Rw==}
@@ -13343,6 +13349,8 @@ snapshots:
       '@floating-ui/utils': 0.2.11
 
   '@floating-ui/utils@0.2.11': {}
+
+  '@fontsource-variable/vazirmatn@6.0.1': {}
 
   '@fontsource/open-sans@5.3.1': {}
 

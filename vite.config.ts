@@ -156,7 +156,7 @@ export default defineConfig({
         runtimeCaching: [
           {
             urlPattern: ({ sameOrigin, request }) =>
-              sameOrigin && (request.destination === 'script' || request.destination === 'worker'),
+              sameOrigin && ['script', 'worker', 'font'].includes(request.destination),
             handler: 'CacheFirst',
             options: {
               cacheName: 'app-chunks',

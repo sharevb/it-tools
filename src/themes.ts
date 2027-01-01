@@ -1,3 +1,4 @@
+import './persian-font.css';
 import type { GlobalThemeOverrides } from 'naive-ui';
 
 export const lightThemeOverrides: GlobalThemeOverrides = {
@@ -60,3 +61,14 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
     thColor: '#353535',
   },
 };
+
+const PERSIAN_FONT = "'Vazirmatn Variable', system-ui, -apple-system, 'Segoe UI', sans-serif";
+const PERSIAN_CODE_FONT = "'Vazirmatn Arabic', v-mono, SFMono-Regular, Menlo, Consolas, Courier, monospace";
+
+/** The font for Persian and Arabic. It is part of the app, and browsers only download it once a text uses it. */
+export function withPersianFont(overrides: GlobalThemeOverrides): GlobalThemeOverrides {
+  return {
+    ...overrides,
+    common: { ...overrides.common, fontFamily: PERSIAN_FONT, fontFamilyMono: PERSIAN_CODE_FONT },
+  };
+}
