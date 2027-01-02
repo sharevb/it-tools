@@ -102,6 +102,7 @@ describe('days-calculator', () => {
         holidays,
         ...daysInfos,
         saturdays: ['2024-08-03', '2024-08-10', '2024-08-17', '2024-08-24'],
+        weekendDays: 8,
       });
       expect(
         diffDateTimes({
@@ -154,6 +155,51 @@ describe('days-calculator', () => {
         ...totalDiff1,
         holidays,
         ...daysInfos,
+      });
+    });
+    it('count the weekend days that are listed', () => {
+      const getWeekends = (date1: Date, date2: Date, includeEndDate = true) => {
+        const { saturdays, sundays, weekendDays, weekends } = diffDateTimes({
+          date1,
+          date2,
+          country: 'FR',
+          businessTimezone: 'UTC',
+          includeEndDate,
+          businessStartHour: 9,
+          businessEndHour: 18,
+        });
+        return { listed: saturdays.length + sundays.length, weekendDays, weekends };
+      };
+
+      // Friday 20:00 to Sunday 06:00
+      expect(getWeekends(new Date(2027, 0, 1, 20), new Date(2027, 0, 3, 6))).to.deep.eq({
+        listed: 2,
+        weekendDays: 2,
+        weekends: 1,
+      });
+      // Saturday to Sunday
+      expect(getWeekends(new Date(2027, 0, 2, 10), new Date(2027, 0, 3, 10))).to.deep.eq({
+        listed: 2,
+        weekendDays: 2,
+        weekends: 1,
+      });
+      // Friday to an excluded Sunday
+      expect(getWeekends(new Date(2027, 0, 1, 10), new Date(2027, 0, 3, 10), false)).to.deep.eq({
+        listed: 1,
+        weekendDays: 1,
+        weekends: 0,
+      });
+      // Sunday to Saturday
+      expect(getWeekends(new Date(2027, 0, 3, 10), new Date(2027, 0, 9, 10))).to.deep.eq({
+        listed: 2,
+        weekendDays: 2,
+        weekends: 0,
+      });
+      // Sunday to Sunday
+      expect(getWeekends(new Date(2027, 0, 3, 10), new Date(2027, 0, 10, 10))).to.deep.eq({
+        listed: 3,
+        weekendDays: 3,
+        weekends: 1,
       });
     });
   });

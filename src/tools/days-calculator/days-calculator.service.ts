@@ -114,7 +114,8 @@ export function diffDateTimes({
   const differenceSeconds = differenceTimeComputer.computeBusinessSecondsInInterval(startEnd);
   const businessSeconds = businessTimeComputer.computeBusinessSecondsInInterval(startEnd);
   const weekDaysDates = datesByDays(startDateTime, endDateTime);
-  const weekendDays = countCertainDays([6, 0], date1, date2);
+  const firstDay = startDateTime.startOf('day');
+  const lastDay = endDateTime.startOf('day');
   return {
     startDate: startDateTime.toJSDate(),
     endDate: endDateTime.toJSDate(),
@@ -141,8 +142,9 @@ export function diffDateTimes({
     fridays: weekDaysDates['5'] || [],
     saturdays: weekDaysDates['6'] || [],
     sundays: weekDaysDates['7'] || [],
-    weekendDays,
-    weekends: Math.floor(weekendDays / 2),
+    weekendDays: countCertainDays([6, 0], firstDay.toJSDate(), lastDay.toJSDate()),
+    // Sundays from the second day on, so that the Saturday before is in the range too
+    weekends: countCertainDays([0], firstDay.plus({ days: 1 }).toJSDate(), lastDay.toJSDate()),
     holidays,
   };
 }
