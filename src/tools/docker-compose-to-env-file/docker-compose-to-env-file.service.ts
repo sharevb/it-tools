@@ -1,4 +1,5 @@
 import yaml from 'yaml';
+import splitPair from '../env-variables-converter/lib/splitPair';
 
 export function extractEnvFromCompose(yamlInput: string) {
   if (!yamlInput?.trim()) {
@@ -18,7 +19,7 @@ export function extractEnvFromCompose(yamlInput: string) {
 
     if (Array.isArray(env)) {
       for (const entry of env) {
-        const [key, value = ''] = entry.split('=');
+        const [key, value = ''] = splitPair(entry);
         if (value?.trim().match(/^\$\{.*?\}$/)) {
           serviceReplacementVars.push(entry);
           continue;
