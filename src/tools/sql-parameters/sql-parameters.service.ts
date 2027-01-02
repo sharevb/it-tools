@@ -3,8 +3,11 @@ export function detectTypeAndEscape(val: string | null | undefined) {
   if (val === null || val === undefined || val.toLowerCase?.() === 'null') {
     return 'NULL';
   }
-  if (!Number.isNaN(Number(val)) && val.trim() !== '') {
-    return val.includes('.') ? Number.parseFloat(val) : Number.parseInt(val);
+  // Only plain decimal numbers are written without quotes, with the digits that were typed.
+  // Others, such as 007 or +14165550123, would lose characters as a number.
+  const trimmed = val.trim();
+  if (/^-?(?:(?:0|[1-9]\d*)(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(trimmed)) {
+    return trimmed;
   }
   return `'${val.replace(/'/g, "''")}'`;
 }
@@ -22,11 +25,33 @@ export function generateSQLFromTemplate(template: string, parameters: Array<{ ke
     }
   });
 
-  let sql = template;
   let error = null;
+  let positionalIndex = 0;
+  const positionalParams = indexedParams.filter((p) => /^\d+$/.test(p.key));
 
-  // Replace named parameters
-  sql = sql.replace(/(:\w+|@\w+)/g, (match) => {
+  // Replace everything in one pass, so that the inserted values are not searched for placeholders
+  const sql = template.replace(/\\\?|::|[:@]\w+|\?/g, (match) => {
+    // Unescape escaped question marks
+    if (match === '\\?') {
+      return '?';
+    }
+
+    // PostgreSQL cast, not a parameter
+    if (match === '::') {
+      return match;
+    }
+
+    // Replace positional parameters
+    if (match === '?') {
+      const param = positionalParams[positionalIndex++];
+      if (!param) {
+        error = t('tools.sql-parameters.texts.message-missing-positional', { index: positionalIndex - 1 });
+        return match;
+      }
+      return detectTypeAndEscape(param.value);
+    }
+
+    // Replace named parameters
     const key = match.slice(1);
     if (!paramMap.has(key)) {
       error = t('tools.sql-parameters.texts.message-missing-named', { name: match });
@@ -34,22 +59,6 @@ export function generateSQLFromTemplate(template: string, parameters: Array<{ ke
     }
     return paramMap.get(key);
   });
-
-  // Replace positional parameters
-  let positionalIndex = 0;
-  const positionalParams = indexedParams.filter((p) => /^\d+$/.test(p.key));
-
-  sql = sql.replace(/(^|[^\\])\?/g, (_, prefix) => {
-    const param = positionalParams[positionalIndex++];
-    if (!param) {
-      error = t('tools.sql-parameters.texts.message-missing-positional', { index: positionalIndex - 1 });
-      return `${prefix}?`;
-    }
-    return `${prefix}${detectTypeAndEscape(param.value)}`;
-  });
-
-  // Unescape escaped question marks
-  sql = sql.replace(/\\\?/g, '?');
 
   return { sql: error ? '' : sql, error };
 }
