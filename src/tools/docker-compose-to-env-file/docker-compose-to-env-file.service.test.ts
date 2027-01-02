@@ -120,6 +120,31 @@ FOO2=
     });
   });
 
+  it('keeps the equal signs inside values in array format', () => {
+    const yaml = `
+services:
+  api:
+    environment:
+      - DATABASE_URL=postgres://user:pass@db/app?sslmode=require&application_name=api
+      - SECRET=c2VjcmV0a2V5MQ==
+      - OPTIONS=\${OPTIONS:--c search_path=app}
+`;
+    const result = extractEnvFromCompose(yaml);
+    expect(result).to.deep.eq({
+      dotenv: `# api
+DATABASE_URL=postgres://user:pass@db/app?sslmode=require&application_name=api
+SECRET=c2VjcmV0a2V5MQ==
+`,
+      updatedCompose: `services:
+  api:
+    environment:
+      - DATABASE_URL=\${DATABASE_URL}
+      - SECRET=\${SECRET}
+      - OPTIONS=\${OPTIONS:--c search_path=app}
+`,
+    });
+  });
+
   it('returns empty string if no env vars', () => {
     const yaml = `
 services:
