@@ -1,14 +1,22 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
 import { code, countries, country } from 'currency-codes-ts';
-import { DEFAULT_CURRENCY_API_URL, convertWithRates, fetchCurrencyRates } from './currency-rates';
+import {
+  DEFAULT_CURRENCY_API_URL,
+  convertWithRates,
+  currencyOptions,
+  fetchCurrencyRates,
+  formatConverted,
+  hasDailyRates,
+  isDayWithoutRates,
+} from './currency-rates';
 import moneysData from './moneys.json';
 import { useQueryParam, useQueryParamOrStorage } from '@/composable/queryParams';
 import { getToolsSettingString, toolsSettings } from '@/tools-settings';
 
 const { t } = useI18n();
 
-const allCurrencies = Object.entries(moneysData).map(([k, v]) => ({ value: k, label: v || k }));
+const allCurrencies = currencyOptions(moneysData);
 const otherCurrencies = useQueryParamOrStorage<{ name: string }[]>({
   name: 'to',
   storageName: 'currency-conv:others',
@@ -20,23 +28,35 @@ const currentCurrency = useQueryParamOrStorage<string>({
   defaultValue: 'eur',
 });
 const amount = useQueryParam({ tool: 'currency-conv', name: 'amount', defaultValue: 1 });
-const currentDatetime = ref(Date.now());
+const currentDatetime = ref<number | null>(Date.now());
 
 // An intranet mirror of the currency-api files, configured in tools-settings.json
 const currencyApiUrl = getToolsSettingString(toolsSettings, 'currency-converter', 'url') || DEFAULT_CURRENCY_API_URL;
 
-const convertedCurrencies = computedAsync<Record<string, number>>(async () => {
-  const currentCurrencyValue = currentCurrency.value;
-  const amountValue = amount.value;
-  const otherCurrenciesValues = otherCurrencies.value;
+// One fetch covers all targets
+const isLoadingRates = ref(false);
+const fetchedRates = computedAsync(
+  () =>
+    fetchCurrencyRates({
+      baseUrl: currencyApiUrl,
+      currency: currentCurrency.value,
+      date: currentDatetime.value ?? undefined,
+    }).catch(() => undefined),
+  undefined,
+  { evaluating: isLoadingRates },
+);
+// No results rather than those of another currency or day while loading
+const currencyRates = computed(() => (isLoadingRates.value ? undefined : fetchedRates.value));
 
-  // Always the latest rates: currency-exchanger-js, used before, ignored the date too. One fetch covers all targets.
-  const rates = await fetchCurrencyRates(currencyApiUrl, currentCurrencyValue);
-  let result = {};
-  for (const targetCurrency of otherCurrenciesValues) {
-    result = { ...result, [targetCurrency.name]: convertWithRates(rates, amountValue, targetCurrency.name) };
-  }
-  return result;
+function convertTo(currency: string) {
+  return currencyRates.value
+    ? formatConverted(convertWithRates(currencyRates.value.rates, amount.value, currency))
+    : '';
+}
+
+const convertedTitle = computed(() => {
+  const title = t('tools.currency-converter.texts.title-converted-currencies');
+  return currencyRates.value ? `${title} (${currencyRates.value.date})` : title;
 });
 
 const countryToCurrenciesInput = ref('France');
@@ -62,22 +82,27 @@ const currencyToCountriesOutput = computed(() => code(currencyToCountriesInput.v
         <n-input-number-i18n v-model:value="amount" :min="0" />
       </n-form-item>
 
-      <n-form-item :label="t('tools.currency-converter.texts.label-for-date')" label-placement="left" mb-2>
-        <n-date-picker v-model:value="currentDatetime" type="date" />
+      <n-form-item
+        v-if="hasDailyRates(currencyApiUrl)"
+        :label="t('tools.currency-converter.texts.label-for-date')"
+        label-placement="left"
+        mb-2
+      >
+        <n-date-picker v-model:value="currentDatetime" type="date" :is-date-disabled="isDayWithoutRates" />
       </n-form-item>
 
-      <c-card :title="t('tools.currency-converter.texts.title-converted-currencies')">
+      <c-card :title="convertedTitle">
         <n-dynamic-input v-model:value="otherCurrencies" show-sort-button :on-create="() => ({ name: 'eur' })">
           <template #default="{ value }">
-            <div flex flex-wrap items-center gap-1>
-              <n-select
+            <div max-w-350px w-full flex flex-wrap items-center gap-1>
+              <c-select
                 v-model:value="value.name"
-                filterable
+                searchable
                 :placeholder="t('tools.currency-converter.texts.placeholder-please-select-a-currency')"
                 :options="allCurrencies"
                 w-full
               />
-              <input-copyable readonly :value="convertedCurrencies ? convertedCurrencies[value.name] : 0" />
+              <input-copyable readonly :value="convertTo(value.name)" />
             </div>
           </template>
         </n-dynamic-input>
