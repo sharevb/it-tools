@@ -1,6 +1,6 @@
 import parse from 'parse-duration';
 import prettyMilliseconds from 'pretty-ms';
-import { formatISODuration, intervalToDuration } from 'date-fns';
+import { addMonths, formatISODuration, intervalToDuration } from 'date-fns';
 import * as iso8601Duration from 'duration-fns';
 
 interface ConvertedDuration {
@@ -27,7 +27,10 @@ interface DurationLine {
   isValid: boolean;
 }
 
-export function computeDuration(s: string): {
+export function computeDuration(
+  s: string,
+  from?: Date,
+): {
   total: ConvertedDuration;
   errors: string[];
 } {
@@ -61,9 +64,41 @@ export function computeDuration(s: string): {
     );
 
   return {
-    total: prepareDurationResult(sumMS.durationMS),
+    total: prepareDurationResult(sumMS.durationMS + (from ? getCalendarAdjustment(lines, from) : 0)),
     errors: lines.filter((l) => !l.isValid).map((l) => l.rawLine),
   };
+}
+
+// Months and years are summed with their average length, but counted from a date they have an exact one
+function getCalendarAdjustment(lines: DurationLine[], from: Date) {
+  let months = 0;
+  let averageMS = 0;
+  lines.forEach((l) => {
+    const whole = getWholeMonths(l.cleanedDuration);
+    months += whole.months * l.sign;
+    averageMS += whole.averageMS * l.sign;
+  });
+  return addMonths(from, months).getTime() - from.getTime() - averageMS;
+}
+
+function getWholeMonths(s: string) {
+  try {
+    const { years, months } = iso8601Duration.parse(s.trim());
+    return { months: years * 12 + months, averageMS: iso8601Duration.toMilliseconds({ years, months }) };
+  } catch (_) {
+    // The part of the line in months and years is what it gains when these units count double
+    const units = parse.unit;
+    const once = parse(s) ?? 0;
+    parse.unit = { ...units };
+    ['year', 'yr', 'y', 'month', 'mo', 'mth'].forEach((name) => {
+      parse.unit[name] = units[name] * 2;
+    });
+    const twice = parse(s) ?? 0;
+    parse.unit = units;
+
+    const months = Math.trunc(Number(((twice - once) / units.mo).toFixed(6)));
+    return { months, averageMS: months * units.mo };
+  }
 }
 
 function convertDurationMS(s: string): number | null {
