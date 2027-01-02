@@ -3,7 +3,12 @@ import { useI18n } from 'vue-i18n';
 import cronstrue from 'cronstrue';
 import * as ctz from 'countries-and-timezones';
 import getTimezoneOffset from 'get-timezone-offset';
-import { type CronType, getLastExecutionTimes, isCronValid } from './crontab-generator.service';
+import {
+  type CronType,
+  getLastExecutionTimes,
+  isCronValid,
+  normalizeCronExpression,
+} from './crontab-generator.service';
 import { useStyleStore } from '@/stores/style.store';
 import { useQueryParam, useQueryParamOrStorage } from '@/composable/queryParams';
 
@@ -177,7 +182,7 @@ const getHelpers = computed(() => {
 const cronString = computed(() => {
   if (isCronValid(cron.value)) {
     try {
-      return cronstrue.toString(cron.value, cronstrueConfig);
+      return cronstrue.toString(normalizeCronExpression(cron.value), cronstrueConfig);
     } catch (e: any) {
       return e.toString();
     }
@@ -196,6 +201,9 @@ const executionTimesString = computed(() => {
   if (isCronValid(cron.value)) {
     try {
       const lastExecutionTimes = getLastExecutionTimes(cron.value, currentTimezone.value);
+      if (lastExecutionTimes.length === 0) {
+        return ' ';
+      }
       const executionTimesString = lastExecutionTimes.join('\n');
       return `Next 5 execution times:\n${executionTimesString}`;
     } catch (e: any) {

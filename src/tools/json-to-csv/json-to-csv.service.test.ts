@@ -125,4 +125,12 @@ describe('json-to-csv service', () => {
       `);
     });
   });
+
+  describe('lists', () => {
+    it('keeps a list as JSON, so it can be told apart from text with commas', () => {
+      expect(convertArrayToCsv({ arrayOrObject: [{ a: [1, 'x'], b: '1,x', c: [{ d: 1 }] }] })).toBe(
+        'a,b,c\n"[1,""x""]","1,x","[{""d"":1}]"',
+      );
+    });
+  });
 });

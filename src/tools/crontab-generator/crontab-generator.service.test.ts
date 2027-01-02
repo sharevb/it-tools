@@ -1,7 +1,34 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { getCronType, getLastExecutionTimes, isCronValid } from './crontab-generator.service';
+import { getCronType, getLastExecutionTimes, isCronValid, normalizeCronExpression } from './crontab-generator.service';
 
 describe('crontab-generator', () => {
+  describe('normalizeCronExpression', () => {
+    it.each([
+      ['* /10 * * * *', '*/10 * * * *'],
+      ['*/ 10 * * * *', '*/10 * * * *'],
+      ['0 9 1-5 * 1, 2, 3', '0 9 1-5 * 1,2,3'],
+      ['  */5   * * * * ', '*/5 * * * *'],
+    ])('repairs "%s"', (pasted, expected) => {
+      expect(normalizeCronExpression(pasted)).toBe(expected);
+      expect(isCronValid(pasted, 'standard')).toBe(true);
+      expect(getLastExecutionTimes(pasted, 'UTC')).toHaveLength(5);
+    });
+
+    it('leaves valid and unknown expressions alone', () => {
+      for (const expression of ['0 0 * * 1-5', '*/10 * * * * *', '0 11-22 ? * MON-FRI *', '@daily', 'aert', '']) {
+        expect(normalizeCronExpression(expression)).toBe(expression);
+      }
+    });
+  });
+
+  describe('@reboot', () => {
+    it('is valid standard cron without execution times', () => {
+      expect(isCronValid('@reboot', 'standard')).toBe(true);
+      expect(isCronValid('@reboot', 'aws')).toBe(false);
+      expect(getLastExecutionTimes('@reboot')).toEqual([]);
+    });
+  });
+
   describe('isCronValid', () => {
     it('should return true for all valid formats', () => {
       // standard format
