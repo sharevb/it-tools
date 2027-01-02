@@ -9,8 +9,32 @@ describe('detectTypeAndEscape', () => {
   });
 
   it('should detect and return numbers', () => {
-    expect(detectTypeAndEscape('42')).toBe(42);
-    expect(detectTypeAndEscape('3.14')).toBe(3.14);
+    expect(detectTypeAndEscape('42')).toBe('42');
+    expect(detectTypeAndEscape('3.14')).toBe('3.14');
+  });
+
+  it('should keep the digits of numbers as typed', () => {
+    for (const number of [
+      '1e5',
+      '1e+5',
+      '2.5E-3',
+      '12345678901234567890',
+      '0.1234567890123456789',
+      '1.50',
+      '.5',
+      '5.',
+      '-5',
+      '0',
+    ]) {
+      expect(detectTypeAndEscape(number)).toBe(number);
+    }
+    expect(detectTypeAndEscape(' 42 ')).toBe('42');
+  });
+
+  it('should quote values that would be changed by a conversion to a number', () => {
+    for (const text of ['007', '-007', '+14165550123', '0x1F', '0b11', 'Infinity']) {
+      expect(detectTypeAndEscape(text)).toBe(`'${text}'`);
+    }
   });
 
   it('should escape and wrap strings in quotes', () => {
@@ -48,6 +72,30 @@ describe('generateSQLFromTemplate', () => {
     const params = [{ key: '0', value: '42' }];
     const { sql, error } = generateSQLFromTemplate(template, params);
     expect(sql).toBe("SELECT * FROM faq WHERE question LIKE '?' OR answer = 42");
+    expect(error).toBeNull();
+  });
+
+  it('should not read placeholders inside values', () => {
+    const template = 'INSERT INTO faq VALUES (:question, ?, @path, ?)';
+    const params = [
+      { key: 'question', value: 'Ready? Ask :path or @path' },
+      { key: 'path', value: 'C:\\tmp\\?' },
+      { key: '', value: 'Why :question?' },
+      { key: '', value: '7' },
+    ];
+    const { sql, error } = generateSQLFromTemplate(template, params);
+    expect(sql).toBe("INSERT INTO faq VALUES ('Ready? Ask :path or @path', 'Why :question?', 'C:\\tmp\\?', 7)");
+    expect(error).toBeNull();
+  });
+
+  it('should leave PostgreSQL casts alone', () => {
+    const template = 'SELECT :id::int, ?::text, now()::date';
+    const params = [
+      { key: 'id', value: '42' },
+      { key: '', value: 'Book' },
+    ];
+    const { sql, error } = generateSQLFromTemplate(template, params);
+    expect(sql).toBe("SELECT 42::int, 'Book'::text, now()::date");
     expect(error).toBeNull();
   });
 
