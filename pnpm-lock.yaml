@@ -646,7 +646,7 @@ importers:
         version: 0.0.14
       dom-to-image-more:
         specifier: ^3.10.0
-        version: 3.10.0
+        version: 3.11.1
       dompurify:
         specifier: ^3.5.2
         version: 3.5.2
@@ -6866,8 +6866,8 @@ packages:
     resolution: {integrity: sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==}
     engines: {node: '>=20.19.0'}
 
-  dom-to-image-more@3.10.0:
-    resolution: {integrity: sha512-APrFEimSmH4phJKs8DlURuSr3BFwDqNi62l14bx73Wrhx0OhE4dd0qzZR+4E3sH8PnHxvax1LOrosC9oXRFA5A==}
+  dom-to-image-more@3.11.1:
+    resolution: {integrity: sha512-7v27f+FP/ESxKuEoN03t26Z6R/AmV0fZV81Q+kctbLsmEtVrXNc/nw0VaoD+mhlzUsBrjiITQnKbJmx0dQ3uwg==}
 
   dom-walk@0.1.2:
     resolution: {integrity: sha512-6QvTW9mrGeIegrFXdtQi9pk7O/nSK6lSdXW2eqUspN5LWD7UTji2Fqw5V2YLjBpHEoU9Xl/eUWNpDeZvoyOv2w==}
@@ -17685,7 +17685,7 @@ snapshots:
       domhandler: 6.0.1
       entities: 9.0.0
 
-  dom-to-image-more@3.10.0: {}
+  dom-to-image-more@3.11.1: {}
 
   dom-walk@0.1.2: {}
 
