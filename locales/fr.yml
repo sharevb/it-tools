@@ -8596,6 +8596,19 @@ tools:
       title-recombined-secret: secret recombiné
       tag-split-secret: Secret partagé
       tag-recombine: Recombiner
+  ml-dsa-keys-signatures:
+    title: Clés et signatures ML-DSA
+    description: Générez des clés post-quantiques ML-DSA (FIPS 204), signez et vérifiez des messages dans votre navigateur. Pour des tests uniquement, pas pour de vrais secrets
+    texts:
+      label-parameter-set: Jeu de paramètres
+      button-generate: Générer de nouvelles clés
+      label-private-key: Clé privée
+      label-public-key: Clé publique
+      label-message: Message
+      button-sign: Signer
+      label-signature: Signature (Base64)
+      text-valid: La signature est valide
+      text-invalid: La signature n'est pas valide
   secret-key-generator:
     title: Générateur de clé secrète
     description: Générez une clé secrète aléatoire pour signer des sessions, des jetons ou des webhooks, avec la taille et l'encodage dont votre application a besoin

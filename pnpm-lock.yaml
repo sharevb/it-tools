@@ -344,6 +344,9 @@ importers:
       '@noble/ciphers':
         specifier: ^1.3.0
         version: 1.3.0
+      '@noble/post-quantum':
+        specifier: ^0.8.1
+        version: 0.8.1
       '@plausible-analytics/tracker':
         specifier: ^0.4.6
         version: 0.4.6

@@ -8231,6 +8231,19 @@ tools:
       title-recombined-secret: Gerecombineerd geheim
       tag-split-secret: Gespleten geheim
       tag-recombine: Recombineren
+  ml-dsa-keys-signatures:
+    title: ML-DSA-sleutels en -handtekeningen
+    description: Genereer post-quantumsleutels met ML-DSA (FIPS 204) en onderteken en controleer berichten in je browser. Alleen voor tests, niet voor echte geheimen
+    texts:
+      label-parameter-set: Parameterset
+      button-generate: Nieuwe sleutels genereren
+      label-private-key: Privésleutel
+      label-public-key: Publieke sleutel
+      label-message: Bericht
+      button-sign: Ondertekenen
+      label-signature: Handtekening (Base64)
+      text-valid: De handtekening is geldig
+      text-invalid: De handtekening is niet geldig
   secret-key-generator:
     title: Generator voor geheime sleutels
     description: Genereer een willekeurige geheime sleutel om sessies, tokens of webhooks te ondertekenen, met de grootte en codering die uw toepassing nodig heeft

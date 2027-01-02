@@ -7898,6 +7898,19 @@ tools:
       title-recombined-secret: 重組後的秘密
       tag-split-secret: 拆分秘密
       tag-recombine: 重組
+  ml-dsa-keys-signatures:
+    title: ML-DSA 金鑰與簽章
+    description: 產生後量子 ML-DSA (FIPS 204) 金鑰，並在瀏覽器中簽署和驗證訊息。僅供測試，請勿用於真實機密
+    texts:
+      label-parameter-set: 參數集
+      button-generate: 產生新金鑰
+      label-private-key: 私密金鑰
+      label-public-key: 公開金鑰
+      label-message: 訊息
+      button-sign: 簽署
+      label-signature: 簽章 (Base64)
+      text-valid: 簽章有效
+      text-invalid: 簽章無效
   secret-key-generator:
     title: 金鑰產生器
     description: 產生隨機的秘密金鑰，用來簽署工作階段、權杖或 Webhook，並可選擇應用程式所需的長度與編碼

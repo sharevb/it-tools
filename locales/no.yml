@@ -8196,6 +8196,19 @@ tools:
       title-recombined-secret: Rekombinert hemmelighet
       tag-split-secret: Del hemmeligheten
       tag-recombine: Rekombiner
+  ml-dsa-keys-signatures:
+    title: ML-DSA-nøkler og -signaturer
+    description: Generer post-kvante-nøkler med ML-DSA (FIPS 204), og signer og kontroller meldinger i nettleseren. Bare for testing, ikke for ekte hemmeligheter
+    texts:
+      label-parameter-set: Parametersett
+      button-generate: Generer nye nøkler
+      label-private-key: Privat nøkkel
+      label-public-key: Offentlig nøkkel
+      label-message: Melding
+      button-sign: Signer
+      label-signature: Signatur (Base64)
+      text-valid: Signaturen er gyldig
+      text-invalid: Signaturen er ikke gyldig
   secret-key-generator:
     title: Generator for hemmelige nøkler
     description: Generer en tilfeldig hemmelig nøkkel for å signere økter, tokener eller webhooks, med den størrelsen og kodingen applikasjonen din trenger

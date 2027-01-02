@@ -8325,6 +8325,19 @@ tools:
       title-recombined-secret: Rún athcheangailte
       tag-split-secret: Rún Scoilte
       tag-recombine: Athcheangail
+  ml-dsa-keys-signatures:
+    title: Eochracha agus sínithe ML-DSA
+    description: Gin eochracha iarchandamacha ML-DSA (FIPS 204), agus sínigh agus fíoraigh teachtaireachtaí i do bhrabhsálaí. Le haghaidh tástálacha amháin, ní le haghaidh fíor-rúin
+    texts:
+      label-parameter-set: Tacar paraiméadar
+      button-generate: Gin eochracha nua
+      label-private-key: Eochair phríobháideach
+      label-public-key: Eochair phoiblí
+      label-message: Teachtaireacht
+      button-sign: Sínigh
+      label-signature: Síniú (Base64)
+      text-valid: Tá an síniú bailí
+      text-invalid: Níl an síniú bailí
   secret-key-generator:
     title: Gineadóir eochracha rúnda
     description: Gin eochair rúnda randamach chun seisiúin, comharthaí nó webhooks a shíniú, leis an méid agus an t-ionchódú atá ag teastáil ó d'fheidhmchlár

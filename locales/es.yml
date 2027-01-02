@@ -8376,6 +8376,19 @@ tools:
       title-recombined-secret: Secreto recombinado
       tag-split-secret: Secreto dividido
       tag-recombine: Recombinar
+  ml-dsa-keys-signatures:
+    title: Claves y firmas ML-DSA
+    description: Genere claves poscuánticas ML-DSA (FIPS 204) y firme y verifique mensajes en su navegador. Solo para pruebas, no para secretos reales
+    texts:
+      label-parameter-set: Conjunto de parámetros
+      button-generate: Generar claves nuevas
+      label-private-key: Clave privada
+      label-public-key: Clave pública
+      label-message: Mensaje
+      button-sign: Firmar
+      label-signature: Firma (Base64)
+      text-valid: La firma es válida
+      text-invalid: La firma no es válida
   secret-key-generator:
     title: Generador de claves secretas
     description: Genere una clave secreta aleatoria para firmar sesiones, tokens o webhooks, con el tamaño y la codificación que necesite su aplicación

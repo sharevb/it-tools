@@ -8195,6 +8195,19 @@ tools:
       title-recombined-secret: Bí mật được kết hợp lại
       tag-split-secret: Bí mật chia tách
       tag-recombine: Kết hợp lại
+  ml-dsa-keys-signatures:
+    title: Khóa và chữ ký ML-DSA
+    description: Tạo khóa hậu lượng tử ML-DSA (FIPS 204), ký và xác minh tin nhắn ngay trong trình duyệt. Chỉ để thử nghiệm, không dùng cho bí mật thật
+    texts:
+      label-parameter-set: Bộ tham số
+      button-generate: Tạo khóa mới
+      label-private-key: Khóa riêng
+      label-public-key: Khóa công khai
+      label-message: Tin nhắn
+      button-sign: Ký
+      label-signature: Chữ ký (Base64)
+      text-valid: Chữ ký hợp lệ
+      text-invalid: Chữ ký không hợp lệ
   secret-key-generator:
     title: Trình tạo khóa bí mật
     description: Tạo khóa bí mật ngẫu nhiên để ký phiên, token hoặc webhook, với kích thước và kiểu mã hóa mà ứng dụng của bạn cần

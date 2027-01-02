@@ -7927,6 +7927,19 @@ tools:
       title-recombined-secret: 重组后的秘密
       tag-split-secret: 拆分秘密
       tag-recombine: 重组
+  ml-dsa-keys-signatures:
+    title: ML-DSA 密钥与签名
+    description: 生成后量子 ML-DSA (FIPS 204) 密钥，并在浏览器中签名和验证消息。仅供测试，请勿用于真实机密
+    texts:
+      label-parameter-set: 参数集
+      button-generate: 生成新密钥
+      label-private-key: 私钥
+      label-public-key: 公钥
+      label-message: 消息
+      button-sign: 签名消息
+      label-signature: 签名 (Base64)
+      text-valid: 签名有效
+      text-invalid: 签名无效
   secret-key-generator:
     title: 密钥生成器
     description: 生成随机密钥，用于对会话、令牌或 Webhook 进行签名，并可选择应用所需的长度和编码

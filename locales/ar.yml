@@ -8090,6 +8090,19 @@ tools:
       title-recombined-secret: سر مُعاد تجميعه
       tag-split-secret: سر الانقسام
       tag-recombine: إعادة التجميع
+  ml-dsa-keys-signatures:
+    title: مفاتيح وتوقيعات ML-DSA
+    description: أنشئ مفاتيح ML-DSA (FIPS 204) لما بعد الكم، ووقّع الرسائل وتحقق منها في متصفحك. للاختبار فقط، وليس للأسرار الحقيقية
+    texts:
+      label-parameter-set: مجموعة المعاملات
+      button-generate: إنشاء مفاتيح جديدة
+      label-private-key: المفتاح الخاص
+      label-public-key: المفتاح العام
+      label-message: الرسالة
+      button-sign: توقيع
+      label-signature: التوقيع (Base64)
+      text-valid: التوقيع صالح
+      text-invalid: التوقيع غير صالح
   secret-key-generator:
     title: مولد المفاتيح السرية
     description: أنشئ مفتاحًا سريًا عشوائيًا لتوقيع الجلسات أو الرموز المميزة أو خطافات الويب، بالحجم والترميز اللذين يحتاجهما تطبيقك
