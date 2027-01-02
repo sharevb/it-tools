@@ -1,7 +1,7 @@
 import { computeDuration } from '../duration-calculator/duration-calculator.service';
 
 export function addToDate(date: Date, durations: string) {
-  const { total, errors } = computeDuration(durations);
+  const { total, errors } = computeDuration(durations, date);
 
   return {
     errors,
