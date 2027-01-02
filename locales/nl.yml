@@ -2207,6 +2207,91 @@ tools:
       label-language: "Taal:"
       label-curl-language-equivalent: "Curl-taal equivalent:"
       label-warnings: "Waarschuwingen:"
+  loan-calculator:
+    title: Leningcalculator
+    description: Bereken de termijnbedragen, de rente en het volledige aflossingsschema van een lening, met extra aflossingen, kosten, aflossingsvrije perioden en gregoriaanse of Jalali-datums. Berekent ook het bedrag, de looptijd of de rente op basis van een termijnbedrag
+    texts:
+      title-loan: Lening
+      title-more-options: Meer opties
+      title-extra-payments: Extra aflossingen
+      title-summary: Samenvatting
+      title-schedule: Betalingsschema
+      label-type: Soort lening
+      label-unknown: Te berekenen waarde
+      label-amount: Leenbedrag
+      label-rate: Jaarlijkse rente
+      label-term: Looptijd
+      label-duration: "{payments} termijnen ({years} jaar, {months} maanden)"
+      label-regular-payment: Vast termijnbedrag
+      label-first-payment: Eerste termijnbedrag
+      label-frequency: Betalingsfrequentie
+      label-currency: Valuta
+      label-no-currency: Geen
+      label-calendar: Kalender
+      label-start-date: Startdatum
+      label-first-payment-date: Datum van de eerste betaling
+      label-interest-only-payments: Aflossingsvrije termijnen aan het begin
+      label-day-count: Dagtellingsconventie
+      label-upfront-fee: Kosten aan het begin
+      label-payment-fee: Kosten per termijn
+      label-end-of-month: Betalen op de laatste dag van de maand
+      label-extra-amount: Bedrag
+      label-extra-date: Datum
+      label-extra-first-date: Eerste datum
+      label-extra-frequency: Frequentie
+      label-extra-count: Aantal keren
+      label-last-payment-date: Datum van de laatste betaling
+      label-total-interest: Totale rente
+      label-total-fees: Totale kosten
+      label-total-paid: Totaal betaald
+      label-remaining-balance: Restschuld aan het einde
+      label-effective-rate: Effectieve jaarrente, inclusief kosten
+      label-interest-saved: Bespaarde rente door extra aflossingen
+      label-payments-saved: Minder termijnen
+      placeholder-first-payment-date: Eén periode na het begin
+      placeholder-extra-count: Tot het einde
+      option-annuity: Gelijke termijnbedragen (annuïteit)
+      option-linear: Gelijke aflossing (lineair)
+      option-interest-only: Alleen rente (aflossingsvrij)
+      option-years: Jaren
+      option-months: Maanden
+      option-once: Eenmalig
+      option-monthly: Maandelijks
+      option-quarterly: Elke 3 maanden
+      option-half-yearly: Elke 6 maanden
+      option-yearly: Jaarlijks
+      option-gregorian: Gregoriaans
+      option-jalali: Jalali (Perzisch)
+      option-30e-360-isda: Maanden van 30 dagen (30E/360 ISDA)
+      option-30e-360: Maanden van 30 dagen, werkelijke februari (30E/360)
+      option-actual-365: Werkelijke dagen / 365
+      option-actual-360: Werkelijke dagen / 360
+      option-actual-actual: Werkelijke dagen / werkelijk jaar
+      option-shorter-term: De lening eerder beëindigen
+      option-lower-payment: De volgende termijnbedragen verlagen
+      option-by-payment: Per termijn
+      option-by-year: Per jaar
+      column-date: Datum
+      column-year: Jaar
+      column-payment: Termijnbedrag
+      column-interest: Rente
+      column-principal: Aflossing
+      column-extra: Extra aflossing
+      column-balance: Restschuld
+      button-add-extra-payment: Extra aflossing toevoegen
+      button-remove: Verwijderen
+      button-reset: Herstellen
+      button-download-csv: CSV downloaden
+      message-invalid-date: Deze datum is niet geldig. Gebruik een vorm zoals 2026-12-30 of 1405/10/09
+      message-first-payment-before-start: De eerste betaling moet na het begin van de lening vallen
+      message-extra-before-start: De extra aflossing moet na het begin van de lening vallen
+      message-invalid-amount: Het leenbedrag moet hoger zijn dan 0
+      message-invalid-rate: De rente moet tussen 0 en 1000 liggen
+      message-invalid-payment: Het termijnbedrag moet hoger zijn dan 0
+      message-invalid-term: De looptijd moet tussen 1 en {max} termijnen opleveren
+      message-invalid-interest-only: Er moeten minder aflossingsvrije termijnen zijn dan termijnen in totaal
+      message-payment-too-low: Dit termijnbedrag is te laag om de lening ooit af te lossen
+      message-no-rate: Deze termijnbedragen komen samen niet eens uit op het leenbedrag
   currency-converter:
     title: Valutacalculator
     description: Converteer valutawaarden met behulp van

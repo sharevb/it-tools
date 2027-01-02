@@ -1726,6 +1726,91 @@ tools:
       label-language: "Linguaggio:"
       label-curl-language-equivalent: "Equivalente nel linguaggio del curl:"
       label-warnings: "Avvisi:"
+  loan-calculator:
+    title: Calcolatore di prestiti
+    description: Calcola le rate, gli interessi e il piano completo di un prestito, con versamenti aggiuntivi, spese, periodi di soli interessi e date gregoriane o jalali. Trova anche l'importo, la durata o il tasso a partire da una rata
+    texts:
+      title-loan: Prestito
+      title-more-options: Altre opzioni
+      title-extra-payments: Versamenti aggiuntivi
+      title-summary: Riepilogo
+      title-schedule: Piano dei pagamenti
+      label-type: Tipo di prestito
+      label-unknown: Valore da calcolare
+      label-amount: Importo del prestito
+      label-rate: Tasso di interesse annuo
+      label-term: Durata
+      label-duration: "{payments} rate ({years} anni, {months} mesi)"
+      label-regular-payment: Rata periodica
+      label-first-payment: Prima rata
+      label-frequency: Frequenza delle rate
+      label-currency: Valuta
+      label-no-currency: Nessuna
+      label-calendar: Calendario
+      label-start-date: Data di inizio
+      label-first-payment-date: Data della prima rata
+      label-interest-only-payments: Rate di soli interessi all'inizio
+      label-day-count: Convenzione di calcolo dei giorni
+      label-upfront-fee: Spese iniziali
+      label-payment-fee: Spese per ogni rata
+      label-end-of-month: Paga l'ultimo giorno del mese
+      label-extra-amount: Importo
+      label-extra-date: Data
+      label-extra-first-date: Prima data
+      label-extra-frequency: Frequenza
+      label-extra-count: Quante volte
+      label-last-payment-date: Data dell'ultima rata
+      label-total-interest: Totale interessi
+      label-total-fees: Totale spese
+      label-total-paid: Totale pagato
+      label-remaining-balance: Debito residuo alla fine
+      label-effective-rate: Tasso annuo effettivo, spese incluse
+      label-interest-saved: Interessi risparmiati con i versamenti aggiuntivi
+      label-payments-saved: Rate in meno
+      placeholder-first-payment-date: Un periodo dopo l'inizio
+      placeholder-extra-count: Fino alla fine
+      option-annuity: Rate costanti (ammortamento francese)
+      option-linear: Quote capitale costanti (ammortamento italiano)
+      option-interest-only: Solo interessi
+      option-years: Anni
+      option-months: Mesi
+      option-once: Una volta
+      option-monthly: Mensile
+      option-quarterly: Ogni 3 mesi
+      option-half-yearly: Ogni 6 mesi
+      option-yearly: Annuale
+      option-gregorian: Gregoriano
+      option-jalali: Jalali (persiano)
+      option-30e-360-isda: Mesi di 30 giorni (30E/360 ISDA)
+      option-30e-360: Mesi di 30 giorni, febbraio effettivo (30E/360)
+      option-actual-365: Giorni effettivi / 365
+      option-actual-360: Giorni effettivi / 360
+      option-actual-actual: Giorni effettivi / anno effettivo
+      option-shorter-term: Termina prima il prestito
+      option-lower-payment: Riduci le rate successive
+      option-by-payment: Per rata
+      option-by-year: Per anno
+      column-date: Data
+      column-year: Anno
+      column-payment: Rata
+      column-interest: Interessi
+      column-principal: Capitale
+      column-extra: Versamento aggiuntivo
+      column-balance: Debito residuo
+      button-add-extra-payment: Aggiungi un versamento aggiuntivo
+      button-remove: Rimuovi
+      button-reset: Reimposta
+      button-download-csv: Scarica CSV
+      message-invalid-date: Questa data non è valida. Usa un formato come 2026-12-30 o 1405/10/09
+      message-first-payment-before-start: La prima rata deve essere successiva all'inizio del prestito
+      message-extra-before-start: Il versamento aggiuntivo deve essere successivo all'inizio del prestito
+      message-invalid-amount: L'importo del prestito deve essere maggiore di 0
+      message-invalid-rate: Il tasso di interesse deve essere compreso tra 0 e 1000
+      message-invalid-payment: La rata periodica deve essere maggiore di 0
+      message-invalid-term: La durata deve corrispondere a un numero di rate compreso tra 1 e {max}
+      message-invalid-interest-only: Le rate di soli interessi devono essere meno delle rate totali
+      message-payment-too-low: Questa rata è troppo bassa per riuscire a rimborsare il prestito
+      message-no-rate: La somma di queste rate non raggiunge nemmeno l'importo del prestito
   currency-converter:
     title: Convertitore di valuta
     description: Converti valori di valuta usando

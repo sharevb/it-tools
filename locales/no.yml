@@ -2259,6 +2259,91 @@ tools:
       label-language: "Språk:"
       label-curl-language-equivalent: "Ekvivalent med krøllspråk:"
       label-warnings: "Advarsler:"
+  loan-calculator:
+    title: Lånekalkulator
+    description: Beregn betalinger, renter og full nedbetalingsplan for et lån, med ekstra innbetalinger, gebyrer, avdragsfrie perioder og gregorianske eller persiske datoer. Finner også beløp, løpetid eller rente ut fra et terminbeløp
+    texts:
+      title-loan: Lån
+      title-more-options: Flere alternativer
+      title-extra-payments: Ekstra innbetalinger
+      title-summary: Sammendrag
+      title-schedule: Nedbetalingsplan
+      label-type: Lånetype
+      label-unknown: Verdi som skal beregnes
+      label-amount: Lånebeløp
+      label-rate: Årlig rente
+      label-term: Løpetid
+      label-duration: "{payments} betalinger ({years} år, {months} måneder)"
+      label-regular-payment: Terminbeløp
+      label-first-payment: Første terminbeløp
+      label-frequency: Betalingsfrekvens
+      label-currency: Valuta
+      label-no-currency: Ingen
+      label-calendar: Kalender
+      label-start-date: Startdato
+      label-first-payment-date: Første betalingsdato
+      label-interest-only-payments: Avdragsfrie terminer i starten
+      label-day-count: Dagberegningsmetode
+      label-upfront-fee: Gebyrer ved oppstart
+      label-payment-fee: Gebyrer per termin
+      label-end-of-month: Betal den siste dagen i måneden
+      label-extra-amount: Beløp
+      label-extra-date: Dato
+      label-extra-first-date: Første dato
+      label-extra-frequency: Frekvens
+      label-extra-count: Antall ganger
+      label-last-payment-date: Siste betalingsdato
+      label-total-interest: Totale renter
+      label-total-fees: Totale gebyrer
+      label-total-paid: Totalt betalt
+      label-remaining-balance: Gjenstående gjeld ved slutten
+      label-effective-rate: Effektiv årsrente, med gebyrer
+      label-interest-saved: Renter spart med ekstra innbetalinger
+      label-payments-saved: Færre betalinger
+      placeholder-first-payment-date: Én periode etter start
+      placeholder-extra-count: Til slutten
+      option-annuity: Like terminbeløp (annuitetslån)
+      option-linear: Like avdrag (serielån)
+      option-interest-only: Bare renter (avdragsfritt)
+      option-years: År
+      option-months: Måneder
+      option-once: Én gang
+      option-monthly: Månedlig
+      option-quarterly: Hver 3. måned
+      option-half-yearly: Hver 6. måned
+      option-yearly: Årlig
+      option-gregorian: Gregoriansk
+      option-jalali: Jalali (persisk)
+      option-30e-360-isda: Måneder på 30 dager (30E/360 ISDA)
+      option-30e-360: Måneder på 30 dager, faktisk februar (30E/360)
+      option-actual-365: Faktiske dager / 365
+      option-actual-360: Faktiske dager / 360
+      option-actual-actual: Faktiske dager / faktisk år
+      option-shorter-term: Avslutt lånet tidligere
+      option-lower-payment: Senk de neste terminbeløpene
+      option-by-payment: Per betaling
+      option-by-year: Per år
+      column-date: Dato
+      column-year: År
+      column-payment: Betaling
+      column-interest: Renter
+      column-principal: Avdrag
+      column-extra: Ekstra innbetaling
+      column-balance: Restgjeld
+      button-add-extra-payment: Legg til en ekstra innbetaling
+      button-remove: Fjern
+      button-reset: Tilbakestill
+      button-download-csv: Last ned CSV
+      message-invalid-date: Denne datoen er ikke gyldig. Bruk en form som 2026-12-30 eller 1405/10/09
+      message-first-payment-before-start: Den første betalingen må komme etter at lånet starter
+      message-extra-before-start: Den ekstra innbetalingen må komme etter at lånet starter
+      message-invalid-amount: Lånebeløpet må være større enn 0
+      message-invalid-rate: Renten må være mellom 0 og 1000
+      message-invalid-payment: Terminbeløpet må være større enn 0
+      message-invalid-term: Løpetiden må gi mellom 1 og {max} betalinger
+      message-invalid-interest-only: Det må være færre avdragsfrie terminer enn betalinger
+      message-payment-too-low: Dette terminbeløpet er for lavt til at lånet noen gang blir nedbetalt
+      message-no-rate: Summen av disse betalingene når ikke engang opp til lånebeløpet
   currency-converter:
     title: Valutakonverterer
     description: Konverter valutaverdier ved hjelp av

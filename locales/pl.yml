@@ -1716,6 +1716,91 @@ tools:
       label-language: "Język:"
       label-curl-language-equivalent: "Odpowiednik języka Curl:"
       label-warnings: "Ostrzeżenia:"
+  loan-calculator:
+    title: Kalkulator kredytowy
+    description: Oblicz raty, odsetki i pełny harmonogram kredytu z uwzględnieniem nadpłat, opłat, okresów spłaty samych odsetek oraz dat gregoriańskich lub perskich (Jalali). Wyznacza też kwotę, okres lub oprocentowanie na podstawie raty
+    texts:
+      title-loan: Kredyt
+      title-more-options: Więcej opcji
+      title-extra-payments: Nadpłaty
+      title-summary: Podsumowanie
+      title-schedule: Harmonogram spłat
+      label-type: Rodzaj kredytu
+      label-unknown: Wartość do obliczenia
+      label-amount: Kwota kredytu
+      label-rate: Roczna stopa procentowa
+      label-term: Okres kredytu
+      label-duration: "Rat: {payments} (lat: {years}, miesięcy: {months})"
+      label-regular-payment: Regularna rata
+      label-first-payment: Pierwsza rata
+      label-frequency: Częstotliwość spłat
+      label-currency: Waluta
+      label-no-currency: Brak
+      label-calendar: Kalendarz
+      label-start-date: Data rozpoczęcia
+      label-first-payment-date: Data pierwszej raty
+      label-interest-only-payments: Liczba początkowych rat tylko odsetkowych
+      label-day-count: Konwencja liczenia dni
+      label-upfront-fee: Opłaty na początku
+      label-payment-fee: Opłaty przy każdej racie
+      label-end-of-month: Płatność ostatniego dnia miesiąca
+      label-extra-amount: Kwota
+      label-extra-date: Data
+      label-extra-first-date: Pierwsza data
+      label-extra-frequency: Częstotliwość
+      label-extra-count: Ile razy
+      label-last-payment-date: Data ostatniej raty
+      label-total-interest: Suma odsetek
+      label-total-fees: Suma opłat
+      label-total-paid: Łącznie zapłacono
+      label-remaining-balance: Pozostaje do spłaty na koniec
+      label-effective-rate: Efektywna stopa roczna, z opłatami
+      label-interest-saved: Odsetki zaoszczędzone dzięki nadpłatom
+      label-payments-saved: O ile mniej rat
+      placeholder-first-payment-date: Jeden okres po rozpoczęciu
+      placeholder-extra-count: Do końca
+      option-annuity: Raty równe (annuitetowe)
+      option-linear: Równe raty kapitałowe (raty malejące)
+      option-interest-only: Tylko odsetki
+      option-years: Lata
+      option-months: Miesiące
+      option-once: Jednorazowo
+      option-monthly: Co miesiąc
+      option-quarterly: Co 3 miesiące
+      option-half-yearly: Co 6 miesięcy
+      option-yearly: Co rok
+      option-gregorian: Gregoriański
+      option-jalali: Jalali (perski)
+      option-30e-360-isda: Miesiące 30-dniowe (30E/360 ISDA)
+      option-30e-360: Miesiące 30-dniowe, rzeczywisty luty (30E/360)
+      option-actual-365: Rzeczywista liczba dni / 365
+      option-actual-360: Rzeczywista liczba dni / 360
+      option-actual-actual: Rzeczywista liczba dni / rzeczywisty rok
+      option-shorter-term: Zakończ kredyt wcześniej
+      option-lower-payment: Obniż kolejne raty
+      option-by-payment: Według rat
+      option-by-year: Według lat
+      column-date: Data
+      column-year: Rok
+      column-payment: Rata
+      column-interest: Odsetki
+      column-principal: Kapitał
+      column-extra: Nadpłata
+      column-balance: Saldo
+      button-add-extra-payment: Dodaj nadpłatę
+      button-remove: Usuń
+      button-reset: Resetuj
+      button-download-csv: Pobierz CSV
+      message-invalid-date: Ta data jest nieprawidłowa. Użyj zapisu takiego jak 2026-12-30 lub 1405/10/09
+      message-first-payment-before-start: Pierwsza rata musi przypadać po rozpoczęciu kredytu
+      message-extra-before-start: Nadpłata musi przypadać po rozpoczęciu kredytu
+      message-invalid-amount: Kwota kredytu musi być większa niż 0
+      message-invalid-rate: Stopa procentowa musi mieścić się w przedziale od 0 do 1000
+      message-invalid-payment: Regularna rata musi być większa niż 0
+      message-invalid-term: Z okresu kredytu musi wynikać od 1 do {max} rat
+      message-invalid-interest-only: Rat tylko odsetkowych musi być mniej niż wszystkich rat
+      message-payment-too-low: Ta rata jest zbyt niska, aby kiedykolwiek spłacić kredyt
+      message-no-rate: Suma tych rat nie osiąga nawet kwoty kredytu
   currency-converter:
     title: Konwerter walut
     description: Konwertuj wartości walut za pomocą

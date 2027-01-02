@@ -1636,6 +1636,91 @@ tools:
       label-language: 语言：
       label-curl-language-equivalent: 等效代码：
       label-warnings: 警告：
+  loan-calculator:
+    title: 贷款还款计算器
+    description: 计算贷款的还款额、利息和完整还款计划，支持额外还款、费用、只还利息期以及公历或伊朗历日期。还可根据还款额反推贷款金额、期限或利率
+    texts:
+      title-loan: 贷款
+      title-more-options: 更多选项
+      title-extra-payments: 额外还款
+      title-summary: 摘要
+      title-schedule: 还款计划
+      label-type: 贷款类型
+      label-unknown: 要计算的值
+      label-amount: 贷款金额
+      label-rate: 年利率
+      label-term: 期限
+      label-duration: 共 {payments} 期（{years} 年 {months} 个月）
+      label-regular-payment: 每期还款额
+      label-first-payment: 首期还款额
+      label-frequency: 还款频率
+      label-currency: 货币
+      label-no-currency: 无
+      label-calendar: 历法
+      label-start-date: 开始日期
+      label-first-payment-date: 首次还款日期
+      label-interest-only-payments: 初期只还利息的期数
+      label-day-count: 计息天数规则
+      label-upfront-fee: 初始费用
+      label-payment-fee: 每期费用
+      label-end-of-month: 在每月最后一天还款
+      label-extra-amount: 金额
+      label-extra-date: 日期
+      label-extra-first-date: 首次日期
+      label-extra-frequency: 频率
+      label-extra-count: 次数
+      label-last-payment-date: 最后还款日期
+      label-total-interest: 利息总额
+      label-total-fees: 费用总额
+      label-total-paid: 还款总额
+      label-remaining-balance: 期末仍欠金额
+      label-effective-rate: 实际年利率（含费用）
+      label-interest-saved: 额外还款节省的利息
+      label-payments-saved: 减少的期数
+      placeholder-first-payment-date: 开始日期后一期
+      placeholder-extra-count: 直到结束
+      option-annuity: 等额本息
+      option-linear: 等额本金
+      option-interest-only: 只还利息
+      option-years: 年
+      option-months: 个月
+      option-once: 一次
+      option-monthly: 每月
+      option-quarterly: 每 3 个月
+      option-half-yearly: 每 6 个月
+      option-yearly: 每年
+      option-gregorian: 公历
+      option-jalali: 贾拉利历（伊朗历）
+      option-30e-360-isda: 每月按 30 天（30E/360 ISDA）
+      option-30e-360: 每月按 30 天，二月按实际天数（30E/360）
+      option-actual-365: 实际天数 / 365
+      option-actual-360: 实际天数 / 360
+      option-actual-actual: 实际天数 / 实际年天数
+      option-shorter-term: 提前结清贷款
+      option-lower-payment: 降低后续还款额
+      option-by-payment: 按期
+      option-by-year: 按年
+      column-date: 日期
+      column-year: 年份
+      column-payment: 还款额
+      column-interest: 利息
+      column-principal: 本金
+      column-extra: 额外还款
+      column-balance: 剩余本金
+      button-add-extra-payment: 添加额外还款
+      button-remove: 移除
+      button-reset: 重置
+      button-download-csv: 下载 CSV
+      message-invalid-date: 此日期无效。请使用类似 2026-12-30 或 1405/10/09 的格式
+      message-first-payment-before-start: 首次还款日期必须晚于贷款开始日期
+      message-extra-before-start: 额外还款日期必须晚于贷款开始日期
+      message-invalid-amount: 贷款金额必须大于 0
+      message-invalid-rate: 利率必须介于 0 到 1000 之间
+      message-invalid-payment: 每期还款额必须大于 0
+      message-invalid-term: 期限对应的还款期数必须介于 1 到 {max} 之间
+      message-invalid-interest-only: 只还利息的期数必须少于总期数
+      message-payment-too-low: 还款额过低，永远无法还清贷款
+      message-no-rate: 这些还款的总和甚至不足贷款金额
   currency-converter:
     title: 货币转换器
     description: 使用 https://github.com/fawazahmed0/exchange-api 转换货币值。

@@ -2355,6 +2355,91 @@ tools:
       label-language: "Teanga:"
       label-curl-language-equivalent: "Coibhéis teanga curl:"
       label-warnings: "Rabhaidh:"
+  loan-calculator:
+    title: Áireamhán iasachta
+    description: Ríomh íocaíochtaí, ús agus sceideal iomlán iasachta, le híocaíochtaí breise, táillí, tréimhsí úis amháin agus dátaí Gréagóracha nó Jalali. Aimsíonn sé an méid, an fad nó an ráta ó íocaíocht freisin
+    texts:
+      title-loan: Iasacht
+      title-more-options: Tuilleadh roghanna
+      title-extra-payments: Íocaíochtaí breise
+      title-summary: Achoimre
+      title-schedule: Sceideal íocaíochtaí
+      label-type: Cineál iasachta
+      label-unknown: Luach le ríomh
+      label-amount: Méid na hiasachta
+      label-rate: Ráta úis bliantúil
+      label-term: Fad
+      label-duration: "Íocaíochtaí: {payments} (blianta: {years}, míonna: {months})"
+      label-regular-payment: Íocaíocht rialta
+      label-first-payment: An chéad íocaíocht
+      label-frequency: Minicíocht na n-íocaíochtaí
+      label-currency: Airgeadra
+      label-no-currency: Dada
+      label-calendar: Féilire
+      label-start-date: Dáta tosaigh
+      label-first-payment-date: Dáta na chéad íocaíochta
+      label-interest-only-payments: Íocaíochtaí úis amháin ag an tús
+      label-day-count: Coinbhinsiún comhairimh laethanta
+      label-upfront-fee: Táillí ag an tús
+      label-payment-fee: Táillí le gach íocaíocht
+      label-end-of-month: Íoc ar an lá deireanach den mhí
+      label-extra-amount: Méid
+      label-extra-date: Dáta
+      label-extra-first-date: An chéad dáta
+      label-extra-frequency: Minicíocht
+      label-extra-count: Cé mhéad uair
+      label-last-payment-date: Dáta na híocaíochta deireanaí
+      label-total-interest: Ús iomlán
+      label-total-fees: Táillí iomlána
+      label-total-paid: Iomlán íoctha
+      label-remaining-balance: Fós le híoc ag an deireadh
+      label-effective-rate: Ráta bliantúil éifeachtach, táillí san áireamh
+      label-interest-saved: Ús a sábháladh le híocaíochtaí breise
+      label-payments-saved: Laghdú ar líon na n-íocaíochtaí
+      placeholder-first-payment-date: Tréimhse amháin tar éis an tosaigh
+      placeholder-extra-count: Go dtí an deireadh
+      option-annuity: Íocaíochtaí cothroma (blianacht)
+      option-linear: Príomhshuim chothrom (líneach)
+      option-interest-only: Ús amháin
+      option-years: Blianta
+      option-months: Míonna
+      option-once: Uair amháin
+      option-monthly: Go míosúil
+      option-quarterly: Gach 3 mhí
+      option-half-yearly: Gach 6 mhí
+      option-yearly: Go bliantúil
+      option-gregorian: Gréagórach
+      option-jalali: Jalali (Peirseach)
+      option-30e-360-isda: Míonna 30 lá (30E/360 ISDA)
+      option-30e-360: Míonna 30 lá, Feabhra iarbhír (30E/360)
+      option-actual-365: Laethanta iarbhír / 365
+      option-actual-360: Laethanta iarbhír / 360
+      option-actual-actual: Laethanta iarbhír / bliain iarbhír
+      option-shorter-term: Críochnaigh an iasacht níos luaithe
+      option-lower-payment: Laghdaigh na chéad íocaíochtaí eile
+      option-by-payment: De réir íocaíochta
+      option-by-year: De réir bliana
+      column-date: Dáta
+      column-year: Bliain
+      column-payment: Íocaíocht
+      column-interest: Ús
+      column-principal: Príomhshuim
+      column-extra: Íocaíocht bhreise
+      column-balance: Iarmhéid
+      button-add-extra-payment: Cuir íocaíocht bhreise leis
+      button-remove: Bain
+      button-reset: Athshocraigh
+      button-download-csv: Íoslódáil CSV
+      message-invalid-date: Níl an dáta seo bailí. Úsáid leagan mar 2026-12-30 nó 1405/10/09
+      message-first-payment-before-start: Ní mór don chéad íocaíocht teacht tar éis thús na hiasachta
+      message-extra-before-start: Ní mór don íocaíocht bhreise teacht tar éis thús na hiasachta
+      message-invalid-amount: Ní mór do mhéid na hiasachta a bheith níos mó ná 0
+      message-invalid-rate: Ní mór don ráta úis a bheith idir 0 agus 1000
+      message-invalid-payment: Ní mór don íocaíocht rialta a bheith níos mó ná 0
+      message-invalid-term: Ní mór don fhad idir 1 agus {max} íocaíocht a thabhairt
+      message-invalid-interest-only: Ní mór líon na n-íocaíochtaí úis amháin a bheith níos lú ná líon iomlán na n-íocaíochtaí
+      message-payment-too-low: Tá an íocaíocht seo ró-íseal chun an iasacht a aisíoc choíche
+      message-no-rate: Ní shroicheann suim na n-íocaíochtaí seo méid na hiasachta fiú
   currency-converter:
     title: Tiontaire Airgeadra
     description: Tiontaigh luachanna airgeadra ag baint úsáide as

@@ -2255,6 +2255,91 @@ tools:
       label-language: "لغة:"
       label-curl-language-equivalent: "المعادل اللغوي لـ Curl:"
       label-warnings: "تحذيرات:"
+  loan-calculator:
+    title: حاسبة القروض
+    description: احسب أقساط القرض وفوائده وجدول سداده الكامل، مع الدفعات الإضافية والرسوم وفترات سداد الفائدة فقط والتواريخ الميلادية أو الجلالية. كما تحسب المبلغ أو المدة أو سعر الفائدة انطلاقًا من قيمة القسط
+    texts:
+      title-loan: القرض
+      title-more-options: خيارات إضافية
+      title-extra-payments: الدفعات الإضافية
+      title-summary: ملخص
+      title-schedule: جدول السداد
+      label-type: نوع القرض
+      label-unknown: القيمة المراد حسابها
+      label-amount: مبلغ القرض
+      label-rate: سعر الفائدة السنوي
+      label-term: المدة
+      label-duration: "عدد الأقساط: {payments} ({years} سنة، {months} شهر)"
+      label-regular-payment: القسط الدوري
+      label-first-payment: القسط الأول
+      label-frequency: دورية السداد
+      label-currency: العملة
+      label-no-currency: بدون
+      label-calendar: التقويم
+      label-start-date: تاريخ البدء
+      label-first-payment-date: تاريخ القسط الأول
+      label-interest-only-payments: عدد أقساط الفائدة فقط في البداية
+      label-day-count: طريقة احتساب الأيام
+      label-upfront-fee: الرسوم عند البدء
+      label-payment-fee: الرسوم مع كل قسط
+      label-end-of-month: السداد في اليوم الأخير من الشهر
+      label-extra-amount: المبلغ
+      label-extra-date: التاريخ
+      label-extra-first-date: التاريخ الأول
+      label-extra-frequency: التكرار
+      label-extra-count: عدد المرات
+      label-last-payment-date: تاريخ القسط الأخير
+      label-total-interest: إجمالي الفائدة
+      label-total-fees: إجمالي الرسوم
+      label-total-paid: إجمالي المدفوع
+      label-remaining-balance: المتبقي المستحق في النهاية
+      label-effective-rate: المعدل السنوي الفعلي، شاملًا الرسوم
+      label-interest-saved: الفائدة الموفَّرة بفضل الدفعات الإضافية
+      label-payments-saved: عدد الأقساط الموفَّرة
+      placeholder-first-payment-date: بعد فترة واحدة من البدء
+      placeholder-extra-count: حتى النهاية
+      option-annuity: أقساط متساوية (قسط ثابت)
+      option-linear: أصل متساوٍ (قسط متناقص)
+      option-interest-only: الفائدة فقط
+      option-years: سنوات
+      option-months: أشهر
+      option-once: مرة واحدة
+      option-monthly: شهريًا
+      option-quarterly: كل 3 أشهر
+      option-half-yearly: كل 6 أشهر
+      option-yearly: سنويًا
+      option-gregorian: ميلادي
+      option-jalali: جلالي (فارسي)
+      option-30e-360-isda: أشهر من 30 يومًا (30E/360 ISDA)
+      option-30e-360: أشهر من 30 يومًا، وفبراير بأيامه الفعلية (30E/360)
+      option-actual-365: الأيام الفعلية / 365
+      option-actual-360: الأيام الفعلية / 360
+      option-actual-actual: الأيام الفعلية / السنة الفعلية
+      option-shorter-term: إنهاء القرض مبكرًا
+      option-lower-payment: تخفيض الأقساط التالية
+      option-by-payment: حسب القسط
+      option-by-year: حسب السنة
+      column-date: التاريخ
+      column-year: السنة
+      column-payment: القسط
+      column-interest: الفائدة
+      column-principal: أصل القرض
+      column-extra: دفعة إضافية
+      column-balance: الرصيد
+      button-add-extra-payment: إضافة دفعة إضافية
+      button-remove: إزالة
+      button-reset: إعادة ضبط
+      button-download-csv: تنزيل CSV
+      message-invalid-date: هذا التاريخ غير صالح. استخدم صيغة مثل 2026-12-30 أو 1405/10/09
+      message-first-payment-before-start: يجب أن يكون القسط الأول بعد تاريخ بدء القرض
+      message-extra-before-start: يجب أن تكون الدفعة الإضافية بعد تاريخ بدء القرض
+      message-invalid-amount: يجب أن يكون مبلغ القرض أكبر من 0
+      message-invalid-rate: يجب أن يكون سعر الفائدة بين 0 و 1000
+      message-invalid-payment: يجب أن يكون القسط الدوري أكبر من 0
+      message-invalid-term: يجب أن ينتج عن المدة ما بين 1 و {max} من الأقساط
+      message-invalid-interest-only: يجب أن يكون عدد أقساط الفائدة فقط أقل من عدد الأقساط
+      message-payment-too-low: هذا القسط أقل من أن يسدد القرض على الإطلاق
+      message-no-rate: مجموع هذه الأقساط لا يبلغ حتى مبلغ القرض
   currency-converter:
     title: محول العملات
     description: تحويل قيم العملات باستخدام https://github.com/fawazahmed0/exchange-api

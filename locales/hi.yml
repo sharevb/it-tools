@@ -1742,6 +1742,91 @@ tools:
       label-language: "भाषा:"
       label-curl-language-equivalent: "कर्ल भाषा का समकक्ष:"
       label-warnings: "चेतावनी:"
+  loan-calculator:
+    title: ऋण कैलकुलेटर
+    description: ऋण की किस्तों, ब्याज और पूरे भुगतान कार्यक्रम की गणना करें, जिसमें अतिरिक्त भुगतान, शुल्क, केवल ब्याज वाली अवधि और ग्रेगोरियन या जलाली तारीखें शामिल हैं। किस्त के आधार पर राशि, अवधि या ब्याज दर भी पता करें
+    texts:
+      title-loan: ऋण
+      title-more-options: अधिक विकल्प
+      title-extra-payments: अतिरिक्त भुगतान
+      title-summary: सारांश
+      title-schedule: भुगतान कार्यक्रम
+      label-type: ऋण का प्रकार
+      label-unknown: गणना किया जाने वाला मान
+      label-amount: ऋण राशि
+      label-rate: वार्षिक ब्याज दर
+      label-term: अवधि
+      label-duration: "{payments} किस्तें ({years} वर्ष, {months} महीने)"
+      label-regular-payment: नियमित किस्त
+      label-first-payment: पहली किस्त
+      label-frequency: भुगतान की आवृत्ति
+      label-currency: मुद्रा
+      label-no-currency: कोई नहीं
+      label-calendar: कैलेंडर
+      label-start-date: आरंभ तिथि
+      label-first-payment-date: पहली किस्त की तारीख
+      label-interest-only-payments: शुरुआत में केवल ब्याज वाली किस्तें
+      label-day-count: दिन गणना पद्धति
+      label-upfront-fee: शुरुआत में शुल्क
+      label-payment-fee: प्रत्येक किस्त के साथ शुल्क
+      label-end-of-month: महीने के अंतिम दिन भुगतान करें
+      label-extra-amount: राशि
+      label-extra-date: तारीख
+      label-extra-first-date: पहली तारीख
+      label-extra-frequency: आवृत्ति
+      label-extra-count: कितनी बार
+      label-last-payment-date: अंतिम किस्त की तारीख
+      label-total-interest: कुल ब्याज
+      label-total-fees: कुल शुल्क
+      label-total-paid: कुल भुगतान
+      label-remaining-balance: अंत में बकाया राशि
+      label-effective-rate: शुल्क सहित प्रभावी वार्षिक दर
+      label-interest-saved: अतिरिक्त भुगतानों से बचा ब्याज
+      label-payments-saved: कम हुई किस्तें
+      placeholder-first-payment-date: आरंभ के एक अवधि बाद
+      placeholder-extra-count: अंत तक
+      option-annuity: समान किस्तें (एन्युइटी)
+      option-linear: समान मूलधन (रैखिक)
+      option-interest-only: केवल ब्याज
+      option-years: वर्ष
+      option-months: महीने
+      option-once: एक बार
+      option-monthly: मासिक
+      option-quarterly: हर 3 महीने में
+      option-half-yearly: हर 6 महीने में
+      option-yearly: वार्षिक
+      option-gregorian: ग्रेगोरियन
+      option-jalali: जलाली (फ़ारसी)
+      option-30e-360-isda: 30 दिन के महीने (30E/360 ISDA)
+      option-30e-360: 30 दिन के महीने, वास्तविक फ़रवरी (30E/360)
+      option-actual-365: वास्तविक दिन / 365
+      option-actual-360: वास्तविक दिन / 360
+      option-actual-actual: वास्तविक दिन / वास्तविक वर्ष
+      option-shorter-term: ऋण जल्दी समाप्त करें
+      option-lower-payment: अगली किस्तें कम करें
+      option-by-payment: किस्त के अनुसार
+      option-by-year: वर्ष के अनुसार
+      column-date: तारीख
+      column-year: वर्ष
+      column-payment: किस्त
+      column-interest: ब्याज
+      column-principal: मूलधन
+      column-extra: अतिरिक्त भुगतान
+      column-balance: शेष राशि
+      button-add-extra-payment: अतिरिक्त भुगतान जोड़ें
+      button-remove: हटाएं
+      button-reset: रीसेट करें
+      button-download-csv: CSV डाउनलोड करें
+      message-invalid-date: यह तारीख मान्य नहीं है। 2026-12-30 या 1405/10/09 जैसा रूप इस्तेमाल करें
+      message-first-payment-before-start: पहली किस्त ऋण शुरू होने के बाद होनी चाहिए
+      message-extra-before-start: अतिरिक्त भुगतान ऋण शुरू होने के बाद होना चाहिए
+      message-invalid-amount: ऋण राशि 0 से अधिक होनी चाहिए
+      message-invalid-rate: ब्याज दर 0 और 1000 के बीच होनी चाहिए
+      message-invalid-payment: नियमित किस्त 0 से अधिक होनी चाहिए
+      message-invalid-term: अवधि ऐसी होनी चाहिए कि किस्तों की संख्या 1 और {max} के बीच हो
+      message-invalid-interest-only: केवल ब्याज वाली किस्तें कुल किस्तों से कम होनी चाहिए
+      message-payment-too-low: यह किस्त इतनी कम है कि ऋण कभी चुकाया नहीं जा सकेगा
+      message-no-rate: इन किस्तों का कुल योग ऋण राशि के बराबर भी नहीं है
   currency-converter:
     title: मुद्रा परिवर्तक
     description: https://github.com/fawazahmed0/exchange-api का उपयोग करके मुद्रा

@@ -2255,6 +2255,91 @@ tools:
       label-language: "Ngôn ngữ:"
       label-curl-language-equivalent: "Ngôn ngữ Curl tương đương:"
       label-warnings: "Cảnh báo:"
+  loan-calculator:
+    title: Máy tính khoản vay
+    description: Tính các kỳ trả nợ, tiền lãi và lịch trả nợ đầy đủ của khoản vay, có hỗ trợ trả thêm, phí, thời gian chỉ trả lãi và ngày theo lịch Gregorian hoặc Jalali. Cũng tìm được số tiền vay, thời hạn hoặc lãi suất từ số tiền trả mỗi kỳ
+    texts:
+      title-loan: Khoản vay
+      title-more-options: Tùy chọn khác
+      title-extra-payments: Các khoản trả thêm
+      title-summary: Tóm tắt
+      title-schedule: Lịch trả nợ
+      label-type: Loại khoản vay
+      label-unknown: Giá trị cần tính
+      label-amount: Số tiền vay
+      label-rate: Lãi suất hàng năm
+      label-term: Thời hạn
+      label-duration: "{payments} kỳ trả nợ ({years} năm, {months} tháng)"
+      label-regular-payment: Số tiền trả mỗi kỳ
+      label-first-payment: Kỳ trả đầu tiên
+      label-frequency: Tần suất trả nợ
+      label-currency: Tiền tệ
+      label-no-currency: Không có
+      label-calendar: Lịch
+      label-start-date: Ngày bắt đầu
+      label-first-payment-date: Ngày trả nợ đầu tiên
+      label-interest-only-payments: Số kỳ chỉ trả lãi lúc đầu
+      label-day-count: Quy ước tính ngày
+      label-upfront-fee: Phí ban đầu
+      label-payment-fee: Phí mỗi kỳ trả nợ
+      label-end-of-month: Trả vào ngày cuối cùng của tháng
+      label-extra-amount: Số tiền
+      label-extra-date: Ngày
+      label-extra-first-date: Ngày đầu tiên
+      label-extra-frequency: Tần suất
+      label-extra-count: Số lần
+      label-last-payment-date: Ngày trả nợ cuối cùng
+      label-total-interest: Tổng tiền lãi
+      label-total-fees: Tổng phí
+      label-total-paid: Tổng số tiền đã trả
+      label-remaining-balance: Số nợ còn lại khi kết thúc
+      label-effective-rate: Lãi suất thực hàng năm, gồm cả phí
+      label-interest-saved: Tiền lãi tiết kiệm được nhờ trả thêm
+      label-payments-saved: Số kỳ trả nợ giảm được
+      placeholder-first-payment-date: Một kỳ sau ngày bắt đầu
+      placeholder-extra-count: Cho đến khi kết thúc
+      option-annuity: Trả đều mỗi kỳ (niên kim)
+      option-linear: Trả gốc đều (dư nợ giảm dần)
+      option-interest-only: Chỉ trả lãi
+      option-years: Năm
+      option-months: Tháng
+      option-once: Một lần
+      option-monthly: Hàng tháng
+      option-quarterly: Mỗi 3 tháng
+      option-half-yearly: Mỗi 6 tháng
+      option-yearly: Hàng năm
+      option-gregorian: Gregorian (Dương lịch)
+      option-jalali: Jalali (lịch Ba Tư)
+      option-30e-360-isda: Tháng 30 ngày (30E/360 ISDA)
+      option-30e-360: Tháng 30 ngày, tháng 2 theo thực tế (30E/360)
+      option-actual-365: Số ngày thực tế / 365
+      option-actual-360: Số ngày thực tế / 360
+      option-actual-actual: Số ngày thực tế / năm thực tế
+      option-shorter-term: Kết thúc khoản vay sớm hơn
+      option-lower-payment: Giảm số tiền trả các kỳ sau
+      option-by-payment: Theo kỳ
+      option-by-year: Theo năm
+      column-date: Ngày
+      column-year: Năm
+      column-payment: Số tiền trả
+      column-interest: Tiền lãi
+      column-principal: Tiền gốc
+      column-extra: Khoản trả thêm
+      column-balance: Dư nợ
+      button-add-extra-payment: Thêm một khoản trả thêm
+      button-remove: Xóa
+      button-reset: Đặt lại
+      button-download-csv: Tải xuống CSV
+      message-invalid-date: Ngày này không hợp lệ. Hãy dùng dạng như 2026-12-30 hoặc 1405/10/09
+      message-first-payment-before-start: Kỳ trả đầu tiên phải sau ngày bắt đầu khoản vay
+      message-extra-before-start: Khoản trả thêm phải sau ngày bắt đầu khoản vay
+      message-invalid-amount: Số tiền vay phải lớn hơn 0
+      message-invalid-rate: Lãi suất phải nằm trong khoảng từ 0 đến 1000
+      message-invalid-payment: Số tiền trả mỗi kỳ phải lớn hơn 0
+      message-invalid-term: Thời hạn phải tương ứng với từ 1 đến {max} kỳ trả nợ
+      message-invalid-interest-only: Số kỳ chỉ trả lãi phải ít hơn tổng số kỳ trả nợ
+      message-payment-too-low: Số tiền trả này quá thấp để có thể trả hết khoản vay
+      message-no-rate: Tổng các khoản trả này thậm chí không bằng số tiền vay
   currency-converter:
     title: Bộ chuyển đổi tiền tệ
     description: Chuyển đổi giá trị tiền tệ bằng cách sử dụng

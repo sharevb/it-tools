@@ -1702,6 +1702,91 @@ tools:
       label-language: "Linguagem:"
       label-curl-language-equivalent: "Equivalente em linguagem Curl:"
       label-warnings: "Avisos:"
+  loan-calculator:
+    title: Calculadora de empréstimo
+    description: Calcule as parcelas, os juros e o cronograma completo de um empréstimo, com pagamentos extras, tarifas, períodos só de juros e datas gregorianas ou jalali. Também encontra o valor, o prazo ou a taxa a partir de uma parcela
+    texts:
+      title-loan: Empréstimo
+      title-more-options: Mais opções
+      title-extra-payments: Pagamentos extras
+      title-summary: Resumo
+      title-schedule: Cronograma de pagamentos
+      label-type: Tipo de empréstimo
+      label-unknown: Valor a calcular
+      label-amount: Valor do empréstimo
+      label-rate: Taxa de juros anual
+      label-term: Prazo
+      label-duration: "{payments} parcelas ({years} anos, {months} meses)"
+      label-regular-payment: Valor da parcela
+      label-first-payment: Primeira parcela
+      label-frequency: Frequência de pagamento
+      label-currency: Moeda
+      label-no-currency: Nenhuma
+      label-calendar: Calendário
+      label-start-date: Data de início
+      label-first-payment-date: Data da primeira parcela
+      label-interest-only-payments: Parcelas só de juros no início
+      label-day-count: Convenção de contagem de dias
+      label-upfront-fee: Tarifas iniciais
+      label-payment-fee: Tarifas em cada parcela
+      label-end-of-month: Pagar no último dia do mês
+      label-extra-amount: Valor
+      label-extra-date: Data
+      label-extra-first-date: Primeira data
+      label-extra-frequency: Frequência
+      label-extra-count: Quantas vezes
+      label-last-payment-date: Data da última parcela
+      label-total-interest: Total de juros
+      label-total-fees: Total de tarifas
+      label-total-paid: Total pago
+      label-remaining-balance: Saldo devedor no final
+      label-effective-rate: Taxa anual efetiva, com tarifas
+      label-interest-saved: Juros economizados com os pagamentos extras
+      label-payments-saved: Parcelas a menos
+      placeholder-first-payment-date: Um período após o início
+      placeholder-extra-count: Até o final
+      option-annuity: Parcelas iguais (Price)
+      option-linear: Amortização constante (SAC)
+      option-interest-only: Somente juros
+      option-years: Anos
+      option-months: Meses
+      option-once: Uma vez
+      option-monthly: Mensal
+      option-quarterly: A cada 3 meses
+      option-half-yearly: A cada 6 meses
+      option-yearly: Anual
+      option-gregorian: Gregoriano
+      option-jalali: Jalali (persa)
+      option-30e-360-isda: Meses de 30 dias (30E/360 ISDA)
+      option-30e-360: Meses de 30 dias, fevereiro real (30E/360)
+      option-actual-365: Dias reais / 365
+      option-actual-360: Dias reais / 360
+      option-actual-actual: Dias reais / ano real
+      option-shorter-term: Terminar o empréstimo antes
+      option-lower-payment: Reduzir as próximas parcelas
+      option-by-payment: Por parcela
+      option-by-year: Por ano
+      column-date: Data
+      column-year: Ano
+      column-payment: Parcela
+      column-interest: Juros
+      column-principal: Amortização
+      column-extra: Pagamento extra
+      column-balance: Saldo devedor
+      button-add-extra-payment: Adicionar um pagamento extra
+      button-remove: Remover
+      button-reset: Redefinir
+      button-download-csv: Baixar CSV
+      message-invalid-date: Esta data não é válida. Use um formato como 2026-12-30 ou 1405/10/09
+      message-first-payment-before-start: A primeira parcela deve ser posterior ao início do empréstimo
+      message-extra-before-start: O pagamento extra deve ser posterior ao início do empréstimo
+      message-invalid-amount: O valor do empréstimo deve ser maior que 0
+      message-invalid-rate: A taxa de juros deve estar entre 0 e 1000
+      message-invalid-payment: O valor da parcela deve ser maior que 0
+      message-invalid-term: O prazo deve resultar em 1 a {max} parcelas
+      message-invalid-interest-only: Deve haver menos parcelas só de juros do que parcelas no total
+      message-payment-too-low: Esta parcela é baixa demais para que o empréstimo seja quitado algum dia
+      message-no-rate: A soma destas parcelas nem sequer atinge o valor do empréstimo
   currency-converter:
     title: Conversor de Moedas
     description: Converta valores de moeda usando

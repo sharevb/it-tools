@@ -2035,6 +2035,91 @@ tools:
       label-language: "언어:"
       label-curl-language-equivalent: "Curl 언어와 동일:"
       label-warnings: "경고:"
+  loan-calculator:
+    title: 대출 계산기
+    description: 추가 상환, 수수료, 이자만 납부하는 거치 기간, 그레고리력 또는 잘랄리력 날짜를 반영하여 대출의 상환액, 이자, 전체 상환 일정을 계산합니다. 상환액으로 대출 금액, 기간 또는 이자율을 구할 수도 있습니다
+    texts:
+      title-loan: 대출
+      title-more-options: 추가 옵션
+      title-extra-payments: 추가 상환
+      title-summary: 요약
+      title-schedule: 상환 일정표
+      label-type: 대출 유형
+      label-unknown: 계산할 값
+      label-amount: 대출 금액
+      label-rate: 연이자율
+      label-term: 기간
+      label-duration: "{payments}회 상환 ({years}년 {months}개월)"
+      label-regular-payment: 회차별 상환액
+      label-first-payment: 첫 회 상환액
+      label-frequency: 상환 주기
+      label-currency: 통화
+      label-no-currency: 없음
+      label-calendar: 달력
+      label-start-date: 시작일
+      label-first-payment-date: 첫 상환일
+      label-interest-only-payments: 초기 이자만 납부 횟수 (거치)
+      label-day-count: 일수 계산 방식
+      label-upfront-fee: 초기 수수료
+      label-payment-fee: 회차별 수수료
+      label-end-of-month: 매월 말일에 상환
+      label-extra-amount: 금액
+      label-extra-date: 날짜
+      label-extra-first-date: 첫 날짜
+      label-extra-frequency: 주기
+      label-extra-count: 횟수
+      label-last-payment-date: 마지막 상환일
+      label-total-interest: 총 이자
+      label-total-fees: 총 수수료
+      label-total-paid: 총 납부액
+      label-remaining-balance: 만기 시 남은 금액
+      label-effective-rate: 수수료 포함 실질 연이율
+      label-interest-saved: 추가 상환으로 절약한 이자
+      label-payments-saved: 줄어든 상환 횟수
+      placeholder-first-payment-date: 시작일로부터 한 주기 후
+      placeholder-extra-count: 끝까지
+      option-annuity: 원리금 균등 상환
+      option-linear: 원금 균등 상환
+      option-interest-only: 이자만 납부
+      option-years: 년
+      option-months: 개월
+      option-once: 한 번
+      option-monthly: 매월
+      option-quarterly: 3개월마다
+      option-half-yearly: 6개월마다
+      option-yearly: 매년
+      option-gregorian: 그레고리력
+      option-jalali: 잘랄리력 (페르시아력)
+      option-30e-360-isda: 한 달 30일 (30E/360 ISDA)
+      option-30e-360: 한 달 30일, 2월은 실제 일수 (30E/360)
+      option-actual-365: 실제 일수 / 365
+      option-actual-360: 실제 일수 / 360
+      option-actual-actual: 실제 일수 / 실제 연 일수
+      option-shorter-term: 대출 기간 단축
+      option-lower-payment: 이후 상환액 줄이기
+      option-by-payment: 회차별
+      option-by-year: 연도별
+      column-date: 날짜
+      column-year: 연도
+      column-payment: 상환액
+      column-interest: 이자
+      column-principal: 원금
+      column-extra: 추가 상환
+      column-balance: 잔액
+      button-add-extra-payment: 추가 상환 항목 추가
+      button-remove: 제거
+      button-reset: 초기화
+      button-download-csv: CSV 다운로드
+      message-invalid-date: 유효하지 않은 날짜입니다. 2026-12-30 또는 1405/10/09와 같은 형식을 사용하세요
+      message-first-payment-before-start: 첫 상환일은 대출 시작일 이후여야 합니다
+      message-extra-before-start: 추가 상환일은 대출 시작일 이후여야 합니다
+      message-invalid-amount: 대출 금액은 0보다 커야 합니다
+      message-invalid-rate: 이자율은 0에서 1000 사이여야 합니다
+      message-invalid-payment: 회차별 상환액은 0보다 커야 합니다
+      message-invalid-term: 상환 횟수가 1회에서 {max}회 사이가 되도록 기간을 설정해야 합니다
+      message-invalid-interest-only: 이자만 납부하는 횟수는 전체 상환 횟수보다 적어야 합니다
+      message-payment-too-low: 상환액이 너무 적어 대출을 끝까지 갚을 수 없습니다
+      message-no-rate: 상환액을 모두 합해도 대출 금액에 미치지 못합니다
   currency-converter:
     title: 환율 변환기
     description: https://github.com/fawazahmed0/exchange-api를 사용하여 통화 값을 변환합니다.
