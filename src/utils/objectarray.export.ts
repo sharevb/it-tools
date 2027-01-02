@@ -18,6 +18,15 @@ function escapeMarkdown(value: any) {
     .replace(/\r\n|\r|\n/g, '<br>');
 }
 
+// Rows can have different keys, or the same keys in another order: use every key as a column, in order of appearance
+function toTable(data: any[]) {
+  const headers = Array.from(new Set(data.flatMap((row) => Object.keys(row))));
+  const rows = data.map((row) =>
+    headers.map((header) => (Object.hasOwn(row, header) && row[header] !== undefined ? row[header] : '')),
+  );
+  return { headers, rows };
+}
+
 export function objectArrayToData(
   data: any[],
   format: ExportFormat,
@@ -47,24 +56,22 @@ export function objectArrayToData(
         .join('\n');
     case 'csv':
     case 'tsv':
-    case 'csv_semicolon':
-      // eslint-disable-next-line no-case-declarations
+    case 'csv_semicolon': {
       let sep = ',';
       if (format === 'tsv') {
         sep = '\t';
       } else if (format === 'csv_semicolon') {
         sep = ';';
       }
-      return [
-        Object.keys(dataPrepared[0]).map(escapeCSV).join(sep),
-        ...dataPrepared.map((row) => Object.values(row).map(escapeCSV).join(sep)),
-      ].join('\n');
-    case 'markdown':
-      return `| ${Object.keys(dataPrepared[0]).map(escapeMarkdown).join(' | ')} |\n| ${Object.keys(dataPrepared[0])
-        .map(() => '---')
-        .join(' | ')} |\n${dataPrepared
-        .map((row) => `| ${Object.values(row).map(escapeMarkdown).join(' | ')} |`)
-        .join('\n')}`;
+      const { headers, rows } = toTable(dataPrepared);
+      return [headers, ...rows].map((row) => row.map(escapeCSV).join(sep)).join('\n');
+    }
+    case 'markdown': {
+      const { headers, rows } = toTable(dataPrepared);
+      return [headers.map(escapeMarkdown), headers.map(() => '---'), ...rows.map((row) => row.map(escapeMarkdown))]
+        .map((row) => `| ${row.join(' | ')} |`)
+        .join('\n');
+    }
     case 'xml':
       return convert.js2xml({ root: dataPrepared }, { compact: true });
     default:
